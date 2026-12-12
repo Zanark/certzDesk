@@ -10,12 +10,14 @@ no-tuition programmes and actual fee waivers have different requirements and
 may leave compulsory expenses. Five partial guides and one unverified award
 candidate are separately labelled and excluded from the reviewed catalogue count.
 
-**Browse the website:** [Roadmap library](https://zanark.github.io/certzDesk/)
+**Live website:** [Roadmap library](https://zanark.github.io/certzDesk/)
 or the highlighted [FREE credential shelf](https://zanark.github.io/certzDesk/free.html).
 Search and filter the collection, then read Overview, Roadmap and Sources in
 the site. Static reading works without JavaScript; light/dark controls include
 sun and moon icons. [Website maintenance](site/README.md) explains the committed-ref
 build; the footer identifies the actual deployed source.
+The [first verified Pages publication](docs/REVIEW.md#first-public-pages-delivery---december-13-2026)
+records the deployed source and real HTTPS checks.
 
 ## Start here
 

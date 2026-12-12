@@ -1,5 +1,37 @@
 # Roadmap review record
 
+## First public Pages delivery - December 13, 2026
+
+Source`be550868ae3861b00ac02ebf92506ef918a2b40e` was normally committed,
+pushed and independently read back on remote main using verified Zanark
+attribution. [Pages run49020065850](https://github.com/Zanark/certzDesk/actions/runs/49020065850)
+completed both build and deploy successfully for that exact SHA. Hosted
+fourteen-test validation and committed-ref generation passed.
+
+Parent then qualified the actual HTTPS site at
+https://zanark.github.io/certzDesk/ and its FREE shelf:154 reviewed entries,
+152 guides,46FREE and six separate exclusions. The footer identifies the
+deployed source. Real isolated Edge159 checked search, All/FREE/conditional/
+no-results/reset, persistent themes, keyboard skip, no-JavaScript and sampled
+320/390/1440px FREE/readers. No observed whole-page overflow, JavaScript
+errors or external asset requests. This remains sampled agent qualification,
+not human acceptance, a screen-reader audit or executed credential practice.
+
+Live2027HTML and PDF exactly match their previously published Git blobs.
+The HTML's committed LF SHA-256 is
+`fdd5ee9bdbd2dd668d7ec8de7ce07cfa046e58eb9725836ec9c4948bbb7f230b`;
+its existing Windows working-copy/render receipt instead hashes CRLF bytes.
+That line-ending difference caused an initial audit-reference mismatch, not
+a changed edition. PDF SHA-256 remains
+`9367b969aff570a2e628e36adcb6d2727662ca94c53b93e7172bdeca17361bcd`.
+No frozen files were modified or re-rendered.
+
+The hidden `.site-build.json` is a local receipt, not a public JSON endpoint;
+its HTTPS404 does not replace the source identity visibly provided by the
+footer. The build's581local files include three hidden housekeeping files.
+Later receipt-only source updates retain the same publication gates; this
+section records the first verified deployment, not an invented future SHA.
+
 ## Final Google families and static browser - December 13, 2026
 
 The Cloud/AI-course critic and short-memory newcomer cleared six new Cloud

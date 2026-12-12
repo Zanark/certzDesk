@@ -4,6 +4,28 @@ Newest entries first. This story covers the December 12-13, 2026 documentation
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 - The front door finally has a public address
+
+The website is now real, not a configured Pages setting or a local preview.
+The reviewed Google expansion and browser reached remote main asbe550868.
+Its exact Pages run49020065850 finished build and deployment successfully;
+the parent then opened the public HTTPS library and FREE shelf in isolated
+Edge. The154 reviewed entries and46FREE awards, filters, themes and static
+roadmap reading survived the move to the actual hosted project subpath.
+
+The final asset check initially compared the live report's HTML with a
+Windows rendering-receipt hash. Its bytes differed only because the public
+Git version uses LF lines and the existing working copy uses CRLF. Comparing
+the exact committed versions proved that both report HTML and PDF were
+preserved; nothing was regenerated. The hidden build receipt also returns404
+on Pages, so the public footer, not a nonexistent metadata API, establishes
+the delivered source identity.
+
+The five workstreams can now record actual completion and mirror it to their
+existing issues and Project items. Their closing receipt update still needs
+its own ordinary push and Pages source readback. No books, enrolments,
+purchases or executed cloud labs were part of this delivery.
+
 ## 2026-12-13 - A snapshot stops the shelves moving during review
 
 The expanded collection now reconciles154 reviewed records and46FREE awards.

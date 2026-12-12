@@ -27,7 +27,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/1",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABn2zRLg",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ53mM",
-      "last_verified_body_sha256": "94e0e70d4f65a632b5476ad6072878992bf4fc5219fd9d06cb505a727aa56d07"
+      "last_verified_body_sha256": "7e6b301a5a31da0950c88dabdbe1adb2edb667496564357dbd6f5267efef4be0"
     },
     {
       "id": "certz-02-website",
@@ -36,7 +36,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/2",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABn2zTXQ",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ53mY",
-      "last_verified_body_sha256": "bde4f5f4049375efaca78ed6bf490eca9e13f7633bd31dc9dd57be2c5c1298f4"
+      "last_verified_body_sha256": "c46ea41966d48ea91f41e3514fb3641c68dbf69d5b18270de96b7679b50c2255"
     },
     {
       "id": "certz-03-quality",
@@ -45,7 +45,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/3",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABn2zVNQ",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ53mk",
-      "last_verified_body_sha256": "e6a6ce15fd387aae252e628681e05260ac4d04b5e7f384df57a51064d0dc0cc0"
+      "last_verified_body_sha256": "cbf7e7ffa8e02cf299e88979e6a5d57522e25db6f3faf4c0d5919f399d756131"
     },
     {
       "id": "certz-04-pages",
@@ -54,7 +54,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/4",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABn2zXFw",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ53mw",
-      "last_verified_body_sha256": "88e1df1b78d19fbd487c15ab3cb0b6edd00380a0cde69631fbfcf48899362678"
+      "last_verified_body_sha256": "94d236eee3bb41db2de4374b2fd60e2aad1a295a7de0dab5e799e6fefdb9a29d"
     },
     {
       "id": "certz-05-tracking",
@@ -63,7 +63,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/5",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABn2zY4w",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ53nA",
-      "last_verified_body_sha256": "00344cdef4263567c4c5818294c2b0ee3a1945f4f4b0f84ba2847ec6f09a748e"
+      "last_verified_body_sha256": "e12aad3842d91378857661f6f7b8b135230f02585d50a2659983af43845e8790"
     }
   ],
   "last_verified_on": "2026-12-13"
