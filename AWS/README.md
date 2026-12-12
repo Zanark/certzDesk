@@ -2,7 +2,8 @@
 
 **Primary-source research: 2026-12-12.** This replaces navigation-only scope with researched,
 beginner-first routes for the requested families. It does not claim to list every
-credential the provider issues. [Machine-readable catalogue](catalogue.json).
+credential the provider issues. [Original nine-entry catalogue](catalogue.json);
+the new [2027 supplement](../2027/catalogue.json) holds AIP-C01.
 
 ## Choose a learning route, not a shopping list
 
@@ -24,10 +25,11 @@ revision method and source register.
 | [AWS Certified Security - Specialty](SecuritySpecialty/README.md) | Specialist: threat detection, response, identity, network and data controls for cloud/AI systems. | SCS-C03; active | INR 25,659.00 |
 | [AWS Certified CloudOps Engineer - Associate](CloudOpsEngineerAssociate/README.md) | Core operational: implement, troubleshoot and recover cloud infrastructure. | SOA-C03; active | INR 12,829.50 |
 | [AWS Certified DevOps Engineer - Professional](DevOpsEngineerProfessional/README.md) | Core advanced: reliable delivery, infrastructure automation and incident-response systems. | DOP-C02; active | INR 25,659.00 |
+| [AWS Certified Generative AI Developer - Professional](Generative-AI-Developer-Professional/README.md) | New production GenAI integration specialization; choose by project rather than as another mandatory exam. | AIP-C01; active public presentation | USD 300 standard; INR 25,659 through the cited Mindhub voucher channel only |
 
 ## What free-first and the prices actually mean
 
-**Always-free initial credentials: 0. Paid initial credentials: 9.**
+**Always-free initial credentials: 0. Paid initial credentials: 10.**
 Conditional discounts/organizational benefits are documented separately inside every
 route, not counted as free professional certifications. A free course, skill badge,
 trial, cloud credit or later renewal is not the same as a free assessment and issued
@@ -39,6 +41,11 @@ repeat attempts and later renewal can add costs. Dates, tax, scope and primary f
 benefit sources are in each README/SOURCES and the catalogue.
 
 ## Evidence and maintenance boundaries
+
+The earlier author-stage checks and repair logs below describe the original
+nine-route batch. Final publication reviews are in [the review record](../docs/REVIEW.md).
+The new AIP-C01 map and its exact renewal policy have their own source register;
+do not assume that every Skill Builder maintenance option applies to it.
 
 All requested credential pages and the exact linked blueprints were read, including
 AWS domain/task detail pages or Google PDF considerations. Architecture framework and

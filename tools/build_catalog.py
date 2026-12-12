@@ -169,7 +169,7 @@ def fee_cells(entry, rates):
 def render(entries, fx):
     rates = fx["units_per_eur"]
     out = [
-        f"Catalogue: **{len(entries)} credential routes**. Source dates and fee "
+        f"Catalogue: **{len(entries)} credential entries**. Source dates and fee "
         "conditions are recorded in each roadmap; research coverage is not worldwide completeness.",
         "",
         f"INR estimates use the **{fx['observed_on']} ECB** reference snapshot. "
@@ -237,7 +237,7 @@ def main():
             raise SystemExit("README catalogue is stale; run python tools\\build_catalog.py")
     else:
         readme.write_text(updated, encoding="utf-8")
-    print(f"Validated {len(entries)} credential routes")
+    print(f"Validated {len(entries)} credential entries")
 
 
 if __name__ == "__main__":

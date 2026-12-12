@@ -1,0 +1,28 @@
+{
+  "edition": "2026-12-12",
+  "research_cutoff": "2026-12-12",
+  "inputs_sha256": {
+    "2027/REPORT.md": "e689cf3034372f3673a6df43b09afd95f12591111c2a1cc45d7b9c02d2b22094",
+    "2027/EVIDENCE.md": "03cd809da3d60c560f3225250c72bd6959f6948e83cbb2aea5e451bb448e7cb1"
+  },
+  "renderer_sha256": "95e49428c4bd9bd17b2552e3ca7ebc97987a16ee4e88b5dfdd44f82e71760a7e",
+  "toolchain": {
+    "python": "3.13.14",
+    "Markdown": "3.10.3",
+    "playwright": "1.61.0",
+    "edge": "159.0.4402.55",
+    "PyMuPDF": "1.28.0",
+    "fonts": [
+      "Georgia",
+      "Segoe UI",
+      "Consolas"
+    ]
+  },
+  "outputs_sha256": {
+    "report.html": "d53584876e09662df195f65c952c0f77285301c7785e98a65a8de36e9a1292de",
+    "report.pdf": "9367b969aff570a2e628e36adcb6d2727662ca94c53b93e7172bdeca17361bcd"
+  },
+  "scope": "Two explicit public Markdown inputs; no third-party report redistribution",
+  "outline": "Canonical HTML labels; native browser page destinations retained",
+  "limits": "System font fallback and Edge version affect output. No byte-reproducibility or PDF/UA claim."
+}

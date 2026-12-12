@@ -1,5 +1,61 @@
 # Roadmap review record
 
+## New-only 2027 investment report
+
+The research cutoff is December 12, 2026; the final documentary repair loop
+and report-edition review continued into December 13. The supplement excludes
+the prior 101 entries, including three partial guides, and adds seven distinct
+credentials. Independent critical and topic-naive agent roles reviewed all
+seven README/ROADMAP/SOURCES trios, their metadata and the parent report.
+
+The critic required question-specific survey denominators, distinguished
+98 reviewed entries from 96 distinct roadmap folders, and rejected an
+unsupported extension of the wage study. Five original publications and four
+inspected employer descriptions support capability relevance, not a
+representative popularity ranking for the seven exact new credentials.
+
+The novice repair loop closed concrete teaching failures: separate legal-model
+evaluation rather than extrapolating an overall score; local percentile and
+telemetry explanations; agent-trigger contrasts; distinct claim-validation
+and workload-admission boundaries; and defined, conditional continuing-
+education credit. Row-level NCP-AAI evaluation initially introduced an
+approval-rule exception. A second review caught it: every refund now retains
+the original manager-approval contract, with bound approvals in the relevant
+cases and a coherent 3/6 supplied outcome.
+
+Both roles cleared those repaired deltas. The novice also caught a quarter
+plan that could imply three purchases despite a two-credential cap, and
+underscore blanks that disappeared as Markdown emphasis. Q4 now substitutes
+for OTCA; four literal, labelled memory-card lines survive the HTML and PDF.
+Availability, award, language/version and pricing holds remain intentional:
+NCP-AAI is learning-only; AB-100 maps the announced January 11 English
+blueprint and requires a qualifying Associate; AAISM maps only through May 17.
+Azure monetary prices and initial waivers remain deferred.
+
+The optional renderer now converts and hashes the same input snapshot and
+rejects detected concurrent changes. Its mutation regression passed. The
+final report is frozen under `2027/editions/2026-12-12` with exact source,
+renderer and output hashes in `manifest.json` and `review.json`.
+
+The final offline reader passed 390px/1280px geometry and anchor checks with
+no network asset requests. All 269 compared HTML blocks and four literal
+memory-card lines survive the native 14-page PDF. Its 28 outline titles and
+destination pages match; no out-of-page words, invalid page targets or file
+URIs were found. The parent inspected all final pages as a contact sheet and
+native pages 9, 11, 12 and 14 at 1.4x; earlier same-content native pages
+2, 5, 6, 7 and 9 plus the cover were also inspected. HTML captures exposed
+and corrected a dark-on-dark cover title. This is bounded author visual
+review, not an independent PDF visual review, PDF/UA certification, human
+usability study, demonstrated mastery or user acceptance.
+
+The canonical seven-entry manifest exactly matched the reviewed author
+fragments before their removal. Both roles separately cleared release
+admission, the generated seven rows and the 105-entry/103-folder projection;
+the existing three partial-guide exclusions remain unchanged. The final
+17-test suite and catalogue freshness check passed, and the publication-scope
+audit resolved all 2,967 local links across 362 Markdown files. These checks
+do not establish real exam checkout, account eligibility or credential issuance.
+
 ## Architecture-library expansion - ongoing
 
 The completed Azure foundation review below is not blanket approval of new

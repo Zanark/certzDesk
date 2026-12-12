@@ -13,7 +13,7 @@ kind of credential or that an in-progress roadmap is already reviewed.
 | Cloud architecture | Azure, AWS, Google Cloud, Oracle | Compute, networking, data, identity, reliability, and design tradeoffs |
 | AI and data platforms | Databricks, Snowflake, NVIDIA, MongoDB, Confluent | Data pipelines, retrieval, model workflows, serving, and evaluation |
 | Platform and delivery | Linux Foundation, HashiCorp, GitHub, Red Hat, CompTIA | Repeatable environments, automation, Linux, containers, and delivery |
-| Security and governance | ISC2, Cloud Security Alliance, IAPP, The Open Group | Security design, risk, enterprise architecture, and AI governance |
+| Security and governance | ISC2, ISACA, Cloud Security Alliance, IAPP, The Open Group | Security design, risk, enterprise architecture, and AI governance |
 | Cost practice | FinOps Foundation | Cost ownership, measurement, allocation, and tradeoffs |
 | Free learning credentials | Anthropic, Hugging Face, IBM SkillsBuild, Neo4j, Redis, Cisco, OpenAI Academy | Carefully labelled issued course certificates, badges, or certifications |
 | Availability checks | Announced, changing, or unverified programmes | Establish whether a public issued credential actually exists before recommending it |
@@ -45,7 +45,10 @@ Consult [the architecture learning route](../ARCHITECT_PATH.md) before choosing.
 The library does not claim that a credential is universally required by
 employers, guarantees a job, outranks an academic degree, or demonstrates a
 learner's mastery. Provider marketing and the existence of an exam do not
-establish those claims; no labour-market survey was conducted.
+establish those claims; no original labour-market survey was conducted.
+The [2027 report](../2027/README.md) instead inspects existing research and a
+small purposeful employer-posting sample, without pretending it establishes
+representative exact-certification popularity.
 
 ## The coverage frontier
 
@@ -64,17 +67,24 @@ marked deferred, never silently estimated or labelled free.
 
 ## Published scope and explicit deferrals
 
-At the December 12, 2026 cutoff, 98 credential/historical-exam routes have
-passed their scoped critic and topic-naive reviews. They include 24
+At the December 12, 2026 cutoff, the reviewed catalogue contains 105
+credential/historical-exam entries in 103 distinct credential folders. It includes 24
 standing-free assessment/issuance routes, two conditional waiver routes,
-53 paid routes, five unverified-price routes, and 14 Azure pricing-deferred
-routes. An unverified price does not mean an unverified credential or a zero
+58 paid entries, five unverified-price entries, and 16 Azure pricing-deferred
+entries. An unverified price does not mean an unverified credential or a zero
 fee. Published review limits remain local to each source register.
 
 Three additional guides remain partial: Oracle OCI Data Science Professional
 and the two Confluent Kafka credentials. Their metadata and useful teaching
 remain public, but explicit release-list deferrals keep them outside the
-98-route count. The [research-gap register](RESEARCH_GAPS.md) distinguishes
+105-entry count. The [research-gap register](RESEARCH_GAPS.md) distinguishes
 the unresolved Oracle exam-to-product connection from inaccessible Confluent
 blueprints. Neither a passing schema nor a useful paper example closes those
 gaps.
+
+The seven new 2027 guides do not duplicate the original 101 records, including
+the three partial guides. Availability and version scope remain separate from
+reviewed teaching: NCP-AAI is learning-only pending booking/weight reconciliation;
+AB-100 maps the announced January 11 English outline; AAISM's mapped current
+outline ends May 17, 2027, not the end of that year. These are not unconditional
+booking recommendations.

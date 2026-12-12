@@ -7,6 +7,7 @@
 | [NVIDIA-Certified Associate Generative AI LLMs](NCA-GENL/README.md) | NCA-GENL | paid | USD 125 per exam attempt; this is not a tax-inclusive India quotation or a multi-attempt bundle. |
 | [NVIDIA-Certified Professional Generative AI LLMs](NCP-GENL/README.md) | NCP-GENL | paid | USD 200 per exam attempt; this is not a tax-inclusive India quotation or a multi-attempt bundle. |
 | [NVIDIA-Certified Associate AI Infrastructure and Operations](NCA-AIIO/README.md) | NCA-AIIO | paid | USD 125 per exam attempt; this is not a tax-inclusive India quotation or a multi-attempt bundle. |
+| [NVIDIA Agentic AI Professional](Agentic-AI-Professional/README.md) | NCP-AAI; learning-only, not booking/exam-preparation cleared | paid, not a current waiver entitlement | Issuer-listed USD 200; conflicting booking wording and domain weights require reconciliation before spending. |
 
 ## How to start
 
@@ -15,6 +16,14 @@ Follow the table's prerequisite-friendly order, or choose the specialist route m
 **Free-first:** always-free means the assessment and issued credential have no mandatory fee. Conditional student/educator benefits require verified eligibility; free course attendance is not the same credential. A null fee means a verification gap, not zero. Public USD prices exclude unverified India taxes/payment details; central integration handles INR.
 
 ## Evidence and limits
+
+NCP-AAI is a separate new [2027 supplement entry](../2027/catalogue.json),
+not a renamed copy of NCP-GENL. Its source register records all mapped topics
+and the unresolved current-page/PDF weights and booking language. Do not use
+that topic map as a verified weighted exam plan.
+
+The following three-route authoring/repair notes are historical; final
+released review evidence is in [the review record](../docs/REVIEW.md).
 
 The NCP-GENL roadmap now reconciles the accessible official 13-page PDF's 45 numbered objective rows, rather than relying on defective landing-page descriptions. The 10 domains retain weights 6/13/9/17/13/7/14/9/7/5; pruning/distillation, quantization strategies, preference adaptation, contrastive learning and early stopping have explicit teaching. Booking remains unverified. The NCA-GENL route also supplies a local Python refresher and a fully specified permissioned retrieval fixture. All three routes include cumulative mixed-stage technical prompts/answers; this revision awaits both reviewers' recheck.
 

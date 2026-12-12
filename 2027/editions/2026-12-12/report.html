@@ -1,0 +1,761 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>2027 Cloud and AI Architect Investment Report</title><style>
+@page {size:A4; margin:18mm 15mm 19mm}
+* {box-sizing:border-box}
+html {scroll-behavior:auto}
+body {margin:0; background:#e9efed; color:#152e33; font:18px/1.65 Georgia,serif}
+a {color:#006966; text-underline-offset:3px; overflow-wrap:anywhere}
+a:focus-visible {outline:3px solid #ca7728; outline-offset:3px}
+.cover {background:#102e36; color:#fff; padding:64px max(6vw,24px)}
+.cover .inner, main {max-width:1000px; margin:auto}
+.eyebrow {color:#a7ddd0; letter-spacing:.14em; font:700 13px/1.5 "Segoe UI",sans-serif}
+.cover h1 {color:#fff; font-size:clamp(38px,6vw,68px); line-height:1.04; max-width:790px; margin:20px 0}
+.cover p {max-width:670px; color:#d5e6e3}
+.cover .rule {height:4px; background:#dc9a56; width:80px; margin:24px 0}
+.cover .tag {display:inline-block; border:1px solid #648983; padding:7px 12px; margin:6px 6px 0 0;
+  font:13px/1.5 "Segoe UI",sans-serif}
+main {background:#fff; padding:48px 56px}
+nav {border:1px solid #bccfca; padding:20px 28px; margin-bottom:40px; background:#f4f8f6}
+nav h2 {margin-top:0}
+nav ul {padding-left:22px}
+nav ul ul ul {display:none}
+h1,h2,h3,h4 {font-family:"Segoe UI",sans-serif; line-height:1.22; color:#153d42}
+h1 {font-size:36px}
+h2 {font-size:28px; border-top:2px solid #c6dbd5; padding-top:25px; margin-top:45px}
+h3 {font-size:21px; margin-top:26px}
+p,li {orphans:3; widows:3}
+strong {color:#173e42}
+table {width:100%; table-layout:fixed; border-collapse:collapse; font:14px/1.45 "Segoe UI",sans-serif;
+  margin:22px 0; overflow-wrap:anywhere}
+th {background:#183f45; color:#fff; text-align:left; font-weight:600}
+td,th {border:1px solid #c6d6d1; padding:10px; vertical-align:top}
+tbody tr:nth-child(even) {background:#f1f6f3}
+pre {white-space:pre-wrap; overflow-wrap:anywhere; background:#eef4f2; border-left:4px solid #157b77;
+  padding:18px; font:13px/1.6 Consolas,monospace}
+code {font:0.87em Consolas,monospace}
+blockquote {border-left:4px solid #d6974e; margin-left:0; padding-left:20px}
+.evidence {border-top:5px solid #173f44; margin-top:55px}
+.evidence table:has(th:nth-child(5)) th:first-child {width:6%}
+.footer {font:14px/1.6 "Segoe UI",sans-serif; border-top:1px solid #c6d6d1; margin-top:40px; padding-top:18px}
+@media(max-width:650px) {
+  body {font-size:17px}
+  main {padding:24px 16px}
+  td,th {padding:6px; font-size:12px}
+}
+@media print {
+  body {background:#fff; font-size:10.4pt; line-height:1.5}
+  .cover {padding:22mm 10mm; margin:0; break-after:page; print-color-adjust:exact}
+  .cover h1 {font-size:42pt; color:#fff}
+  .cover p {font-size:13pt}
+  main {padding:0; max-width:none}
+  nav {padding:10px 18px; font-size:9pt}
+  h1 {font-size:24pt}
+  h2 {font-size:18pt; margin-top:24px; padding-top:16px}
+  h3 {font-size:13pt}
+  h1,h2,h3,h4 {break-after:avoid; break-inside:avoid}
+  table {font-size:7.6pt; line-height:1.35; print-color-adjust:exact}
+  td,th {padding:6px}
+  tr,pre,blockquote {break-inside:avoid}
+  thead {display:table-header-group}
+  pre {font-size:8pt; line-height:1.4}
+  .evidence {break-before:page}
+}
+</style></head><body><header class="cover"><div class="inner"><div class="eyebrow">CERTZDESK / RESEARCH EDITION / DECEMBER 2026</div><h1>Build the architect.<br>Choose the credential.</h1><div class="rule"></div><p>A practical 2027 investment report for cloud architecture, production AI, observability and safe operation.</p><span class="tag">New credentials only</span><span class="tag">India-aware costs</span><span class="tag">Evidence, not salary promises</span></div></header><main><nav aria-label="Report contents"><h2>Reading route</h2><div class="toc">
+<ul>
+<li><a href="#2027-build-the-architect-then-buy-the-right-credential">2027: build the architect, then buy the right credential</a><ul>
+<li><a href="#executive-decision">Executive decision</a></li>
+<li><a href="#1-what-popular-can-and-cannot-mean-here">1. What "popular" can and cannot mean here</a></li>
+<li><a href="#2-five-research-passes">2. Five research passes</a></li>
+<li><a href="#3-what-the-market-evidence-actually-says">3. What the market evidence actually says</a><ul>
+<li><a href="#production-readiness-is-the-recurring-gap">Production readiness is the recurring gap</a></li>
+<li><a href="#indias-signal-favours-integration-and-operation">India's signal favours integration and operation</a></li>
+<li><a href="#observability-is-not-optional-decoration">Observability is not optional decoration</a></li>
+<li><a href="#do-not-turn-salary-associations-into-exam-roi">Do not turn salary associations into exam ROI</a></li>
+</ul>
+</li>
+<li><a href="#4-the-architecture-you-should-be-able-to-explain">4. The architecture you should be able to explain</a></li>
+<li><a href="#5-the-seven-new-options-in-decision-order">5. The seven new options, in decision order</a><ul>
+<li><a href="#version-and-full-award-gates-you-must-not-skip">Version and full-award gates you must not skip</a></li>
+</ul>
+</li>
+<li><a href="#6-fees-inr-and-what-free-first-means-now">6. Fees, INR and what "free first" means now</a><ul>
+<li><a href="#realistic-budget-decisions">Realistic budget decisions</a></li>
+<li><a href="#legitimate-ways-to-reduce-spending">Legitimate ways to reduce spending</a></li>
+</ul>
+</li>
+<li><a href="#7-a-2027-execution-plan-with-revision-gates">7. A 2027 execution plan with revision gates</a></li>
+<li><a href="#8-what-not-to-buy-just-because-this-is-a-new-year">8. What not to buy just because this is a new year</a></li>
+<li><a href="#9-your-decision-rule-before-paying">9. Your decision rule before paying</a><ul>
+<li><a href="#pause-and-decide-before-reading-the-answers">Pause and decide before reading the answers</a></li>
+<li><a href="#explained-decision-answers">Explained decision answers</a></li>
+</ul>
+</li>
+<li><a href="#10-review-and-refresh-boundary">10. Review and refresh boundary</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</nav><h1 id="2027-build-the-architect-then-buy-the-right-credential">2027: build the architect, then buy the right credential</h1>
+<p><strong>A decision report for cloud architecture and production AI systems</strong></p>
+<p>Research cutoff: <strong>December 12, 2026</strong>. Planning horizon: <strong>2027</strong>.
+Geographic emphasis: India, with global context. Existing-library exclusion
+baseline: <code>25fedfc</code> (98 reviewed entries in 96 route folders, plus three partial guides).</p>
+<h2 id="executive-decision">Executive decision</h2>
+<p><strong>Prioritize a production-AI capability, not a large exam shopping list.</strong>
+The strongest consistent signal is for people who can integrate, evaluate,
+secure, observe and operate AI systems. Evidence does not justify calling a
+new exam the world's most popular certification or promising a pay rise.</p>
+<p>Choose <strong>one cloud-aligned AI branch</strong>, then add <strong>observability</strong> if you will
+own production behaviour. Treat advanced platform and security-management
+credentials as conditional specializations. A relevant project and an
+explainable failure/recovery story should precede exam spending.</p>
+<p>The main cloud architect, Kubernetes, security, data-platform and governance
+credentials already have routes in this repository. They are deliberately
+excluded from this new investment list, not declared obsolete or unimportant.
+There is no credible reason to replace an already-suitable plan simply to buy
+something newer.</p>
+<h2 id="1-what-popular-can-and-cannot-mean-here">1. What "popular" can and cannot mean here</h2>
+<p>Three different claims often get confused:</p>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Evidence needed</th>
+<th>What this research has</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A capability matters</td>
+<td>Employer requirements, adoption or workforce studies</td>
+<td>Multiple original reports and four inspected employer descriptions</td>
+</tr>
+<tr>
+<td>A specific certificate is popular</td>
+<td>Comparable unique job-ad mentions, candidate/holder counts or another defined credential-level measure</td>
+<td>No comparable complete dataset for the seven new exact credentials</td>
+</tr>
+<tr>
+<td>It is worth buying for you in 2027</td>
+<td>Relevant target role, useful syllabus, eligibility, cost and demonstrated skill gap</td>
+<td>A conditional plan; your actual mastery, employer reimbursement and eligibility are not established</td>
+</tr>
+</tbody>
+</table>
+<p>The report therefore ranks <strong>fit and readiness</strong>, not invented popularity.
+Absence of an exact exam code in four postings is not evidence of worldwide
+absence. Equally, a vendor's claim that its exam is valuable is not independent
+employer demand. <a href="#evidence-register-2027-certification-decisions">Evidence and sampling method</a></p>
+<p>Read this plain-language distinction before the rest: <strong>AI skills are the
+ability; an exam is one possible signal of part of that ability.</strong></p>
+<h2 id="2-five-research-passes">2. Five research passes</h2>
+<p>This investigation moved through five different questions rather than
+repeating one web search:</p>
+<ol>
+<li><strong>Landscape and exclusions:</strong> reconcile all 101 existing entries, including
+   partial guides, before admitting a genuinely different credential.</li>
+<li><strong>Demand:</strong> read original workforce/adoption research and employer
+   descriptions; retain dates, denominators and inaccessible-page results.</li>
+<li><strong>Credential contract:</strong> inspect issuer availability, syllabus, eligibility,
+   fees, maintenance and free/waiver conditions.</li>
+<li><strong>Risk and opportunity cost:</strong> challenge novelty, overlap, prerequisites,
+   vendor lock-in, hidden costs and unsupported salary claims.</li>
+<li><strong>Synthesis:</strong> recommend a small role-dependent portfolio, concrete proof
+   of skill and a revision-based route, with independent critical and
+   topic-naive review before publication.</li>
+</ol>
+<p>The completed report is selective, not a worldwide inventory. A beginner's
+ability to follow the documents is assessed by an independent agent role;
+it is not a human usability study or evidence of learning.</p>
+<h2 id="3-what-the-market-evidence-actually-says">3. What the market evidence actually says</h2>
+<h3 id="production-readiness-is-the-recurring-gap">Production readiness is the recurring gap</h3>
+<p>Linux Foundation's February 2026 survey retained <strong>400 valid responses</strong>.
+Respondents reported capability gaps in <strong>AI security/risk management (57%)</strong>
+and <strong>AI operations/monitoring (57%)</strong>, with AI workload cost optimization
+close behind at 54%. The capability-gap questions exclude Not Applicable
+responses (7-10%); these are not percentages of the full 400 in every question.
+These are stakeholder assessments, not independently
+audited vacancies. They nevertheless argue against a plan consisting only of
+prompting and introductory AI awareness. <a href="#market-sources">M1</a></p>
+<p>The same survey rated prior hands-on experience important at 93%, portfolio
+or project examples at 87%, and certification of skills at 76%. These
+overlapping importance responses exclude don't-know responses (1-3%) and are
+<strong>not hiring probabilities</strong>. The useful
+decision is to pair an exam with explainable work, not claim that certification
+alone is enough. <a href="#market-sources">M1</a></p>
+<h3 id="indias-signal-favours-integration-and-operation">India's signal favours integration and operation</h3>
+<p><strong>Vocabulary reset:</strong> generative AI (GenAI) creates content; a large language
+model (LLM) is a model used for language tasks. Retrieval-augmented generation
+(RAG) supplies selected source material before generating an answer. These
+skills describe a system, not a particular vendor's certificate.</p>
+<p>foundit's December 2025 analysis, published January 2026, reports GenAI/LLM
+skills in 22% of its 2025 AI postings, with 58% year-on-year growth. MLOps/model
+deployment is 10% with 42% growth; end-to-end AI engineering is 9% with 35%
+growth. Categories overlap and the proprietary platform is not all Indian
+hiring. These are <strong>2025 observations</strong>, not fresh December 2026 counts.
+Its approximately 382,000 AI roles for 2026 is a projection, not a realized
+outcome we independently verified. <a href="#market-sources">M3</a></p>
+<p>Current inspected India examples make the mechanism more concrete: AWS asks
+for production LLM deployment, retrieval, private networking and operating
+trade-offs; Capgemini asks for agentic applications, integration, evaluation
+and governance. The descriptions also request substantial experience.
+A new badge does not erase those requirements. <a href="#employer-posting-inspection">J1-J2</a></p>
+<h3 id="observability-is-not-optional-decoration">Observability is not optional decoration</h3>
+<p><strong>Vocabulary reset:</strong> Kubernetes coordinates where packaged applications run
+and how they recover. OpenTelemetry standardizes the collection of operational
+evidence such as request traces and measurements. OTCA, OpenTelemetry Certified
+Associate, is an exam about that evidence pipeline; CNPE, Certified Cloud Native
+Platform Engineer, addresses the broader platform that teams use to deliver
+and operate applications.</p>
+<p>The CNCF survey has 628 respondents, collected in September 2025 and
+published January 2026. Its 66% Kubernetes-for-generative-AI figure belongs to
+the relevant <strong>AI-hosting subgroup</strong>, not all organizations. OpenTelemetry's
+49% production use and 26% evaluation likewise belong to its own
+project-question population. Do not compare those numbers as if they were
+the same market share. <a href="#market-sources">M2</a></p>
+<p>T-Systems' inspected architect posting explicitly names OpenTelemetry
+Collector and production operation. LinkedIn's Bangalore infrastructure
+posting describes telemetry pipelines, distributed systems and OpenTelemetry.
+Neither establishes OTCA or CNPE as a hiring requirement. The reasoning is:
+the <strong>capability</strong> is visibly useful; the <strong>credential</strong> is an optional,
+syllabus-backed way to structure that learning. <a href="#employer-posting-inspection">J3-J4</a></p>
+<h3 id="do-not-turn-salary-associations-into-exam-roi">Do not turn salary associations into exam ROI</h3>
+<p>PwC's June 2026 release reports a 62% wage premium associated with AI skills
+across its multinational analysis. It is not an India-specific exam premium,
+a causal estimate of what certification does, or a promised raise. Its
+standalone methodology PDF was inaccessible here, and the detailed model was
+not reproduced. WEF's 2025 report supports the broader through-2030 direction
+of AI, cybersecurity and technological literacy; it is an older employer
+expectation survey, not a 2027 vacancy count. <a href="#market-sources">M4-M5</a></p>
+<p><strong>Confidence:</strong> high in the quoted publications' stated findings and the four
+descriptions actually read; moderate in translating them into a 2027 skills
+plan; low/unknown in exact new-certification popularity and individual ROI.</p>
+<h2 id="4-the-architecture-you-should-be-able-to-explain">4. The architecture you should be able to explain</h2>
+<p>Picture a fictional bookshop assistant that answers policy questions and
+proposes refunds. A model generates text; the surrounding system decides
+what it may read or do. An agent is a program coordinating model/tool steps,
+not an identity entitled to every operation.</p>
+<pre><code class="language-text">Customer question
+       |
+       v
+Application authenticates identity and checks permitted documents
+       |
+       v
+Retrieve approved evidence --&gt; Generate and evaluate a supported answer
+       |
+       v
+Proposed refund --&gt; Validate action --&gt; Authorized approval --&gt; Execute safely
+       |
+       v
+Record outcome, cost and timing without exposing private prompt content
+       |
+       v
+Detect failure --&gt; Stop / roll back / recover --&gt; Re-evaluate the release
+</code></pre>
+<p><strong>Worked example.</strong> Public document P1 says unopened books may be returned
+within 14 days. Staff-only P2 describes exceptional adjustments. A public
+customer asks about day 10. The application allows P1, excludes P2, checks
+that the answer cites P1 and leaves refund execution to a separate authorized
+workflow. The checker must compare the answer's claims with the actual P1
+passage: "30-day returns [P1]" still fails because P1 says 14 days. A citation
+locates evidence; its presence alone does not establish support.</p>
+<p>A trace joins the retrieval and response steps through one request
+ID; a metric summarizes many requests. Neither is permission to store
+unredacted private text.</p>
+<p><strong>Changed condition.</strong> A staff member loses permission after a document was
+indexed and after an earlier conversation. Can a cached answer still expose
+the staff-only exception?</p>
+<p><strong>Explained answer.</strong> It must not. Current authorization must constrain
+retrieved material and reused conversation/cache state, not just ingestion.
+Invalidate or isolate stale permission-dependent state and retest the
+revocation case. A similarity score or a model instruction is not an access
+check. This is a paper design fixture, not a claim that a platform lab ran.</p>
+<p><strong>Second changed condition.</strong> The payment service successfully records a
+refund, but its response times out. Should the application send a fresh refund?</p>
+<p><strong>Explained answer.</strong> Not blindly. Keep a durable identifier for the intended
+operation, ask the authoritative service for its recorded outcome, and retry
+only according to that service's documented duplicate-suppression contract.
+Reusing an operation identifier must not create another refund. An uncertain
+outcome stays uncertain until reconciled; a timeout is not proof of failure.</p>
+<p><strong>Carry-forward retrieval question:</strong> which part checks that the answer is
+supported, which part authorizes the refund, and which part helps diagnose a
+timeout? Answer: comparison against permitted source evidence; the application/downstream approval
+boundary; correlated operational evidence. No one certificate substitutes
+for all three.</p>
+<h2 id="5-the-seven-new-options-in-decision-order">5. The seven new options, in decision order</h2>
+<p>This is an <strong>editorial priority for the stated cloud-plus-AI architect goal</strong>,
+not measured certification popularity. None has a verified representative
+exact-credential hiring count in this research. The alternatives within the
+first row are branches, not an instruction to earn both.</p>
+<table>
+<thead>
+<tr>
+<th>Priority / decision</th>
+<th>New credential and roadmap</th>
+<th>Why it can matter</th>
+<th>Do not buy it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A: choose one main AI branch</strong></td>
+<td><a href="../../../AWS/Generative-AI-Developer-Professional/README.md">AWS Certified Generative AI Developer - Professional, AIP-C01</a> <strong>or</strong> <a href="../../../Azure/MLOps-Engineer/README.md">Microsoft Machine Learning Operations Engineer Associate, AI-300</a></td>
+<td>AWS: production generative-AI integration on AWS. AI-300: reproducible ML/GenAI evaluation, release and operation in Microsoft's stack. Choose by the platform and work you intend to own, not the longer title.</td>
+<td>You cannot yet explain a small application's data, permissions, failure handling and release process. The AWS target profile is experienced, not a first-computer course.</td>
+</tr>
+<tr>
+<td><strong>A: portable complement</strong></td>
+<td><a href="../../../LinuxFoundation/OTCA/README.md">OpenTelemetry Certified Associate, OTCA</a></td>
+<td>Learn how traces and measurements travel from an application through collectors to a backend. Complements either cloud branch when you own diagnosis and operation.</td>
+<td>You only need introductory awareness, or cannot show why a request failed without dumping sensitive content into telemetry. Studying the mechanisms can precede paying.</td>
+</tr>
+<tr>
+<td><strong>B: business-solutions specialization</strong></td>
+<td><a href="../../../Azure/Agentic-AI-Business-Solutions-Architect/README.md">Microsoft Agentic AI Business Solutions Architect Expert, AB-100</a></td>
+<td>Appropriate for agentic business-process design across Dynamics 365, Power Platform and related Microsoft services; not a universal substitute for software architecture.</td>
+<td>Your work does not involve that ecosystem, or you assume AB-100 alone earns the Expert award. A qualifying Associate credential is also required.</td>
+</tr>
+<tr>
+<td><strong>B: advanced platform ownership</strong></td>
+<td><a href="../../../LinuxFoundation/CNPE/README.md">Certified Cloud Native Platform Engineer, CNPE</a></td>
+<td>Platform architecture, self-service, GitOps, operation and policy: the shared paved road that application teams use, including teams running AI services.</td>
+<td>You have not yet built the Linux/container/Kubernetes/Git foundation. A performance exam is not a cheap shortcut around operational experience.</td>
+</tr>
+<tr>
+<td><strong>B: eligible security leadership only</strong></td>
+<td><a href="../../../ISACA/AAISM/README.md">Advanced in AI Security Management, AAISM</a></td>
+<td>AI risk, governance and security-program decisions for someone already qualified in security management. Distinct from writing model-serving code.</td>
+<td>You lack an active CISM or CISSP; or your exam date needs the replacement outline effective May 18, 2027, which this edition has not mapped.</td>
+</tr>
+<tr>
+<td><strong>C: learn; reconcile before booking</strong></td>
+<td><a href="../../../NVIDIA/Agentic-AI-Professional/README.md">NVIDIA Agentic AI Professional, NCP-AAI</a></td>
+<td>A vendor-specific agent-system specialization if NVIDIA tooling is a real platform choice. Existing NVIDIA GenAI routes are not being recreated.</td>
+<td>Public booking language and differing issuer weight tables have not been reconciled. A listed fee is not proof of a currently purchasable appointment.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="version-and-full-award-gates-you-must-not-skip">Version and full-award gates you must not skip</h3>
+<p><strong>AB-100:</strong> this new roadmap maps the announced <strong>January 11, 2027 English</strong>
+skills, not an independently recovered December 2026 detailed outline.
+Localized transitions are expected approximately eight weeks later and can be
+delayed. Check your exam language and booking date. Both issuer pages require
+a qualifying Associate; their lists disagree on MB-280 and PL-200. Anyone
+depending on those two alternatives needs issuer confirmation before assuming
+the full award. AI-300 appears among the unambiguous listed alternatives, but
+passing AB-100 alone is not enough. <a href="../../../Azure/Agentic-AI-Business-Solutions-Architect/SOURCES.md">AB-100 evidence</a></p>
+<p><strong>AAISM:</strong> the mapped current outline applies through <strong>May 17, 2027</strong>.
+The replacement takes effect <strong>May 18</strong>; new preparation materials are
+announced for <strong>April 20</strong>. This report does not pretend the unpublished
+replacement has already been researched. If you will sit later, pause exam
+preparation against the old objectives and remap after publication.
+<a href="../../../ISACA/AAISM/SOURCES.md">AAISM evidence</a></p>
+<p><strong>NCP-AAI:</strong> the issuer page and September 2025 PDF differ in domain weights,
+experience guidance and registration wording. The topic map is useful for
+learning; weighted preparation and booking remain a reconciliation hold,
+not proof that the credential does not exist.
+<a href="../../../NVIDIA/Agentic-AI-Professional/SOURCES.md">NCP-AAI evidence</a></p>
+<h2 id="6-fees-inr-and-what-free-first-means-now">6. Fees, INR and what "free first" means now</h2>
+<p><strong>No newly selected exam is established as universally free.</strong> Free study
+material, an existing employee benefit and a competitive scholarship are
+different from standing-free assessment and issuance. The existing free
+collection remains the free-first start; it is excluded from the new list
+because it is already present, not silently replaced by paid exams.</p>
+<p>These are <strong>December 12, 2026 source observations</strong>, not guaranteed 2027
+prices. Non-native INR estimates use the repository's December 11 ECB
+cross-rate, rounding only the final amount. Taxes, payment charges and live
+checkout can change the total. <a href="../../../docs/PRICING.md">Pricing method</a></p>
+<table>
+<thead>
+<tr>
+<th>Credential</th>
+<th>Listed original fee / basis</th>
+<th>INR view</th>
+<th>Compulsory or conditional extras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AWS AIP-C01</td>
+<td>USD 300, one attempt; separately, official USD-300-tier voucher listed in INR</td>
+<td>USD conversion <strong>~INR 27,728</strong>; native voucher <strong>INR 25,659</strong></td>
+<td>INR is accepted through <strong>Pearson Mindhub voucher purchases</strong>, not universally at direct booking. Voucher compatibility and taxes need checking. Failure normally means another paid registration after the stated waiting period.</td>
+</tr>
+<tr>
+<td>Microsoft AI-300</td>
+<td><strong>Pricing deferred</strong> at the owner's existing request</td>
+<td>Deferred, not zero</td>
+<td>Initial exam and practice resources are not assumed free. Free eligible annual renewal assessments are different from free initial certification.</td>
+</tr>
+<tr>
+<td>Microsoft AB-100</td>
+<td><strong>Pricing deferred</strong> at the owner's existing request</td>
+<td>Deferred, not zero</td>
+<td>Full award also needs a qualifying Associate. Do not budget just one exam if you lack it.</td>
+</tr>
+<tr>
+<td>OTCA</td>
+<td>USD 250, exam with one retake included under the cited terms</td>
+<td><strong>~INR 23,106</strong></td>
+<td>Two-year validity; later renewal requires passing the then-current exam. Optional bundles are not mandatory.</td>
+</tr>
+<tr>
+<td>CNPE</td>
+<td>USD 445, exam with one retake and simulator under the cited terms</td>
+<td><strong>~INR 41,129</strong></td>
+<td>Two-year validity; renewal by examination. Optional training bundles and compute are separate.</td>
+</tr>
+<tr>
+<td>AAISM</td>
+<td>USD 459 member / 599 nonmember <strong>plus USD 50 application</strong></td>
+<td>Acquisition <strong>~INR 47,044 / 59,984</strong> respectively</td>
+<td>Member total excludes membership/chapter dues. Annual AAISM maintenance USD 20/35, CPE obligations and keeping CISM/CISSP active are additional. Exam registration alone is not full issuance.</td>
+</tr>
+<tr>
+<td>NCP-AAI</td>
+<td>Issuer-listed USD 200 per attempt; <strong>booking reconciliation hold</strong></td>
+<td><strong>~INR 18,485</strong>, not a booking quote</td>
+<td>Two-year validity and paid re-examination; do not assume a free retake, current webinar discount or free GPU lab.</td>
+</tr>
+</tbody>
+</table>
+<p>Every row links through its roadmap to the underlying issuer register.
+The AWS native price/channel comes from its
+<a href="https://aws.amazon.com/certification/policies/before-testing/">Before testing policy</a>;
+it is not a foreign-exchange estimate or a verified India-nationality
+entitlement.</p>
+<h3 id="realistic-budget-decisions">Realistic budget decisions</h3>
+<p><strong>Learn first:</strong> book no exam yet. The fictional paper exercises in these
+roadmaps have <strong>INR 0 exam spend</strong>. That is not a promise of free credential
+issuance, free personal equipment or free live cloud/model operation.</p>
+<p><strong>AWS plus portable observability:</strong> AIP at the listed native INR voucher
+price plus the USD-converted OTCA fee is approximately <strong>INR 48,765</strong> before
+unverified taxes/charges and optional practice. If the INR voucher channel is
+not compatible with your purchase, the two standard USD fees total USD 550,
+approximately <strong>INR 50,834</strong>. Do not add the two AWS prices together or assume
+every discount stacks with a voucher purchase.</p>
+<p><strong>Microsoft branch:</strong> do not manufacture a total while Azure monetary pricing
+is deliberately deferred. A non-Azure OTCA complement alone is approximately
+INR 23,106; that is <strong>not the total Microsoft pathway price</strong>.</p>
+<p><strong>AAISM when already eligible:</strong> nonmember acquisition is USD 649; adding
+<strong>three annual AAISM payments</strong> gives USD 754, approximately <strong>INR 69,689</strong>,
+before taxes and active CISM/CISSP upkeep. If you do not already qualify,
+neither USD 649 nor that three-payment illustration is your full pathway
+cost. Experience requirements cannot be bought away. The route details
+separate prerequisite acquisition, annual maintenance and membership.</p>
+<h3 id="legitimate-ways-to-reduce-spending">Legitimate ways to reduce spending</h3>
+<p>AWS already-certified benefits include a <strong>50% exam voucher</strong>; it is not a
+universal free first exam. Check eligibility, expiry, exam and channel terms.
+Linux Foundation's LiFT page announces an <strong>April 2027 application window</strong>;
+selection and exact award coverage are not guaranteed. NVIDIA education/group
+discounts require an eligible inquiry; an old webinar promotion is not a
+current entitlement. Employer reimbursement is useful only when the actual
+employer confirms it.</p>
+<p>Do not enroll in a paid course merely to chase an unverified voucher.
+Free preparation remains valuable even when the credential is paid.
+Azure initial-exam fee-waiver research remains deferred along with Azure
+pricing, rather than silently being declared unavailable.</p>
+<h2 id="7-a-2027-execution-plan-with-revision-gates">7. A 2027 execution plan with revision gates</h2>
+<p>The quarters below are <strong>decision checkpoints, not a completion guarantee</strong>.
+An experienced candidate can move faster; a newcomer should spend longer on
+the foundations and defer the exam. No number of study weeks substitutes for
+the eligibility or project evidence.</p>
+<table>
+<thead>
+<tr>
+<th>Checkpoint</th>
+<th>Work to do</th>
+<th>Evidence that permits the next step</th>
+<th>Revision that prevents forgetting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Q1: select and baseline</strong></td>
+<td>Read one AI route's local refresher. Choose AWS AIP-C01 or Microsoft AI-300 by the platform you intend to use. Create the fictional bookshop permission/evaluation fixture. Start OTCA concepts if you will operate a service.</td>
+<td>Explain the request, permitted evidence, authorized action and uncertain failure outcome without looking. Produce one corrected answer and one denied action with reasons.</td>
+<td>Next day and one week later, reconstruct the flow from a blank page. Relearn the missing step, not the whole internet.</td>
+</tr>
+<tr>
+<td><strong>Q2: prove a controlled release</strong></td>
+<td>Extend the selected route's fixtures into a small versioned design or authorized project. Compare evaluations before/after one change. Practice a failed release, telemetry and recovery.</td>
+<td>An explainable change record, evaluation cases, permission-revocation test, rollback decision and cost boundary. Paper simulation is labelled as such; executed practice needs its own real evidence.</td>
+<td>At days 1, 7 and 30 after each milestone, answer a mixed-stage case: changed user permissions plus a slow request plus a proposed tool action.</td>
+</tr>
+<tr>
+<td><strong>Q3: buy only the missing signal</strong></td>
+<td>Recheck issuer status, exact blueprint/language, appointment and total fees. Sit the main exam only when the route's exit checks and full award conditions are satisfied. Add OTCA only if it fills an actual operation gap.</td>
+<td>Explain the project and its limitations to someone new, pass the local self-checks with reasons, and reconcile the live issuer/checkout facts. These checks are a readiness aid, not a prediction of passing.</td>
+<td>Before switching routes, carry a four-line memory card and redo the new route's minimum prerequisite capsule. Do not assume the previous acronym remains remembered.</td>
+</tr>
+<tr>
+<td><strong>Q4: specialize or stop</strong></td>
+<td>Use the second credential slot, <strong>instead of OTCA</strong>, for AB-100 business solutions, CNPE platform ownership, or eligible AAISM security leadership. NCP-AAI is another alternative only if its booking/blueprint hold is resolved and the tooling fits. If you already purchased OTCA, default to project work or defer another exam; an exception requires a renewed budget decision. Choosing no further exam is valid.</td>
+<td>A real role/project gap explains the specialization. For later-2027 AAISM, research the replacement outline first. For AB-100, confirm full-award prerequisites and language transition.</td>
+<td>Return to the first AI case with a new constraint: offline dependency, revoked permission, limited budget or duplicate action. Explain what changes and what must remain true.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Carry-forward card:</strong> fill these four lines before leaving a route, then
+reconstruct them before opening the next one.</p>
+<ul>
+<li><strong>Purpose:</strong> [what the system does]</li>
+<li><strong>Permitted evidence:</strong> [what it may read]</li>
+<li><strong>Authorization:</strong> [what must happen before it acts]</li>
+<li><strong>Recovery:</strong> [how failure is detected and uncertain outcomes are reconciled]</li>
+</ul>
+<h2 id="8-what-not-to-buy-just-because-this-is-a-new-year">8. What not to buy just because this is a new year</h2>
+<table>
+<thead>
+<tr>
+<th>Candidate family</th>
+<th>Disposition for this specific objective</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Existing cloud architect, Kubernetes, Terraform, CISSP/CCSP, AIGP and data-platform routes</td>
+<td>Excluded from this supplement because they already exist, not because they have become less useful</td>
+</tr>
+<tr>
+<td>A new exam version of an already-covered credential</td>
+<td>Update its existing source/route when needed; do not pretend it is a new career capability</td>
+</tr>
+<tr>
+<td>Another introductory AI badge with mostly overlapping outcomes</td>
+<td>Not prioritized solely for being free; learning time also has a cost</td>
+</tr>
+<tr>
+<td>ISO/IEC 42001 personnel training</td>
+<td>Watchlist for management-system implementation/audit work; the standard is not itself a universal individual architect exam. Issuer, experience level and full award conditions need a separate decision</td>
+</tr>
+<tr>
+<td>ISACA AAIA</td>
+<td>Audit-specific watchlist rather than core build/operate architecture; do not confuse it with AAISM or bypass its prerequisite credential gates</td>
+</tr>
+<tr>
+<td>PMI-CPMAI</td>
+<td>Role-dependent project/program-delivery option, not a replacement for technical model/system design; not selected merely because the title contains AI</td>
+</tr>
+<tr>
+<td>Cisco advanced networking / vendor-specialist stacks</td>
+<td>Consider only when a target networking role or real platform choice makes that depth necessary; no new exam is recommended without its own contract research</td>
+</tr>
+<tr>
+<td>"Guaranteed 2027 job", "highest paid" or "future-proof" bundles</td>
+<td>Reject unsupported promises, exam dumps and urgency-based purchasing</td>
+</tr>
+</tbody>
+</table>
+<p>The watchlist is <strong>not an eligibility/fee verification</strong> of those programmes
+and is not an instruction to enroll. It records why broad discovery did not
+turn every plausible certificate into another recommendation.</p>
+<h2 id="9-your-decision-rule-before-paying">9. Your decision rule before paying</h2>
+<p>State the target role in ordinary language. Select one new route only if you
+can identify a real capability gap and a syllabus that addresses it. Then
+check full credential eligibility, current exam version, total compulsory
+costs, actual voucher terms and one project you can explain.</p>
+<p>A useful planning cap is <strong>one main AI credential plus one complementary
+specialization</strong>, not all seven. This is an editorial recommendation, not an
+exam prerequisite or an assumption about the owner's available time.</p>
+<p>If you are new to cloud/software fundamentals, study the local refreshers and
+the existing foundations without buying an advanced exam. Existing routes may
+be referenced as prerequisites; they are not being re-recommended as new
+credentials. If a target employer funds an appropriate exam, request its
+actual reimbursement rules rather than assuming a free benefit.</p>
+<h3 id="pause-and-decide-before-reading-the-answers">Pause and decide before reading the answers</h3>
+<ol>
+<li>A multinational study finds an AI-skill wage association. Does buying a
+   named AI exam establish that you will get that raise?</li>
+<li>A posting names OpenTelemetry but no certification. What does it support:
+   relevant skill demand, exact OTCA popularity, or neither?</li>
+<li>An advanced security exam fits your interests, but its full award requires
+   an active prerequisite credential you do not have. Is the advertised exam
+   price a complete, immediately usable certification budget?</li>
+</ol>
+<p>Write a one-sentence reason for each answer. Revisit these three questions
+before spending and one week after reading this report.</p>
+<h3 id="explained-decision-answers">Explained decision answers</h3>
+<ol>
+<li><strong>No.</strong> An observational skill-level association is not the causal return
+   from one certificate, nor a prediction for one person's location or role.</li>
+<li><strong>Skill relevance only.</strong> A named technology helps justify learning its
+   mechanisms; it does not demonstrate demand for a particular exam.</li>
+<li><strong>No.</strong> Check award eligibility first. Prerequisite issuance and maintenance
+   may create additional time and costs; passing the new exam alone may not
+   entitle you to the credential.</li>
+</ol>
+<h2 id="10-review-and-refresh-boundary">10. Review and refresh boundary</h2>
+<p>Recheck the shortlist before a 2027 booking and at each quarter's planning
+boundary. Prefer new employer requirements over an old forecast, current
+issuer blueprints over cached training syllabi, and a demonstrated project
+gap over a fashionable title. An upcoming exam must not be presented as an
+available credential until its issuer actually makes it available.</p>
+<p>These roadmaps supply starting exercises, local prerequisite revision,
+worked answers and cumulative recall. They do not establish independently
+demonstrated learner mastery, executed cloud practice, credential issuance
+or final human acceptance.</p><section class="evidence"><h1 id="evidence-register-2027-certification-decisions">Evidence register: 2027 certification decisions</h1>
+<p><a href="#2027-build-the-architect-then-buy-the-right-credential">Report</a> | <a href="../../README.md">Edition entry</a></p>
+<p><strong>Inspected December 12, 2026.</strong> The sources below support named claims, not a
+worldwide certification ranking. Page numbers are one-based PDF pages, not an
+assumption that printed folios match them. Original explanations in this
+repository paraphrase findings; third-party reports are not redistributed.</p>
+<h2 id="market-sources">Market sources</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Original source and date</th>
+<th>What was actually read</th>
+<th>Supports</th>
+<th>Important limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td><a href="https://www.linuxfoundation.org/hubfs/Research%20Reports/LFTraining_Tech_Talent_Report_Global_2026_web.pdf">Linux Foundation, 2026 State of Tech Talent</a>; survey February 2026</td>
+<td>PDF pp. 6, 13-14, 16-17, 24, 27-28; p14 denominator independently checked by critic</td>
+<td>400 valid responses; AI security/risk and AI operations/monitoring gaps each 57%; candidate assessment importance: prior hands-on experience 93%, portfolio/project work 87%, certification of skills 76%</td>
+<td>Community outreach plus a panel provider; 1,077 starts, 530 completions, 400 after quality screening. Capability-gap questions exclude Not Applicable (7-10%); assessment-importance questions exclude don't-know (1-3%), so not every percentage uses all 400. Global hiring/training stakeholders, not all employers or an India-only sample. The issuer also sells training/certification; this is not disinterested proof of exam ROI.</td>
+</tr>
+<tr>
+<td>M2</td>
+<td><a href="https://www.cncf.io/wp-content/uploads/2026/01/CNCF_Annual_Survey_Report_final.pdf">CNCF Annual Cloud Native Survey</a>; September 2025 survey, released January 2026</td>
+<td>PDF pp. 5-6, 11, 14-16, 19, 22-23; <a href="https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/">release and denominator clarification</a></td>
+<td>628 respondents; 82% production Kubernetes among the relevant container-user population; 66% Kubernetes usage for generative-AI hosting in the relevant AI-hosting subgroup; OpenTelemetry 49% production/26% evaluating in the relevant incubating-project question</td>
+<td>Q41 AI-hosting subgroup n=213, don't-know excluded. Q33 project-specific denominators vary, n=395-502. Community/familiarity-screened sample, not all companies. Introductory prose sometimes shortens the 66% denominator; the question/footnote and release are more specific. Adoption is not certification demand or causation.</td>
+</tr>
+<tr>
+<td>M3</td>
+<td><a href="https://www.foundit.in/career-advice/wp-content/uploads/2026/01/foundit-Insights-Tracker-Dec25-Trends.pdf">foundit Insights Tracker, December 2025</a>; published January 2026</td>
+<td>PDF pp. 3, 6, 18-20, 22, 30-31</td>
+<td>India job-posting signal: GenAI/LLM skills 22% of 2025 AI postings/58% YoY growth; MLOps/model deployment 10%/42%; end-to-end AI engineering 9%/35%</td>
+<td>Proprietary job-platform analysis, not a national vacancy census or certification study. Skill categories overlap. ~382K for 2026 is the report's projection, not a verified 2026 outcome and not a 2027 forecast. Public material inspected does not establish a reproducible deduplicated employer-level microdataset.</td>
+</tr>
+<tr>
+<td>M4</td>
+<td><a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf">WEF Future of Jobs Report 2025</a>; January 2025, survey 2024</td>
+<td>PDF pp. 5-6, 35-37</td>
+<td>Over 1,000 employers, 14 million+ workers, 22 industry clusters, 55 economies; AI/big data, networks/cybersecurity and technological literacy lead expected skill growth through 2030</td>
+<td>Employer expectations, not measured 2027 vacancies or proof of a credential premium. Older contextual forecast; it cannot substitute for December 2026 role inspection.</td>
+</tr>
+<tr>
+<td>M5</td>
+<td><a href="https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html">PwC 2026 Global AI Jobs Barometer release</a>; June 15, 2026</td>
+<td>Full substantive HTML release, including About the Barometer</td>
+<td>More than one billion ads across 27 countries/territories; reported 62% AI-skill wage premium; demand for judgement and AI skills</td>
+<td>Observational association, not the causal return from an exam, not an individual's expected raise and not an India-specific premium. The linked standalone methodology PDF returned HTTP 403 here; the detailed model was not independently reproduced. Do not mix the 2025 57% headline with this edition's 62%.</td>
+</tr>
+</tbody>
+</table>
+<p>These are five complementary publications, <strong>not five independent certification
+demand datasets</strong>. M1 and M2 share Linux Foundation ecosystem links; PwC and
+foundit are commercial research publishers. Different denominators and time
+periods must not be pooled into one fabricated market-share chart.</p>
+<h2 id="employer-posting-inspection">Employer-posting inspection</h2>
+<p>Purposeful sample, not random sampling. Searches targeted production AI
+architecture, agentic systems and observability in India, plus exact new exam
+codes. Search-result hit counts were not treated as vacancies. The unit below
+is one distinct employer posting ID with substantive content accessible at
+inspection. Reading content does not establish that applications remain open.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Employer / posting</th>
+<th>Geography and date actually visible</th>
+<th>Skill evidence</th>
+<th>Certification wording</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>J1</td>
+<td><a href="https://www.amazon.jobs/en/jobs/10587332/ai-solution-architect">AWS AI Solution Architect, 10587332</a></td>
+<td>Bengaluru/Mumbai/Gurugram; posted October 23, 2026</td>
+<td>Production LLM deployment; Bedrock/AgentCore/SageMaker; RAG; private networking; security, cost and operations; substantial prior experience</td>
+<td>Cloud technology certification or AWS Professional-level certification <strong>preferred</strong>. It does not name AIP-C01 or make a certification sufficient.</td>
+</tr>
+<tr>
+<td>J2</td>
+<td><a href="https://careers.capgemini.com/job/-/1455377533/">Capgemini Agentic AI Architect, 1455377533 / reference 532869</a></td>
+<td>Bangalore; posted December 6, 2026</td>
+<td>RAG, Python, LangGraph, MCP, enterprise integration, evaluation and governance; 10-17 years overall software experience requested</td>
+<td>No specific certification in the inspected requirements. Access to employee certifications is a benefit, not a hiring prerequisite.</td>
+</tr>
+<tr>
+<td>J3</td>
+<td><a href="https://jobs.smartrecruiters.com/T-SystemsICTIndiaPvtLtd1/744000098342192-architect">T-Systems Architect, 744000098342192</a></td>
+<td>India employer; no reliable posting date or specific role city visible</td>
+<td>OpenTelemetry Collector, golden signals, production operation, Kubernetes, CI/CD, Azure and infrastructure as code; 11-13 years experience</td>
+<td>CKA or CKAD <strong>nice to have</strong>; both are already excluded existing routes. No OTCA/CNPE requirement in this posting.</td>
+</tr>
+<tr>
+<td>J4</td>
+<td><a href="https://jobs.smartrecruiters.com/LinkedIn3/744000164037345-staff-software-engineer-systems-infrastructure-observability-engineering">LinkedIn Staff Software Engineer, Observability Engineering, 744000164037345</a></td>
+<td>Bangalore, hybrid; no reliable posting date visible</td>
+<td>Telemetry SDK/collection pipelines, OpenTelemetry, distributed systems, concurrency, scaling and resource efficiency; 8+ years development</td>
+<td>No specific certification in the inspected requirements. Observability experience itself is expressly not a prerequisite; strong systems fundamentals matter.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sample result:</strong> four accessible employer descriptions, two with a
+certification preference, zero with a verified requirement for one of this
+edition's seven new exact credentials. That is a statement about this small,
+targeted corpus only. It is not proof that no employer asks for them, a
+representative percentage, a popularity ranking or a reason to dismiss the
+underlying skills.</p>
+<h3 id="attempts-excluded-from-the-accessible-content-corpus">Attempts excluded from the accessible-content corpus</h3>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Actual inspection result</th>
+<th>Disposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amazon posting ID 10456171</td>
+<td>Employer page unavailable during inspection</td>
+<td>Search snippet retained only as discovery; not counted as current accessible job evidence</td>
+</tr>
+<tr>
+<td>Capgemini Hyderabad AI Technical Architect, posting ID 1446795033</td>
+<td>Employer page says position filled</td>
+<td>Not counted; no reconstruction of full requirements from snippets</td>
+</tr>
+<tr>
+<td><a href="https://careers.ey.com/ey/job/Hyderabad-EY-GDS-Consulting-AIA-AI-Research-Manager-TG-500081/1459485233/">EY AI Research Manager 1459485233</a></td>
+<td>Employer page says job no longer available</td>
+<td>Not counted; a search match containing AI security did not establish AAISM demand</td>
+</tr>
+<tr>
+<td>Exact AIP-C01 / AB-100 / AI-300 searches</td>
+<td>No sufficiently verified exact-code employer requirement admitted to this corpus</td>
+<td>No worldwide absence claim; vendor pages and training-provider articles do not become employer evidence</td>
+</tr>
+</tbody>
+</table>
+<p>Historical Cisco job search results dated 2024/2025 were not counted as a
+current 2026 India sample. Aggregator result counts, training-company salary
+claims, affiliate rankings, question dumps and candidate anecdotes were not
+used to manufacture certification popularity or guaranteed ROI.</p>
+<h2 id="reproducible-search-and-inference-boundary">Reproducible search and inference boundary</h2>
+<p>Suggested repeatable follow-up queries (not an exact export of search history):</p>
+<pre><code class="language-text">site:amazon.jobs India &quot;Generative AI&quot; &quot;Solutions Architect&quot; certification
+site:careers.capgemini.com India AI Architect certifications
+site:jobs.smartrecruiters.com India OpenTelemetry Architect
+&quot;AI-300&quot; &quot;AB-100&quot; certification jobs India
+site:careers.accenture.com India &quot;AIP-C01&quot;
+site:careers.ey.com India AI AAISM
+</code></pre>
+<p>Results and page availability change. This is a bounded research exercise,
+not a continuous job monitor. The raw third-party PDFs and private research
+scratch files are not publication inputs. Each new roadmap has its own
+issuer-level source register for the exam's syllabus, fee and award rules.</p>
+<p><strong>Inference chain:</strong> source observation -&gt; relevant capability -&gt; credential
+whose inspected syllabus develops that capability -&gt; conditional recommendation.
+The last step is editorial judgement, never a statistic measured by the source.
+The report makes no assumption that the owner holds existing credentials or
+meets the experience requirements in these senior-role examples.</p></section><p class="footer">Research cutoff: December 12, 2026. A conditional 2027 plan, not observed 2027 hiring. Original prose and fictional exercises; third-party research stays at its source. Offline reader uses system fonts and no scripts.</p></main></body></html>

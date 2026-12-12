@@ -3,6 +3,12 @@
 [Repository guide](../README.md) | [Azure catalogue](../Azure/README.md) |
 [Development story](JOURNAL.md)
 
+The [2027 decision report](../2027/README.md) adds a separate market-research
+edition and seven new credential guides without duplicating existing ones.
+It supplies editable sources, a designed offline HTML/PDF report and exact
+edition evidence. That report is not a replacement for the wider technical
+teaching collection or the separate development-journal companion.
+
 ## Scope and reader contract
 
 The completed foundation edition covers the five Azure folders already present:
@@ -20,10 +26,12 @@ not a claim to cover every credential worldwide.
 
 The canonical teaching material is the Markdown roadmap collection in provider
 folders, with [the common architecture route](../ARCHITECT_PATH.md) and
-[coverage boundaries](COVERAGE.md). This is a roadmap-documentation slice, not a request for a separate
-full engineering textbook or a PDF course. No such output is implied. The
-separate development story records how the documentation was created, not the
-learner's certification progress.
+[coverage boundaries](COVERAGE.md). The 2027 decision report has its own PDF
+and offline reader; those do not constitute a complete technical teaching-book
+edition or the separate development-journal PDF companion. Those broader
+rendered companions remain pending, rather than silently being satisfied by
+Markdown or this report. The development story records how the documentation
+was created, not the learner's certification progress.
 
 The reader may have no prior Azure knowledge and may forget between roadmaps.
 Introduce prerequisites, rebuild the minimum necessary vocabulary locally,

@@ -4,6 +4,10 @@
 
 The provider folders contain the teaching. Their `catalogue.json` files carry
 structured identity, status, fee, waiver, prerequisite, and renewal evidence.
+The new-only 2027 batch keeps its seven records in
+[`2027/catalogue.json`](../2027/catalogue.json), not duplicated into provider
+manifests. Provider hubs link that supplement. Keep one canonical record per
+credential ID; moving it later must remove the old record in the same change.
 The [frozen FX snapshot](../data/fx-reference.json) supplies the dated INR
 conversion. Neither a manifest nor a passing script proves its claims true.
 

@@ -1,0 +1,55 @@
+{
+  "edition": "2026-12-12",
+  "research_cutoff": "2026-12-12",
+  "review_date": "2026-12-13",
+  "status": "reviewed-frozen-report-edition",
+  "inputs_sha256": {
+    "2027/REPORT.md": "e689cf3034372f3673a6df43b09afd95f12591111c2a1cc45d7b9c02d2b22094",
+    "2027/EVIDENCE.md": "03cd809da3d60c560f3225250c72bd6959f6948e83cbb2aea5e451bb448e7cb1"
+  },
+  "renderer_sha256": "95e49428c4bd9bd17b2552e3ca7ebc97987a16ee4e88b5dfdd44f82e71760a7e",
+  "outputs_sha256": {
+    "report.html": "d53584876e09662df195f65c952c0f77285301c7785e98a65a8de36e9a1292de",
+    "report.pdf": "9367b969aff570a2e628e36adcb6d2727662ca94c53b93e7172bdeca17361bcd"
+  },
+  "documentary_review": {
+    "critic": "Cleared report evidence, denominators, inference limits, cost arithmetic, source-snapshot repair and shared integration; seven route teaching-repair deltas also cleared.",
+    "topic_naive": "Cleared report/HTML decision flow, two-purchase budget repair, literal memory card and all seven route teaching repairs.",
+    "independent_pdf_visual_review": false,
+    "human_usability_or_acceptance": false
+  },
+  "checks": {
+    "pdf_pages": 14,
+    "outline_entries": 28,
+    "outline_titles_and_destination_pages_match": true,
+    "compared_html_text_blocks": 269,
+    "missing_compared_pdf_blocks": 0,
+    "literal_memory_card_lines_survive_pdf": 4,
+    "offline_html_viewport_widths": [390, 1280],
+    "horizontal_overflow_or_outside_elements": 0,
+    "unexpected_network_requests": 0,
+    "missing_html_anchors_or_duplicate_ids": 0,
+    "pdf_outside_page_words": 0,
+    "pdf_file_uris": 0,
+    "pdf_invalid_page_destinations": 0,
+    "embedded_font_families": ["Georgia", "Segoe UI", "Consolas"]
+  },
+  "visual_review": {
+    "reviewer": "Parent author",
+    "scope": "All 14 final PDF pages as a contact sheet; final native pages 9, 11, 12 and 14 at 1.4x. Earlier same-content native pages 2, 5, 6, 7 and 9 plus cover were also inspected. Desktop/mobile HTML captures inspected; final offline geometry rerun at both widths.",
+    "repairs": [
+      "Explicit white HTML cover title after dark-on-dark screenshot finding.",
+      "Literal labelled memory-card placeholders instead of Markdown underscore delimiters.",
+      "Q4 specialization is an alternative to OTCA within the two-credential planning cap."
+    ]
+  },
+  "limits": [
+    "Agent-based documentary review is not human learning, practical mastery, exam readiness, credential issuance or user approval.",
+    "This is a conditional 2027 plan based on December 2026 evidence, not observed 2027 hiring or a representative exact-exam popularity ranking.",
+    "Source PDFs and private research material are not redistributed.",
+    "NCP-AAI remains learning-only pending booking and weight reconciliation; AB-100 maps the announced January 11 English version; AAISM maps only the outline through May 17.",
+    "Python package pins do not fully lock the environment; no byte-reproducibility, PDF/UA or screen-reader-conformance claim.",
+    "Linked roadmap URLs in the PDF follow public repository main and may evolve independently of this frozen report.",
+    "The report is not the separate full-library teaching-book or development-journal PDF companion."
+  ]
+}

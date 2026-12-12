@@ -136,7 +136,7 @@ class CurrencyTests(unittest.TestCase):
                 loaded, {"observed_on": "2026-12-11", "units_per_eur": self.rates}
             )
         self.assertEqual([entry["id"] for entry in loaded], ["fictional-example"])
-        self.assertIn("**1 credential routes**", rendered)
+        self.assertIn("**1 credential entries**", rendered)
         self.assertEqual(entries[1]["status"], "active")
 
     def test_deferred_entries_still_receive_schema_validation(self):

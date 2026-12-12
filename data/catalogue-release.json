@@ -25,7 +25,8 @@
     "GitHub/catalogue.json",
     "RedHat/catalogue.json",
     "CompTIA/catalogue.json",
-    "Confluent/catalogue.json"
+    "Confluent/catalogue.json",
+    "2027/catalogue.json"
   ],
   "deferred_credentials": [
     {

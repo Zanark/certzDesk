@@ -4,6 +4,69 @@ Newest entries first. This story covers the December 12, 2026 documentation
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-12 - A 2027 plan is not a prediction machine
+
+The next request was not another indiscriminate expansion. The owner asked
+which new certifications would matter most in 2027, explicitly excluding
+what the library already contained. That forced a different starting point:
+freeze the existing inventory, investigate the market, and distinguish a
+useful capability from demand for a particular certificate.
+
+The evidence resisted a confident-looking league table. Original workforce
+and cloud-native surveys, an India hiring tracker, and employer descriptions
+repeatedly pointed toward production AI, integration, observability and
+security. They did not supply a comparable popularity count for every new
+exam. Salary associations also could not honestly become promises about
+what an exam would earn. The report therefore frames its ranking as a
+conditional investment decision, with dates, denominators and missing
+methodology visible rather than hidden behind precise-looking scores.
+
+The first independent reviews caught two different kinds of overstatement.
+The critic required question-specific survey denominators and distinguished
+98 catalogue entries from 96 distinct roadmap folders. The newcomer caught
+an example that could mistake a citation for evidence: citing a 14-day policy
+does not make a 30-day answer correct. Another retry now asks what happens
+when a refund succeeds but the acknowledgement times out. These changes
+make the reasoning more useful than a collection of exam names.
+
+The new report and roadmaps are being authored and reviewed in separate
+roles. The report's local HTML/PDF is still a candidate at this point, not
+an already-published edition or a substitute for the wider teaching-book
+and development-journal PDF companions.
+
+The next newcomer pass found a smaller-looking problem with a larger
+consequence. Underscores intended as blanks became Markdown emphasis, so
+the rendered memory card lost the spaces the reader was meant to fill.
+Four literal, labelled prompts now survive into the HTML and native PDF.
+The quarter plan also accidentally offered three purchases despite a
+two-credential cap. Its final specialization is now an alternative to OTCA,
+not an automatic extra expense.
+
+The route reviews challenged the examples rather than just their length.
+An overall model score could not justify choosing that model for legal
+questions; aggregate evaluation totals could not reveal individual failures;
+and validating a database request was not the same as checking the workload
+it generated. Repairs supplied the missing evidence or left the decision
+unresolved. Other additions explain latency percentiles, telemetry lifecycle,
+agent triggers and continuing-education records locally, where a forgetful
+reader needs them.
+
+Production review caught a different evidence problem: hashing a source
+after rendering could bind the output to text it never used. The renderer
+now converts and hashes the same captured bytes, and rejects detected changes.
+An actual HTML capture also exposed a dark-on-dark cover title that the
+print version had hidden. These are corrected implementation failures,
+not proof that an independent human has learned from or accepted the report.
+
+By the final local review, both roles had cleared the seven new guides,
+the generated catalogue and the report's decision flow. The designed edition
+was frozen as a 14-page report with an offline reader and exact-byte receipt.
+The library now has 105 reviewed entries in 103 distinct folders, while
+retaining its three separately labelled partial guides. The useful outcome
+is a smaller purchasing decision backed by a larger body of evidence, not
+an instruction to collect all seven new exams or a claim that the owner
+has already mastered their subjects.
+
 ## 2026-12-12 - Beyond the certifications already known
 
 The five Azure routes were a starting list, not the owner's final horizon.

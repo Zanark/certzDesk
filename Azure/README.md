@@ -31,9 +31,9 @@ software; it is not just a pipeline tool.
 
 ## Additional routes for architecture and AI systems
 
-The expanded library has **12 Azure folders**. Its catalogue also identifies
+The expanded library has **14 Azure folders**. Its catalogue also identifies
 the current AI-200 and AI-103 transitions taught inside the two historical
-folders: **14 credential or historical-exam routes**, not 14 separate awards
+folders: **16 credential or historical-exam entries**, not 16 separate awards
 you must earn. Azure fee research remains deferred for this edition.
 
 | Route | What you learn to decide | When to approach it |
@@ -45,11 +45,17 @@ you must earn. Azure fee research remains deferred for this edition.
 | [AI-901: Azure AI Fundamentals](AI901/README.md) | How to recognise AI workloads, model choices, responsible use, and current implementation concepts | Use the roadmap's programming bridge before code-based exercises; the word fundamentals does not make every activity code-free. |
 | [DP-600: Fabric Analytics Engineer Associate](DP600/README.md) | How to prepare trustworthy data and reusable analytical models | After the data refresher and the local language/modeling bridges. |
 | [DP-700: Fabric Data Engineer Associate](DP700/README.md) | How to ingest, transform, schedule, monitor, and govern data workflows | After the data refresher and the local query/programming bridges. |
+| [AI-300: Machine Learning Operations Engineer Associate](MLOps-Engineer/README.md) | How ML/GenAI evaluation, reproducible releases, monitoring and recovery connect | After the route's local Python, Git, model and cloud bridge. It is not proof of prior experience or an exam pass. |
+| [AB-100: Agentic AI Business Solutions Architect Expert](Agentic-AI-Business-Solutions-Architect/README.md) | How agentic workflows fit business processes, data boundaries and Microsoft's business-solutions ecosystem | This route maps announced **January 11, 2027 English** skills. Full award also needs a qualifying Associate; issuer prerequisite lists disagree on two alternatives. |
 
 For an AI-capable architect, data quality, network boundaries, and security are
-connected design concerns. They are not reasons to book all seven exams.
+connected design concerns. They are not reasons to book every exam.
 Choose a branch when your practical project exposes that knowledge gap, then
 carry its short revision notes into the next folder.
+
+The [2027 report](../2027/README.md) compares the new AI-300/AB-100 choices with
+non-Azure alternatives. New records live in its [supplement manifest](../2027/catalogue.json);
+Azure monetary prices and initial-exam waiver research remain deferred.
 
 ## Choose a learning route, not a row of exams
 
