@@ -1,0 +1,124 @@
+# The certzDesk documentation notebook
+
+Newest entries first. This story covers the December 12, 2026 documentation
+work only, not the owner's earlier study history or certification results.
+Dates are recorded at day precision; no exact event time is inferred.
+
+## 2026-12-12 - Beyond the certifications already known
+
+The five Azure routes were a starting list, not the owner's final horizon.
+The next request named the destination more clearly: becoming an architect
+who can also design AI systems. It asked for a much wider credential library,
+with genuinely free options made easy to find before paid options, original
+prices converted into INR, and evidence for fee waivers or scholarships.
+Azure pricing was explicitly deferred.
+
+That request changes the research problem. Free teaching is not necessarily
+a free exam; a badge is not necessarily a professional certification; a
+voucher can expire or leave mandatory fees unpaid. The new pricing policy
+separates those cases and records a dated ECB reference-rate snapshot rather
+than pretending an INR estimate is an Indian checkout quote.
+
+Five disjoint authoring streams now cover major cloud providers, enterprise
+AI/data platforms, platform/security/governance, genuinely free credentials,
+and additional Azure architecture routes. Their work remains subject to
+independent critic and topic-naive reviews before being described as complete.
+The owner also explicitly authorized frequent coherent commits and pushes,
+asked that the main README remain current, and excluded creating a GitHub
+Project. Credential discovery follows the development manual; credentials and
+private continuity never belong in the public library.
+
+## 2026-12-12 - A roadmap has to survive being forgotten
+
+The first independent reading pass made the difference between having a plan
+and having a usable route visible. The critic found no blocking fault in the
+shared introduction or AI draft, but the topic-naive reviewer could not follow
+three AI transitions: the first-session directions pointed to the wrong stage,
+an API exercise assumed request/response vocabulary it had not demonstrated,
+and a current-route exercise depended on a calculation tucked into an optional
+legacy section.
+
+The AI author repaired the route rather than merely adding more links. An
+annotated fictional request and response now precede the rehearsal; precision
+and recall are taught before the current route uses them; and later questions
+change the numbers instead of rewarding memory of the worked answer. These
+passed the separate critic and topic-naive re-review, not a real learner
+study or evidence that a beginner has passed the course.
+
+The administration route exposed another missing rung. Asking a newcomer to
+choose non-overlapping network ranges is not meaningful if the document has
+not explained what the numbers and the slash in an address mean. The author
+added a worked IPv4 example, showed how a prefix changes the available range,
+and followed a full subnet with a split-subnet question and explained answer.
+Microsoft's five reserved addresses and service-specific constraints now sit
+beside that calculation. Both reviewers subsequently cleared the repair;
+adding the explanation alone would not have closed the review.
+
+The same teaching test caught two gaps in the developer branch. A reader
+could reach an HTTP exercise before seeing a complete annotated exchange,
+then reach a search example before learning how its distances were calculated
+or what retrieval recall counted. The beginner reviewer cleared the DevOps
+route but returned those developer explanations for repair. Both roles later
+cleared the corrected HTTP and retrieval lessons. Reusing the AI
+route as an unstated prerequisite would have contradicted the original brief:
+the reader might choose development first, or simply have forgotten the other
+roadmap. Each branch has to rebuild the small foundation it actually uses.
+
+A final inventory reconciliation caught a different kind of gap. The AI
+route's 64 objective rows described its current successor, AI-103, while the
+retired AI-102 route had only a domain-level map. Those were not interchangeable
+coverage claims. The orchestrator returned the historical map for a
+bullet-level check against its own official outline. The author recovered
+106 historical bullets and added focused drills where the old workshops were
+too broad. Both reviewers independently checked the old guide, the added
+teaching, and the distinction from the 64 current AI-103 objectives before
+clearing it. A large objective count was not enough; the count had to belong
+to the exam the document said it covered.
+
+The five-folder collection now has a route from a zero-knowledge first session
+through each specialist subject, with revision and restart paths. Six
+beginner-flow findings and the separate historical-coverage gap were repaired
+and re-reviewed. The final structural check found no missing local targets
+among 893 links. Those are bounded documentation results: a real learner's
+understanding still has to be demonstrated by that learner.
+
+Earlier in the day, the brief was not to fill five directories with exam links.
+The owner wanted
+someone who had never encountered Azure to understand where to start, and
+wanted the documents to work even when that reader forgot one roadmap before
+opening the next. That changed the shape of the work: the shared first session
+had to explain a server, storage, identity, and a request before the specialist
+routes could rely on those words.
+
+The directory inspection found five empty Azure folders. One was called AI012.
+Rather than quietly decide what it meant, the first plan treated its identity
+as uncertain; the owner then explicitly corrected it to AI102 and requested
+the rename. That correction belongs in the folder's history, not in an ongoing
+warning that the intended exam is still unknown.
+
+Current Microsoft pages exposed a more consequential trap. AZ-204 and AI-102
+had already retired, and the DevOps Engineer Expert credential carried a
+February 1, 2027 retirement warning. A beginner-friendly document could not
+honestly tell its reader simply to study each folder and book its matching
+exam. The routes needed to preserve useful skills while making current
+credential planning and transition research visible.
+
+The requested coordination tool was unavailable because session extensions
+were not configured. Direct, disjoint writer agents were used instead: one
+for fundamentals and administration, one for development and DevOps, and one
+for the AI route. The orchestrator kept the common introduction, cost boundary,
+revision method, and navigation in one place. Separate critic and beginner
+reviews are required before delivery; their actual findings belong in the
+review record, not in a claim that parallel writing by itself proves quality.
+
+The shared foundation can now be read without opening a subscription. Its
+bookshop example separates using an application from managing its resources,
+then asks the reader to explain what changes when payments enter the design.
+The revision method asks for delayed recall and a changed example rather than
+repeatedly recognising an answer on a page. Its suggested intervals are a
+practical teaching choice, not a promise that a particular calendar guarantees
+retention.
+
+This is a local Markdown documentation edition. No cloud exercise has been run
+for the learner, and no exam booking, learner mastery, human acceptance, or
+publication follows from the files being written.

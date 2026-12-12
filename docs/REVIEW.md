@@ -1,0 +1,110 @@
+# Azure roadmap review record
+
+## Scope
+
+The first documentation pass covers the root and provider READMEs, Azure shared
+onboarding/revision/source pages, all five Azure folder roadmaps and source
+registers, and these documentation-maintenance/story pages.
+
+## Iteration 1 - shared foundations and AI102 draft
+
+Both reviewers read the ten shared reader-facing files and all three AI102
+files. They did not include the other four folders, which were still being
+authored. The critic reported no blocking findings in those two slices.
+The topic-naive reviewer reported no shared-slice blockers and three AI102
+comprehension blockers:
+
+| Finding | Required correction | State |
+|---|---|---|
+| First-session instructions point to Stage 0 for Python material actually in Stage 1 | Give a correctly linked transition from Stage 0 to Stage 1 | Corrected; beginner re-review resolved; critic found no new blocker |
+| API rehearsal relies on HTTP, request parts, JSON, status, and schema before an annotated example | Teach a fictional request/response, then a malformed-response retry with feedback | Corrected; beginner re-review resolved; critic found no new blocker |
+| Current route uses precision/recall but its worked calculation is in an optional legacy stage | Teach both denominators in the current route before testing them; vary the later problem | Corrected; beginner re-review resolved; critic found no new blocker |
+
+Optional shared-slice feedback to define "scope" and "quota" at first use has
+been incorporated in the shared primer. The critic's full-page evidence also
+resolved the DevOps extraction caveat: at least one of Azure Administrator
+Associate or Azure Developer Associate, not both; no automatic AI-200
+substitution is stated. The shared source register now records that finding.
+
+## Foundation and developer review iterations
+
+The critic has reviewed all six AZ900/AZ104 files and reports no blockers,
+including their objective maps, first steps, answers, re-entry routes, and
+disclosed source-access limits. The official inventories were independently
+checked as 57 AZ900 and 82 AZ104 objectives. Three unsuccessful detailed-lab
+fetches remain explicitly disclosed; no live execution is implied.
+
+The topic-naive reviewer confirmed all three AI102 blockers resolved, no new
+shared-slice blocker, and no AZ900 blocker. Its complete AZ104 review found
+one further comprehension blocker: subnet exercises ask for range/non-overlap
+reasoning before explaining IPv4 structure and prefix interpretation. That has
+been corrected by the foundations author with an annotated IPv4/prefix
+example and a changed-prefix question with feedback. Both reviewers confirmed
+that repair is clear, including the two `/25` ranges and their 246 combined
+assignable addresses.
+
+The shared revision method now explicitly distinguishes its suggested
+intervals from topic-specific reminders, using one adjustable review queue.
+AZ204 and AZ400 drafts were delivered to both reviewers. Their author
+provided maps for 37 historical AZ204, 27 AI200, and 86 AZ400 objective bullets;
+both reviewers independently checked those inventories. The topic-naive reviewer reports
+no AZ400 or parent-integration blocker, but found two AZ204 teaching blockers:
+
+| Finding | Required correction | State |
+|---|---|---|
+| HTTP contract exercise assumes headers/body and a complete exchange before demonstrating them | Annotate a fictional request/response, explain the listed statuses, and add malformed-input feedback | Corrected; both independent re-reviews clear |
+| Retrieval exercise asserts Euclidean distances and uses undefined retrieval recall | Work through a distance calculation, define recall's relevant-items denominator, and add a changed example with an explained answer | Corrected; both independent re-reviews clear |
+
+These are local prerequisite explanations: reading the AI roadmap earlier
+cannot substitute for teaching them here to a returning reader.
+The critic read all six developer/DevOps files and four integration pages and
+found no additional blocker. Both reviewers subsequently cleared the two
+teaching repairs without finding a regression. The AZ401 transition is
+explicitly caveated because the inspected official successor page still says
+beta and its launch/prerequisite presentation is not fully reconciled.
+
+## Final inventory reconciliation
+
+The orchestrator requested an explicit interpretation of the AI objective
+count. The author confirmed that its 64 rows cover current AI103 only.
+Historical AI102 used six domain summaries and workshops, not a separately
+enumerated historical bullet inventory. That distinction matters: current
+successor coverage must not be presented as complete historical coverage.
+The author recovered the historical outline and added 106 separate AI102
+objective rows, plus focused drills 10F-10L where the existing workshops did
+not sufficiently teach an objective. The 64 current AI103 rows remain
+separate. Both reviewers independently compared the historical guide with
+all 106 rows across 17 subgroups, checked the new teaching and feedback, and
+reported no blocking findings. Earlier AI corrections remain intact.
+
+## Final gate - December 12, 2026
+
+All 25 reader-facing Markdown files have been covered by both reviewer roles.
+Six topic-naive teaching findings and the orchestrator's historical-coverage
+finding were corrected and independently re-reviewed. No blocking finding
+remains in the reviewed scope. This is agent review, not user acceptance or
+proof that every real beginner will understand the material.
+
+The independently checked inventories remain separate:
+
+| Outline | Objective bullets | Meaning |
+|---|---:|---|
+| AZ900 | 57 | Current fundamentals outline |
+| AZ104 | 82 | Current administration outline |
+| AZ204 | 37 | Historical developer outline |
+| AI200 | 27 | Current developer transition, not an identical replacement syllabus |
+| AI102 | 106 | Historical AI outline |
+| AI103 | 64 | Current AI transition |
+| AZ400 | 86 | DevOps outline with the documented upcoming retirement |
+
+These are coverage inventories, not completed learner tasks or mastery scores.
+Source registers record the inspected versions and access limitations.
+
+An integration check over all 25 reader-facing Markdown files found 893
+relative links with no missing local files or anchors and no trailing
+whitespace. All five folders contain README, ROADMAP, and SOURCES files;
+the typo folder AI012 is absent. Structural checks and the separate semantic
+reviews support different claims; working links alone do not prove accuracy.
+
+No human beginner usability study, live cloud lab, paid exam, rendered PDF,
+public release, or learner outcome is claimed.
