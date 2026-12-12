@@ -1,5 +1,33 @@
 # Roadmap review record
 
+## Glass certification studio: first review gate - December 13, 2026
+
+Immutable candidate `f6823fe8a76cf6b6d47b8c2f35d906e06613a84d` retained
+154 reviewed entries, 46 FREE awards and six exclusions. It passed 56 repository
+tests. Parent actual isolated Edge checks covered 320/390/768/1440px, five
+representative routes, static reading, native lesson-fragment reveal, local
+images and tutorial storage isolation. A missing favicon caused one console
+resource error. Passing those mechanical checks did not establish the promised
+filled demonstration.
+
+Independent critical and newcomer-oriented agent reviews rejected that first
+candidate. Reproduced defects: directory-derived achievement identities awarded
+distinct successor credentials; redundant search-blur rendering discarded a
+first click; initial `pageshow` erased the Azure preview; exit left stale
+read-only copy; the coach could obscure its real target at 390x430; clean
+Windows checkout newline conversion invalidated artwork hashes. The novice
+also identified raw Mermaid source in the first lesson and inconsistent
+AZ 900 versus AZ900/AZ-900 results.
+
+The second loop separates stable catalogue IDs from shared guide locations,
+repairs lifecycle and first-click behavior, preserves exact artwork checkout
+bytes and renders the small teaching graphs without a runtime dependency.
+Visual revision is also replacing miniature-document markers with badge-like
+art and exposing compact, full-width opened provider cases. Final integrated
+qualification, review clearance, feature commit and Pages publication remain
+pending. These are software/agent observations, not human beginner testing or
+owner acceptance. The previous published release remains unchanged.
+
 ## Visual roadmap release - December 13, 2026
 
 The flowchart clarification is implemented in158 credential roadmaps:152

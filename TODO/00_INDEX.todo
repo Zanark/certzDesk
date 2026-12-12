@@ -13,6 +13,7 @@ Tasks:
 - 05_PROJECT_TRACKING.todo: mirrored issues, Project items and backlinks.
 - 06_DEVELOPMENT_LEDGER.todo: perpetual evidence history; not a feature issue.
 - 07_VISUAL_ROADMAPS.todo: linked top-to-bottom learning flows and revision loops.
+- 08_BADGE_STUDIO.todo: blue glass browser, animated routes, guided tour and badge cases.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

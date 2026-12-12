@@ -4,6 +4,39 @@ Newest entries first. This story covers the December 12-13, 2026 documentation
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 - A desk, a path and an empty badge case
+
+The next request changed the feel of the library, not its research boundaries.
+The owner wanted a blue, playful website with less visible prose, animated
+flowcharts, a guided introduction and physical-looking provider badge cases.
+CareerOS supplied a real minimalism reference. The owner's later instruction
+made frosted and liquid-inspired glass a deliberate choice throughout this
+site, rather than a claim that the reference already used it everywhere.
+
+The first immutable candidate looked coherent enough to pass 56 tests. Actual
+browser use and the two independent review roles still rejected it. The tour
+promised a filled Azure case while showing empty recesses: initial page
+lifecycle cleared the preview after it was created. Leaving the tour restored
+real editing but left a false read-only instruction. A search result also
+needed a second click because blur rebuilt the same result list mid-click.
+These were visible failures, not missing screenshots.
+
+The more serious mistake was the collection key. Two distinct Azure credentials
+can share one guide folder; treating that folder as an achievement awarded the
+successor when someone recorded its retired predecessor. The repair separates
+credential identity from teaching location. The newcomer also found raw diagram
+syntax in the first computing lesson, and the critic found Windows newline
+conversion breaking artwork byte checks. The next loop addresses those specific
+failures, then returns to actual browser and independent review.
+
+Artwork has its own honesty boundary. Reusable issuer illustrations, the supplied
+AZ-900 sticker and original study markers are labelled separately. The first
+original markers looked too much like tiny book covers, so the visual repair
+round is replacing them with legible badge-like emblems and making the cases
+pin-first rather than another wall of names. None of this is a published
+redesign yet. The known-good public site remains available, and new books stay
+deferred.
+
 ## 2026-12-13 - A roadmap needs arrows, not another shelf
 
 The owner clarified the picture behind the word "roadmap": show the first box,

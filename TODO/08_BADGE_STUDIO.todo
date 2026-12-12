@@ -1,0 +1,53 @@
+ID: certz-08-badge-studio
+Title: Rebuild the certification desk as a glass-and-blue visual learning studio
+Issue: https://github.com/Zanark/certzDesk/issues/7
+
+Status: In Progress
+Milestone: Published minimal browser, animated routes, guided tour and badge cases
+Dependencies: Workstream07 visual routes and existing reviewed catalogue/publication.
+Purpose: Make the library enjoyable and easy to navigate without losing evidence,
+eligibility/cost warnings or the distinction between learning and earned credentials.
+
+Tasks:
+- [x] Study the actual CareerOS minimalism and complete active glass reference.
+- [ ] Rebuild blue/frosted-glass navigation, search and compact sticker-badge cards.
+- [ ] Improve every native roadmap's directional sequence, lesson disclosure and revision.
+- [ ] Source attributed badge artwork; distinguish original markers from official art.
+- [ ] Build a unique metal/velvet case for each provider with explicit local achievements.
+- [ ] Add a guided website tour with isolated, non-persistent filled-Azure demonstration.
+- [ ] Verify keyboard, mobile, motion/transparency fallbacks, persistence and recovery.
+- [ ] Repair independent critical and short-memory newcomer review findings.
+- [ ] Update README, sources/story and exact issue/Project mirror; publish verified Pages.
+
+Acceptance criteria:
+- Search finds exam codes despite punctuation and combines meaningful filters.
+- Essential status, pricing category and exclusions remain visible; details remain reachable.
+- Every credential card has transparent sticker-style badge art or an honest labelled marker.
+- Empty cases never claim an achievement; only explicit records fill normal collection slots.
+- Tutorial demo never writes or overwrites real achievements; exit restores real state.
+- Collection export/import is validated and storage failures/conflicts remain explicit.
+- Distinct provider geometry/materials, velvet recesses and enamel relief are implemented.
+- Frosted panels and liquid-inspired controls retain sharp readable text and stable targets.
+- Motion is controllable, bounded/offscreen-aware and respects reduced-motion preference.
+- Reduced-transparency/forced-color/unsupported-backdrop modes remain useful.
+- Existing teaching, FREE/research counts, strict CSP and frozen2027 editions are preserved.
+- No new books, purchases, issuer verification claims, private-source publication or accounts.
+- Actual browser/output qualification and agent review are distinct from human acceptance.
+
+Completion evidence:
+- CareerOS source/actual public read-only reference and full glass thread read.
+- First immutable browser candidate: f6823fe8a76cf6b6d47b8c2f35d906e06613a84d.
+- First candidate passed 56 tests; actual isolated Edge covered 320/390/768/1440,
+  no-JavaScript reading and lesson-fragment reveal. A missing favicon caused one
+  console resource error; no remote requests were observed.
+- Independent critic and short-memory newcomer completed first-round review.
+  Repairs address distinct-credential identity, first-click loss after search,
+  initial lifecycle erasing the filled demo, stale read-only copy, small-viewport
+  coaching overlap, Windows byte validation and raw teaching-diagram source.
+- Next candidate, visual artwork/case refinement and publication remain pending.
+
+Completion log:
+- 2026-12-13: Owner requested a complete playful visual redesign with collectible cases.
+- 2026-12-13: Owner explicitly added frosted/liquid-glass treatment throughout the site.
+- 2026-12-13: First actual-browser/reviewer gate rejected the candidate; no redesign
+  release was published. A second bounded implementation/review loop is active.

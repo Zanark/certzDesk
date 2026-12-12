@@ -17,6 +17,11 @@ Completion evidence:
 - Existing publication/review story: docs/JOURNAL.md and docs/REVIEW.md.
 
 Completion log:
+- 2026-12-13: Workstream08/issue7 added to the existing Project21, In Progress.
+  First immutable glass-studio candidate f6823fe8 passed56tests but was rejected
+  by actual-browser/independent reviews for credential identity, demo lifecycle,
+  first-click, coaching, source-diagram and Windows byte-boundary defects.
+  A bounded second repair/review loop is active; no redesign publication claimed.
 - 2026-12-13: Visual-roadmap feature f6334cf0bef4b283f70499e85c36e32efbbf420c
   reached verified remote main and exact successful Pages49026348623.
   158credential source diagrams plus global flow rendered;34tests passed.
