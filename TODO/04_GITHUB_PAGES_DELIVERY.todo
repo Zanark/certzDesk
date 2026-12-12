@@ -1,0 +1,34 @@
+ID: certz-04-pages
+Title: Publish the current reviewed roadmap website to GitHub Pages
+Issue: https://github.com/Zanark/certzDesk/issues/4
+
+Status: Pending
+Milestone: Exact source commit is deployed and the public website is verified
+Dependencies: certz-03-quality for each bounded publication candidate;
+certz-02-website must provide the working build first.
+Purpose: Deliver the user's requested public website and keep its README entry current.
+
+Tasks:
+- [x] Configure Pages for the reviewed GitHub Actions build without unrelated settings.
+- [ ] Pin official action commits and restrict deploy permissions to the deploy job.
+- [ ] Keep publication triggered by main pushes and explicit manual dispatch only.
+- [ ] Update main README, website instructions and actual release evidence.
+- [ ] Commit/push coherent cleared milestones using verified approved identity.
+- [ ] Verify exact remote SHA and successful Pages run for that SHA.
+- [ ] Open the HTTPS site and check catalogue/free counts, reading and assets.
+- [ ] Publish later reviewed Google additions through the same verified flow.
+
+Acceptance criteria:
+- Live URL is real and responsive, not inferred from a pushed workflow.
+- Latest delivered source is identifiable in both the build and live website.
+- No private context, credentials, drafts or unreviewed output is uploaded.
+- A failed run or stale live deployment remains an explicit open condition.
+
+Completion evidence:
+- Initial API inspection: public repository, admin permission, Pages not configured.
+- Actions-based Pages is now configured at https://zanark.github.io/certzDesk/,
+  with HTTPS enforced; no successful build or live website is claimed yet.
+- Action release refs resolved to exact commits; deployment remains pending.
+
+Completion log:
+- 2026-12-13: Owner explicitly authorized creating/publishing Pages now.

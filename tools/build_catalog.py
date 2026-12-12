@@ -20,7 +20,7 @@ KINDS = {
 }
 GROUPS = {
     "always_free": "FREE issued credentials",
-    "conditional": "Conditional fee-waiver opportunities",
+    "conditional": "Conditional routes and fee-waiver opportunities",
     "paid": "Paid credentials",
     "unverified": "Unverified public prices",
     "azure_deferred": "Azure - pricing deferred",

@@ -4,6 +4,35 @@ Newest entries first. This story covers the December 12-13, 2026 documentation
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 - A free award still needs the right audience
+
+The next review loop separated two very different kinds of Google learning.
+Nine Career certificates offer recurring paid access, while the education
+and developer collection includes genuinely free awards with audience and
+account gates. A no-tuition Innovator programme still leaves selection and
+travel to resolve; unknown book or recognition costs cannot become zero.
+
+The reviewers also challenged what a beginner could actually do with the
+pages. A fraction lesson needed its diagram and student responses, not just
+scores. A Play Store decision needed supplied rules and app facts; those
+practice rules are now clearly fictional rather than presented as Google policy.
+The Career security example needed to say what happened to a write event
+excluded from a read detector: exclusion is not permission. Both roles cleared
+the repaired family slices, with their real eligibility and coverage limits.
+
+The Project request became five actual issues and five items in private
+Project21, not another proposed board. Local workstreams carry eight fields
+and issue backlinks. One command could not resolve the owner type; verified
+owner GraphQL creation succeeded without changing shared authentication.
+Body hashes now protect manual description updates from silently replacing
+someone else's edits. Publishing the local sources and verifying their links
+remain distinct from creating remote tracking.
+
+Concurrent Cloud drafts had already changed an admitted manifest. The next
+release must therefore generate from its exact staged snapshot, not count
+whatever happens to be in the shared working directory. That boundary keeps
+unfinished additions out of a reviewed release while their authors continue.
+
 ## 2026-12-13 - Google is not one kind of certificate
 
 The owner next asked for all possible Google certificates, not only the

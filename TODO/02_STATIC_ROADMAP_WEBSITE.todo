@@ -1,0 +1,31 @@
+ID: certz-02-website
+Title: Build the static roadmap browser and highlighted free section
+Issue: https://github.com/Zanark/certzDesk/issues/2
+
+Status: In progress
+Milestone: Working static browser generated from an explicit committed source ref
+Dependencies: Existing released catalogue; Google expansion is not required for baseline functionality.
+Purpose: Let readers search, compare and actually read the roadmaps in a usable website.
+
+Tasks:
+- [ ] Build responsive navigation, search and provider/type/cost filters.
+- [ ] Highlight genuinely FREE issued credentials and keep conditional awards separate.
+- [ ] Render credential README/ROADMAP/SOURCES with working local navigation and TOC.
+- [ ] Preserve original fee, INR basis, mandatory extras, status and source dates.
+- [ ] Include clearly separate partial research without inflating reviewed/free counts.
+- [ ] Add accessible sun/moon theme controls and reduced-motion behaviour.
+- [ ] Build only allowlisted committed public inputs; exclude dirty/private work.
+- [ ] Add focused generator and interaction regression coverage.
+
+Acceptance criteria:
+- Core reading works without JavaScript; filtering enhances the static pages.
+- Site works under the GitHub project subpath with no remote assets or tracking.
+- No accounts, secret-bearing runtime, paid service or book production is introduced.
+- Output identifies its actual committed source and preserves frozen2027 artifacts.
+
+Completion evidence:
+- Implementation and tests: pending author handoff.
+- Independent and actual-browser qualification belongs in certz-03-quality.
+
+Completion log:
+- 2026-12-13: Owner requested a static browsing website and a highlighted free section.

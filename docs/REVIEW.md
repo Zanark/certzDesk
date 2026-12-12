@@ -1,5 +1,45 @@
 # Roadmap review record
 
+## Google Career, Education and developer awards - December 13, 2026
+
+Separate critical and short-memory newcomer roles cleared nine Career
+course-certificate trios and twelve Education/developer award trios after
+repairs. Career review reconciled native INR1,889 references with qualified
+recurring USD prices; none of those nine awards is universally free.
+The data exercise now applies its regional threshold rather than a reassuring
+overall average. The security detector explicitly checks read events; excluding
+a write from that detector does not establish that the write was authorized.
+
+Education repairs supply the Level2 fraction diagram, diagnostic responses
+and explained support decisions. Level1/Level2 map published exam objectives,
+not the entire preparation-course curriculum. Coach mapping now includes the
+missing public activities and four named book-study activities, without claiming
+book access. Play Store practice uses expressly fictional audience/content rules,
+not invented Google policy or compliance clearance.
+
+Eight education/developer routes have standing-free assessment/issuance.
+Innovator retains selection, cohort and travel limits; three recognition
+programmes retain unverified full-route costs. Conflicting prerequisites,
+maintenance periods, gated assessment details and actual account eligibility
+remain visible. Documentary review is not unrestricted preparation, human
+usability, mastery, issuance or a recommendation to collect unrelated awards.
+Final generated catalogue and release-snapshot integration are a separate gate.
+
+## Requested Project and numbered TODO adoption - December 13, 2026
+
+The owner's explicit Project request supersedes the earlier repository exception.
+Five numbered finite workstreams have actual repository issues and private
+Project21 items; the index and perpetual ledger are excluded. Parent readback
+verified exact bodies, open states, local backlinks, membership and real status
+options. Both independent roles cleared the local tracking/root-navigation
+design. The critic independently checked all five public body-hash baselines;
+private Project verification remains parent evidence, not that critic's live check.
+
+Manual updates compare a normalized saved body hash before replacement, retain
+stable IDs and read back the result. This is not an atomic two-way synchronizer.
+Canonical source-link verification remains pending until these files are
+published. Books and journal-PDF production remain explicitly deferred.
+
 ## Google-family orientation - December 13, 2026
 
 Separate critical and topic-naive agent roles reviewed the Google entry,

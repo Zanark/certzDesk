@@ -90,4 +90,7 @@ amounts, missing prices, preservation of mandatory cost fields, and exclusion
 of an unfinished, unreleased manifest. It also checks selective deferral,
 validation of deferred entries, and rejection of stale/duplicate/malformed
 deferrals. It is not a live payment or scholarship
-test. No GitHub Project is created or required for this repository.
+test. The earlier no-Project exception was superseded by the owner's explicit
+December 13 request. [Numbered workstreams](../TODO/00_INDEX.todo) now mirror
+repository issues and [Project21](https://github.com/users/Zanark/projects/21);
+see the [tracking contract](GITHUB_TRACKING.md).

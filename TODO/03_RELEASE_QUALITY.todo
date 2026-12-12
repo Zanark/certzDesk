@@ -1,0 +1,31 @@
+ID: certz-03-quality
+Title: Qualify roadmap sources, website behaviour and release scope
+Issue: https://github.com/Zanark/certzDesk/issues/3
+
+Status: In progress
+Milestone: Repaired independent reviews and exact candidate checks pass
+Dependencies: certz-01-google and certz-02-website for the final combined release;
+bounded completed slices may be reviewed earlier.
+Purpose: Prevent valid metadata or attractive pages from being mistaken for correct,
+comprehensible and publication-cleared content.
+
+Tasks:
+- [ ] Record separate critic and topic-naive reviews for all changed deliverables.
+- [ ] Repair blockers and re-review the actual changed teaching and UI contracts.
+- [ ] Run relevant unit tests and generated-catalogue freshness checks.
+- [ ] Verify staged-publication links, anchors, counts and excluded private paths.
+- [ ] Inspect actual desktop/mobile, light/dark and no-JavaScript reading.
+- [ ] Check free-only filters, combined filters, reset and no-result feedback.
+- [ ] Verify source-to-site links and frozen report byte preservation.
+
+Acceptance criteria:
+- Final checked source identity and reviewed scope are recorded precisely.
+- No unresolved blocker is hidden behind a test count or reviewer-role label.
+- No actual human acceptance, exam pass, checkout or credential issuance is inferred.
+
+Completion evidence:
+- Google foundation repair/review evidence exists in docs/REVIEW.md.
+- Combined website/family/source-index checks: pending.
+
+Completion log:
+- 2026-12-13: Final combined gate established; incremental review remains permitted.

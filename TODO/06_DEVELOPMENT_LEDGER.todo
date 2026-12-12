@@ -1,0 +1,26 @@
+certzDesk development ledger
+
+Status: Ongoing history; not a finite feature issue
+Milestone: Preserve verified implementation, review and delivery boundaries
+Dependencies: Workstream evidence; chronology does not establish a dependency.
+Purpose: Keep a concise public-safe development history without replacing the story journal.
+
+Tasks:
+- Record meaningful actual outcomes, corrections and source/remote identities.
+- Keep human acceptance distinct from tests, agent review and publication.
+
+Acceptance criteria:
+- Newest entries first; no invented timestamps, percentages or approvals.
+- Private continuity, source dumps, tokens and personal learner data stay excluded.
+
+Completion evidence:
+- Existing publication/review story: docs/JOURNAL.md and docs/REVIEW.md.
+
+Completion log:
+- 2026-12-13: Website/Project work recovered after the owner-reported restart.
+- 2026-12-13: Books deferred explicitly; no book-production work is active.
+- 2026-12-13: Project21/issues1-5 and exact body/item/status readback verified;
+  source-file publication and actual Pages delivery remain pending.
+- 2026-12-13: Google parent orientation cleared both independent roles after repairs.
+- Published baseline: 60f93f192b3db78566bfa48bf521ea9a8704059f,
+  105 reviewed entries/103folders and three separately partial guides.

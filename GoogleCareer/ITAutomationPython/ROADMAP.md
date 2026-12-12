@@ -1,0 +1,87 @@
+# Automation that is safe to run twice
+
+## Local prerequisite and returning-reader capsule
+
+A **script** is a saved sequence of instructions. A **variable** names a value; a **list** stores several values; a **dictionary** maps a key to a value. A **loop** repeats an action; a **function** gives a reusable operation a name. A **condition** chooses a branch. An **exception** reports failure; ignoring it is not recovery.
+
+An OS **path** identifies a file. A **regular expression** is a pattern for recognizing text; it is not proof the text has permission to cause an action. **Git** records versions locally; **GitHub** is an optional remote collaboration service. A **test** compares observed behavior with an expectation. **Idempotent** means repeating the same request has the same intended effect, rather than duplicating it. A **dry run** reports proposed changes without making them. **Configuration management** reconciles machines with a declared desired state.
+
+Returning reader: explain why “try again” can create two emails or delete the wrong record. Expected: a retry without a stable identity and side-effect policy can repeat an action; retries require more than a loop.
+
+## Actual course-to-outcome map
+
+Source: [seven displayed courses](https://www.coursera.org/professional-certificates/google-it-automation), 2026-12-13. These are course-level outcomes and original local checks, not a gated-lesson inventory.
+
+| Current course | Outcome to practice | Evidence |
+|---|---|---|
+| 1. [Crash Course on Python](https://www.coursera.org/learn/python-crash-course) | Types, conditions, loops, functions and collections | Classify three fixture hosts without changing them |
+| 2. [Using Python to Interact with the Operating System](https://www.coursera.org/learn/python-operating-system) | Files, processes, text patterns, testing and OS interaction | Parse CSV input; reject a malformed size, preserve source data |
+| 3. [Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github) | Version history, branches, collaboration and rollback | Draw before/after versions on paper; explain what belongs outside history |
+| 4. [Troubleshooting and Debugging Techniques](https://www.coursera.org/learn/troubleshooting-debugging-techniques) | Reproduce defects, isolate causes, investigate slowness/resource use | Diagnose why a second run proposes the same action |
+| 5. [Configuration Management and the Cloud](https://www.coursera.org/learn/configuration-management-cloud) | Desired state, managed infrastructure and scale | Separate a proposed plan from authorized application and verification |
+| 6. [Automating Real-World Tasks with Python](https://www.coursera.org/learn/automating-real-world-tasks-python) | Combine file/data processing and reports into a workflow | Produce the cumulative manifest and summary, not a live fleet change |
+| 7. [Accelerate Your Job Search with AI](https://www.coursera.org/learn/accelerate-your-job-search-with-ai) | Optional skills/job search/resume/interview work | Describe the automation and its actual limits truthfully |
+
+## Starter fixture: fictional report housekeeping
+
+Read-only records. No actual file deletion, remote connection or Git operation is needed.
+
+```csv
+host,file_id,age_days,size_mb,owner_approved,legal_hold
+alpha,R1,45,120,true,false
+alpha,R2,10,40,true,false
+beta,R3,50,80,false,false
+gamma,R4,90,200,true,true
+```
+
+**Authority and business rules:** propose an archive only when age is **greater than 30**, owner approval is true and legal hold is false. “Archive” means preserve a recoverable copy and verify it before any separately authorized source deletion. This exercise authorizes a plan only. Use `(host,file_id)` as stable identity; never parse a filename into an executable command. A completed archive receipt suppresses the same proposal on later runs. Size must be a nonnegative number.
+
+Initial receipt set: empty.
+
+## Worked example with intermediate outputs
+
+1. Read each record as data, not instructions. Convert `age_days` and `size_mb` to numbers; compare boolean values explicitly, not Python's truthiness of the string `"false"`.
+2. Evaluate predicates separately:
+
+```text
+alpha/R1: age=true, approval=true, hold_clear=true  -> propose archive
+alpha/R2: age=false                              -> keep
+beta/R3:  age=true, approval=false               -> keep
+gamma/R4: age=true, approval=true, hold_clear=false -> keep
+```
+
+3. Expected dry-run result: `proposed=[alpha/R1]; proposed_mb=120; changed=0; invalid=0`.
+4. A reviewed later system would save a receipt only after an authorized archive copy passes integrity checks. With a supplied completed receipt for `alpha/R1`, the second plan should be empty.
+5. Failure diagnosis: if every rerun proposes R1 again, inspect identity normalization and receipt lookup before adding sleep/retry. If a copy failed, do not mark it complete to make the dashboard green.
+
+The order matters: a receipt written before verifying the copy can suppress a necessary retry and lose recoverability. Version control can restore code but cannot magically restore a deleted source file.
+
+## Changed-condition retry
+
+**Changed business rule, explicitly:** retention threshold becomes **greater than or equal to 10 days**. Legal hold, owner approval, plan-only authority and archive-verification rules are unchanged. Supply a completed receipt for `alpha/R1`.
+
+**Question:** Which new proposal is valid?
+
+**Explained answer:** only `alpha/R2`, 40 MB. R1 is suppressed by its receipt. R3 still lacks approval; R4 still has a legal hold. A retention change does not authorize bypassing legal controls. At exactly 10 days R2 now qualifies, which distinguishes `>=` from the old `>`.
+
+## Cumulative mixed-stage exercise
+
+Start again with the **original >30-day rule and empty receipts**. Add this record:
+
+```csv
+delta,R5,60,unknown,true,false
+```
+
+Design a parser → validator → planner → reviewer → hypothetical executor → verifier → receipt workflow. Write test inputs, expected outcomes and a sanitized summary for a colleague. Explain where version control helps and where it cannot undo data loss.
+
+**Expected answer:** report R5 as invalid, not as zero MB or a guessed size. R1 remains the sole eligible valid proposal; no changes occur. A conservative workflow may block the whole batch pending correction, but must label that policy instead of silently archiving R5. Tests include 30 days (not eligible), false approval (blocked), hold true (blocked), completed receipt (suppressed), invalid size (error), and duplicate stable ID (reject or explicitly deduplicate, never double-count). Keep credentials, private paths and receipts with personal data out of public Git history.
+
+## Retrieval and readiness
+
+- **Day 1:** rebuild the four-row decision table without code. Define idempotence and dry run.
+- **Day 7:** reproduce the changed threshold/receipt answer from scratch. Explain why the string `"false"` needs explicit parsing.
+- **Day 30:** solve the cumulative malformed-record case, then introduce a failed copy and show why no completed receipt is written.
+- **Question:** Is a retry always safe? **Answer:** only with controlled side effects, stable identity and a verified state transition.
+- **Question:** Does Git rollback recover deleted customer data? **Answer:** not unless that exact data was independently and appropriately preserved; code history is not a backup policy.
+
+Save first attempt, corrected table and rationale. Proceed when the same rules produce the same plan twice and every proposed side effect has an owner, evidence and recovery path. This is safe-design practice, not proof that platform labs or real fleet operations were completed.

@@ -40,7 +40,7 @@ need their own current terms; do not infer them from a promotional headline.
 | Label | Required evidence |
 |---|---|
 | **FREE credential** | Assessment, where applicable, and issuance have no mandatory fee under the inspected standing offer; no compulsory paid training or membership |
-| **Conditional waiver** | A specific current scheme may cover costs, but eligibility, selection, quota, dates, or redemption conditions apply |
+| **Conditional route or fee waiver** | A selective no-tuition programme or specific cost-covering scheme has eligibility, selection, quota, date or redemption conditions; identify the actual mechanism and any compulsory expenses that remain |
 | **Paid** | An exam or other mandatory credential fee is charged |
 | **Free learning only** | Learning material is free; a free issued credential has not been established |
 | **Unverified price** | Current official public pricing could not be established |

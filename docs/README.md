@@ -28,9 +28,9 @@ The canonical teaching material is the Markdown roadmap collection in provider
 folders, with [the common architecture route](../ARCHITECT_PATH.md) and
 [coverage boundaries](COVERAGE.md). The 2027 decision report has its own PDF
 and offline reader; those do not constitute a complete technical teaching-book
-edition or the separate development-journal PDF companion. Those broader
-rendered companions remain pending, rather than silently being satisfied by
-Markdown or this report. The development story records how the documentation
+edition or the separate development-journal PDF companion. The owner has
+explicitly deferred those broader rendered companions until a later request;
+Markdown and this report do not silently satisfy them. The development story records how the documentation
 was created, not the learner's certification progress.
 
 The reader may have no prior Azure knowledge and may forget between roadmaps.
@@ -100,9 +100,11 @@ The owner authorizes frequent coherent verified commits and pushes, with
 the main README kept current. Use the development manual's credential runner,
 verify the Zanark account and Git author/committer identity, stage only reviewed
 public-safe changes, and verify the actual remote ref after each push.
-**Do not create a GitHub Project for this repository.**
+The earlier no-Project exception was superseded by the owner's explicit
+request. [Numbered workstreams, issues and private Project21](GITHUB_TRACKING.md)
+now track this repository; preserve their verified identities and mirror rules.
 
-Do not create public issues, upload elsewhere, run paid labs, book exams,
+Do not create unrelated public issues, upload elsewhere, run paid labs, book exams,
 or create accounts merely because documentation is ready. Private context and
 social data are not inputs to public roadmap prose. Original examples use
 fictional data and no exam-dump questions.

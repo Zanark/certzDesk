@@ -1,0 +1,27 @@
+{
+  "research_date": "2026-12-13",
+  "scope": "Current publicly documented Google developer exam route excluding Cloud/Career/Skillshop; legacy and partner programmes dispositioned separately.",
+  "limitations": ["One current Play route; no worldwide or partner-inventory completeness claim.", "Detailed gated exam blueprint unavailable; public programme outcomes mapped.", "No account, exam, paid action or independent review."],
+  "credentials": [
+    {
+      "id": "google-developers-play-store-listing",
+      "name": "Google Play Store Listing Certificate",
+      "provider": "Google",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional noncore app-store marketing/policy specialism; not Android coding or cloud architecture.",
+      "roadmap": "GoogleDevelopers/PlayStoreListing/README.md",
+      "official_url": "https://playacademy.withgoogle.com/certificate/",
+      "price": {"amount": 0, "currency": "USD", "basis": "exam and issued digital credential", "source_url": "https://playacademy.withgoogle.com/certificate/", "verified_on": "2026-12-13", "tax_note": "No-charge public assessment/credential; no India checkout attempted."},
+      "free_status": "always_free",
+      "additional_costs": "No mandatory paid course, membership or publishing-account purchase identified for certificate; devices/connectivity separate. App publication is separate and not performed.",
+      "waiver_summary": "Standing no-charge route, not a voucher. No separate current public fee waiver verified or needed.",
+      "waiver_url": null,
+      "renewal_summary": "36 months from digital badge; pass exam again to renew under then-current policy. Current exam is no-charge, not a future-price guarantee.",
+      "prerequisites_summary": "No mandatory prior credential/purchase stated on inspected public programme. Account access required for assessment; no account used.",
+      "verified_on": "2026-12-13",
+      "source_urls": ["https://playacademy.withgoogle.com/certificate/", "https://developers.google.com/certification"],
+      "coverage_status": "public_outcomes_mapped_gated_blueprint_unverified"
+    }
+  ]
+}

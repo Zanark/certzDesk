@@ -1,0 +1,31 @@
+certzDesk workstream index
+
+Status: Active
+Milestone: Reviewed Google expansion and a published free-first roadmap browser
+Dependencies: The finite workstreams below carry their actual prerequisites.
+Purpose: Keep implementation, review and delivery distinct and resumable.
+
+Tasks:
+- 01_GOOGLE_CREDENTIAL_COVERAGE.todo: source-backed Google-family roadmaps.
+- 02_STATIC_ROADMAP_WEBSITE.todo: static browsing and in-site reading.
+- 03_RELEASE_QUALITY.todo: independent review and browser/source validation.
+- 04_GITHUB_PAGES_DELIVERY.todo: README, committed release and live Pages.
+- 05_PROJECT_TRACKING.todo: mirrored issues, Project items and backlinks.
+- 06_DEVELOPMENT_LEDGER.todo: perpetual evidence history; not a feature issue.
+
+Acceptance criteria:
+- Each finite workstream retains all eight fields and its stable ID.
+- Each finite workstream links its repository issue and one actual Project item.
+- The Project uses its real existing Status options, not guessed field values.
+- Books and journal-PDF production stay deferred until the owner requests them.
+
+Completion evidence:
+- Actual implementation/review/publication evidence belongs in each workstream.
+- Private context, credentials and raw research sources are never mirrored.
+
+Completion log:
+- 2026-12-13: Owner explicitly requested a Project and appropriate TODOs.
+- This supersedes the earlier repository-specific no-Project exception.
+- Project: https://github.com/users/Zanark/projects/21 (private by default).
+
+This navigation index and the perpetual ledger are excluded from issue creation.

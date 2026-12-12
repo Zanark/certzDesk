@@ -44,6 +44,25 @@ Existing [Google Cloud routes](../GoogleCloud/README.md) are retained rather
 than recreated. A new specialist title needs its own availability, syllabus
 and award checks; an issuer's directory listing alone is not exam readiness.
 
+## Released family routes
+
+| Family | Released entries | What the award represents |
+|---|---:|---|
+| [Google Cloud](../GoogleCloud/README.md) | 8 | Existing leadership, engineering, architecture, security, data and ML certifications |
+| [Google Career Certificates](../GoogleCareer/README.md) | 9 | Paid-default course-completion series, not proctored Cloud certifications |
+| [Google Education](../GoogleEducation/README.md) | 11 | Audience-specific educator/student certificates and recognition programmes; optional to architecture |
+| [Google developer dispositions](../GoogleDevelopers/README.md) | 1 | Play Store Listing credential; retired, closed and unverified developer exams remain separate dispositions |
+
+Other named programme families remain under separate research/review.
+The [source ledger](SOURCES.md) records the wider discovered directory, not
+an assertion that every discovered route is already released.
+
+Eight of these education/developer routes have standing-free assessment and
+issuance. Innovator is conditional: selection, an open cohort and self-funded
+travel/lodging are not waived by a no-tuition programme. Trainer, Coach and GEG
+Leader have unverified full-route costs, not a zero-price promise. Audience,
+account, prerequisite and renewal restrictions remain in the individual guides.
+
 ## Cost without a misleading total
 
 Google's India Career Certificates directory currently quotes **USD 20 per
@@ -66,6 +85,9 @@ final total. They exclude unverified tax/processor charges and do not assume
 that unrelated programmes share one subscription.
 
 The main catalogue converts the stated fee using its dated ECB snapshot.
+Where a programme's public reference independently states native INR1,889 per
+month, its catalogue row uses that native amount instead of converting this
+family-level USD20 illustration.
 For recurring fees, the INR column is a **monthly estimate**, not the whole
 certificate price. Check the precise course, country, taxes, renewal and
 cancellation rules before relying on any total.

@@ -1,0 +1,39 @@
+ID: certz-05-tracking
+Title: Adopt numbered TODO workstreams with GitHub issue and Project mirrors
+Issue: https://github.com/Zanark/certzDesk/issues/5
+
+Status: In progress
+Milestone: Five workstreams have verified matching issues, items and statuses
+Dependencies: None; latest explicit Project request supersedes the earlier exception.
+Purpose: Make work and delivery evidence discoverable without another explanation.
+
+Tasks:
+- [x] Establish numbered workstreams, index and separate perpetual ledger.
+- [x] Verify approved GitHub identity and create the owner-requested Project.
+- [x] Link the Project to this repository.
+- [x] Create one actual issue and one Project item per finite workstream.
+- [x] Backlink exact issue URLs and mirror public-safe descriptions.
+- [x] Map local status to the Project's real Todo/In Progress/Done options.
+- [x] Read back issue bodies/state, item membership/status and local backlinks.
+- [x] Document manual synchronization and conflict/privacy boundaries.
+
+Acceptance criteria:
+- All finite workstreams include Status, Milestone, Dependencies, Purpose, Tasks,
+  Acceptance criteria, Completion evidence and Completion log.
+- Index/ledger are excluded from feature issues; books remain deferred.
+- Existing human comments/notes are preserved; no global auth or guessed identity.
+- Repeated updates reuse stable IDs and never create duplicate issues or items.
+
+Completion evidence:
+- Account verified as Zanark; Project21 created private by default.
+- https://github.com/users/Zanark/projects/21
+- gh project create failed with owner-type lookup; direct verified-owner
+  GraphQL creation succeeded. No token, scope or global-auth changes.
+- Parent readback verified all five exact issue bodies, open states,
+  backlinks, Project membership and actual item statuses. Body hash baselines
+  record that verified source; new local changes require a fresh guarded sync.
+- Both independent roles cleared the tracking design. Publish the canonical
+  source paths and verify their HTTPS links before claiming completed delivery.
+
+Completion log:
+- 2026-12-13: Actual Project created after source-backed owner lookup repair.
