@@ -120,6 +120,57 @@ standing-free awards. Source-qualified prices, maintenance, and prerequisites
 remain visible. This is not exhaustive implementation training, complete
 exam preparation, executed cloud operation, or real-learner validation.
 
+### Enterprise data and AI batch
+
+The separate critic and topic-naive reviewer read all 20 route trios.
+Their repairs include Snowflake's current/upcoming exam boundaries,
+NVIDIA's 45-objective guide, concrete permissioned retrieval examples,
+model-evaluation arithmetic, recovery and document/index cases, and supplied
+cumulative exercises. A target-leakage error was corrected: repair cost is
+the target, not a feature supplied to predict itself. The Databricks
+changed-condition retry now revokes permission after indexing, changing
+authorized evidence and cache/conversation reuse rather than repeating the
+baseline. Both roles cleared the repaired delta.
+
+The author reported 497 links/anchors and 100 answer pairs. Both reviewers
+gave qualified clearance to 19 routes, not blanket objective completeness.
+Oracle Data Science remains one partial/deferred guide: a sourced curated
+dataset repository does not establish equivalence to an unresolved exam
+label, and a managed-cluster example cannot close that gap.
+
+### Engineering ecosystem batch
+
+Both roles reviewed 14 route trios and the supplied mechanism/cumulative
+fixtures. They cleared 12 credential routes within their documentary limits
+and two Confluent guides as partial Kafka skills teaching only. A final novice
+finding removed the claim that stage 4 supplied deployment/authentication
+lessons which were actually further study.
+
+Both roles independently reconfirmed GitHub's INR 3,691 price basis as
+India-proctored, not Indian nationality. They also confirmed official
+CompTIA emerging-market USD records: Cloud+ 279, Linux+ 279, and Security+
+V8 307. Four Red Hat and two Confluent numeric fees remain unverified.
+The critic checked the four manifests and local links/anchors; the author
+reported 222 links. This does not claim exhaustive external refetching.
+Confluent's detailed exam blueprints remain unreadable and outside clearance.
+
+### Admission boundary for partial guides
+
+The release-list deferral mechanism preserves all three partial guides and
+their metadata while excluding them from the reviewed catalogue and count.
+It validates deferred entries too and rejects unknown, duplicate, or malformed
+deferrals. The public research-gap register and separate main-README table
+retain their costs and missing evidence instead of hiding those credentials
+or changing their active status.
+
+Both reviewer roles for both remaining batches cleared the final rendered
+integration within their assigned source scopes. The resulting 98-route
+catalogue has 24 standing-free, 53 paid, two conditional, five
+unverified-price, and 14 Azure-price-deferred entries, plus three separately
+labelled partial guides. Eleven focused tests and generation checks pass.
+The parent publication-boundary check covers 336 Markdown files and 2,835
+local links/anchors, requiring targets to be in the actual release.
+
 ## Original Azure edition - scope
 
 The first documentation pass covers the root and provider READMEs, Azure shared

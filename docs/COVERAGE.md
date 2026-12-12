@@ -61,3 +61,20 @@ another region or treat a similarly named replacement as the same syllabus.
 
 Azure pricing is the owner's explicit exception for this pass. It must remain
 marked deferred, never silently estimated or labelled free.
+
+## Published scope and explicit deferrals
+
+At the December 12, 2026 cutoff, 98 credential/historical-exam routes have
+passed their scoped critic and topic-naive reviews. They include 24
+standing-free assessment/issuance routes, two conditional waiver routes,
+53 paid routes, five unverified-price routes, and 14 Azure pricing-deferred
+routes. An unverified price does not mean an unverified credential or a zero
+fee. Published review limits remain local to each source register.
+
+Three additional guides remain partial: Oracle OCI Data Science Professional
+and the two Confluent Kafka credentials. Their metadata and useful teaching
+remain public, but explicit release-list deferrals keep them outside the
+98-route count. The [research-gap register](RESEARCH_GAPS.md) distinguishes
+the unresolved Oracle exam-to-product connection from inaccessible Confluent
+blueprints. Neither a passing schema nor a useful paper example closes those
+gaps.

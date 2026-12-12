@@ -76,8 +76,9 @@ These are free digital badges, not three compulsory exam passes. Their local
 roadmaps rebuild the prerequisite vocabulary; use that restart rather than
 assuming the preceding folder is still in memory. Public assessment/issuance
 is free, but account eligibility and optional practical infrastructure remain
-separate checks. See the [complete free-first inventory](FreeLearning/README.md)
-for other interests, not a requirement to earn everything.
+separate checks. See the [free-first starter collection](FreeLearning/README.md)
+and its additional Oracle/Databricks links for other interests, not a
+requirement to earn everything.
 
 **Carry-forward card:** before changing folders, write four lines: what the
 system must do, which data it may use, who may request it, and one failure to
@@ -98,16 +99,16 @@ useful, but it does not meet the catalogue's free-issued-credential definition.
 Likewise, a free exam voucher with mandatory membership dues is not a
 completely free path.
 
-## 2. Choose one primary cloud before collecting three cloud badges
+## 2. Choose one primary cloud before collecting cloud badges
 
 Choose a cloud based on the systems you want to understand and the constraints
 of an actual role or project. This library does not establish a particular
 employer's requirements, reimbursement policy, or preferred provider.
 
-Compare the [Azure](Azure/README.md), [AWS](AWS/README.md), and
-[Google Cloud](GoogleCloud/README.md) learning hubs, then choose one primary
-route. The existence of three catalogues is not a requirement to buy three
-sets of exams.
+Compare the [Azure](Azure/README.md), [AWS](AWS/README.md),
+[Google Cloud](GoogleCloud/README.md), and [Oracle](Oracle/README.md) learning
+hubs, then choose one primary route. Multiple catalogues are not a requirement
+to buy multiple sets of exams.
 
 Learn a general application before adding AI:
 

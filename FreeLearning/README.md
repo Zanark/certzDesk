@@ -1,8 +1,19 @@
-# Free-first credentials — exact inventory
+# Free-first credentials — starter collection
 
 **Evidence date: 2026-12-12.** This collection records issued award programmes,
 not the author's or learner's earned credentials. There are **20 supported entries:
 20 standing-free assessment/issuance routes; zero conditional award-fee routes**.
+This is the original seven-issuer starter collection, not the entire library's
+free inventory. Four additional standing-free routes bring the main catalogue
+to **24**:
+
+- [Oracle OCI Foundations Associate](../Oracle/OCI-Foundations/README.md).
+- [Oracle OCI AI Foundations Associate](../Oracle/OCI-AI-Foundations/README.md).
+- [Oracle OCI Architect Associate](../Oracle/OCI-Architect-Associate/README.md).
+- [Databricks Generative AI Fundamentals](../Databricks/Generative-AI-Fundamentals/README.md).
+
+Free assessment/issuance does not include arbitrary cloud runtime. These are
+alternatives and later specialisms, not four extra mandatory prerequisites.
 
 ## Read the type before choosing the name
 

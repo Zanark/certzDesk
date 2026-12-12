@@ -109,6 +109,63 @@ class CurrencyTests(unittest.TestCase):
             entries = CATALOG.load_entries(root, self.rates)
         self.assertEqual([entry["id"] for entry in entries], ["fictional-example"])
 
+    def write_release_fixture(self, root, entries, deferrals):
+        (root / "data").mkdir()
+        (root / "data" / "catalogue-release.json").write_text(
+            json.dumps({
+                "manifests": ["Example/catalogue.json"],
+                "deferred_credentials": deferrals,
+            }), encoding="utf-8"
+        )
+        (root / "Example").mkdir()
+        for name in ("README.md", "ROADMAP.md", "SOURCES.md"):
+            (root / "Example" / name).write_text("Synthetic fixture", encoding="utf-8")
+        (root / "Example" / "catalogue.json").write_text(
+            json.dumps({"credentials": entries}), encoding="utf-8"
+        )
+
+    def test_explicit_deferral_excludes_only_the_blocked_route_from_rendering(self):
+        entries = [self.example_entry(), dict(self.example_entry(), id="blocked")]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.write_release_fixture(
+                root, entries, [{"id": "blocked", "reason": "Objective evidence unavailable"}]
+            )
+            loaded = CATALOG.load_entries(root, self.rates)
+            rendered = CATALOG.render(
+                loaded, {"observed_on": "2026-12-11", "units_per_eur": self.rates}
+            )
+        self.assertEqual([entry["id"] for entry in loaded], ["fictional-example"])
+        self.assertIn("**1 credential routes**", rendered)
+        self.assertEqual(entries[1]["status"], "active")
+
+    def test_deferred_entries_still_receive_schema_validation(self):
+        broken = dict(self.example_entry(), id="blocked", credential_kind="unsupported")
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.write_release_fixture(
+                root, [self.example_entry(), broken],
+                [{"id": "blocked", "reason": "Objective evidence unavailable"}]
+            )
+            with self.assertRaisesRegex(ValueError, "unknown credential kind"):
+                CATALOG.load_entries(root, self.rates)
+
+    def test_stale_duplicate_or_malformed_deferrals_fail_explicitly(self):
+        cases = [
+            ([{"id": "missing", "reason": "Stale reference"}], "Unknown deferred"),
+            ([{"id": "fictional-example", "reason": "First"},
+              {"id": "fictional-example", "reason": "Again"}], "Duplicate deferred"),
+            ([{"id": "fictional-example", "reason": " "}], "nonempty ID and reason"),
+            ([{"id": [], "reason": "Malformed identity"}], "nonempty ID and reason"),
+            ({"fictional-example": "Wrong shape"}, "must be a list"),
+        ]
+        for deferrals, message in cases:
+            with self.subTest(deferrals=deferrals), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                self.write_release_fixture(root, [self.example_entry()], deferrals)
+                with self.assertRaisesRegex(ValueError, message):
+                    CATALOG.load_entries(root, self.rates)
+
 
 if __name__ == "__main__":
     unittest.main()

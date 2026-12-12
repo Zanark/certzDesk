@@ -1,0 +1,39 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Selective MongoDB cloud/AI architect credentials with beginner-first local teaching routes; owned provider only",
+  "limitations": "Static University pages initially returned shells; an isolated existing Edge rendered the actual Associate Developer exam and certification-program pages. This verified USD 150 per exam, 53 multiple-choice questions, 75 minutes, English, online proctoring, no formal prerequisites, and the 50% learning-path discount. Official students/academia pages verify the full conditional student/educator waivers. Detailed current topic weights/blueprint and credential expiry/recertification policy were not exposed in those public pages, so no complete-blueprint or lifetime-validity claim is made. No account, enrollment, voucher redemption or checkout was performed. No INR conversion, checkout, account creation, paid labs or independent review performed.",
+  "credentials": [
+    {
+      "id": "mongodb-developer-associate",
+      "name": "MongoDB Associate Developer",
+      "provider": "MongoDB",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Specialist operational-data modeling, query correctness and performance foundations for application/AI architects.",
+      "roadmap": "MongoDB/Developer-Associate/README.md",
+      "official_url": "https://learn.mongodb.com/pages/mongodb-associate-developer-exam",
+      "price": {
+        "amount": 150,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://learn.mongodb.com/pages/mongodb-associate-developer-exam",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "conditional",
+      "additional_costs": "No compulsory training/membership/prior-certification fee is stated on the accessible exam pages; optional courses, equipment/internet, cloud/GPU compute and retakes are separate. A failed attempt can require another fee.",
+      "waiver_summary": "Official exam/program pages advertise 50% off after a certification learning path (USD 75 arithmetic from the USD 150 base, not an executed checkout). Full student waiver requires approved GitHub Student Developer Pack, degree/diploma enrollment, school email or proof, personal GitHub account, minimum age 13, and the relevant path. Educators have a separate verified-affiliation program and Developer/DBA path; voucher email is stated as 2–3 days after completion. Passing remains required. Voucher expiry/replacement terms were not verified; no universal free exam is claimed.",
+      "waiver_url": "https://www.mongodb.com/students",
+      "renewal_summary": "Current public credential validity and recertification cost were not verified from an accessible official policy. Check the University certification program and the issued credential terms; do not budget a guaranteed lifetime credential or assert a recurring fee without evidence.",
+      "prerequisites_summary": "The rendered official exam page states no prerequisites. Choose a supported language (Node.js, Python, Java, PHP or C# is listed by the current program) and learn its basic functions/collections plus the local document/query primer.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.mongodb.com/pages/mongodb-associate-developer-exam",
+        "https://www.mongodb.com/students",
+        "https://www.mongodb.com/academia",
+        "https://learn.mongodb.com/pages/certification-program",
+        "https://www.mongodb.com/docs/manual/"
+      ]
+    }
+  ]
+}

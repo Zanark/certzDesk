@@ -69,6 +69,13 @@ Map every official objective bullet to an actual teaching section and a useful
 resource. A domain heading with no route for its subskills is not complete
 coverage. Do not copy entire official guides into the repository.
 
+When official objectives or an exam-to-product connection cannot be verified,
+retain useful teaching only as a visibly partial guide. Record its exact
+[research blocker](RESEARCH_GAPS.md) and
+[release-list deferral](CATALOGUE_MAINTENANCE.md), rather than counting it as
+coverage-cleared. Availability, fee evidence, and teaching completeness are
+separate dimensions.
+
 When an objective, product name, lab, or retirement notice changes, update the
 affected explanation, comparison, exercise, answer, source row, and hub status.
 Then inspect the route from the top-level README, not only the edited file.

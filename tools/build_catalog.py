@@ -111,6 +111,20 @@ def load_entries(root, rates):
     released = release["manifests"]
     if len(released) != len(set(released)):
         raise ValueError("Duplicate provider manifest in the release list")
+    deferrals = release.get("deferred_credentials", [])
+    if not isinstance(deferrals, list):
+        raise ValueError("deferred_credentials must be a list of IDs and reasons")
+    deferred_ids = set()
+    for deferral in deferrals:
+        if (not isinstance(deferral, dict)
+                or not isinstance(deferral.get("id"), str)
+                or not deferral["id"].strip()
+                or not isinstance(deferral.get("reason"), str)
+                or not deferral["reason"].strip()):
+            raise ValueError("Each credential deferral needs a nonempty ID and reason")
+        if deferral["id"] in deferred_ids:
+            raise ValueError(f"Duplicate deferred credential ID: {deferral['id']}")
+        deferred_ids.add(deferral["id"])
     for relative in released:
         selected = Path(relative)
         manifest = (root / selected).resolve()
@@ -125,7 +139,11 @@ def load_entries(root, rates):
             if entry["id"] in seen:
                 raise ValueError(f"Duplicate credential ID: {entry['id']}")
             seen.add(entry["id"])
-            entries.append(entry)
+            if entry["id"] not in deferred_ids:
+                entries.append(entry)
+    unknown = deferred_ids - seen
+    if unknown:
+        raise ValueError(f"Unknown deferred credential IDs: {', '.join(sorted(unknown))}")
     if not entries:
         raise ValueError("No reviewed provider entries released in data/catalogue-release.json")
     return entries

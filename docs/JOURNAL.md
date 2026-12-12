@@ -121,6 +121,26 @@ repairs, current outline and maintenance conditions. Reproduced local Python
 and SQL fixtures support those bounded examples, not a claim that the cloud
 systems have been deployed or that a learner is ready for an exam.
 
+The reviewed AWS/Google milestone was pushed as `304da79`, checking the exact
+remote main commit. The final novice pass caught a smaller but important
+mistake in the receipt itself: the 894-link audit belonged to the critic,
+not both reviewers. The attribution was repaired before publication.
+
+The enterprise and engineering loops then exposed the boundary between
+useful teaching and an exam claim. An Oracle dataset repository was real;
+its equivalence to an ambiguous exam label was not established. Kafka
+operational examples could be taught from public documentation, while the
+detailed Confluent exam guides still would not render. Those three guides
+remain partial instead of being promoted by a large file count.
+
+The catalogue now has an explicit per-entry deferral mechanism. It retains
+the metadata, costs, and useful partial material, but excludes those entries
+from the reviewed route count. Unknown or duplicate deferrals fail rather
+than silently dropping a route. The remaining 31 reviewed routes add free
+Oracle/Databricks options, enterprise data/AI depth, and engineering practice.
+Their worked examples and cumulative revision do not claim live operations
+or real-learner mastery.
+
 ## 2026-12-12 - A roadmap has to survive being forgotten
 
 The first independent reading pass made the difference between having a plan

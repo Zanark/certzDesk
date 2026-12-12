@@ -16,7 +16,30 @@
     "Security/catalogue.json",
     "FinOps/catalogue.json",
     "AWS/catalogue.json",
-    "GoogleCloud/catalogue.json"
+    "GoogleCloud/catalogue.json",
+    "Oracle/catalogue.json",
+    "Databricks/catalogue.json",
+    "Snowflake/catalogue.json",
+    "MongoDB/catalogue.json",
+    "NVIDIA/catalogue.json",
+    "GitHub/catalogue.json",
+    "RedHat/catalogue.json",
+    "CompTIA/catalogue.json",
+    "Confluent/catalogue.json"
+  ],
+  "deferred_credentials": [
+    {
+      "id": "oracle-oci-data-science-professional",
+      "reason": "Partial teaching guide: current exam-label linkage for OCI Open Data Service remains unverified; repository and cluster examples do not close this objective."
+    },
+    {
+      "id": "confluent-certified-developer-kafka",
+      "reason": "Partial Kafka skills guide: current detailed official exam blueprint was unreadable; no complete exam-domain/subskill mapping clearance."
+    },
+    {
+      "id": "confluent-certified-administrator-kafka",
+      "reason": "Partial Kafka skills guide: current detailed official exam blueprint was unreadable; no complete exam-domain/subskill mapping clearance."
+    }
   ],
   "note": "Only independently reviewed provider batches are released here. The Azure manifest preserves the original five folders and explicitly identifies their historical/current transitions. In-flight author drafts are not catalogue releases."
 }

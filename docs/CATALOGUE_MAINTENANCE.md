@@ -27,6 +27,31 @@ review happened. Record the actual review in the review receipt. A manifest
 being present on disk must not automatically put unfinished content in the
 published README.
 
+## Keep a partial guide without claiming coverage clearance
+
+A provider can have both cleared routes and useful but incomplete research.
+In that case, retain the partial guide's trio and metadata, visibly explain
+the evidence gap in its hub and [research-gap register](RESEARCH_GAPS.md),
+and add an explicit `deferred_credentials` item to the release list:
+
+```json
+{"id": "the-exact-manifest-id", "reason": "The specific unresolved coverage evidence"}
+```
+
+The field is an optional list of such objects. The builder validates every
+entry, including deferred ones, but omits those IDs from the generated
+credential table and its count. Duplicate, unknown, or malformed deferrals
+fail explicitly; a stale deferral cannot silently hide an unrelated entry.
+Credential availability and documentary coverage are different: do not change
+an active exam's status to pretend the teaching review passed or the exam
+retired. The filter is not a privacy boundary: the partial files are public
+when deliberately included in a release.
+
+Show deferred guides and their fee/INR limits separately on the main README.
+Remove a deferral only after the missing evidence, repaired teaching, both
+reviewer roles, and the final rendered scope are checked. Do not equate
+removing a deferral with exhaustive exam training or learner testing.
+
 ## Local commands
 
 Run from the repository root with Python's standard library:
@@ -58,5 +83,7 @@ separately and may change the actual path budget.
 
 The focused regression suite checks conversion rounding, zero fees, invalid
 amounts, missing prices, preservation of mandatory cost fields, and exclusion
-of an unfinished, unreleased manifest. It is not a live payment or scholarship
+of an unfinished, unreleased manifest. It also checks selective deferral,
+validation of deferred entries, and rejection of stale/duplicate/malformed
+deferrals. It is not a live payment or scholarship
 test. No GitHub Project is created or required for this repository.

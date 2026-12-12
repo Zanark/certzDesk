@@ -1,0 +1,193 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Selective Databricks cloud/AI architect credentials with beginner-first local teaching routes; owned provider only",
+  "limitations": "All five official credential pages and the linked current exam-guide PDFs were read using the already installed local PDF parser. The ML Associate transition guide's NEW outline starts December 9, 2026 and overrides the older landing-page weights. The Data Engineer Professional October 9, 2026 PDF has nine domains, unlike its stale ten-domain landing page. Product execution and checkout were not performed. Exam guides contain occasional questionable API wording: verify executable syntax in product documentation rather than treating an exam bullet as an API contract. No INR conversion, checkout, account creation, paid labs or independent review performed.",
+  "credentials": [
+    {
+      "id": "databricks-generative-ai-engineer-associate",
+      "name": "Databricks Certified Generative AI Engineer Associate",
+      "provider": "Databricks",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Specialist RAG/agent application architecture, evaluation and governed serving.",
+      "roadmap": "Databricks/Generative-AI-Engineer-Associate/README.md",
+      "official_url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory training/membership/prior-certification fee is stated on the accessible exam pages; optional courses, equipment/internet, cloud/GPU compute and retakes are separate. A failed attempt can require another fee.",
+      "waiver_summary": "No currently redeemable public waiver for these Professional/Associate certification exams was verified. Free topic badges, training, Free Edition and event discounts are not a free proctored certification. Do not assume a past learning-festival voucher is available.",
+      "waiver_url": null,
+      "renewal_summary": "Paid role certifications are valid for two years. Recertify with the current exam; the Data Engineer Associate guide additionally permits its renewal exam. Full current role-exam price is USD 200; renewal-exam-specific price and eligibility were not publicly verified here. The free Generative AI Fundamentals topic badge has no verified public expiry/renewal rule; do not apply the role-certification cycle to that badge.",
+      "prerequisites_summary": "No formal credential/training prerequisite. Provider recommends 6+ months of relevant hands-on work; Python and SQL must be learned, not assumed from another certificate.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.databricks.com/learn/certification/genai-engineer-associate",
+        "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-gen-ai-associate-exam-guide-august-2026.pdf",
+        "https://www.databricks.com/learn/certification/faq",
+        "https://docs.databricks.com/aws/en/"
+      ]
+    },
+    {
+      "id": "databricks-machine-learning-associate",
+      "name": "Databricks Certified Machine Learning Associate",
+      "provider": "Databricks",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Foundational feature engineering, model comparison and governed deployment.",
+      "roadmap": "Databricks/Machine-Learning-Associate/README.md",
+      "official_url": "https://www.databricks.com/learn/certification/machine-learning-associate",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://www.databricks.com/learn/certification/machine-learning-associate",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory training/membership/prior-certification fee is stated on the accessible exam pages; optional courses, equipment/internet, cloud/GPU compute and retakes are separate. A failed attempt can require another fee.",
+      "waiver_summary": "No currently redeemable public waiver for these Professional/Associate certification exams was verified. Free topic badges, training, Free Edition and event discounts are not a free proctored certification. Do not assume a past learning-festival voucher is available.",
+      "waiver_url": null,
+      "renewal_summary": "Paid role certifications are valid for two years. Recertify with the current exam; the Data Engineer Associate guide additionally permits its renewal exam. Full current role-exam price is USD 200; renewal-exam-specific price and eligibility were not publicly verified here. The free Generative AI Fundamentals topic badge has no verified public expiry/renewal rule; do not apply the role-certification cycle to that badge.",
+      "prerequisites_summary": "No formal credential prerequisite; six months relevant hands-on work is recommended. Rebuild Python functions, DataFrames, averages, categorical variables and elementary probability.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.databricks.com/learn/certification/machine-learning-associate",
+        "https://www.databricks.com/sites/default/files/2026-11/Databricks-Certified-Machine-Learning-Associate-Transition-Exam-Guide-Dec-9-2026.pdf",
+        "https://www.databricks.com/learn/certification/faq",
+        "https://docs.databricks.com/aws/en/"
+      ]
+    },
+    {
+      "id": "databricks-machine-learning-professional",
+      "name": "Databricks Certified Machine Learning Professional",
+      "provider": "Databricks",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Advanced production ML platform, distributed learning and monitored lifecycle architecture.",
+      "roadmap": "Databricks/Machine-Learning-Professional/README.md",
+      "official_url": "https://www.databricks.com/learn/certification/machine-learning-professional",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://www.databricks.com/learn/certification/machine-learning-professional",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory training/membership/prior-certification fee is stated on the accessible exam pages; optional courses, equipment/internet, cloud/GPU compute and retakes are separate. A failed attempt can require another fee.",
+      "waiver_summary": "No currently redeemable public waiver for these Professional/Associate certification exams was verified. Free topic badges, training, Free Edition and event discounts are not a free proctored certification. Do not assume a past learning-festival voucher is available.",
+      "waiver_url": null,
+      "renewal_summary": "Paid role certifications are valid for two years. Recertify with the current exam; the Data Engineer Associate guide additionally permits its renewal exam. Full current role-exam price is USD 200; renewal-exam-specific price and eligibility were not publicly verified here. The free Generative AI Fundamentals topic badge has no verified public expiry/renewal rule; do not apply the role-certification cycle to that badge.",
+      "prerequisites_summary": "No formal prerequisite credential; provider recommends one or more years of relevant hands-on experience. Associate-level Python/Spark/ML and model metrics are necessary learning foundations.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.databricks.com/learn/certification/machine-learning-professional",
+        "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-machine-learning-professional-exam-guide-august.pdf",
+        "https://www.databricks.com/learn/certification/faq",
+        "https://docs.databricks.com/aws/en/"
+      ]
+    },
+    {
+      "id": "databricks-data-engineer-associate",
+      "name": "Databricks Certified Data Engineer Associate",
+      "provider": "Databricks",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core governed lakehouse ingestion, transformation, orchestration and deployment.",
+      "roadmap": "Databricks/Data-Engineer-Associate/README.md",
+      "official_url": "https://www.databricks.com/learn/certification/data-engineer-associate",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://www.databricks.com/learn/certification/data-engineer-associate",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory training/membership/prior-certification fee is stated on the accessible exam pages; optional courses, equipment/internet, cloud/GPU compute and retakes are separate. A failed attempt can require another fee.",
+      "waiver_summary": "No currently redeemable public waiver for these Professional/Associate certification exams was verified. Free topic badges, training, Free Edition and event discounts are not a free proctored certification. Do not assume a past learning-festival voucher is available.",
+      "waiver_url": null,
+      "renewal_summary": "Paid role certifications are valid for two years. Recertify with the current exam; the Data Engineer Associate guide additionally permits its renewal exam. Full current role-exam price is USD 200; renewal-exam-specific price and eligibility were not publicly verified here. The free Generative AI Fundamentals topic badge has no verified public expiry/renewal rule; do not apply the role-certification cycle to that badge.",
+      "prerequisites_summary": "No formal credential/training prerequisite. Build SQL SELECT/JOIN/GROUP BY, Python collections/functions and row-grain reasoning before Spark.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.databricks.com/learn/certification/data-engineer-associate",
+        "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Associate-Exam-Guide-August-2026.pdf",
+        "https://www.databricks.com/learn/certification/faq",
+        "https://docs.databricks.com/aws/en/"
+      ]
+    },
+    {
+      "id": "databricks-data-engineer-professional",
+      "name": "Databricks Certified Data Engineer Professional",
+      "provider": "Databricks",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Advanced production data architecture, streaming correctness, cost, compliance and reproducible delivery.",
+      "roadmap": "Databricks/Data-Engineer-Professional/README.md",
+      "official_url": "https://www.databricks.com/learn/certification/data-engineer-professional",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://www.databricks.com/learn/certification/data-engineer-professional",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory training/membership/prior-certification fee is stated on the accessible exam pages; optional courses, equipment/internet, cloud/GPU compute and retakes are separate. A failed attempt can require another fee.",
+      "waiver_summary": "No currently redeemable public waiver for these Professional/Associate certification exams was verified. Free topic badges, training, Free Edition and event discounts are not a free proctored certification. Do not assume a past learning-festival voucher is available.",
+      "waiver_url": null,
+      "renewal_summary": "Paid role certifications are valid for two years. Recertify with the current exam; the Data Engineer Associate guide additionally permits its renewal exam. Full current role-exam price is USD 200; renewal-exam-specific price and eligibility were not publicly verified here. The free Generative AI Fundamentals topic badge has no verified public expiry/renewal rule; do not apply the role-certification cycle to that badge.",
+      "prerequisites_summary": "No formal prerequisite credential; advanced Python/SQL, Spark/Delta and the Associate-level pipeline concepts are recommended learning prerequisites.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.databricks.com/learn/certification/data-engineer-professional",
+        "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Professional-Exam-Guide-9-Oct-2026.pdf",
+        "https://www.databricks.com/learn/certification/faq",
+        "https://docs.databricks.com/aws/en/"
+      ]
+    },
+    {
+      "id": "databricks-generative-ai-fundamentals",
+      "name": "Databricks Generative AI Fundamentals",
+      "provider": "Databricks",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Foundational free GenAI literacy before the separate paid Engineer Associate certification.",
+      "roadmap": "Databricks/Generative-AI-Fundamentals/README.md",
+      "official_url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "assessment and issued credential",
+        "source_url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory assessment or issuance payment was stated for this published free credential route. Optional equipment, internet, paid courses and deployed cloud/model resources are separate; an account may be needed for issuance.",
+      "waiver_summary": "No voucher or student/employer entitlement is needed for the published free topic-badge route: complete the related training and pass its quiz. An Academy account may be needed. Free course access alone does not mean the badge has already been earned.",
+      "waiver_url": "https://www.databricks.com/learn/certification/faq",
+      "renewal_summary": "The reviewed free-badge/course pages do not state a validity or renewal-fee rule for this badge. Do not apply the paid certification's two-year rule to it. Revisit the current course and issued badge metadata when refreshing skills.",
+      "prerequisites_summary": "No experience is required for Databricks topic-badge assessments. Complete the related Academy training before its quiz. This is not a proctored role certification.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
+        "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
+        "https://www.databricks.com/learn/certification/faq",
+        "https://docs.databricks.com/aws/en/"
+      ]
+    }
+  ]
+}

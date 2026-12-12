@@ -1,0 +1,107 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Cloud+ CV0-004, Linux+ XK0-006 and current Security+ SY0-801/V8",
+  "limitations": [
+    "Initial simplified price-card access failed; subsequent embedded-record review verifies India-routed en-em market EM/USD/LIST single-attempt prices: Cloud+ 279, Linux+ 279, Security+ V8 307. Final eligibility/checkout/taxes remain unverified.",
+    "Official voucher page says local currency references are approximate and purchases settle in USD; no India-local invoice/taxes verified.",
+    "Maps cover complete visible public objective summaries, not every sub-bullet of unreviewed full downloadable objectives.",
+    "USD 150 CEU-upload renewal fee is maintenance and is deliberately excluded from initial base price.",
+    "No accounts, installations, labs or paid products used."
+  ],
+  "credentials": [
+    {
+      "id": "comptia-cloud-plus",
+      "name": "CompTIA Cloud+",
+      "provider": "CompTIA",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core provider-neutral cloud deployment, operations, security, DevOps and troubleshooting",
+      "roadmap": "CompTIA/CloudPlus/README.md",
+      "official_url": "https://www.comptia.org/en/certifications/cloud/",
+      "price": {
+        "amount": 279,
+        "currency": "USD",
+        "basis": "one CV0-004 exam voucher/attempt; India-routed EM/USD/LIST product 810182701134; not an INR tariff",
+        "source_url": "https://www.comptia.org/en-em/certifications/exam-vouchers/",
+        "verified_on": "2026-12-12",
+        "tax_note": "No India invoice/checkout/tax verified; official global page warns local currency values are approximations and purchases process in USD"
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory course, membership or prerequisite credential stated. Optional Retake Assurance/training/labs separate. Voucher valid 12 months. CEU-upload maintenance USD 150 per three-year cycle is separate from base attempt.",
+      "waiver_summary": "No current public universal initial-exam waiver verified. Free training, discounts and conditional student/employer benefits do not establish free certification.",
+      "waiver_url": null,
+      "renewal_summary": "CEU-upload route: USD 150 total over three-year cycle plus qualifying activities. Latest-exam, qualifying higher-certification or CertMaster CE routes avoid this CE fee but have their own costs; multiple-cert renewal is conditional on actual full renewal coverage.",
+      "prerequisites_summary": "No prerequisite credential listed; 2–3 years systems administration/cloud engineering recommended. V4/CV0-004; 2027 retirement is estimated, not confirmed.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.comptia.org/en/certifications/cloud/",
+        "https://www.comptia.org/en/certifications/exam-vouchers/",
+        "https://www.comptia.org/en-em/certifications/exam-vouchers/",
+        "https://www.comptia.org/en/resources/ce/learn/continuing-education-renewal-fees/"
+      ]
+    },
+    {
+      "id": "comptia-linux-plus",
+      "name": "CompTIA Linux+",
+      "provider": "CompTIA",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Foundational/core Linux system, service, security, automation and diagnostic competence",
+      "roadmap": "CompTIA/LinuxPlus/README.md",
+      "official_url": "https://www.comptia.org/en/certifications/linux/",
+      "price": {
+        "amount": 279,
+        "currency": "USD",
+        "basis": "one XK0-006 exam voucher/attempt; India-routed EM/USD/LIST product 810182703367; not an INR tariff",
+        "source_url": "https://www.comptia.org/en-em/certifications/exam-vouchers/",
+        "verified_on": "2026-12-12",
+        "tax_note": "No India invoice/checkout/tax verified; local currency approximations are not local settlement amounts"
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory earlier credential, membership or course stated. Optional retake/training/labs separate; voucher 12 months. CEU-upload maintenance USD 150 total per three-year cycle excluded from base attempt.",
+      "waiver_summary": "No current public universal initial-exam waiver verified.",
+      "waiver_url": null,
+      "renewal_summary": "Three-year CE cycle; CEU-upload USD 150 total plus qualifying activities. Latest-exam/qualifying higher-cert/CertMaster CE routes have no CE-upload fee but can carry separate product/exam costs.",
+      "prerequisites_summary": "12 months Linux server experience and A+/Network+/Server+ OR comparable knowledge recommended, not mandatory credentials. V8/XK0-006 launched 2025-07-15; estimated retirement 2028.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.comptia.org/en/certifications/linux/",
+        "https://www.comptia.org/en/certifications/exam-vouchers/",
+        "https://www.comptia.org/en-em/certifications/exam-vouchers/",
+        "https://www.comptia.org/en/resources/ce/learn/continuing-education-renewal-fees/"
+      ]
+    },
+    {
+      "id": "comptia-security-plus",
+      "name": "CompTIA Security+",
+      "provider": "CompTIA",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Foundational security architecture, AI risk, operational control and governance decisions",
+      "roadmap": "CompTIA/SecurityPlus/README.md",
+      "official_url": "https://www.comptia.org/en/certifications/security/v8/",
+      "price": {
+        "amount": 307,
+        "currency": "USD",
+        "basis": "one SY0-801/V8 exam voucher/attempt; India-routed EM/USD/LIST product 810182709123; not an INR tariff",
+        "source_url": "https://www.comptia.org/en-em/certifications/exam-vouchers/",
+        "verified_on": "2026-12-12",
+        "tax_note": "India invoice/checkout and tax treatment not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory prerequisite credential, membership or training stated. Optional retake/training/labs separate; voucher 12 months. USD 150 three-year CEU-upload fee is maintenance, not base exam fee.",
+      "waiver_summary": "No current public universal initial-exam waiver verified. Free learning or software benefits are not exam fee waivers.",
+      "waiver_url": null,
+      "renewal_summary": "Three-year cycle; CEU-upload route USD 150 total plus qualifying activities. Alternative qualifying renewal paths avoid that fee but may charge their own exam/course cost.",
+      "prerequisites_summary": "No prerequisite credential listed; security administrator with two years hands-on experience recommended. V8/SY0-801 launched 2026-11-17; V7 English retires 2027-06-11, translations 2027-08-13.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.comptia.org/en/certifications/security/v8/",
+        "https://www.comptia.org/en/certifications/security/",
+        "https://www.comptia.org/en/certifications/exam-vouchers/",
+        "https://www.comptia.org/en-em/certifications/exam-vouchers/",
+        "https://www.comptia.org/en/resources/ce/learn/continuing-education-renewal-fees/"
+      ]
+    }
+  ]
+}
