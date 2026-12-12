@@ -48,17 +48,21 @@ and award checks; an issuer's directory listing alone is not exam readiness.
 
 | Family | Released entries | What the award represents |
 |---|---:|---|
-| [Google Cloud](../GoogleCloud/README.md) | 8 | Existing leadership, engineering, architecture, security, data and ML certifications |
+| [Google Cloud](../GoogleCloud/README.md) | 14 | Leadership, architecture, agent systems, engineering, security, data and ML certifications; Workspace is separately partial |
 | [Google Career Certificates](../GoogleCareer/README.md) | 9 | Paid-default course-completion series, not proctored Cloud certifications |
+| [Google AI/cloud course certificates](../GoogleSkills/README.md) | 8 | Paid-default programme/course awards with recurring fees; Engineering is separately partial |
+| [Google Skillshop](../GoogleSkillshop/README.md) | 14 | Standing-free assessment awards for optional advertising/measurement work; one is retiring |
 | [Google Education](../GoogleEducation/README.md) | 11 | Audience-specific educator/student certificates and recognition programmes; optional to architecture |
 | [Google developer dispositions](../GoogleDevelopers/README.md) | 1 | Play Store Listing credential; retired, closed and unverified developer exams remain separate dispositions |
 
-Other named programme families remain under separate research/review.
-The [source ledger](SOURCES.md) records the wider discovered directory, not
-an assertion that every discovered route is already released.
+These six lanes total **57 reviewed entries**. Workspace, Cloud Engineering
+and an unverified Advanced Omnichannel candidate remain excluded.
+The [source ledger](SOURCES.md) records the discovered directory and dispositions,
+not an assertion that every changing Google badge worldwide was enumerated.
 
-Eight of these education/developer routes have standing-free assessment and
-issuance. Innovator is conditional: selection, an open cohort and self-funded
+Eight education/developer routes and fourteen Skillshop routes have
+standing-free assessment and issuance: **22 Google awards**, not 22 architect
+prerequisites. Innovator is conditional: selection, an open cohort and self-funded
 travel/lodging are not waived by a no-tuition programme. Trainer, Coach and GEG
 Leader have unverified full-route costs, not a zero-price promise. Audience,
 account, prerequisite and renewal restrictions remain in the individual guides.

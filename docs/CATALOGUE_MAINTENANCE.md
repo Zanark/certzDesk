@@ -31,6 +31,22 @@ review happened. Record the actual review in the review receipt. A manifest
 being present on disk must not automatically put unfinished content in the
 published README.
 
+### Concurrent work needs an exact release snapshot
+
+An already-admitted provider manifest can be edited by an in-flight author.
+The release-list filename alone does not pin its contents. Stage only the
+cleared paths, export that exact index into a separate candidate directory
+with `git checkout-index`, and run catalogue generation there when the working
+tree also contains unfinished additions. Stage the resulting generated README,
+then audit the actual staged blobs and local targets. Never solve this by
+reverting another author's draft or indiscriminately staging a whole worktree.
+
+The static website likewise consumes an explicit committed ref and an approved
+public input/asset allowlist; it does not browse arbitrary local Markdown.
+The selected ref must contain its site assets. Qualify an isolated committed
+candidate before publication, preserve the frozen2027 bytes, and verify the
+actual Pages run/live source after pushing. See the [website guide](../site/README.md).
+
 ## Keep a partial guide without claiming coverage clearance
 
 A provider can have both cleared routes and useful but incomplete research.

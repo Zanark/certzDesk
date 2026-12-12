@@ -2,10 +2,12 @@
 
 [Library](../README.md) | [Coverage boundaries](COVERAGE.md) | [Pricing rules](PRICING.md)
 
-Research cutoff: **December 12, 2026**. A partial guide can teach useful
+Research cutoff: **December 13, 2026**, with earlier source dates retained.
+A partial guide can teach useful
 architecture without establishing a complete exam-preparation map. These
-limits concern this library's evidence, not proof that an issuer's credential
-is invalid, unavailable, or retired.
+limits concern this library's evidence, not proof that an identified issuer
+credential is invalid, unavailable, or retired. The separately labelled
+Advanced Omnichannel candidate additionally lacks current award verification.
 
 The affected guides must remain outside the reviewed credential-route count
 until their coverage blockers close. A verified fee does not verify a syllabus;
@@ -73,3 +75,41 @@ objective-to-teaching map, and both reviewer roles checking the repaired
 coverage. Current official pricing is a separate unresolved research item.
 Do not treat passing the local paper exercises as either exam readiness or
 executed Kafka operational competence.
+
+## Google Workspace: an incomplete public subordinate objective
+
+The [Workspace guide](../GoogleCloud/AssociateGoogleWorkspaceAdministrator/README.md)
+maps the readable public material, but section6.3 is source-truncated. An
+author cannot supply missing subordinate requirements by guessing from a
+heading. The actual source/access limitation is retained in its
+[source register](../GoogleCloud/AssociateGoogleWorkspaceAdministrator/SOURCES.md).
+The listed USD125 exam fee (~INR11,553 at the frozen rate) does not close
+that coverage gap or establish an India checkout total.
+
+**Closure evidence:** complete current issuer wording for the affected
+objective, a corresponding teaching map and both independent review roles.
+This editorial exclusion is not an exam-retirement claim.
+
+## Cloud Engineering: generic activities are not a current cohort map
+
+The [institutional course-certificate guide](../GoogleSkills/CloudEngineering/README.md)
+preserves useful Google Cloud Engineering activities and Launchpad access
+conditions. The current cohort's complete module/assessment requirements
+remain partial in the [inspected sources](../GoogleSkills/CloudEngineering/SOURCES.md).
+Conditional institutional access is not a universally free, open-enrolment
+award or a general public price quote.
+
+**Closure evidence:** the applicable current cohort's actual programme,
+module and award requirements, reconciled teaching and both review roles.
+
+## Advanced Omnichannel: verify the current award before counting it
+
+The [candidate guide](../GoogleSkillshop/AdvancedOmnichannel/README.md) is not
+one of the fourteen verified Skillshop awards. Current individual issuance,
+fees and eligibility have not been established; a product/training card is
+not enough. Its [source record](../GoogleSkillshop/AdvancedOmnichannel/SOURCES.md)
+retains the unresolved evidence without converting a null price to zero.
+
+**Closure evidence:** a current issuer-controlled individual award and earning
+policy, actual fee/eligibility evidence, a bounded curriculum map and both
+independent reviews. Until then it stays outside reviewed and FREE totals.

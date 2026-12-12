@@ -1,0 +1,365 @@
+{
+  "research_date": "2026-12-13",
+  "scope": "Google AI learning programme certificates and the four named Google Cloud COURSE certificates in the live Cloud certificate directory; optional AI Healthcare and Job Search additions included. Not proctored Google Cloud certifications.",
+  "limitations": [
+    "Bounded primary-source public directory audit, not worldwide or historical completeness.",
+    "Eight paid-default programme awards, one institution-conditional no-cost programme, zero verified always-free issuance.",
+    "India course-specific public USD prices used where verified; these are not native INR. No authored INR conversion or live checkout/tax verification.",
+    "AI Professional global/Coursera eight-course map conflicts with seven-course India page and one stale global pricing paragraph.",
+    "Foundations directory four-course summary differs from live eight-activity path: four core courses plus four skill badges.",
+    "Engineering current restricted cohort module versions/order/assessment map is partial; public educator-guide six-course/four-badge outcome structure is mapped, not assumed current clearance.",
+    "Grow Prompting URL redirects to AI Professional while issuer-linked Coursera specialization remains live; no retirement inferred.",
+    "Coursera terms prohibit certificate issuance during free trial. Financial aid and Career Launchpad are conditional, not universal free award routes.",
+    "AI Pro product offer is not course-fee waiver; Grow January1 versus linked terms January31,2027 redemption deadline conflict remains unresolved.",
+    "Both core agent-review roles completed bounded public-map review of eight routes; see ../docs/REVIEW.md. Cloud Engineering remains current-cohort partial and excluded. Review does not resolve AI Professional seven-India/eight-global issuance or Foundations four-course/eight-activity award holds, or establish human usability, checkout, actual issuance, exam readiness or learner mastery."
+  ],
+  "audit": {
+    "original_checkout": "GoogleCloud contained eight exam-certification trios and no course-certificate/AI-learning trios; left unchanged.",
+    "cloud_directory_named_certificates": 4,
+    "ai_programme_certificates": 5,
+    "named_programme_total": 9,
+    "counts_by_free_status": {
+      "always_free": 0,
+      "paid": 8,
+      "conditional": 1,
+      "unverified": 0
+    },
+    "supplementary_foundations_skill_badges": [
+      "Implementing Cloud Load Balancing for Compute Engine",
+      "Set Up an App Dev Environment on Google Cloud",
+      "Build a Secure Google Cloud Network",
+      "Prepare Data for ML APIs on Google Cloud"
+    ],
+    "supplementary_engineering_guide_badges_current_versions_unverified": [
+      "Implement Load Balancing on Compute Engine",
+      "Set Up an App Dev Environment on Google Cloud",
+      "Develop your Google Cloud Network",
+      "Build Infrastructure with Terraform on Google Cloud"
+    ],
+    "not_counted_as_programme_awards": [
+      "Individual constituent-course certificates/badges; mapped within parent programmes, not multiplied into professional certifications.",
+      "Thousands of dynamic Google Skills lab, challenge, Arcade and completion/skill badges; no invented exhaustive professional-certification enumeration.",
+      "DeepMind AI Research Foundations: named curriculum advertised in Career Launchpad, no additional programme-level certificate issuance verified; coming-in-2026 labels remain on live page.",
+      "Generative AI Leader preparation pathway: separate proctored certification owned elsewhere.",
+      "AI for Small Businesses: training/tools, no independently verified named certificate in this bounded audit."
+    ],
+    "excluded_other_owners": [
+      "Proctored Google Cloud certifications",
+      "Non-AI Google Career Certificates",
+      "Google Education awards and AI for Educators/Students",
+      "Skillshop, Ads, Analytics and other marketing awards"
+    ],
+    "failed_reads": [
+      "https://www.coursera.org/google-specializations/prompting-essentials returned404; correct active specialization route subsequently discovered/read.",
+      "https://grow.google/intl/en_in/prompting-essentials/ returned404; India price remains unverified.",
+      "Initial engineering PDF console output failed Unicode encoding; UTF-8 output corrected extraction, no access restriction encountered."
+    ],
+    "checks": "Owned files only; JSON/unique IDs/trios/local links/arithmetic/static content checked locally. Both core agent-review roles completed bounded public-map review of eight routes, excluding current-cohort-partial Engineering; see ../docs/REVIEW.md. No accounts, payments, enrollment, deployments, commits or issuer clearance; issuance/award holds remain."
+  },
+  "credentials": [
+    {
+      "id": "google-ai-professional-certificate",
+      "name": "Google AI Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational workplace AI evaluation, research, communication, analysis and prototype workflows; not ML engineering or a proctored certification.",
+      "roadmap": "GoogleSkills/AIProfessional/README.md",
+      "official_url": "https://grow.google/ai-professional/",
+      "price": {
+        "amount": 49,
+        "currency": "USD",
+        "basis": "one month recurring programme subscription; exact India programme FAQ; not full award fee",
+        "source_url": "https://grow.google/intl/en_in/ai-professional/",
+        "verified_on": "2026-12-13",
+        "tax_note": "Public India page quotes USD, not native INR; actual checkout/taxes/platform alternatives unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "No external exam, membership or prerequisite credential stated. Coursera FAQ explicitly says AI Pro is optional, not required for labs or certificate; a suitable browser-based generative AI tool may be used. Optional premium products can incur separate charges; platform prices differ.",
+      "waiver_summary": "Exact Coursera programme FAQ explicitly offers financial aid but excludes aid recipients from the three-month AI Pro trial; aid approval/amount conditional, no universal full waiver verified. Optional AI Pro product offer has separate payment/eligibility/renewal terms and conflicting Jan1/Jan31,2027 deadlines.",
+      "waiver_url": "https://www.coursera.org/google-certificates/google-ai",
+      "renewal_summary": "No course-certificate renewal requirement/fee stated in inspected programme pages; subscription renewal is distinct and no lifetime-validity guarantee is inferred.",
+      "prerequisites_summary": "No prior AI experience required; no compulsory Essentials/Prompting purchase.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://grow.google/ai-professional/",
+        "https://grow.google/intl/en_in/ai-professional/",
+        "https://www.coursera.org/google-certificates/google-ai",
+        "https://one.google.com/offer/terms-and-conditions/google-career-certificates-2026?g1_landing_page=0",
+        "https://www.coursera.org/about/terms#refund-and-cancellation-policy"
+      ],
+      "coverage_summary": "All eight public global courses and outcome clusters mapped; India seven-course conflict retained; account lesson/grading details unverified."
+    },
+    {
+      "id": "google-ai-essentials",
+      "name": "Google AI Essentials",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational responsible AI literacy and task/prompt/output evaluation, not a cloud exam certification.",
+      "roadmap": "GoogleSkills/AIEssentials/README.md",
+      "official_url": "https://grow.google/ai-essentials/",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "basis": "one month recurring subscription after seven-day trial; exact India AI Essentials FAQ",
+        "source_url": "https://grow.google/intl/en_in/ai-essentials/",
+        "verified_on": "2026-12-13",
+        "tax_note": "USD on India route is not native INR; global US/Canada USD49/month differs; exact checkout/taxes unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "No external exam, mandatory membership or prerequisite credential stated. Product/tool access may vary; local exercises require none.",
+      "waiver_summary": "No universal full course-fee waiver verified on inspected exact routes. Free trial is learning access, not issuance; current Coursera terms prohibit trial-period certificates.",
+      "waiver_url": null,
+      "renewal_summary": "No recurring course-certificate renewal requirement/fee stated; subscription auto-renewal is separate.",
+      "prerequisites_summary": "No technical, coding or prior AI experience required.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://grow.google/ai-essentials/",
+        "https://grow.google/intl/en_in/ai-essentials/",
+        "https://www.coursera.org/about/terms#refund-and-cancellation-policy"
+      ],
+      "coverage_summary": "All five public modules mapped; global under-five-hour versus India under-ten-hour/title differences preserved."
+    },
+    {
+      "id": "google-prompting-essentials",
+      "name": "Google Prompting Essentials",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Optional focused prompting, checked workflows and data/presentation assistance; overlaps broader workplace AI programmes.",
+      "roadmap": "GoogleSkills/PromptingEssentials/README.md",
+      "official_url": "https://www.coursera.org/specializations/prompting-essentials-google",
+      "price": {
+        "amount": 49,
+        "currency": "USD",
+        "basis": "one month recurring subscription after seven-day trial; US/Canada Coursera programme FAQ",
+        "source_url": "https://www.coursera.org/specializations/prompting-essentials-google",
+        "verified_on": "2026-12-13",
+        "tax_note": "India-local rate/native INR/checkout unverified; do not generalize India Essentials USD20 to this programme."
+      },
+      "free_status": "paid",
+      "additional_costs": "No external exam, membership or prerequisite certificate stated; optional premium tools/product offers may have separate charges.",
+      "waiver_summary": "Coursera programme FAQ advertises application-based financial aid with access to certificate-required content/assignments; actual award amount/approval conditional, not a guaranteed full waiver. No trial-period certificate under current terms.",
+      "waiver_url": "https://www.coursera.org/specializations/prompting-essentials-google",
+      "renewal_summary": "No course-certificate renewal requirement/fee established; subscription renewal/cancellation remains separate.",
+      "prerequisites_summary": "No prior AI experience required; coding not compulsory.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://www.coursera.org/specializations/prompting-essentials-google",
+        "https://www.coursera.org/learn/google-start-writing-prompts-like-a-pro",
+        "https://www.coursera.org/learn/google-design-prompts-for-everyday-work-tasks",
+        "https://www.coursera.org/learn/google-speed-up-data-analysis-and-presentation-building",
+        "https://www.coursera.org/learn/google-use-ai-as-a-creative-or-expert-partner",
+        "https://grow.google/prompting-essentials/",
+        "https://www.coursera.org/about/terms#refund-and-cancellation-policy"
+      ],
+      "coverage_summary": "Four public courses, one module each, and published outcomes mapped. Grow redirects but live Coursera award remains; no retirement assumed."
+    },
+    {
+      "id": "google-accelerate-job-search-ai",
+      "name": "Accelerate Your Job Search with AI",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Optional/noncore career-support workflow; not technical architecture competence or a job guarantee.",
+      "roadmap": "GoogleSkills/JobSearchWithAI/README.md",
+      "official_url": "https://grow.google/job-search-with-ai/",
+      "price": {
+        "amount": 49,
+        "currency": "USD",
+        "basis": "one month recurring subscription after seven-day trial; US/Canada programme FAQ",
+        "source_url": "https://grow.google/job-search-with-ai/",
+        "verified_on": "2026-12-13",
+        "tax_note": "India-local price/native INR/checkout unverified; exact subscription offer may differ."
+      },
+      "free_status": "paid",
+      "additional_costs": "No external exam, prerequisite credential or membership stated. Optional inclusion in Google Career Certificates is not free standalone issuance; no need to buy a long certificate for it.",
+      "waiver_summary": "Coursera lists financial aid, subject to application/actual reduction. No guaranteed universal full waiver; trial certificates prohibited under current terms.",
+      "waiver_url": "https://www.coursera.org/google-specializations/google-accelerate-your-job-search-with-ai",
+      "renewal_summary": "No recurring certificate renewal requirement stated; subscription renewal/cancellation is distinct.",
+      "prerequisites_summary": "No prior AI experience; do not assume Career Dreamer availability outside US.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://grow.google/job-search-with-ai/",
+        "https://www.coursera.org/google-specializations/google-accelerate-your-job-search-with-ai",
+        "https://grow.google/ai/",
+        "https://www.coursera.org/about/terms#refund-and-cancellation-policy"
+      ],
+      "coverage_summary": "All four named public course/outcome clusters; six-hour Google versus eight-hour Coursera estimate retained."
+    },
+    {
+      "id": "google-ai-healthcare-professionals",
+      "name": "Google AI for Healthcare Professionals Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Optional/noncore domain-specific safe nonclinical AI workflows; not healthcare licensure, diagnosis or clinical qualification.",
+      "roadmap": "GoogleSkills/AIHealthcare/README.md",
+      "official_url": "https://grow.google/intl/en_in/healthcare-professionals/",
+      "price": {
+        "amount": 49,
+        "currency": "USD",
+        "basis": "one month recurring subscription; exact India Healthcare programme FAQ",
+        "source_url": "https://grow.google/intl/en_in/healthcare-professionals/",
+        "verified_on": "2026-12-13",
+        "tax_note": "India-specific public USD quote, not native INR. Generic directory USD20 not applied; actual checkout/taxes unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory external exam, membership or prerequisite credential stated. Enterprise AI/tool licensing separate/unverified; optional CME claim process, eligibility and any extra charge not verified.",
+      "waiver_summary": "Coursera lists financial aid; actual award approval/amount conditional, not guaranteed free issuance. No course-specific trial assumed; current Coursera terms prohibit trial-period certificates.",
+      "waiver_url": "https://www.coursera.org/google-specializations/google-ai-for-healthcare-professionals",
+      "renewal_summary": "No programme certificate renewal requirement established. CME activity validity Oct29,2026–Oct29,2029 is not certificate expiry or blanket credit eligibility/India recognition.",
+      "prerequisites_summary": "No prior technical/AI experience or prerequisite courses. Intended healthcare audience does not establish learner professional status or eligibility for medical credits.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://grow.google/intl/en_in/healthcare-professionals/",
+        "https://www.coursera.org/google-specializations/google-ai-for-healthcare-professionals",
+        "https://grow.google/ai/",
+        "https://www.coursera.org/about/terms#refund-and-cancellation-policy"
+      ],
+      "coverage_summary": "All four public course/outcome clusters mapped. CME maximum5.0 credits/participation conditions distinguished from certificate and unverified jurisdiction-specific eligibility."
+    },
+    {
+      "id": "google-cloud-computing-foundations-certificate",
+      "name": "Google Cloud Computing Foundations Certificate",
+      "provider": "Google Cloud",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational cloud, infrastructure, network, data and AI architecture vocabulary.",
+      "roadmap": "GoogleSkills/CloudComputingFoundations/README.md",
+      "official_url": "https://cloud.google.com/learn/certificates",
+      "price": {
+        "amount": 29,
+        "currency": "USD",
+        "basis": "one month recurring Google Skills subscription; not full award fee",
+        "source_url": "https://cloud.google.com/learn/certificates",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native India price/checkout/tax treatment unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "No proctored exam, prerequisite credential or membership stated. Personal cloud-project spending not needed for local practice; official labs need authorized subscription/cohort access.",
+      "waiver_summary": "Career Launchpad no-cost access for eligible institution-mediated learners; application/admission conditional. Starter35 credits/month and previews do not prove full award coverage.",
+      "waiver_url": "https://cloud.google.com/edu/faculty/career-launchpad",
+      "renewal_summary": "No course-certificate renewal requirement/fee stated on inspected pages; no expiry guarantee.",
+      "prerequisites_summary": "No prior cloud experience/formal prerequisite; basic IT/shell/SQL helpful and locally refreshed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://cloud.google.com/learn/certificates",
+        "https://www.skills.google/paths/36",
+        "https://www.skills.google/course_templates/153",
+        "https://www.skills.google/course_templates/154",
+        "https://www.skills.google/course_templates/155",
+        "https://www.skills.google/course_templates/156",
+        "https://cloud.google.com/edu/faculty/career-launchpad",
+        "https://www.skills.google/subscriptions"
+      ],
+      "coverage_summary": "Four core courses and four supplementary skill-badge activities mapped; current directory four-course versus path eight-activity discrepancy retained."
+    },
+    {
+      "id": "google-cloud-data-analytics-certificate",
+      "name": "Google Cloud Data Analytics Certificate",
+      "provider": "Google Cloud",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational/specialist data lifecycle, governance, transformation and evidence-based analytics architecture.",
+      "roadmap": "GoogleSkills/CloudDataAnalytics/README.md",
+      "official_url": "https://cloud.google.com/learn/certificates",
+      "price": {
+        "amount": 29,
+        "currency": "USD",
+        "basis": "one month recurring Google Skills subscription; not full award fee",
+        "source_url": "https://cloud.google.com/learn/certificates",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native India price/checkout/taxes unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "No proctored exam, membership or prerequisite credential required for course award. Optional separate Data Practitioner exam not included.",
+      "waiver_summary": "Career Launchpad institution-mediated no-cost certificate access conditional on eligibility/admission. Optional50% Data Practitioner exam discount needs programme plus Introduction to Data Engineering, not a certificate-fee waiver.",
+      "waiver_url": "https://cloud.google.com/edu/faculty/career-launchpad",
+      "renewal_summary": "No course-certificate renewal requirement/fee stated; optional exam certification follows separate rules.",
+      "prerequisites_summary": "No formal prerequisites; basic data/SQL concepts supplied locally.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://cloud.google.com/learn/certificates",
+        "https://www.skills.google/paths/420",
+        "https://www.skills.google/course_templates/1295",
+        "https://www.skills.google/course_templates/1304",
+        "https://www.skills.google/course_templates/1296",
+        "https://www.skills.google/course_templates/1297",
+        "https://www.skills.google/course_templates/1298",
+        "https://cloud.google.com/edu/faculty/career-launchpad",
+        "https://www.skills.google/subscriptions"
+      ],
+      "coverage_summary": "All five courses/eighteen public teaching module outcome clusters mapped; official directory15labs/other graded assessments. Hidden assessment/lab versions not claimed."
+    },
+    {
+      "id": "google-cloud-cybersecurity-certificate",
+      "name": "Google Cloud Cybersecurity Certificate",
+      "provider": "Google Cloud",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational/specialist cloud risk, access boundaries, defensive investigation and recovery architecture.",
+      "roadmap": "GoogleSkills/CloudCybersecurity/README.md",
+      "official_url": "https://cloud.google.com/learn/certificates",
+      "price": {
+        "amount": 29,
+        "currency": "USD",
+        "basis": "one month recurring Google Skills subscription; not full award fee",
+        "source_url": "https://cloud.google.com/learn/certificates",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native India price/checkout/taxes unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory proctored exam, membership or prerequisite credential stated. Official labs require authorized platform access; local tabletop requires no expenditure.",
+      "waiver_summary": "Career Launchpad conditional institution-mediated no-cost certificate access; no unrestricted full-fee waiver verified. Starter credits/previews not established sufficient for entire award.",
+      "waiver_url": "https://cloud.google.com/edu/faculty/career-launchpad",
+      "renewal_summary": "No course-certificate renewal requirement/fee established; no lifetime-validity guarantee.",
+      "prerequisites_summary": "No formal prerequisites; foundational security helpful and locally refreshed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://cloud.google.com/learn/certificates",
+        "https://www.skills.google/paths/419",
+        "https://www.skills.google/course_templates/1300",
+        "https://www.skills.google/course_templates/1301",
+        "https://www.skills.google/course_templates/1302",
+        "https://www.skills.google/course_templates/1303",
+        "https://www.skills.google/course_templates/1305",
+        "https://cloud.google.com/edu/faculty/career-launchpad",
+        "https://www.skills.google/subscriptions"
+      ],
+      "coverage_summary": "All five courses/eighteen public teaching module outcome clusters mapped; official directory12labs/other graded assessments; no copied issuer answers."
+    },
+    {
+      "id": "google-cloud-engineering-certificate",
+      "name": "Google Cloud Engineering Certificate",
+      "provider": "Google Cloud",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Intermediate/core cloud infrastructure, access, networking, scaling, automation and container architecture.",
+      "roadmap": "GoogleSkills/CloudEngineering/README.md",
+      "official_url": "https://cloud.google.com/learn/certificates",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "learner course/certificate access only through eligible Career Launchpad institution; conditional no-cost, not unrestricted public offer",
+        "source_url": "https://cloud.google.com/learn/certificates",
+        "verified_on": "2026-12-13",
+        "tax_note": "No programme learner fee quoted for admitted cohort; eligibility/access duration and any optional external costs not verified."
+      },
+      "free_status": "conditional",
+      "additional_costs": "No external exam mandatory for course certificate. Separate optional Associate Cloud Engineer exam50% discount is not full exam waiver or included certification; final exam cost not researched here.",
+      "waiver_summary": "Career Launchpad is the exclusive advertised route, requiring eligible institution application and learner admission. Not universally free and not assumed accessible via public USD29 subscription.",
+      "waiver_url": "https://cloud.google.com/edu/faculty/career-launchpad",
+      "renewal_summary": "No course-certificate renewal requirement/fee stated; cohort access duration/current versions unverified; optional exam certification has separate rules.",
+      "prerequisites_summary": "Some IT experience helpful; recommended OS/filesystems, IP networking, browser/server communication, databases, programming and Linux; no degree/prerequisite certification stated.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://cloud.google.com/learn/certificates",
+        "https://cloud.google.com/edu/faculty/career-launchpad",
+        "https://services.google.com/fh/files/misc/google_cloud_engineering_certificate_educator_guide.pdf"
+      ],
+      "coverage_summary": "Public educator-guide six-course/four-badge structure/outcomes mapped; CURRENT restricted cohort module/order/assessment map explicitly partial. Public42-page guide linked, not republished."
+    }
+  ]
+}

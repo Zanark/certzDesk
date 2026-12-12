@@ -45,6 +45,26 @@ pretending a fetched India page is a universal tariff.
 | Education | Assessment awards and selected professional educator programmes | Preserve audience, experience, application and maintenance gates |
 | Developer and legacy programmes | Original programme availability/retirement evidence | Do not invent bookable successors or active roadmaps for closed exams |
 
+## Reconciliation after family review
+
+The completed family reconciliation is:
+
+| Family source register | Researched records | Reviewed entries | Explicitly excluded |
+|---|---:|---:|---|
+| [Cloud](../GoogleCloud/README.md) | 15 | 14 | Workspace guide section6.3 is source-truncated |
+| [Career](../GoogleCareer/SOURCES.md) | 9 | 9 | None; recurring access is not a full-award price |
+| [AI/cloud courses](../GoogleSkills/README.md) | 9 | 8 | Engineering's current-cohort map is partial |
+| [Skillshop](../GoogleSkillshop/README.md) | 15 | 14 | Advanced Omnichannel is an unverified award candidate; the hub links each award's source register |
+| [Education](../GoogleEducation/README.md) | 11 | 11 | Audience/selection/cost holds remain; not unrestricted eligibility |
+| [Developer dispositions](../GoogleDevelopers/DISPOSITIONS.md) | 1 current record | 1 | Android retired; TensorFlow exam closed; Mobile Web availability unverified |
+
+This is **60 researched records /57 reviewed entries** across these six lanes.
+Skillshop reviewers matched219 activity titles in52 sections; its central
+18-card observation remains author-observed, not an independently re-rendered
+award count. Conversion Optimization was rechecked as publicly published and
+zero-priced on December13; live exam delivery and post-December renewal remain
+unverified. Detailed family sources preserve the actual gates and dates.
+
 ## What the sources do not prove
 
 No representative credential-popularity dataset or new labour-market survey

@@ -4,6 +4,61 @@ Newest entries first. This story covers the December 12-13, 2026 documentation
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 - A snapshot stops the shelves moving during review
+
+The expanded collection now reconciles154 reviewed records and46FREE awards.
+All eight existing reviewers checked their own final catalogue/website
+projections, rather than restarting unchanged teaching audits. A separately
+labelled research shelf keeps five incomplete maps and one unverified award
+candidate visible without pretending that they are cleared credentials.
+Both website reviewers caught the same naming distinction; "Excluded
+research" now covers both cases while preserving each exact reason.
+
+The last integration checks exposed two different kinds of failure. Site
+fixtures could not run in a plain exported folder because they need Git HEAD;
+running them in the actual repository supplied that environment, with31tests
+passing and no package installation. A shared source table really did link
+to a nonexistent Skillshop hub file, so that link was corrected. The exact
+staged535Markdown/3435local-link audit then passed.
+
+A581-file immutable build let the parent and reviewers see the expanded
+collection without a concurrent author's edits changing it underneath them.
+Actual Edge views retained the prominent46FREE entry, readable mobile
+roadmaps and static reading with JavaScript disabled. These are local,
+source-identified checks. The public website still needs its successful
+Pages run and actual HTTPS readback; that final boundary is not inferred.
+
+## 2026-12-13 - A library needs a front door, not just more shelves
+
+The remaining Google reviews found small-looking assumptions with large effects.
+A route could not both lack its return path and already pass its packet test.
+A successful sale needed the actual event and money totals. Session-source data
+did not establish how a person was first acquired. Today's opening hours did
+not reserve tomorrow's appointment. Authors supplied the missing contracts
+and re-ran the critical/newcomer loop instead of asking the reader to guess.
+
+Free-first selection also needed better language. Innovator is a selective
+no-tuition programme, not evidence that someone waived a fee; travel remains.
+The category heading now accommodates that difference without making it a
+universally free award. Fourteen Skillshop awards are free under their public
+assessment/issuance rules, but advertising knowledge is still optional for a
+cloud architect. The broad Google audit reconciles57 reviewed entries, not
+57 mandatory purchases or a claim to have found every lab badge worldwide.
+
+The new browser gives those shelves a usable front door: a visible FREE shelf,
+search/filter cards and actual Overview/Roadmap/Sources pages. Independent
+review and the parent's isolated Edge run exercised desktop/mobile, both themes,
+keyboard entry and static reading with JavaScript disabled. The parent's first
+interaction harness checked reset before its browser event had settled, then
+assumed an incorrect IBM search count. Waiting for the actual state and using
+a supplied unique title repaired the harness; no product defect was inferred.
+
+The first expanded source milestone reached exact remote main as
+c8187759fd6b9d22e6b4f020ccdf3ce3e3430474:126 reviewed entries and real Project
+tracking. All five canonical TODO URLs then returned HTTPS200 and matched
+their published Git blobs. A local website candidate and configured Pages are
+still not a public deployment. The final expanded build and exact live run
+remain the next delivery boundary; no books were produced.
 ## 2026-12-13 - A free award still needs the right audience
 
 The next review loop separated two very different kinds of Google learning.

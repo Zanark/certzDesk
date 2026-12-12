@@ -1,5 +1,63 @@
 # Roadmap review record
 
+## Final Google families and static browser - December 13, 2026
+
+The Cloud/AI-course critic and short-memory newcomer cleared six new Cloud
+maps and eight course-certificate maps after repairs. Network routing is
+restored before testing MTU; database events and cents reconcile through
+fencing/retries; CSV-to-SQL field aliases are explicit. AI Professional now
+supplies its time budget and distinguishes financial aid from an optional
+AI Pro trial. Data/Cybersecurity mapping adds the omitted public course topics.
+Workspace section6.3 and Engineering's current-cohort map remain excluded.
+India/global issuance conflicts, Foundations award conditions and PAA renewal
+remain visible non-map holds, not silently resolved facts.
+
+Separate Skillshop roles matched219 public activity titles in52 sections and
+cleared fourteen verified awards after repairs. Analytics distinguishes first
+acquisition from session source and two total sessions from one subsequent
+session. Omnichannel next-day capacity is no longer inferred from today's
+opening hours. Creative and CM360 now contain primary-help-backed App creative,
+Data Manager, VAST and VPAID explanations, fictional fixtures and retries.
+One award is retiring; current public zero pricing does not verify live exam
+delivery or post-December renewal. The18-card observation remains author-only.
+Advanced Omnichannel is an excluded unverified award candidate.
+
+Both website roles independently ran fourteen focused tests, checked official
+action pins and cleared the public-input allowlist, source-ref build, sanitizing,
+link handling and frozen-byte preservation. The exact local candidate
+`5cfeaacd948e3b9834d664fb8d234e0a76db78ca` built126 reviewed entries/32FREE,
+with three separate partials. Both roles and parent qualified actual isolated
+Edge desktop/mobile, light/dark, keyboard, filters, reset/no-results and
+no-JavaScript reading. Parent checked320/390/1440px sampled layouts with no
+whole-page overflow, JavaScript errors or external asset requests.
+
+All eight existing reviewers then cleared their bounded final integration
+projections against local immutable candidate
+`6d206e104e747ede09492eeaacad1fbeee36c6b0`:154 reviewed entries/152 folders,
+46FREE and six separately excluded research records; Google57reviewed/22FREE.
+Previously cleared teaching was not re-audited. Exact staged535Markdown/
+3435local-link checks and31repository tests passed. A first plain-file export
+could not supply Git HEAD to the site test fixtures; running those tests in
+the actual repository corrected the validation environment without installing
+packages or changing the product.
+
+Parent built581files from that ref and qualified the actual154-entry Edge
+preview: All/FREE/search/conditional/no-results/reset, persistent themes,
+keyboard skip, no-JavaScript and FREE/readers at320/390/1440px. Desktop-dark
+and mobile-reader screenshots were inspected. Both site roles independently
+cleared the expanded projection and suggested naming the shelf "Excluded
+research" rather than treating an unverified award candidate as a partial map.
+The author made that wording-only repair and all14focused site tests passed.
+Both site roles cleared the exact source/rendered delta at local immutable
+candidate`90daf9d87a5d849f2ba92c850102923e8a742aa6`, including all six
+exclusion reasons and corrected receipts; they did not repeat unchanged suites.
+Actual deployment remains separately recorded.
+
+This is representative Edge/agent documentary qualification, not a screen-reader
+audit, physical-device study, human comprehension or live-Pages clearance.
+Some supplementary documents, including Developer dispositions, are not native
+site-reader inputs; the repository remains their canonical reading destination.
+
 ## Google Career, Education and developer awards - December 13, 2026
 
 Separate critical and short-memory newcomer roles cleared nine Career
@@ -37,8 +95,12 @@ private Project verification remains parent evidence, not that critic's live che
 
 Manual updates compare a normalized saved body hash before replacement, retain
 stable IDs and read back the result. This is not an atomic two-way synchronizer.
-Canonical source-link verification remains pending until these files are
-published. Books and journal-PDF production remain explicitly deferred.
+Canonical sources were subsequently published at
+`c8187759fd6b9d22e6b4f020ccdf3ce3e3430474`: all five source URLs returned
+HTTPS200 and their API blob IDs matched that commit. Later guarded readback
+closed completed website-implementation/tracking issues and set their Project
+items Done; actual Pages delivery stayed open. Books and journal-PDF production
+remain explicitly deferred.
 
 ## Google-family orientation - December 13, 2026
 

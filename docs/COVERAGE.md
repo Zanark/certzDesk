@@ -74,20 +74,27 @@ marked deferred, never silently estimated or labelled free.
 
 ## Published scope and explicit deferrals
 
-At the December 13, 2026 cutoff, the reviewed catalogue contains 126
-credential/historical-exam entries in 124 distinct credential folders. It includes 32
+At the December 13, 2026 cutoff, the reviewed catalogue contains 154
+credential/historical-exam entries in 152 distinct credential folders. It includes 46
 standing-free assessment/issuance routes, three conditional routes,
-67 paid entries, eight unverified-price entries, and 16 Azure pricing-deferred
+81 paid entries, eight unverified-price entries, and 16 Azure pricing-deferred
 entries. An unverified price does not mean an unverified credential or a zero
 fee. Published review limits remain local to each source register.
 
-Three additional guides remain partial: Oracle OCI Data Science Professional
-and the two Confluent Kafka credentials. Their metadata and useful teaching
-remain public, but explicit release-list deferrals keep them outside the
-126-entry count. The [research-gap register](RESEARCH_GAPS.md) distinguishes
-the unresolved Oracle exam-to-product connection from inaccessible Confluent
-blueprints. Neither a passing schema nor a useful paper example closes those
-gaps.
+Five guides remain partial: Oracle OCI Data Science Professional, two Confluent
+Kafka credentials, Google Workspace Administrator and Google's institutional
+Cloud Engineering course certificate. Advanced Omnichannel is a sixth excluded
+research record, with its current award itself unverified. Their useful
+research remains public; exact release-list deferrals keep all six outside
+the154-entry reviewed count. The [research-gap register](RESEARCH_GAPS.md)
+distinguishes each closure condition. A passing schema, free price or useful
+paper example does not close an evidence gap.
+
+The Google programme audit contains60 research records across six lanes;
+57 are admitted and22 have standing-free assessment/issuance. This includes
+explicitly optional education and marketing awards, not57 mandatory steps
+toward architecture. Dynamic lab badges, private accreditations and every
+regional programme remain outside the exhaustive-coverage claim.
 
 The seven new 2027 guides do not duplicate the original 101 records, including
 the three partial guides. Availability and version scope remain separate from

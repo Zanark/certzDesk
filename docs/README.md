@@ -91,6 +91,12 @@ Do not renew a source review date merely because a link still returns HTTP 200.
 
 ## Evidence and publication
 
+The [static website](https://zanark.github.io/certzDesk/) provides searchable
+cards, a highlighted FREE shelf and native Overview/Roadmap/Sources reading.
+Its [maintenance guide](../site/README.md) explains the committed-ref build.
+JavaScript enhances filters and themes; the underlying reading pages remain
+static. A local candidate is not a live deployment.
+
 Keep authored, structurally checked, agent-reviewed, hands-on verified,
 human-accepted, and published states separate. A model's beginner review cannot
 prove that a real novice will understand every paragraph. A lab recipe cannot

@@ -2,20 +2,20 @@ ID: certz-02-website
 Title: Build the static roadmap browser and highlighted free section
 Issue: https://github.com/Zanark/certzDesk/issues/2
 
-Status: In progress
+Status: Complete
 Milestone: Working static browser generated from an explicit committed source ref
 Dependencies: Existing released catalogue; Google expansion is not required for baseline functionality.
 Purpose: Let readers search, compare and actually read the roadmaps in a usable website.
 
 Tasks:
-- [ ] Build responsive navigation, search and provider/type/cost filters.
-- [ ] Highlight genuinely FREE issued credentials and keep conditional awards separate.
-- [ ] Render credential README/ROADMAP/SOURCES with working local navigation and TOC.
-- [ ] Preserve original fee, INR basis, mandatory extras, status and source dates.
-- [ ] Include clearly separate partial research without inflating reviewed/free counts.
-- [ ] Add accessible sun/moon theme controls and reduced-motion behaviour.
-- [ ] Build only allowlisted committed public inputs; exclude dirty/private work.
-- [ ] Add focused generator and interaction regression coverage.
+- [x] Build responsive navigation, search and provider/type/cost filters.
+- [x] Highlight genuinely FREE issued credentials and keep conditional awards separate.
+- [x] Render credential README/ROADMAP/SOURCES with working local navigation and TOC.
+- [x] Preserve original fee, INR basis, mandatory extras, status and source dates.
+- [x] Include clearly separate excluded research without inflating reviewed/free counts.
+- [x] Add accessible sun/moon theme controls and reduced-motion behaviour.
+- [x] Build only allowlisted committed public inputs; exclude dirty/private work.
+- [x] Add focused generator and interaction regression coverage.
 
 Acceptance criteria:
 - Core reading works without JavaScript; filtering enhances the static pages.
@@ -24,8 +24,16 @@ Acceptance criteria:
 - Output identifies its actual committed source and preserves frozen2027 artifacts.
 
 Completion evidence:
-- Implementation and tests: pending author handoff.
-- Independent and actual-browser qualification belongs in certz-03-quality.
+- Seven implementation/workflow files;14 focused tests pass independently in both roles.
+- Committed candidate5cfeaacd948e3b9834d664fb8d234e0a76db78ca builds484 files:
+  126 reviewed,32FREE,three partial entries; frozen report bytes preserved.
+- Both roles and parent qualified actual isolated Edge browsing/reading,
+  desktop/mobile, light/dark, keyboard and no-JavaScript views.
+- Final expanded-corpus and live-delivery evidence belongs in03/04, not this
+  implementation-completion claim. No human accessibility acceptance inferred.
+- Both site roles cleared the expanded154/46/six-exclusion projection.
+  Inclusive "Excluded research" wording preserves exact reasons and API keys;
+  all14site tests pass after that refinement.
 
 Completion log:
 - 2026-12-13: Owner requested a static browsing website and a highlighted free section.

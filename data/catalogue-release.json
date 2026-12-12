@@ -29,7 +29,9 @@
     "2027/catalogue.json",
     "GoogleCareer/catalogue.json",
     "GoogleEducation/catalogue.json",
-    "GoogleDevelopers/catalogue.json"
+    "GoogleDevelopers/catalogue.json",
+    "GoogleSkills/catalogue.json",
+    "GoogleSkillshop/catalogue.json"
   ],
   "deferred_credentials": [
     {
@@ -43,6 +45,18 @@
     {
       "id": "confluent-certified-administrator-kafka",
       "reason": "Partial Kafka skills guide: current detailed official exam blueprint was unreadable; no complete exam-domain/subskill mapping clearance."
+    },
+    {
+      "id": "google-cloud-associate-google-workspace-administrator",
+      "reason": "Partial public objective map: source-truncated section6.3 prevents complete subordinate-objective verification; not evidence that the credential is retired."
+    },
+    {
+      "id": "google-cloud-engineering-certificate",
+      "reason": "Partial institutional programme guide: current-cohort module and assessment mapping remains unverified; generic activities do not establish that cohort's award requirements."
+    },
+    {
+      "id": "google-skillshop-advanced-omnichannel-candidate",
+      "reason": "Unverified award candidate: current individual credential, fees and eligibility are not established; excluded from reviewed-current and FREE counts."
     }
   ],
   "note": "Only independently reviewed provider batches are released here. The Azure manifest preserves the original five folders and explicitly identifies their historical/current transitions. In-flight author drafts are not catalogue releases."

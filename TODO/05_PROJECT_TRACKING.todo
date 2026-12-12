@@ -2,7 +2,7 @@ ID: certz-05-tracking
 Title: Adopt numbered TODO workstreams with GitHub issue and Project mirrors
 Issue: https://github.com/Zanark/certzDesk/issues/5
 
-Status: In progress
+Status: Complete
 Milestone: Five workstreams have verified matching issues, items and statuses
 Dependencies: None; latest explicit Project request supersedes the earlier exception.
 Purpose: Make work and delivery evidence discoverable without another explanation.
@@ -29,11 +29,16 @@ Completion evidence:
 - https://github.com/users/Zanark/projects/21
 - gh project create failed with owner-type lookup; direct verified-owner
   GraphQL creation succeeded. No token, scope or global-auth changes.
-- Parent readback verified all five exact issue bodies, open states,
+- Initial parent readback verified all five exact issue bodies, open states,
   backlinks, Project membership and actual item statuses. Body hash baselines
   record that verified source; new local changes require a fresh guarded sync.
-- Both independent roles cleared the tracking design. Publish the canonical
-  source paths and verify their HTTPS links before claiming completed delivery.
+- Both independent roles cleared the tracking design.
+- Canonical sources published at c8187759fd6b9d22e6b4f020ccdf3ce3e3430474.
+  All five GitHub source URLs returned HTTPS200 and their API blob IDs exactly
+  matched the published local commit. Tracking setup is complete; feature and
+  Pages completion remain separate workstreams.
 
 Completion log:
+- 2026-12-13: Guarded later body/state/item readback closed02website and05tracking
+  with ProjectDone;01Google/03quality/04Pages remain open/InProgress.
 - 2026-12-13: Actual Project created after source-backed owner lookup repair.

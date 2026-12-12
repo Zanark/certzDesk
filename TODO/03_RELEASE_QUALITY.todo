@@ -2,7 +2,7 @@ ID: certz-03-quality
 Title: Qualify roadmap sources, website behaviour and release scope
 Issue: https://github.com/Zanark/certzDesk/issues/3
 
-Status: In progress
+Status: Complete
 Milestone: Repaired independent reviews and exact candidate checks pass
 Dependencies: certz-01-google and certz-02-website for the final combined release;
 bounded completed slices may be reviewed earlier.
@@ -10,13 +10,13 @@ Purpose: Prevent valid metadata or attractive pages from being mistaken for corr
 comprehensible and publication-cleared content.
 
 Tasks:
-- [ ] Record separate critic and topic-naive reviews for all changed deliverables.
-- [ ] Repair blockers and re-review the actual changed teaching and UI contracts.
-- [ ] Run relevant unit tests and generated-catalogue freshness checks.
-- [ ] Verify staged-publication links, anchors, counts and excluded private paths.
-- [ ] Inspect actual desktop/mobile, light/dark and no-JavaScript reading.
-- [ ] Check free-only filters, combined filters, reset and no-result feedback.
-- [ ] Verify source-to-site links and frozen report byte preservation.
+- [x] Record separate critic and topic-naive reviews for all changed deliverables.
+- [x] Repair blockers and re-review the actual changed teaching and UI contracts.
+- [x] Run relevant unit tests and generated-catalogue freshness checks.
+- [x] Verify staged-publication links, anchors, counts and excluded private paths.
+- [x] Inspect actual desktop/mobile, light/dark and no-JavaScript reading.
+- [x] Check free-only filters, combined filters, reset and no-result feedback.
+- [x] Verify source-to-site links and frozen report byte preservation.
 
 Acceptance criteria:
 - Final checked source identity and reviewed scope are recorded precisely.
@@ -25,7 +25,18 @@ Acceptance criteria:
 
 Completion evidence:
 - Google foundation repair/review evidence exists in docs/REVIEW.md.
-- Combined website/family/source-index checks: pending.
+- All eight bounded final integration reviews cleared local immutable
+  candidate6d206e104e747ede09492eeaacad1fbeee36c6b0.
+- 154reviewed/152folders,46FREE,six excluded research records;535stagedMD/
+  3435local links;31repository tests;581ref-built site files.
+- Parent actual isolated Edge154 preview passed desktop/mobile/theme/filter/
+  keyboard/no-JS checks; desktop-dark/mobile-reader screenshots inspected.
+- Inclusive exclusion-shelf wording repair passes14site tests; both site roles
+  cleared exact source/rendered delta90daf9d87a5d849f2ba92c850102923e8a742aa6,
+  including all exclusion reasons and factual receipts. Live HTTPS delivery
+  belongs to04.
 
 Completion log:
+- 2026-12-13: Final bounded integration and wording/receipt re-review cleared;
+  no human acceptance or live-publication claim is inferred.
 - 2026-12-13: Final combined gate established; incremental review remains permitted.
