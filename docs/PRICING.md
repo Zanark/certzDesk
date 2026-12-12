@@ -1,7 +1,8 @@
 # Credential prices, INR estimates, and the meaning of free
 
-Research checkpoint: **December 12, 2026**. Prices and offers are observations,
-not checkout quotes. **All Azure pricing is deferred at the owner's request.**
+Base research checkpoint: **December 12, 2026**, with subsequent Google-family
+checks dated individually in their source registers. Prices and offers are
+observations, not checkout quotes. **All Azure pricing is deferred at the owner's request.**
 
 ## Price the credential, not just the course
 
@@ -19,6 +20,20 @@ materials can also cost money, even when the credential itself is free.
 India-local official fees take precedence when verified. A foreign-currency
 conversion is an estimate, not the provider's Indian regional price.
 Do not silently treat an unavailable public fee as zero.
+
+### Recurring fees are not full-award prices
+
+A monthly subscription purchases the stated period of access, not an
+assurance that the credential will be completed in that month. State its
+actual platform, country, covered programme and billing basis. If a reader
+budgets three or six paid months, label the duration as an assumption,
+calculate from the unrounded rate and distinguish the illustration from an
+issuer-guaranteed total. Bundles may overlap; do not assume fees for several
+certificates must be added together or are all covered by one subscription.
+
+A trial or free audit does not establish free graded work or issuance.
+Cancellation, continued access, completion timing and scholarship conditions
+need their own current terms; do not infer them from a promotional headline.
 
 ## Honest free-first categories
 

@@ -11,6 +11,12 @@ reviewed catalogue count.
 
 ## Start here
 
+**Exploring Google's wider programmes? Read the [Google credential map](Google/README.md).**
+It separates cloud exams, course certificates, free awards and optional
+marketing/education routes, with a beginner decision exercise and conditional
+subscription budgets. Individual expansion batches remain subject to review
+and release admission; this introduction does not change the count below.
+
 **Planning 2027? Read the [new-credentials-only market report](2027/README.md)**,
 including its designed PDF/offline reader, seven new roadmaps, INR budgets
 and conditional priorities. It distinguishes observed skills demand from

@@ -1,8 +1,40 @@
 # The certzDesk documentation notebook
 
-Newest entries first. This story covers the December 12, 2026 documentation
+Newest entries first. This story covers the December 12-13, 2026 documentation
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
+
+## 2026-12-13 - Google is not one kind of certificate
+
+The owner next asked for all possible Google certificates, not only the
+Cloud roles already known. The first directory reads immediately complicated
+the idea of a single list. Google's Cloud exams, subscription course awards,
+advertising assessments and audience-specific educator badges use different
+earning rules. Free does not make an unrelated classroom or marketing
+credential an architecture prerequisite.
+
+The new Google entry therefore starts with a map and a small decision
+exercise rather than a longer shopping list. The India directory's USD20
+monthly headline also needed a duration: one, three and six assumed paid
+months are different budgets, not three guaranteed certificate prices.
+An advertised scholarship total did not establish an open application or
+an available place for the reader.
+
+Independent newcomer review caught that the map itself still asked too much.
+It requested design and release evidence without first defining the parts
+or supplying all the test inputs. The repaired route provides those
+definitions, a permitted request, fictional costs and old/new outputs, then
+changes the reliability requirement. Both review roles cleared that
+foundation; the separate family roadmaps remain subject to their own gates.
+
+The owner also requested a static browsing website, a highlighted section
+for genuinely free credentials and current GitHub Pages publication. After
+an accidental machine restart, saved work was recovered and the interrupted
+authors resumed their original ownership. Books were explicitly deferred
+until a later request. The next instruction requested a proper Project and
+TODOs, superseding the earlier repository-specific no-Project exception.
+Those are active delivery requests, not claims that a website or board has
+already been published.
 
 ## 2026-12-12 - A 2027 plan is not a prediction machine
 

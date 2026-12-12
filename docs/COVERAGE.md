@@ -16,12 +16,18 @@ kind of credential or that an in-progress roadmap is already reviewed.
 | Security and governance | ISC2, ISACA, Cloud Security Alliance, IAPP, The Open Group | Security design, risk, enterprise architecture, and AI governance |
 | Cost practice | FinOps Foundation | Cost ownership, measurement, allocation, and tradeoffs |
 | Free learning credentials | Anthropic, Hugging Face, IBM SkillsBuild, Neo4j, Redis, Cisco, OpenAI Academy | Carefully labelled issued course certificates, badges, or certifications |
+| Requested Google-family breadth | Google Career, AI/cloud course certificates, Skillshop, Education and developer-programme availability | Adjacent career skills and explicitly optional marketing/education awards; not all are architecture prerequisites |
 | Availability checks | Announced, changing, or unverified programmes | Establish whether a public issued credential actually exists before recommending it |
 
 ## What qualifies for an individual roadmap?
 
 An included credential needs an identifiable issuing body and actual learning
-outcomes relevant to the architectural route. Its page must distinguish:
+outcomes. The main selection serves the architectural route; the owner's
+explicit request for broad Google coverage also admits separately labelled
+adjacent and noncore awards. Price-free does not mean goal-relevant. The
+[Google discovery ledger](../Google/SOURCES.md) records its official-directory
+boundary rather than asserting every Google badge worldwide was enumerated.
+Each page must distinguish:
 
 1. The credential from its course, exam, badge, or exam part.
 2. Formal eligibility from recommended preparation.
@@ -57,8 +63,9 @@ employer-private accreditations, every regional/language variant, and every
 specialist vendor programme are not exhaustively inventoried. That is a
 coverage limit, not a judgment that those routes are useless.
 
-Future additions should begin with a concrete architectural need and the
-issuer's current catalogue, then receive the same roadmap, pricing,
+Future additions should begin with a concrete architectural need or an
+explicitly requested supplementary family and the issuer's current catalogue,
+then receive the same roadmap, pricing,
 source-register, critic, and topic-naive review gates. Do not copy a fee from
 another region or treat a similarly named replacement as the same syllabus.
 

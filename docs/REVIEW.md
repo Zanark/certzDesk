@@ -1,5 +1,26 @@
 # Roadmap review record
 
+## Google-family orientation - December 13, 2026
+
+Separate critical and topic-naive agent roles reviewed the Google entry,
+decision roadmap, cross-family source ledger and supplementary-scope rule.
+The critic checked the four original Google directory observations. The
+newcomer found two blockers: learning branches lacked destinations, and
+design/release exercises expected vocabulary and inputs they had not supplied.
+
+The repair links existing learning destinations, defines the mechanisms
+locally and supplies request, cost, release and design-constraint fixtures
+with explained results and a changed reliability condition. Both roles
+rechecked and cleared the repaired parent slice. They independently confirmed
+the conditional USD20 subscription examples and final-only Decimal INR
+rounding. The pricing policy now makes recurring access distinct from a
+full-award price.
+
+This clearance is not approval of in-flight family guides, new release
+admissions, an exam booking, actual issuance or human learning. The published
+catalogue baseline remains105 reviewed entries. Books and journal-PDF
+production are explicitly deferred by the owner's subsequent instruction.
+
 ## New-only 2027 investment report
 
 The research cutoff is December 12, 2026; the final documentary repair loop
