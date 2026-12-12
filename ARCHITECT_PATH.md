@@ -104,6 +104,11 @@ Choose a cloud based on the systems you want to understand and the constraints
 of an actual role or project. This library does not establish a particular
 employer's requirements, reimbursement policy, or preferred provider.
 
+Compare the [Azure](Azure/README.md), [AWS](AWS/README.md), and
+[Google Cloud](GoogleCloud/README.md) learning hubs, then choose one primary
+route. The existence of three catalogues is not a requirement to buy three
+sets of exams.
+
 Learn a general application before adding AI:
 
 - Compute runs the application's instructions.

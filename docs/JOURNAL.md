@@ -106,6 +106,21 @@ certification label. Both reviewers rejected the public headline. Rather
 than hard-code an exception for one name, the catalogue now has a proper
 knowledge-certificate category and a regression case for the distinction.
 
+The platform and security milestone was pushed as `2bac3b9`, again verifying
+the exact remote commit. The next cloud review showed why a research date
+must affect the syllabus, not just decorate a source list. AWS had retired
+SAP-C02 in November, before this December checkpoint. Its successor adds a
+fifth domain and substantial AI-related skills; merely changing the exam code
+would have left the wrong preparation behind.
+
+The author remapped SAP-C03 and rebuilt the worked teaching across all 17 AWS
+and Google Cloud routes. The revised exercises supply actual policies,
+events, tables, telemetry, decisions, and expected results instead of asking
+beginners to manufacture their own instruction. Both reviewers checked the
+repairs, current outline and maintenance conditions. Reproduced local Python
+and SQL fixtures support those bounded examples, not a claim that the cloud
+systems have been deployed or that a learner is ready for an exam.
+
 ## 2026-12-12 - A roadmap has to survive being forgotten
 
 The first independent reading pass made the difference between having a plan

@@ -93,6 +93,33 @@ Other provider roadmaps, prices, waiver claims, and their final rendered rows
 remain unreviewed until their own gates close. Do not treat an author report,
 a manifest, or this review procedure as proof of provider approval.
 
+### AWS and Google Cloud batch
+
+Both independent roles reviewed all 17 route trios and provider navigation.
+The critic found that SAP-C02 had retired before the research cutoff:
+SAP-C03 began November 17, 2026. The author remapped its actual five domains,
+21 tasks, and 115 skill IDs instead of renaming the old syllabus. Seven AWS
+subscription-maintenance disclosures also gained the 90-day eligibility
+window, advertised subscription prices, automatic-renewal conditions, and
+the distinction from exam charges.
+
+The novice returned missing prerequisite bridges and supplied mechanism-level
+fixtures across all 17 routes. Repairs include actual policy passages and
+evaluation answers, queue/payment/replay states, overlapping networks,
+model-development splits, joined tables, permission matrices, telemetry,
+delivery artifacts, placement constraints, and timed streaming outputs.
+Both roles read the repairs and cleared them as first-pass learning roadmaps.
+Both confirmed 274 task groups and checked Python/SQL fixtures. The critic
+also independently checked the author's 894-Markdown-link audit; that link
+count is not attributed to the novice. The parent checked the actual
+publication boundary separately: 224 Markdown files and 2,054 local links,
+including target inclusion and Markdown anchors.
+
+All 17 entries are paid initial credentials; conditional benefits are not
+standing-free awards. Source-qualified prices, maintenance, and prerequisites
+remain visible. This is not exhaustive implementation training, complete
+exam preparation, executed cloud operation, or real-learner validation.
+
 ## Original Azure edition - scope
 
 The first documentation pass covers the root and provider READMEs, Azure shared
