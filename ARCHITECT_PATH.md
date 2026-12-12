@@ -20,7 +20,7 @@ cloud branch at 3. The other three branches are optional alternatives, not extra
 prerequisites. These are learning checkpoints, not exam-eligibility gates.
 
 <details>
-<summary>Flowchart source and revision loops (Mermaid)</summary>
+<summary>Expand the diagram on GitHub (Mermaid source in plain-text viewers)</summary>
 
 ```mermaid
 flowchart TD

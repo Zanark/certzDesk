@@ -1,7 +1,7 @@
 certzDesk workstream index
 
 Status: Active
-Milestone: Reviewed Google expansion and a published free-first roadmap browser
+Milestone: Published free-first roadmap browser with visual learning flows
 Dependencies: The finite workstreams below carry their actual prerequisites.
 Purpose: Keep implementation, review and delivery distinct and resumable.
 
@@ -25,6 +25,8 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-13: Visual workstream07 published; issue6closed and actual Project itemDone
+  with exact guarded body/state/status readback. The original five remain complete.
 - 2026-12-13: Owner explicitly requested a Project and appropriate TODOs.
 - This supersedes the earlier repository-specific no-Project exception.
 - Project: https://github.com/users/Zanark/projects/21 (private by default).

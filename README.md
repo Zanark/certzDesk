@@ -19,12 +19,15 @@ build; the footer identifies the actual deployed source.
 The [first verified Pages publication](docs/REVIEW.md#first-public-pages-delivery---december-13-2026)
 records the deployed source and real HTTPS checks.
 
-**Prefer boxes and arrows?** Follow the
-[visual architect learning flow](ARCHITECT_PATH.md#the-route-in-one-picture):
+**Prefer boxes and arrows?** Open the live
+[visual architect learning flow](https://zanark.github.io/certzDesk/read/ARCHITECT_PATH.html#the-route-in-one-picture)
+or its [editable Markdown route](ARCHITECT_PATH.md#the-route-in-one-picture):
 start from zero, try the free foundations, choose ONE cloud, then build and
 defend an AI-aware design. Each credential's Roadmap has a linked top-to-bottom
 section flow, a recall/retry loop and a numbered text alternative. These show
 suggested learning/reading order, not compulsory exams or issuer prerequisites.
+There are **158 credential flowcharts**: 152 reviewed guides and six explicitly
+excluded research guides. Their diagrams do not change admission or FREE counts.
 
 ## Start here
 

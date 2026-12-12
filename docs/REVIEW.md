@@ -1,5 +1,52 @@
 # Roadmap review record
 
+## Visual roadmap release - December 13, 2026
+
+The flowchart clarification is implemented in158 credential roadmaps:152
+reviewed guide folders plus six explicitly excluded research guides. Their
+managed Mermaid blocks and numbered alternatives follow actual section order,
+not inferred exam prerequisites. The native reader renders equivalent linked
+HTML/CSS boxes without JavaScript or a diagram-runtime dependency. A seven-stage
+architect flow exposes four alternative clouds, a common next stage, targeted
+revision and the option not to buy another credential.
+
+The newcomer review found a real contradiction: the initial failure branch
+returned to the beginning despite text promising targeted repair. Both diagrams
+now ask the reader to choose the missed section. Source charts also gained an
+overview/cost/eligibility link and exact exclusion notices. IBM's next-step
+handoff now matches Data then Cisco, with Neo4j explicitly optional. Four Google
+Foundations course checkpoints became directly reachable H3 topics. Both
+independent roles cleared immutable candidate
+`712af8cc3f61a5c0c015ad9cace289f9db4ba66f` after the repairs.
+
+Parent qualification:34repository tests,158fresh generated source flows and
+the exact staged535Markdown/5318local-link audit passed. All159source Mermaid
+diagrams (the global route plus158guides) were actually parsed and rendered
+locally with Mermaid12.4.1 in isolated Edge159. Representative global, longest
+and short source diagrams were retained; global, Azure and Google native views
+were visually inspected. This does not claim verification of GitHub's exact
+Mermaid engine or clickable-SVG policy; source charts retain numbered links.
+
+Actual Edge native checks covered the global route, AZ900, IBM AI, Google Cloud
+Computing Foundations, Google ML Engineer and excluded Oracle Data Science.
+Each passed320/390/1440px, both themes and no-JavaScript reading; section links,
+topic expansion and targeted revision worked. Keyboard revision was exercised.
+Existing library filters/reset, persistent themes, skip link and static reading
+also passed against the candidate. A numeric heading-ID selector initially
+broke the browser fixture; attribute lookup repaired that test, not the valid
+HTML anchor. No observed external asset requests or page errors.
+
+The exact cleared feature tree was committed/pushed as
+`f6334cf0bef4b283f70499e85c36e32efbbf420c`.
+[Pages49026348623](https://github.com/Zanark/certzDesk/actions/runs/49026348623)
+succeeded for that SHA. All578public generated files/8,687,877bytes matched
+actual HTTPS output, followed by the same six actual public Edge native-route
+checks. Reviewed154/FREE46 and all six exclusion decisions are unchanged.
+Frozen2027 editions were neither changed nor regenerated; books remain deferred.
+The owned preview helper was stopped. Later receipt-only pushes retain exact
+Pages/source-readback gates. These are agent/software checks, not demonstrated
+human comprehension, exam readiness, issuer eligibility or user acceptance.
+
 ## First public Pages delivery - December 13, 2026
 
 Source`be550868ae3861b00ac02ebf92506ef918a2b40e` was normally committed,

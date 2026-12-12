@@ -6,16 +6,21 @@
 The owner explicitly requested a Project and appropriate TODOs on
 December 13, 2026. This supersedes the earlier repository-specific instruction
 that a Project was unnecessary. The Project retains its default private
-visibility; this repository and its five workstream issues are public.
+visibility; this repository and its six workstream issues are public.
 
 ## What is synchronized
 
-The five numbered finite workstreams each have one real repository issue
+The six numbered finite workstreams each have one real repository issue
 and one Project item containing that issue. Stable IDs, paths, exact issue
 URLs and item/field IDs are recorded in
 [`TODO/github-sync-state.json`](../TODO/github-sync-state.json).
 The index and perpetual development ledger are navigation/history, not
 feature issues.
+
+Workstreams01-05 cover the completed Google/browser adoption. Workstream07
+adds visual roadmaps as issue6 in the same Project;06 remains the perpetual
+ledger, not a feature issue. Numbers are stable and are not renumbered to
+match issue numbers.
 
 Local workstreams are the source of truth for managed descriptions. Their
 eight required fields separate purpose, tasks, dependencies, acceptance and

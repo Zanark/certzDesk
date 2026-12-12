@@ -2,7 +2,7 @@ ID: certz-07-visual-roadmaps
 Title: Make learning roadmaps visual, navigable and revision-aware
 Issue: https://github.com/Zanark/certzDesk/issues/6
 
-Status: In Progress
+Status: Complete
 Milestone: Top-to-bottom flowcharts in every credential roadmap and the live reader
 Dependencies: Existing reviewed guides and published static reader; workstreams01-05 complete.
 Purpose: Show a beginner where to start, what comes next and where to revise,
@@ -11,11 +11,11 @@ without implying every cloud or paid examination is compulsory.
 Tasks:
 - [x] Author the seven-stage architect sequence with one-cloud alternatives.
 - [x] Implement native no-JavaScript diagrams and generated Markdown flowcharts.
-- [ ] Verify all guide/source links, generation freshness and safe rendering.
-- [ ] Repair independent critical and short-memory newcomer review findings.
-- [ ] Inspect actual mobile, desktop, themes, no-JavaScript and keyboard operation.
-- [ ] Publish verified commits; require latest successful Pages and HTTPS readback.
-- [ ] Mirror this workstream's issue body, Project membership/status and completion.
+- [x] Verify all guide/source links, generation freshness and safe rendering.
+- [x] Repair independent critical and short-memory newcomer review findings.
+- [x] Inspect actual mobile, desktop, themes, no-JavaScript and keyboard operation.
+- [x] Publish verified commits; require latest successful Pages and HTTPS readback.
+- [x] Mirror this workstream's issue body, Project membership/status and completion.
 
 Acceptance criteria:
 - Each existing credential ROADMAP has a diagram plus a numbered text alternative.
@@ -27,7 +27,21 @@ Acceptance criteria:
 - A passing test is not human comprehension, acceptance or exam readiness.
 
 Completion evidence:
-- Implementation and content authored; review and publication are pending.
+- Published feature f6334cf0bef4b283f70499e85c36e32efbbf420c; exact remote SHA verified.
+- Exact Pages49026348623 succeeded. All578public files/8,687,877bytes matched HTTPS.
+- 34repository tests and158source-flow freshness checks passed.
+- Exact staged535Markdown/5318local-link audit passed for the feature candidate.
+- Both independent roles cleared candidate712af8c after newcomer-directed repairs.
+- Actual isolated Edge159 rendered all159source diagrams with Mermaid12.4.1.
+  Six native routes passed320/390/1440, light/dark, noJS, links, topic expansion
+  and targeted revision. The same six passed on the actual public HTTPS site.
+- Candidate library filters/reset, theme persistence and keyboard/static reading passed.
+- Exact guarded readback confirmed issue6 CLOSED and its existing Project21
+  item Done; the stable mapping was preserved.
+- Preview helper stopped; no new runtime diagram dependency or books.
 
 Completion log:
 - 2026-12-13: Owner clarified that roadmap means a flowchart showing start and next.
+- 2026-12-13: Repaired forced-restart arrows, source eligibility/exclusion visibility,
+  IBM starter-order drift and four Google course topic anchors before both reviews cleared.
+- 2026-12-13: Feature reached actual Pages; six research entries remain excluded.
