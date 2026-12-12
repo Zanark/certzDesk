@@ -12,9 +12,14 @@ candidate are separately labelled and excluded from the reviewed catalogue count
 
 **Live website:** [Roadmap library](https://zanark.github.io/certzDesk/)
 or the highlighted [FREE credential shelf](https://zanark.github.io/certzDesk/free.html).
-Search and filter the collection, then read Overview, Roadmap and Sources in
-the site. Static reading works without JavaScript; light/dark controls include
-sun and moon icons. [Website maintenance](site/README.md) explains the committed-ref
+The blue glass desk has searchable sticker-badge cards, focused lessons and
+animated top-to-bottom routes. Start the
+[guided tutorial](https://zanark.github.io/certzDesk/index.html?tour=0), or open
+the [provider badge cases](https://zanark.github.io/certzDesk/collection.html).
+Secondary explanations expand when needed; prices, status and FREE distinctions
+stay visible. Static reading works without JavaScript; light/dark controls include
+sun and moon icons, and decorative motion can be paused.
+[Website maintenance](site/README.md) explains the committed-ref
 build; the footer identifies the actual deployed source.
 The [first verified Pages publication](docs/REVIEW.md#first-public-pages-delivery---december-13-2026)
 records the deployed source and real HTTPS checks.
@@ -28,6 +33,34 @@ section flow, a recall/retry loop and a numbered text alternative. These show
 suggested learning/reading order, not compulsory exams or issuer prerequisites.
 There are **158 credential flowcharts**: 152 reviewed guides and six explicitly
 excluded research guides. Their diagrams do not change admission or FREE counts.
+
+**A collection, not an issuer:** the 26 metal-and-velvet provider cases start
+empty. Only credentials you explicitly mark as earned fill their slots; records
+stay in this browser and can be exported/imported as JSON. Shared guide folders
+do not merge distinct credentials or award a retired exam's successor. The tour's
+fully filled Azure case is a read-only, memory-only demonstration, not your record.
+Safe recording needs a supported modern browser on HTTPS or localhost;
+unsupported browser storage stays visibly read-only.
+Artwork provenance is available in every card and pin: verified reusable issuer
+art and the supplied AZ-900 sticker are distinguished from original **study
+markers**, which are not official badges or proof of an award. See the
+[artwork source and permission ledger](site/badges/README.md).
+
+<details>
+<summary>See the desk and tutorial badge case</summary>
+
+![Blue glass credential browser with free-first sticker cards](docs/images/studio-library.png)
+
+Actual browser capture: search and provider shortcuts sit above compact cards;
+cost conditions and supporting explanations open on demand.
+
+![Azure metal-and-velvet case filled with sixteen labelled tutorial pins](docs/images/azure-tutorial-case.png)
+
+Actual tutorial capture, **not earned credentials**: sixteen memory-only sample
+pins show the completed case. Original study markers remain labelled
+**STUDY / NOT ISSUED**; verified and supplied art retain their separate provenance.
+
+</details>
 
 ## Start here
 

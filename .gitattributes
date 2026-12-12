@@ -1,0 +1,4 @@
+# Provenance validates exact asset bytes, including on Windows checkouts.
+site/badges/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Issuer SVGs are hashed upstream artwork, including their literal trailing blanks.
+site/badges/*-issuer.svg whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -13,6 +13,7 @@ import shutil
 import subprocess
 from urllib.parse import quote, unquote, urlsplit, urlunsplit
 import uuid
+import xml.etree.ElementTree as ET
 
 import markdown
 from markdown.extensions import Extension
@@ -23,6 +24,12 @@ ROOT = Path(__file__).resolve().parents[1]
 FLOW_SPEC = importlib.util.spec_from_file_location("roadmap_flow", ROOT / "tools" / "roadmap_flow.py")
 flows = importlib.util.module_from_spec(FLOW_SPEC)
 FLOW_SPEC.loader.exec_module(flows)
+EXPERIENCE_SPEC = importlib.util.spec_from_file_location("site_experience", ROOT / "tools" / "site_experience.py")
+experience = importlib.util.module_from_spec(EXPERIENCE_SPEC)
+EXPERIENCE_SPEC.loader.exec_module(experience)
+CASE_SPEC = importlib.util.spec_from_file_location("badge_cases", ROOT / "tools" / "badge_cases.py")
+cases = importlib.util.module_from_spec(CASE_SPEC)
+CASE_SPEC.loader.exec_module(cases)
 PUBLIC_DOCS = (
     "README.md", "ARCHITECT_PATH.md", "Azure/00_START_HERE.md",
     "Azure/REVISION_SYSTEM.md", "FreeLearning/GAPS.md",
@@ -31,12 +38,13 @@ PUBLIC_DOCS = (
     "docs/JOURNAL.md", "2027/README.md", "2027/REPORT.md",
     "2027/EVIDENCE.md", "2027/PRODUCTION.md",
     "Google/README.md", "Google/ROADMAP.md", "Google/SOURCES.md",
+    "site/badges/README.md",
 )
 FROZEN_ASSETS = (
     "2027/editions/2026-12-12/report.html",
     "2027/editions/2026-12-12/report.pdf",
 )
-SITE_ASSETS = ("site.css", "site.js")
+SITE_ASSETS = ("site.css", "studio.css", "collection.css", "site.js", "collection.js", "tour.js", "favicon.svg")
 SOURCE_FILES = ("README.md", "ROADMAP.md", "SOURCES.md")
 
 
@@ -211,6 +219,8 @@ class SafeDocument(HTMLParser):
         for key, value in attrs:
             if key in {"id", "title", "colspan", "rowspan"} and value:
                 clean.append((key, value))
+            elif tag == "code" and key == "class" and value == "language-mermaid":
+                clean.append(("class", value))
             elif tag == "a" and key == "href":
                 url = self.rewrite(value or "")
                 if url is not None:
@@ -277,14 +287,13 @@ def redirected(path):
     return path.is_symlink() or (hasattr(path, "is_junction") and path.is_junction())
 
 
-def shell(title, body, current, commit):
+def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.html"):
     prefix = posixpath.relpath(".", posixpath.dirname(current) or ".")
     prefix = "" if prefix == "." else prefix + "/"
     nav = (
-        ("index.html", "Library"), ("free.html", "FREE credentials"),
-        (document_url("ARCHITECT_PATH.md"), "Visual learning path"),
-        (document_url("docs/PRICING.md"), "Pricing & evidence"),
-        (document_url("README.md"), "About"),
+        ("index.html", "Explore"), ("free.html", "FREE credentials"),
+        (document_url("ARCHITECT_PATH.md"), "Roadmaps"),
+        ("collection.html", "Badge cases"),
     )
     links = "".join(f'<a href="{prefix}{url}"'
                     f'{" aria-current=page" if current == url else ""}>{label}</a>'
@@ -296,110 +305,116 @@ def shell(title, body, current, commit):
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>{escape(title)} · certzDesk</title>
+<link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
 <link rel="stylesheet" href="{prefix}assets/site.css">
-<script src="{prefix}assets/site.js" defer></script></head><body>
+<link rel="stylesheet" href="{prefix}assets/studio.css">
+<link rel="stylesheet" href="{prefix}assets/collection.css">
+<script src="{prefix}assets/site.js" defer></script>
+<script src="{prefix}assets/collection-data.js" defer></script>
+<script src="{prefix}assets/collection.js" defer></script>
+<script src="{prefix}assets/tour.js" defer></script></head>
+<body data-root="{prefix}" data-tour-example="{escape(tour_example)}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="{prefix}index.html" aria-label="certzDesk home"><span class="brand-mark" aria-hidden="true">cD</span>certz<span>Desk</span></a>
 <nav aria-label="Main navigation">{links}</nav>
+<button class="tour-open icon-control" type="button" data-tour-open hidden aria-label="Start guided tutorial" title="Guided tutorial">?</button>
+<button class="motion-toggle icon-control" type="button" hidden aria-pressed="false" aria-label="Pause decorative motion" title="Pause motion"><span aria-hidden="true">Ⅱ</span></button>
 <button class="theme-toggle" type="button" hidden aria-label="Switch color theme" aria-pressed="false"><span aria-hidden="true" class="sun">☀</span><span aria-hidden="true" class="moon">☾</span><span class="theme-label">Theme</span></button></header>
+<p id="preference-status" class="preference-status" role="status" hidden></p>
 {body}
-<footer><a href="{prefix}index.html">certzDesk</a> · Build skills, not just a collection.
-<p>No tracking, accounts, remote assets or enrolment actions on this site.
-Issuer links leave the site. Optional theme preference is stored only in this browser.</p>
+<dialog class="guided-tour" aria-modal="false" aria-labelledby="tour-title" aria-describedby="tour-copy">
+<div class="tour-spotlight" aria-hidden="true"></div><section class="tour-panel">
+<div class="tour-top"><span class="eyebrow" id="tour-position">A quick look around</span><button type="button" data-tour-close aria-label="Exit tutorial">×</button></div>
+<h2 id="tour-title">Your certification desk</h2><p id="tour-copy"></p>
+<p class="tour-demo-note" hidden>Tutorial demo · no achievements are being saved.</p>
+<button type="button" class="tour-try" data-tour-try hidden>Try the highlighted control</button>
+<div class="tour-actions"><button type="button" data-tour-back>Back</button><button type="button" data-tour-next>Next →</button></div>
+<button type="button" class="tour-skip" data-tour-close>Exit and explore</button></section></dialog>
+<footer><a href="{prefix}index.html">certzDesk</a><nav aria-label="More information"><a href="{prefix}{document_url('docs/PRICING.md')}">Pricing & evidence</a><a href="{prefix}{document_url('site/badges/README.md')}">Badge artwork</a><a href="{prefix}{document_url('README.md')}">About</a><button type="button" data-tour-open hidden>Guided tutorial</button></nav>
+<details><summary>Privacy, artwork & local records</summary><p>No tracking, accounts, remote assets or enrolment actions.
+Issuer links leave this site. Preferences and self-reported achievements stay in this browser.
+Keep an exported collection backup; clearing browser data removes local records.
+Badge art identifies a route, not a credential issued by this site. Original study markers are labelled in each card's details.</p></details>
 <p>Committed snapshot <code>{commit[:12]}</code> · Evidence dates belong to the sources, not this build.</p></footer>
 </body></html>"""
 
 
-def card(entry, catalogue, rates, partial=False):
-    original, converted = catalogue.fee_cells(entry, rates)
-    price = entry.get("price") or {}
-    category = entry["free_status"]
-    badge = "EXCLUDED RESEARCH" if partial else (
-        "FREE · assessment + issuance" if category == "always_free"
-        else catalogue.GROUPS[category])
-    folder = str(PurePosixPath(entry["roadmap"]).parent)
-    links = " ".join(
-        f'<a href="{escape(document_url(folder + "/" + name))}">{label}</a>'
-        for name, label in zip(SOURCE_FILES, ("Overview", "Roadmap", "Sources")))
-    fields = (
-        ("Fee basis", price.get("basis") or "Not verified / deferred"),
-        ("Mandatory extras & runtime", entry["additional_costs"]),
-        ("Eligibility, fees & waiver conditions", entry["waiver_summary"]),
-        ("Prerequisites", entry["prerequisites_summary"]),
-        ("Renewal", entry["renewal_summary"]),
-    )
-    detail = "".join(f"<dt>{escape(k)}</dt><dd>{escape(v)}</dd>" for k, v in fields)
-    source = price.get("source_url")
-    price_evidence = (f' · <a href="{escape(source)}">Fee source</a>'
-                      if source and urlsplit(source).scheme == "https" else "")
-    reason = (f'<p class="notice">{escape(entry["deferral_reason"])}</p>' if partial else "")
-    search = " ".join(str(entry.get(k, "")) for k in (
-        "name", "provider", "architect_role", "credential_kind", "status", "id"))
-    attrs = (f'data-card data-search="{escape(search.lower())}" '
-             f'data-provider="{escape(entry["provider"])}" '
-             f'data-kind="{escape(entry["credential_kind"])}" '
-             f'data-cost="{escape(category)}"')
-    return f"""<article class="credential-card {category}" {attrs}>
-<div class="card-top"><span class="eyebrow">{escape(entry['provider'])}</span><span class="badge">{escape(badge)}</span></div>
-<h3><a href="{escape(document_url(entry['roadmap']))}">{escape(entry['name'])}</a></h3>
-<p class="meta">{escape(catalogue.KINDS[entry['credential_kind']])} · <strong>{escape(entry['status'])}</strong></p>
-<p>{escape(entry['architect_role'])}</p>{reason}
-<p class="fee">{escape(original)} <span>{escape(converted)}</span></p>
-<p class="meta">Credential evidence: {escape(entry['verified_on'])} · Fee evidence: {escape(price.get('verified_on') or 'not verified / deferred')}{price_evidence}</p>
-<details><summary>Costs, conditions & prerequisites</summary><dl>{detail}</dl><p><a href="{escape(entry['official_url'])}">Official issuer page ↗</a></p></details>
-<nav class="card-links" aria-label="{escape(entry['name'])} reading">{links}</nav></article>"""
-
-
-def library(entries, partial, catalogue, fx, commit, free_only=False):
+def library(entries, partial, catalogue, fx, commit, artworks, tour_example, free_only=False):
     current = "free.html" if free_only else "index.html"
-    selected = [e for e in entries if e["free_status"] == "always_free"] if free_only else entries
-    counts = Counter(e["free_status"] for e in entries)
-    def options(items):
-        return "".join(f'<option value="{escape(key)}">{escape(label)}</option>'
-                       for key, label in items)
-    providers = options((p, p) for p in sorted({e["provider"] for e in selected}))
-    kinds = options((k, v) for k, v in catalogue.KINDS.items()
-                    if any(e["credential_kind"] == k for e in selected))
-    costs = options((k, v) for k, v in catalogue.GROUPS.items()
-                    if any(e["free_status"] == k for e in selected))
-    title = "Genuinely free. Clearly explained." if free_only else "Your next skill deserves a clear path."
-    intro = ("Standing-free assessment and issuance, not free trials, scholarship promises "
-             "or free learning with a paid award. These programmes issue credentials; "
-             "this is not a record of credentials earned by the author or reader.") if free_only else (
-             "Explore source-backed cloud and AI architecture roadmaps. Compare what an award "
-             "means, what it costs, and what you will actually learn — before you choose.")
-    cards = "\n".join(card(e, catalogue, fx["units_per_eur"]) for e in
-                      sorted(selected, key=lambda e: (
-                          list(catalogue.GROUPS).index(e["free_status"]), e["provider"], e["name"])))
-    partial_html = ""
-    if partial and not free_only:
-        partial_html = f"""<section class="partial-section" aria-labelledby="partial-title">
-<span class="eyebrow">Separate reading shelf</span><h2 id="partial-title">Excluded research · outside reviewed catalogue ({len(partial)})</h2>
-<p>Excluded from every reviewed and FREE count and from the filters above. Partial maps and unverified award candidates remain research, not cleared credential routes.</p>
-<div class="card-grid">{''.join(card(e, catalogue, fx['units_per_eur'], True).replace('data-card ', 'data-partial ') for e in partial)}</div></section>"""
-    body = f"""<main id="main"><section class="hero"><span class="eyebrow">A free-first learning library</span>
-<h1>{title}</h1><p class="hero-copy">{intro}</p>
-<div class="hero-actions"><a class="button" href="free.html">Explore {counts['always_free']} FREE credentials <span aria-hidden="true">↗</span></a>
-<a class="text-link" href="{document_url('ARCHITECT_PATH.md')}">Find your learning sequence →</a></div>
-<div class="stats"><div><strong>{len(entries)}</strong><span>reviewed entries</span></div><div><strong>{counts['always_free']}</strong><span>standing-free awards</span></div>
-<div><strong>{len({e['roadmap'] for e in entries})}</strong><span>distinct reviewed guides</span></div></div></section>
-<aside class="free-callout"><span class="free-orbit" aria-hidden="true">✦</span><div><h2>FREE means the award is free.</h2>
-<p>No mandatory assessment or issuance fee under the dated standing programme. Not a promise of free cloud labs, subscriptions, total career costs or unchanged future prices.
-Conditional routes (including selective programmes and fee-waiver opportunities), unknown prices and Azure-deferred pricing stay separate.</p></div><a href="free.html">Browse the free shelf →</a></aside>
-<section class="library" aria-labelledby="library-title"><div class="section-heading"><div><span class="eyebrow">Choose with context</span>
-<h2 id="library-title">{'FREE issued credentials' if free_only else 'Browse the library'}</h2></div><a href="{document_url('docs/PRICING.md')}">How we classify costs ↗</a></div>
-<p class="evidence">INR estimates reuse the catalogue's Decimal rules and <a href="{escape(fx['source_url'])}">{escape(fx['observed_on'])} ECB snapshot</a>.
-Original currency and fee basis remain visible. A subscription price is not the price of an entire programme. Retired/beta/unverified status is not booking advice.</p>
-<form class="filters" hidden role="search" aria-label="Filter credentials"><label class="search-label">Search the library<input type="search" name="q" placeholder="Try cloud, AI, security…" autocomplete="off"></label>
-<label>Provider<select name="provider"><option value="">All providers</option>{providers}</select></label>
-<label>Credential type<select name="kind"><option value="">All types</option>{kinds}</select></label>
-<label>Cost<select name="cost"><option value="">All listed costs</option>{costs}</select></label><button type="reset">Clear filters</button></form>
-<p class="results" role="status" aria-live="polite" aria-atomic="true">{len(selected)} credentials shown</p>
-<noscript><p class="notice">All entries below are readable without JavaScript. Browser Find can search this page; use the FREE navigation link for the dedicated free shelf.</p></noscript>
-<p class="empty" hidden>No matches. Try a broader search or clear the filters.</p>
-<div class="card-grid">{cards}</div></section>{partial_html}</main>"""
+    body = experience.library(entries, partial, catalogue, fx, artworks, cases.provider_key, free_only)
     return shell("FREE issued credentials" if free_only else "Cloud & AI learning library",
-                 body, current, commit)
+                 body, current, commit, tour_example)
+
+
+def load_artwork(snapshot, entries):
+    registry = snapshot.json("data/badge-artwork.json")
+    if registry.get("schema_version") != 1 or not isinstance(registry.get("badges"), dict):
+        raise ValueError("Invalid badge artwork registry")
+    required = {experience.folder(e) for e in entries}
+    missing = required - registry["badges"].keys()
+    if missing:
+        raise ValueError(f"Missing badge artwork: {', '.join(sorted(missing))}")
+    extra = registry["badges"].keys() - required
+    if extra:
+        raise ValueError(f"Unreleased badge records: {', '.join(sorted(extra))}")
+    providers = registry.get("providers", {})
+    valid_providers = {cases.provider_key(e) for e in entries}
+    if not isinstance(providers, dict) or set(providers) - valid_providers:
+        raise ValueError("Provider artwork must belong to a released provider")
+    assets = set()
+    selected = {}
+    records = [(folder, registry["badges"][folder], False) for folder in sorted(required)]
+    records += [(name, record, True) for name, record in sorted(providers.items())]
+    for folder, record, provider in records:
+        if (not isinstance(record, dict)
+                or record.get("kind") not in ({"provider-identity"} if provider else
+                                              {"issuer-art", "user-supplied", "original-marker"})
+                or not isinstance(record.get("label"), str) or not record["label"].strip()):
+            raise ValueError(f"Invalid badge artwork record: {folder}")
+        source = record.get("source_url")
+        if record["kind"] in {"issuer-art", "provider-identity"} and (
+                not isinstance(source, str) or urlsplit(source).scheme != "https"
+                or not urlsplit(source).netloc):
+            raise ValueError(f"Issuer artwork requires an HTTPS source: {folder}")
+        asset = public_path(record["asset"])
+        if not asset.startswith("site/badges/") or PurePosixPath(asset).suffix.lower() not in {
+                ".svg", ".png", ".webp", ".jpg", ".jpeg"}:
+            raise ValueError(f"Unsafe badge artwork asset: {asset}")
+        assets.add(asset)
+        if not provider:
+            selected[folder] = record
+    snapshot.preload(assets)
+    for asset in assets:
+        data = snapshot.read(asset)
+        suffix = PurePosixPath(asset).suffix.lower()
+        if suffix == ".svg":
+            if b"<!DOCTYPE" in data.upper() or b"<!ENTITY" in data.upper():
+                raise ValueError(f"SVG declarations are not allowed: {asset}")
+            try:
+                root = ET.fromstring(data)
+            except ET.ParseError as error:
+                raise ValueError(f"Invalid SVG: {asset}") from error
+            if root.tag.rsplit("}", 1)[-1] != "svg":
+                raise ValueError(f"Expected SVG root: {asset}")
+            for element in root.iter():
+                tag = element.tag.rsplit("}", 1)[-1].lower()
+                if tag in {"script", "foreignobject", "iframe", "object", "embed", "a", "set"} or tag.startswith("animate"):
+                    raise ValueError(f"Active SVG element in {asset}: {tag}")
+                for key, value in element.attrib.items():
+                    name = key.rsplit("}", 1)[-1].lower()
+                    if name.startswith("on") or (name in {"href", "src"} and not value.startswith("#")):
+                        raise ValueError(f"Active or remote SVG attribute: {asset}")
+                    if (name == "style" and ("\\" in value or "@" in value)) or re.search(
+                            r"url\s*\(\s*['\"]?\s*(?!#)[^'\"\s)]", value, re.I):
+                        raise ValueError(f"Nonlocal SVG paint/reference: {asset}")
+                if tag == "style" and ("\\" in (element.text or "") or "@" in (element.text or "")
+                        or re.search(r"url\s*\(\s*['\"]?\s*(?!#)[^'\"\s)]", element.text or "", re.I)):
+                    raise ValueError(f"Nonlocal SVG stylesheet: {asset}")
+        elif not ((suffix == ".png" and data.startswith(b"\x89PNG\r\n\x1a\n"))
+                  or (suffix == ".webp" and data[:4] == b"RIFF" and data[8:12] == b"WEBP")
+                  or (suffix in {".jpg", ".jpeg"} and data.startswith(b"\xff\xd8\xff"))):
+            raise ValueError(f"Badge image does not match its format: {asset}")
+    return {"schema_version": 1, "badges": selected, "providers": providers}, assets
 
 
 def build(root=ROOT, ref="HEAD"):
@@ -414,12 +429,19 @@ def build(root=ROOT, ref="HEAD"):
     try:
         workspace = stage / "inputs"
         catalogue, entries, partial, fx, required = load_catalogue(snapshot, workspace)
+        artworks, artwork_assets = load_artwork(snapshot, entries + partial)
+        required.update(("data/badge-artwork.json", "site/badges/provenance.json"))
         flow_model = snapshot.json(flows.DATA_PATH)
         documents, frozen, downloads = publication_paths(snapshot, required, entries, partial)
         snapshot.preload(documents | frozen | downloads | {"site/" + n for n in SITE_ASSETS})
         routes = {p: document_url(p) for p in documents}
         routes.update({p: "reference/" + p for p in downloads})
         routes.update({p: p for p in frozen})
+        tour_roadmaps = sorted(str(PurePosixPath(e["roadmap"]).with_name("ROADMAP.md"))
+                               for e in entries)
+        tour_path = ("Azure/AZ900/ROADMAP.md"
+                     if "Azure/AZ900/ROADMAP.md" in tour_roadmaps else tour_roadmaps[0])
+        tour_example = routes[tour_path]
         raw = {}
         indexes = {}
         roadmap_sections = {}
@@ -473,14 +495,18 @@ def build(root=ROOT, ref="HEAD"):
             safe.feed(raw[path])
             heads = indexes[path].headings
             title = heads[0][2] if heads else PurePosixPath(path).stem
-            content = "".join(safe.output)
+            content = experience.concept_diagrams(
+                "".join(safe.output), native_overview=path == "ARCHITECT_PATH.md")
             if path in roadmap_sections:
                 overview = str(PurePosixPath(path).with_name("README.md"))
                 chart = flows.route_html(
                     roadmap_sections[path], rewriter(path)(overview.split("/")[-1]),
                     rewriter(path)(posixpath.relpath("ARCHITECT_PATH.md", posixpath.dirname(path))),
                 )
-                content = re.sub(r"(?=<h2\b)", lambda _: chart, content, count=1)
+                content = experience.lessons(content, heads)
+                if '<div class="lesson-controls">' not in content:
+                    raise ValueError(f"No top-level roadmap sections: {path}")
+                content = re.sub(r'(?=<div class="lesson-controls">)', lambda _: chart, content, count=1)
                 heads = [heads[0], ("h2", flows.ANCHOR, "Visual roadmap"), *heads[1:]]
             elif path == "ARCHITECT_PATH.md":
                 marker = '<h2 id="the-route-in-one-picture">The route in one picture</h2>'
@@ -491,6 +517,9 @@ def build(root=ROOT, ref="HEAD"):
                         target.split("#", 1)[0], posixpath.dirname(path))
                         + ("#" + target.split("#", 1)[1] if "#" in target else ""))
                 content = content.replace(marker, marker + flows.global_html(flow_model, flow_link), 1)
+                content = experience.lessons(content, heads, always_visible={"the-route-in-one-picture"})
+            else:
+                content = experience.lessons(content, heads, final_target="main", final_label="Back to top")
             toc = "".join(f'<li class="toc-{tag}"><a href="#{escape(identifier)}">{escape(text)}</a></li>'
                           for tag, identifier, text in heads)
             parent = str(PurePosixPath(path).parent)
@@ -505,14 +534,29 @@ def build(root=ROOT, ref="HEAD"):
                               if str(PurePosixPath(e["roadmap"]).parent) == parent})
             warning = ("<aside class=\"notice\"><strong>Excluded research · outside reviewed catalogue.</strong> "
                        + " ".join(escape(r) for r in reasons) + "</aside>") if reasons else ""
+            page_entries = [e for e in entries if experience.folder(e) == parent]
+            reader_award = ('<div class="reader-award">' + "".join(
+                            f'<div><span class="reader-award-name">{escape(e["name"])}'
+                            f' · {escape(e["status"])}</span>{experience.award_control(e)}</div>'
+                            for e in page_entries) +
+                            '<a href="' + posixpath.relpath('collection.html', posixpath.dirname(routes[path]))
+                            + '">Open badge case ↗</a></div>') if page_entries else ""
             body = f"""<main id="main" class="reader"><aside class="reader-sidebar"><a href="{posixpath.relpath('index.html', posixpath.dirname(routes[path]))}">← Back to library</a>
-<nav aria-label="On this page"><h2>On this page</h2><ol>{toc}</ol></nav></aside>
+<details class="reader-contents"><summary>On this page <span aria-hidden="true">+</span></summary><nav aria-label="On this page"><ol>{toc}</ol></nav></details>{reader_award}</aside>
 <article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{warning}{content}
 <p class="source-note">Source: <code>{escape(path)}</code> at <code>{snapshot.commit[:12]}</code>. Links without a destination point outside this publication's explicit scope or to an unavailable anchor.</p></article></main>"""
-            generated[routes[path]] = shell(title, body, routes[path], snapshot.commit).encode()
+            generated[routes[path]] = shell(title, body, routes[path], snapshot.commit, tour_example).encode()
         for free_only in (False, True):
             generated["free.html" if free_only else "index.html"] = library(
-                entries, partial, catalogue, fx, snapshot.commit, free_only).encode()
+                entries, partial, catalogue, fx, snapshot.commit, artworks, tour_example, free_only).encode()
+        generated["collection.html"] = shell(
+            "Your badge cases", cases.render_collection(entries, artworks),
+            "collection.html", snapshot.commit, tour_example).encode()
+        generated["assets/collection-data.js"] = (
+            '"use strict";window.CertzCollectionCatalogue = Object.freeze('
+            + json.dumps(sorted(e["id"] for e in entries)) + ');\n').encode()
+        for asset in artwork_assets:
+            generated["assets/badges/" + str(PurePosixPath(asset).relative_to("site/badges"))] = snapshot.read(asset)
         for name in SITE_ASSETS:
             generated["assets/" + name] = snapshot.read("site/" + name)
         for path in frozen | downloads:
@@ -554,6 +598,10 @@ def build(root=ROOT, ref="HEAD"):
             "free_entries": sum(e["free_status"] == "always_free" for e in entries),
             "partial_entries": len(partial),
             "visual_roadmaps": len(roadmap_sections),
+            "badge_artwork": dict(sorted(Counter(
+                record["kind"] for record in artworks["badges"].values()).items())),
+            "badge_cases": len({cases.provider_key(e) for e in entries}),
+            "provider_logos": len(artworks["providers"]),
             "omitted_links": [{"source": p, "target": u} for p, u in sorted(omitted)],
             "input_paths": sorted(set(snapshot.cache)),
             "generated_paths": sorted(set(generated) | {".site-build.json"}),

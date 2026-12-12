@@ -1,0 +1,143 @@
+{
+  "reviewed_on": "2026-12-13",
+  "scope": "Follow-up review of all 26 admitted display-case brands. Public image discovery is separate from authentication, copyright permission, trademark conditions and credential achievement. Decisions are limited to this unaffiliated noncommercial teaching directory, not unrestricted logo redistribution or legal advice.",
+  "providers": {
+    "AWS": {
+      "logo": "not-approved",
+      "sources": ["https://aws.amazon.com/trademark-guidelines/", "https://aws.amazon.com/certification/certification-digital-badges/", "https://aws.amazon.com/architecture/icons/"],
+      "finding": "Full trademark policy reviewed: section 13 permits fair use of plain text, not logos; customer/partner licence entitlements are not established here. Section 15 limited educational content wording does not clearly override certification-mark restrictions. Exact Cloud Practitioner PNG is exposed by its official programme page (source-review.json), but was not copied. Architecture icons have a distinct diagram/materials scope and were not substituted for certification awards or the corporate logo."
+    },
+    "Anthropic": {
+      "logo": "not-approved",
+      "sources": ["https://www.anthropic.com/legal/trademark-guidelines", "https://academy.claude.com/help"],
+      "finding": "Full trademark guidelines require specifically permitted use and prior approval of materials. A public Brandfolder and learner badge-download instructions do not establish that approval for this directory. No unrelated Claude professional award was substituted for course completion."
+    },
+    "Azure": {
+      "logo": "not-approved",
+      "sources": ["https://learn.microsoft.com/en-us/legal/termsofuse", "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks", "https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions", "https://learn.microsoft.com/en-us/azure/architecture/icons/"],
+      "finding": "Full Microsoft Learn terms expressly prohibit copying website logos/graphics/images absent express permission; brand guidelines require licence for logos/icons. Actual certification pages expose generic level artwork, not exam-specific designs. Architecture icons expressly permit documentation/training use, but inspection of the current V25 archive did not identify an Azure corporate logo asset to which that grant could safely be applied. Do not extend an architecture-icon licence to unrelated certification SVGs. Preserve only the separately user-supplied AZ-900 sticker; other credential images remain original."
+    },
+    "Cisco": {
+      "logo": "not-approved",
+      "sources": ["https://www.cisco.com/c/en/us/about/legal/trademarks-logos.html", "https://www.credly.com/org/cisco/badge/introduction-to-data-science", "https://www.credly.com/org/cisco/badge/networking-basics"],
+      "finding": "Exact Cisco organisation templates authenticate both course graphics but do not grant library redistribution. Cisco logo policy requires permission; educational usage requests require the applicable sponsor/approval, not mere public access. No approval was established."
+    },
+    "Cloud Security Alliance": {
+      "logo": "not-approved",
+      "sources": ["https://cloudsecurityalliance.org/education/digital-badges", "https://cloudsecurityalliance.org/education/ccsk"],
+      "finding": "Official sources describe badges for credential holders. A public-library corporate identity licence and exact reusable CCSK graphic were not established from those sources. This is permission unverified, not a claim that CSA never allows logo use."
+    },
+    "CompTIA": {
+      "logo": "not-approved",
+      "sources": ["https://www.comptia.org/en/legal/trademarks/"],
+      "finding": "Official policy limits logo use to authorized users and their qualification scope. No applicable library/corporate logo entitlement was established; certification marks are not generic study art."
+    },
+    "Databricks": {
+      "logo": "not-approved",
+      "sources": ["https://brand.databricks.com/", "https://www.databricks.com/legal/terms-of-use", "https://www.databricks.com/learn/certification/genai-engineer-associate", "https://www.databricks.com/learn/certification/faq"],
+      "finding": "Full website terms restrict copying, redistributing and displaying content beyond expressly granted uses; downloads are personal/internal, not public redistribution. The real brand portal was reachable but its readable content did not establish an override. Exact first-party GenAI Associate PNG was found and recorded, not copied. No claimed Credly provenance was substituted for the actual Accredible process."
+    },
+    "FinOps Foundation": {
+      "logo": "not-approved",
+      "sources": ["https://www.finops.org/about/", "https://lfprojects.org/policies/trademark-policy/", "https://www.finops.org/wp-content/uploads/2024/03/F2-Logo-Usage-Guide-2024-External.pdf", "https://www.credly.com/org/the-linux-foundation/badge/finops-certified-practitioner.3"],
+      "finding": "Full LF Projects policy lists FinOps marks and permits official unmodified logo hyperlinks to the project home page. Exact unversioned Practitioner programme art was verified via The Linux Foundation organisation template and is approved under that narrow condition, with no verified-2026-design assertion. The three-page official logo usage guide was read: no alteration, defined clear space and colour variants. No suitable standalone official current corporate-logo file was acquired; guessed /brand and /terms-of-use pages returned404, and the learning storefront returned403. A programme badge is not reused as a company logo."
+    },
+    "GitHub": {
+      "logo": "approved",
+      "asset": "site/badges/provider-github.svg",
+      "sources": ["https://brand.github.com/foundations/logo", "https://brand.github.com/GitHub_Logos.zip", "https://learn.github.com/certifications", "https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/about-github-certifications"],
+      "finding": "Full current brand rules explicitly permit approved logos to link to GitHub. Downloaded the current official black lockup with supplied clear space, unchanged from its ZIP member. The older square PNG found on the certifications page was rejected and removed. New Credly issuance ended July1,2025; legacy badge art was not assumed to be the current five certification designs."
+    },
+    "Google": {
+      "logo": "approved",
+      "asset": "site/badges/provider-google.png",
+      "sources": ["https://about.google/brand-resource-center/guidance/", "https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/", "https://cloud.google.com/certification/terms", "https://cloud.google.com/icons"],
+      "finding": "Full brand guidance explicitly allows identifying Google with its logo in classroom teaching materials outside marketing/business; unchanged wordmark, full colour on white/black with one G-width clear space. This narrowly covers independent educational material, not commercial promotion or certification badges. Cloud certification terms and educator badge guidelines remain separate earned-use conditions. New product icons have distinct approval/library rules and are not substituted for certification artwork. No signed asset-download URLs were retained."
+    },
+    "HashiCorp": {
+      "logo": "not-approved",
+      "sources": ["https://www.hashicorp.com/en/trademark-policy", "https://www.hashicorp.com/en/brand/hcp-brand-guidelines", "https://developer.hashicorp.com/certifications/terraform-associate", "https://hashicorp-certifications.zendesk.com/hc/en-us/articles/360049487571-How-do-I-access-and-share-my-badge"],
+      "finding": "Indexed first-party policy says corporate logo use requires permission; project logos have a narrower identifying-hyperlink exception. Full policy/brand-page fetches returned429, so this is not represented as full-text review. Terraform programme HTML and official badge-sharing FAQ did not establish a corporate or certification-art reuse grant. Terraform/Vault product logos are not substituted for HashiCorp corporate identity or awards."
+    },
+    "Hugging Face": {
+      "logo": "approved",
+      "asset": "site/badges/provider-hugging-face.svg",
+      "sources": ["https://huggingface.co/brand", "https://huggingface.co/datasets/huggingface/brand-assets", "https://huggingface.co/learn/agents-course/en/unit4/get-your-certificate"],
+      "finding": "Official brand page expressly publishes brand assets to use in projects; official title SVG acquired unchanged. Course completion uses named, score-checked certificates; no certificate facsimile or generic fake completion badge was manufactured. Clean public dataset URL stored, not its signed CDN redirect."
+    },
+    "IAPP": {
+      "logo": "not-approved",
+      "sources": ["https://iapp.org/certify/faqs", "https://iapp.org/news/a/iapp-adopts-digital-certificates"],
+      "finding": "Official sources authenticate the digital-certificate/Accredible process, not a public-library artwork or corporate-logo licence. Exact reusable AIGP art/permission remained unverified; no personal certificates or third-party recreations were acquired."
+    },
+    "IBM SkillsBuild": {
+      "logo": "not-approved",
+      "sources": ["https://www.ibm.com/legal/copyright-trademark", "https://skillsbuild.org/digital-credentials", "https://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals", "https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals", "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals"],
+      "finding": "Full IBM policy explicitly requires written permission/licence for logos and excludes logos from text-only fair use. Three authentic exact organisation-template PNG URLs are recorded in provenance research but not copied. SkillsBuild learner display rights do not establish this public redistribution entitlement."
+    },
+    "ISACA": {
+      "logo": "not-approved",
+      "sources": ["https://www.isaca.org/credentialing/credentialing-badges", "https://support.isaca.org/s/article/Can-I-use-the-certification-logo-1597877234871"],
+      "finding": "Official credential badge/logo guidance warns about endorsement implications and distinguishes earned badges from certification logos. No public-library corporate-identity licence or exact reusable AAISM graphic was established. Not a general legal finding that all references to ISACA are prohibited."
+    },
+    "ISC2": {
+      "logo": "not-approved",
+      "sources": ["https://www.isc2.org/Policies-Procedures/Copyright-Information"],
+      "finding": "Official policy limits certification marks to certified people and asks written authorization for other uses. No such entitlement established; CC/CCSP/CISSP remain explicitly original directory markers."
+    },
+    "Linux Foundation / CNCF": {
+      "logo": "approved",
+      "asset": "site/badges/provider-cncf.svg",
+      "sources": ["https://github.com/cncf/artwork", "https://www.linuxfoundation.org/legal/trademark-usage", "https://lfprojects.org/policies/trademark-policy/"],
+      "finding": "Eight exact official programme SVGs and the separate official CNCF wordmark are pinned to one commit. Full relevant policies allow official unchanged project-logo hyperlinks, subject to attribution/nonconfusion. CNCF identifies this jointly administered case; it is not asserted to be the separate Linux Foundation corporate wordmark or evidence of certification."
+    },
+    "MongoDB": {
+      "logo": "approved",
+      "asset": "site/badges/provider-mongodb.png",
+      "sources": ["https://www.mongodb.com/legal/trademark-usage-guidelines", "https://www.mongodb.com/company/newsroom/brand-resources", "https://www.credly.com/org/mongodb/badge/mongodb-associate-developer"],
+      "finding": "Full policy allows unchanged trademarks to accurately identify/distinguish MongoDB products/services, without endorsement and with attribution; certification marks are explicitly listed, with no general earner-only restriction there. Exact Associate Developer art is verified through MongoDB's organisation template. The separate current corporate wordmark comes from the official trademark page. These are programme/service identification, never a site or reader achievement."
+    },
+    "NVIDIA": {
+      "logo": "not-approved",
+      "sources": ["https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/", "https://www.nvidia.com/en-us/learn/credentials/", "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/"],
+      "finding": "Full logo policy requires written authorization. Its educational/research-application example involves applications using NVIDIA technology; this static certification directory was not established to qualify. Official programme HTML alone does not grant badge rights. No unrelated green brand symbol or professional award was substituted."
+    },
+    "Neo4j": {
+      "logo": "not-approved",
+      "sources": ["https://graphacademy.neo4j.com/certifications/", "https://neo4j.pactsafe.io/versions/66ec8074bb19149574eb6cf5.pdf"],
+      "finding": "Indexed first-party trademark policy PDF requires written/licence permission including illustrative logos; not represented as a full PDF legal review. Official GraphAcademy programme identification does not override it. Another issuer's similarly named Neo4j award was rejected."
+    },
+    "OpenAI": {
+      "logo": "approved",
+      "asset": "site/badges/provider-openai.svg",
+      "sources": ["https://openai.com/brand/", "https://academy.openai.com/pages/courses"],
+      "finding": "Full brand guidance grants scoped nonexclusive/nontransferable logo use for related services, unchanged and subordinate, with ownership acknowledgement and no endorsement. Exact self-contained header wordmark was extracted without changing paths; not the Blossom used as primary identity. No exact reusable Academy award art was authenticated."
+    },
+    "Oracle": {
+      "logo": "not-approved",
+      "sources": ["https://www.oracle.com/legal/logos/", "https://www.oracle.com/legal/terms/", "https://www.oracle.com/education/certification/guidelines/"],
+      "finding": "Full logo policy generally requires written authorization and ties Certified Professional marks to qualification. Website terms section3 expressly prohibit redistributing materials. Public year/version award images do not establish an exception for this library."
+    },
+    "Red Hat": {
+      "logo": "not-approved",
+      "sources": ["https://www.redhat.com/en/about/trademark-guidelines-and-policies", "https://www.redhat.com/en/about/brand/standards/digital-badges"],
+      "finding": "Full trademark policy requires separate agreement for logos; training guidance does not grant logo use here. Official grey course badges and black certifications are distinct earned representations. Neither is copied without applicable permission."
+    },
+    "Redis": {
+      "logo": "approved",
+      "asset": "site/badges/provider-redis.svg",
+      "sources": ["https://redis.io/legal/trademark-policy/", "https://redis.io/", "https://redis.io/tutorials/university/", "https://redis.io/certificates/"],
+      "finding": "Full September15,2026 policy expressly includes logos, allows informational website references/links identifying Redis services, and requires trademark attribution on every page. Exact current red header wordmark extracted unchanged. No exact public reusable Get Started with Redis completion art was verified; unrelated third-party awards remain rejected."
+    },
+    "Snowflake": {
+      "logo": "not-approved",
+      "sources": ["https://www.snowflake.com/brand-guidelines/", "https://learn.snowflake.com/en/page-data/certifications/snowpro-core-c03/page-data.json"],
+      "finding": "Full brand page publishes logo downloads/usage rules, but public availability and Snowflake-project/partner layout guidance do not clearly establish this directory's redistribution licence. Exact SnowPro Core C03 first-party image candidate is verified and recorded, not copied or silently applied to Advanced/GenAI awards."
+    },
+    "The Open Group": {
+      "logo": "not-approved",
+      "sources": ["https://www.opengroup.org/trademarks", "https://www.opengroup.org/permissions"],
+      "finding": "Official guidance distinguishes editorial wordmark references from corporate-logo permissions and certified/accredited programme entitlements. No applicable logo or exact Foundation/Practitioner artwork grant established for this public library."
+    }
+  }
+}

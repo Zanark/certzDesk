@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 import importlib.util
 import json
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import shutil
 import stat
 import subprocess
@@ -111,6 +111,16 @@ class WebsiteTests(unittest.TestCase):
                           "| Concept | Meaning |\n| --- | --- |\n| Cloud | A service |\n\n"
                           "```python\nprint('<safe>')\n```\n")
         cls.write("Example/catalogue.json", json.dumps({"credentials": cls.entries}))
+        cls.write("site/badges/fixture.svg",
+                  '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64">'
+                  '<circle cx="32" cy="32" r="28" fill="#1465ca"/></svg>')
+        cls.artworks = {"schema_version": 1, "badges": {
+            str(PurePosixPath(e["roadmap"]).parent): {
+                "asset": "site/badges/fixture.svg", "kind": "original-marker",
+                "source_url": None, "label": "Original fixture study marker",
+            } for e in cls.entries}}
+        cls.write("data/badge-artwork.json", json.dumps(cls.artworks))
+        cls.write("site/badges/provenance.json", json.dumps({"fixture": "Synthetic artwork only"}))
         cls.release = {"manifests": ["Example/catalogue.json"],
                        "deferred_credentials": [
                            {"id": e["id"], "reason": (
@@ -424,6 +434,14 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
             target = fixture / "site" / name
             target.parent.mkdir(exist_ok=True)
             target.write_bytes((ROOT / "site" / name).read_bytes())
+        artwork = json.loads((ROOT / "data" / "badge-artwork.json").read_text(encoding="utf-8"))
+        art_paths = {record["asset"] for record in artwork["badges"].values()}
+        art_paths.update(record["asset"] for record in artwork.get("providers", {}).values())
+        for path in art_paths | {"data/badge-artwork.json", "site/badges/provenance.json",
+                                 "site/badges/README.md"}:
+            target = fixture / Path(path)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes((ROOT / Path(path)).read_bytes())
         flow_data = fixture / Path(site.flows.DATA_PATH)
         flow_data.parent.mkdir(exist_ok=True)
         flow_data.write_bytes((ROOT / Path(site.flows.DATA_PATH)).read_bytes())

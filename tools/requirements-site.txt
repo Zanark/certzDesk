@@ -1,1 +1,2 @@
 Markdown==3.10.3
+Pillow==12.2.0

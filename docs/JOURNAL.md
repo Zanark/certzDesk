@@ -1,8 +1,28 @@
 # The certzDesk documentation notebook
 
-Newest entries first. This story covers the December 12-13, 2026 documentation
+Newest entries first. This story covers the December 12-13, 2026 library and website
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
+
+## 2026-12-13 - Two tabs both said saved
+
+The second studio could finally show the filled case it promised. Its new
+emblems looked like badges, the first lesson drew the system instead of
+printing diagram code, and the desktop tutorial completed. Sixty-two tests
+passed. The two independent reviews still stopped the release.
+
+The critic clicked different achievements in two tabs together. Both tabs
+said they had saved, but one record disappeared. Detecting an already stale
+tab had not made the comparison and write one protected operation. The next
+repair must protect that whole operation and refuse an unsafe success claim.
+The newcomer found a different boundary: on a short phone viewport, Next
+was below the screen, even though its coach technically had a scrollbar.
+The container itself was offscreen. A successful search-control hit-test had
+not proved that someone could finish the mobile journey.
+
+The known-good site stayed available. A coherent tracking/story checkpoint
+was committed and published while these two specific repairs remained in
+the development lane. The next release still has to earn its clearance.
 
 ## 2026-12-13 - A desk, a path and an empty badge case
 

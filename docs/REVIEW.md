@@ -1,5 +1,31 @@
 # Roadmap review record
 
+## Glass studio: second review gate - December 13, 2026
+
+Immutable `3f4f86b280fef3973a82dc9931c3a621b1f9da26` passed all 62
+integrated tests, offline artwork validation and 158 source-flow freshness
+checks. A fresh Windows checkout with `core.autocrlf=true` passed artwork
+byte checks. Actual isolated Edge159 verified equivalent AZ900 aliases,
+first physical focused-search clicks, sixteen rendered demo pins, clean exit,
+161 decoded collection images, 26 provider-case captures, native teaching
+diagrams, 20 route/width combinations, reduced transparency/motion, forced
+colors and no-JavaScript reading. No console/page/HTTP errors or external
+requests were observed in that bounded parent run.
+
+Both independent roles still blocked promotion. The critic twice reproduced
+simultaneous tabs acknowledging different saved achievements while one
+overwrote the other: a comparison followed by a localStorage write is not
+atomic. The newcomer completed all twelve desktop steps, but at 390x430 the
+fifth coach placed Next below the viewport. Its internal scrollbar could not
+expose an offscreen container; mobile steps 6-12 were not cleared.
+
+The next bounded repair serializes collection mutations and bounds final
+coach placement, followed by another immutable browser/reviewer gate.
+The successful search hit-test did not qualify the whole mobile journey.
+Tracking/story checkpoint `ec49d7f21a1abf272f1935426a045dd6c6407a26`
+and its exact Pages run49040045458 succeeded without publishing the draft UI.
+Final feature acceptance and publication are still pending at this gate.
+
 ## Glass certification studio: first review gate - December 13, 2026
 
 Immutable candidate `f6823fe8a76cf6b6d47b8c2f35d906e06613a84d` retained

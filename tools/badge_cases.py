@@ -1,0 +1,199 @@
+"""Local, self-reported pin cases; no issuer verification or account integration.
+
+The site builder supplies reviewed entries and a whole schema_version/badges registry.
+Load collection.css, then deferred collection-data.js and collection.js on all
+award-toggle pages. The data script defines window.CertzCollectionCatalogue as
+the complete reviewed entry["id"] array, not the current page's subset.
+"""
+
+from collections import defaultdict
+from html import escape
+from pathlib import PurePosixPath
+import re
+from urllib.parse import quote, urlsplit
+
+
+PROFILES = {
+    "Azure": ("AZ", "Prismatic flight case", "azure"),
+    "AWS": ("aws", "Expedition equipment chest", "aws"),
+    "Google": ("G", "Four-colour studio cabinet", "google"),
+    "Anthropic": ("A", "Archival folio", "anthropic"),
+    "Hugging Face": ("HF", "Sunburst keepsake tin", "huggingface"),
+    "IBM SkillsBuild": ("IBM", "Striped mainframe drawer", "ibm"),
+    "Neo4j": ("N4", "Connected constellation tray", "neo4j"),
+    "Redis": ("R", "Stacked module locker", "redis"),
+    "Cisco": ("C", "Bridge-line instrument case", "cisco"),
+    "OpenAI": ("AI", "Orbital hexagonal cabinet", "openai"),
+    "Linux Foundation / CNCF": ("LF", "Riveted workshop crate", "linux"),
+    "HashiCorp": ("H", "Faceted vault", "hashicorp"),
+    "The Open Group": ("OG", "Architectural blueprint portfolio", "opengroup"),
+    "Cloud Security Alliance": ("CSA", "Shielded cloud strongbox", "csa"),
+    "ISC2": ("ISC2", "Security seal capsule", "isc2"),
+    "IAPP": ("IAPP", "Privacy ledger case", "iapp"),
+    "FinOps Foundation": ("FO", "Treasury coin cabinet", "finops"),
+    "Oracle": ("O", "Ceramic instrument drawer", "oracle"),
+    "Databricks": ("DB", "Stepped foundry case", "databricks"),
+    "Snowflake": ("SF", "Frost-cut crystal chest", "snowflake"),
+    "MongoDB": ("M", "Botanical specimen box", "mongodb"),
+    "NVIDIA": ("NV", "Circuit-board flight deck", "nvidia"),
+    "Red Hat": ("RH", "Stitched field satchel", "redhat"),
+    "Confluent": ("CF", "Streamline transit case", "confluent"),
+    "GitHub": ("GH", "Repository specimen cabinet", "github"),
+    "CompTIA": ("CT", "Technical tool chest", "comptia"),
+    "ISACA": ("IS", "Audit index cabinet", "isaca"),
+    "Microsoft": ("MS", "Four-pane engineering portfolio", "microsoft"),
+}
+
+
+def directory(entry):
+    """Validate guide paths used only for artwork and navigation, not awards."""
+    path = entry.get("roadmap", "")
+    if not isinstance(path, str) or "\\" in path or len(path) > 240:
+        return None
+    parts = path.split("/")
+    if len(parts) < 3 or parts[-1] != "README.md":
+        return None
+    if any(not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", p) or p in {".", ".."}
+           for p in parts):
+        return None
+    return str(PurePosixPath(path).parent)
+
+
+def provider_key(entry):
+    """Shared display brand used by library filters and collection cases."""
+    folder = directory(entry) or ""
+    lane = folder.split("/")[0]
+    if lane == "Azure":
+        return "Azure"
+    if lane.startswith("Google"):
+        return "Google"
+    return str(entry.get("provider", lane))
+
+
+def _artwork(artworks, folder, section="badges"):
+    if not isinstance(artworks, dict) or artworks.get("schema_version") != 1:
+        return None
+    badges = artworks.get(section)
+    item = badges.get(folder, {}) if isinstance(badges, dict) else {}
+    if not isinstance(item, dict):
+        return None
+    asset = item.get("asset", "")
+    kinds = ({"issuer-art", "provider-identity", "original-marker"} if section == "providers"
+             else {"issuer-art", "user-supplied", "original-marker"})
+    if (item.get("kind") not in kinds
+            or not isinstance(asset, str)
+            or not re.fullmatch(r"site/badges/[A-Za-z0-9][A-Za-z0-9._-]*\.(?:svg|png|webp|jpg|jpeg)", asset)):
+        return None
+    return item
+
+
+def _source_link(source):
+    try:
+        parsed = urlsplit(source)
+        return (parsed.scheme == "https" and bool(parsed.netloc)
+                and not parsed.username and not parsed.password
+                and not any(ord(char) < 33 for char in source))
+    except ValueError:
+        return False
+
+
+def render_collection(entries, artworks):
+    """Return a complete top-level collection main, with empty-by-default slots."""
+    groups = defaultdict(list)
+    seen = set()
+    for entry in entries:
+        folder = directory(entry)
+        identifier = entry.get("id", "")
+        if (not folder or not isinstance(identifier, str)
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,239}", identifier)
+                or identifier in seen or entry.get("deferral_reason")
+                or entry.get("partial") or entry.get("reviewed") is False
+                or entry.get("excluded")):
+            continue
+        seen.add(identifier)
+        groups[provider_key(entry)].append((folder, entry))
+    cases = []
+    for index, name in enumerate(sorted(groups, key=lambda n: (n != "Azure", n != "Google", n))):
+        _, design, style = PROFILES.get(name, (
+            "".join(word[0] for word in name.split())[:3], "Collector's engraved cabinet", "custom"))
+        logo = _artwork(artworks, name, "providers")
+        if logo and logo["kind"] in {"issuer-art", "provider-identity"} and _source_link(str(logo.get("source_url", ""))):
+            plaque = (f'<a class="case-plaque case-plaque-logo" href="{escape(logo["source_url"])}" '
+                      f'rel="noopener noreferrer" aria-label="{escape(str(logo.get("label") or name))} — provider identity source">'
+                      f'<img src="assets/badges/{escape(logo["asset"].split("/")[-1])}" '
+                      f'alt="{escape(str(logo.get("label") or name))}" loading="lazy" decoding="async"></a>')
+            identity_note = (escape(str(logo.get("label") or name)) +
+                             ". Provider identity artwork. The plaque links to its source; it is not proof of an achievement.")
+        else:
+            plaque = (f'<span class="case-plaque case-plaque-original" '
+                      f'title="Original typographic plaque, not a company logo">{escape(name)}</span>')
+            identity_note = "Original typographic provider-name plaque, not a company logo or issuer endorsement."
+        slots = []
+        for folder, entry in sorted(groups[name], key=lambda pair: pair[1]["name"]):
+            art = _artwork(artworks, folder)
+            label = str(entry.get("exam") or folder.split("/")[-1])
+            if len(label) > 24:
+                label = folder.split("/")[-1]
+            if art:
+                visual = (f'<img class="pin-art" src="assets/badges/{escape(art["asset"].split("/")[-1])}" '
+                          f'alt="{escape(str(art.get("label") or entry["name"]))}" loading="lazy" decoding="async">')
+                kind = art["kind"]
+                description = escape(str(art.get("label") or entry["name"])) + ". " + {
+                               "issuer-art": "Issuer artwork; local record is not issuer-verified.",
+                               "user-supplied": "User-supplied artwork; local record is not issuer-verified.",
+                               "original-marker": "Original collection marker — not an official award."}[kind]
+                source = str(art.get("source_url", ""))
+                attribution = (f' <a href="{escape(source)}" rel="noopener noreferrer">Artwork source</a>'
+                               if _source_link(source) else "")
+                if kind == "issuer-art" and attribution:
+                    visual = (f'<a class="pin-art-link" href="{escape(source)}" rel="noopener noreferrer" '
+                              f'aria-label="{escape(str(art.get("label") or entry["name"]))} — programme artwork, not proof of earning">{visual}</a>')
+            else:
+                visual = f'<span class="pin-monogram" aria-hidden="true">{escape(label[:9])}</span>'
+                description = "Original collection marker — not an official award."
+                attribution = ""
+            slots.append(f'''<li class="pin-slot" data-pin-id="{escape(entry["id"])}" data-pin-directory="{escape(folder)}">
+<details class="pin-inspector"><summary class="pin-trigger" aria-label="Inspect {escape(label)} — {escape(entry["name"])}">
+<span class="pin-recess"><span class="pin-silhouette" aria-hidden="true">◇</span>
+<span class="pin-enamel">{visual}</span></span>
+<span class="pin-code">{escape(label)}</span><span class="pin-mark" aria-hidden="true">○</span></summary>
+<div class="pin-information"><a class="pin-title" href="read/{quote(folder, safe='/')}/README.html">{escape(entry["name"])}</a>
+<span class="pin-state">Empty slot</span>
+<span class="pin-credential-status">Reviewed credential status: {escape(str(entry.get("status", "unverified")))}</span>
+<label class="pin-award"><input type="checkbox" data-award-toggle="{escape(entry["id"])}" disabled> I earned this credential</label>
+<p class="pin-provenance">{description}{attribution}</p></div></details></li>''')
+        cases.append(f'''<details class="case-shell case-{style}" data-case-provider="{escape(name)}" id="case-{index}">
+<summary class="case-lid">{plaque}
+<span class="case-heading"><span class="case-provider">{escape(name)}</span><span class="case-design">{escape(design)}</span></span>
+<span class="case-count" data-case-count>0 / {len(slots)}</span><span class="case-latch" aria-hidden="true">Open / close</span></summary>
+<div class="case-interior"><details class="case-identity-source"><summary>About this case identity</summary><p>{identity_note}</p></details>
+<p class="case-completion" role="status"></p><ul class="case-cushion">{''.join(slots)}</ul></div></details>''')
+    options = "".join(f'<option value="{escape(n)}">{escape(n)}</option>' for n in groups)
+    return f'''<main id="main" class="collection-main">
+<header class="collection-intro"><p class="collection-eyebrow">The personal pin cabinet</p>
+<h1>Small pins.<br>Big milestones.</h1><p>Your provider cases start empty. Add only the achievements you choose to record.</p>
+<p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or network requests.</p>
+<p class="collection-total" data-collection-total>0 / {len(seen)} pins recorded</p></header>
+<p class="collection-warning" data-collection-warning role="alert" hidden></p>
+<p class="collection-demo" data-collection-demo role="status" hidden>Tutorial demo — not earned <button type="button" data-collection-action="exit-demo">Exit demo</button></p>
+<p class="collection-readonly" data-collection-lock role="status" hidden>Tutorial is read-only. Your real collection will not be changed by tour controls.</p>
+<details class="collection-help" data-collection-help><summary>How this collection works</summary>
+<p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
+Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
+This is your personal checklist, not an issuer record. Artwork can be issuer programme art, user-supplied art, or an original marker; each pin discloses its source. Original markers are not official awards.</p>
+<p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p></details>
+<section class="collection-tools" aria-label="Find your pins">
+<label>Find a pin <input type="search" data-collection-search maxlength="160" placeholder="Credential or provider"></label>
+<label>Provider <select data-collection-filter><option value="">All providers</option>{options}</select></label>
+<details class="collection-backup" data-collection-backup><summary>Backup and local data</summary>
+<div class="collection-backup-controls"><button type="button" data-collection-action="export">Export JSON</button>
+<label class="collection-import">Import JSON <input type="file" accept=".json,application/json" data-collection-import></label>
+<button type="button" data-collection-action="clear">Clear local achievements</button></div>
+<p>Recording requires browser Web Locks to serialize edits across current-version tabs. Reload older editing tabs after an update.
+If protection is unavailable or blocked, mutations remain disabled; valid records can still be read and exported.</p></details></section>
+<p class="collection-storage-note">Export saves a portable JSON file to your device. Import replaces your collection after confirmation. Stored only in this browser; export before clearing browser data.</p>
+<p class="collection-status" data-collection-status role="status"></p>
+<noscript><p class="collection-warning">JavaScript is required to record achievements. All cases remain browsable; nothing has been recorded.</p></noscript>
+<section class="collection-cases" aria-label="Provider enamel-pin cases">{''.join(cases)}</section>
+<p class="collection-empty" data-collection-empty hidden>No pins match this search.</p>
+</main>'''

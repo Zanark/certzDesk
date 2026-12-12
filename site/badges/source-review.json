@@ -1,0 +1,114 @@
+{
+  "reviewed_on": "2026-12-13",
+  "purpose": "Discovery only; candidates are not granted redistribution rights or approved for runtime use.",
+  "sources": {
+    "Azure": {
+      "page": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+      "resolved_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+      "status": 200,
+      "bytes_read": 43746,
+      "truncated": false,
+      "image_candidates": [
+        "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+        "https://learn.microsoft.com/en-us/media/learn/certification/icons/learning-lab.svg?branch=main",
+        "https://learn.microsoft.com/en-us/media/learn/certification/icons/video.svg?branch=main"
+      ]
+    },
+    "GoogleCloud": {
+      "page": "https://cloud.google.com/learn/certification/cloud-architect",
+      "resolved_url": "https://cloud.google.com/learn/certification/cloud-architect",
+      "status": 200,
+      "bytes_read": 757740,
+      "truncated": false,
+      "image_candidates": [
+        "https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/cloud/images/cloud-logo.svg",
+        "https://www.gstatic.com/images/branding/productlogos/gemini_2025/v1/web-24dp/logo_gemini_2025_color_2x_web_24dp.png"
+      ]
+    },
+    "AWS": {
+      "page": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "resolved_url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "status": 200,
+      "bytes_read": 386714,
+      "truncated": false,
+      "image_candidates": [
+        "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/images/certification-badges/clf-badge-resized.af6428258905cc1838aa186fb6c543c3a026694c.png"
+      ]
+    },
+    "Oracle": {
+      "page": "https://www.oracle.com/education/certification/",
+      "resolved_url": "https://www.oracle.com/education/certification/",
+      "status": 200,
+      "bytes_read": 130680,
+      "truncated": false,
+      "image_candidates": [
+        "https://www.oracle.com/a/ocom/img/rc30-certification-catalog.png",
+        "https://www.oracle.com/a/ocom/img/rc30-certification-policies.png",
+        "https://www.oracle.com/a/ocom/img/rc30-certification-exam-prep.png",
+        "https://www.oracle.com/a/ocom/img/rc30-certification-support.png",
+        "https://www.oracle.com/a/ocom/img/social-og-oracle-logo-default-1200x1200.png"
+      ]
+    },
+    "HashiCorp": {
+      "page": "https://developer.hashicorp.com/certifications/terraform-associate",
+      "resolved_url": "https://developer.hashicorp.com/certifications/terraform-associate",
+      "status": 200,
+      "bytes_read": 115274,
+      "truncated": false,
+      "image_candidates": []
+    },
+    "GitHub": {
+      "page": "https://learn.github.com/certifications",
+      "resolved_url": "https://learn.github.com/certifications",
+      "status": 200,
+      "bytes_read": 3548,
+      "truncated": false,
+      "image_candidates": [
+        "https://github.githubassets.com/assets/github-logo-55c5b9a1fe52.png"
+      ]
+    },
+    "NVIDIA": {
+      "page": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "resolved_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "status": 200,
+      "bytes_read": 401297,
+      "truncated": false,
+      "image_candidates": []
+    },
+    "Databricks": {
+      "page": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+      "resolved_url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+      "status": 200,
+      "bytes_read": 845459,
+      "truncated": false,
+      "image_candidates": [
+        "https://www.databricks.com/sites/default/files/2022/03/certification-and-badging-hero-img.png?v=1782831886",
+        "https://www.databricks.com/sites/default/files/2025-10/associate-badge-gen-ai.png?v=1761153880",
+        "https://www.databricks.com/sites/default/files/2022/04/databricks-certification-and-badging-og.png",
+        "https://www.databricks.com/sites/default/files/2022/03/certification-and-badging-hero-img.png",
+        "https://www.databricks.com/sites/default/files/2025-10/associate-badge-gen-ai.png"
+      ]
+    },
+    "Redis": {
+      "page": "https://redis.io/",
+      "resolved_url": "https://redis.io/",
+      "status": 200,
+      "bytes_read": 493600,
+      "truncated": false,
+      "image_candidates": []
+    },
+    "FinOps": {
+      "page": "https://www.finops.org/",
+      "resolved_url": "https://www.finops.org/",
+      "status": 200,
+      "bytes_read": 234034,
+      "truncated": false,
+      "image_candidates": [
+        "https://www.finops.org/wp-content/themes/finops-foundation/assets/images/tfx-logo.svg",
+        "https://www.finops.org/wp-content/uploads/2026/07/Badges.svg",
+        "https://www.finops.org/wp-content/themes/finops-foundation/assets/images/tlf_logo.svg",
+        "https://www.finops.org/wp-content/uploads/2026/07/FinOps-Training-Certification-1.png"
+      ]
+    }
+  }
+}

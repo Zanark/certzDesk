@@ -13,22 +13,26 @@ The selected ref must already contain `data/learning-flow.json`, the website ass
 `tools/build_catalog.py` contract. Uncommitted website changes are exercised
 by the isolated fixture tests, not silently substituted into a release build.
 
-The sole Python dependency is pinned in `tools\requirements-site.txt`.
+Python dependencies are pinned in `tools\requirements-site.txt`.
 If Python reports a missing Markdown module, install with
 `python -m pip install -r tools\requirements-site.txt`.
-There is no JavaScript package manager or external asset dependency.
+Markdown renders the site; Pillow prepares/checks local artwork and runs its
+image tests. There is no JavaScript package manager or runtime external asset
+dependency.
 
 ## Validation
 
 ```powershell
-python -m unittest discover -s tests -p test_site.py -v
+python -m unittest discover -s tests -v
+python tools\prepare_badges.py --check
 python tools\build_roadmap_flows.py --check
 ```
 
 Tests create and remove a synthetic Git fixture and an allowlisted real
 committed-corpus rehearsal under `tests\`.
 Their fixture-only commits never touch this checkout's index, branches or refs.
-When Node.js is available, the same command executes the actual filter predicate.
+The same command executes actual Node search, ranking, tutorial and collection
+state contracts.
 CI requires Node.js (available on GitHub's Ubuntu runners); tests fail in CI if
 it is absent. Browser visual/accessibility acceptance is a separate review, not
 proved by generator tests.
@@ -55,8 +59,9 @@ proved by generator tests.
 - Raw HTML scripts, remote images, event handlers, embeds and styles are removed
   from Markdown. The site has no tracking, account flow, fetch requests, remote
   assets, enrolment or purchasing. Official source links remain outbound links.
-- Source evidence dates, status, fee/subscription basis, waivers, prerequisites,
-  mandatory extras and renewal conditions remain visible. FREE describes dated
+- Status, award-cost category, fee/subscription basis and INR remain on the card.
+  Exact evidence, waivers, prerequisites, mandatory extras, renewal and artwork
+  attribution remain reachable in its disclosure. FREE describes dated
   standing assessment/issuance, not guaranteed free total learning/runtime.
 
 Generated output is `_site\`, with its own all-files ignore rule. The parent
@@ -66,14 +71,64 @@ are not recursively deleted.
 
 ## Enhancement and accessibility
 
-All credential cards and full documents are present without JavaScript.
+All credential cards and complete teaching are present without JavaScript.
 The dedicated `free.html` shelf works without JavaScript too. Search (all
-words), provider, credential type and cost filters combine with AND semantics.
+words), provider, credential type, cost and status filters combine with AND semantics.
+Known exact exam-code aliases such as AZ900, AZ-900 and AZ 900 select the same
+credential. Twelve-card batches keep the initial shelf small; Show more preserves
+current filters. The complete static shelf remains available without scripts.
 Filter state is shareable in the URL; partial guides are deliberately separate.
 Native labels, buttons, selects, details and links support keyboard/mobile use.
 Theme switching includes both sun and moon icons, system preference, optional
 browser-local storage and a usable storage-denied fallback. There is no motion
-dependency; reduced motion is explicitly respected.
+dependency; reduced motion is explicitly respected. Blue frosted panels and
+clearer sculpted controls use CSS over owned page content, not Apple's native
+Liquid Glass, physical refraction or desktop capture. Reduced transparency,
+forced colors, unsupported-backdrop and print have simpler material fallbacks.
+
+Top-level document sections use native disclosures with original anchors and
+Next step links. Fragment navigation reveals its lesson; Expand all notes and
+printing expose continuous content. Nothing is summarized away or treated as
+demonstrated learner understanding.
+
+## Badge artwork and local collection
+
+`data/badge-artwork.json` references exact local assets and
+`site/badges/provenance.json` records sources, permissions, processing and hashes.
+The builder validates complete guide coverage and the safe asset namespace.
+SVG artwork rejects active content, external references and unsafe styles;
+raster signatures are checked. Only explicitly referenced artwork is published,
+not an arbitrary directory crawl. `.gitattributes` preserves exact badge bytes
+across Windows newline conversion.
+
+Original study markers are intentionally not issuer badges. Provider logos are
+used only with recorded reuse evidence; other cases use original identity
+treatments. Read [the complete artwork limitations](badges/README.md).
+
+There are 154 separate credential slots across 26 provider cases, not 152
+folder-derived achievements. Retired/current credentials sharing a guide retain
+distinct catalogue IDs. Every page loads the complete generated
+`collection-data.js` bootstrap before `collection.js`; a filtered shelf must not
+invalidate records belonging to another page.
+
+Achievements use validated schema-2 browser-local records, not accounts or
+issuer verification. Export actual records before clearing browser data. Import
+validates the full backup and asks for confirmation before replacing records.
+Legacy ambiguous directory-ID data is retained and visibly rejected, never
+silently assigned to successor credentials. Storage failures and competing-tab
+changes are visible rather than success-shaped fallbacks. An exclusive Web Lock
+protects fresh state validation, individual-credential delta merging or full
+replacement checks, the write and its read-back verification. A success notice
+comes only after that protected operation succeeds. Safe editing requires
+Web Locks in a secure context (HTTPS or localhost); unsupported guarantees,
+denial, timeout and storage failures are explicit, not an unsafe write fallback.
+Older/noncooperating editing tabs must reload after an update.
+
+The twelve-step nonmodal tour leaves its highlighted real control usable. It
+locks achievement/import/clear mutations independently of demo rendering.
+Its filled Azure case exists only in memory. Exit, navigation and history
+restoration remove preview state without changing saved achievements; initial
+page lifecycle must not erase a newly started demonstration.
 
 ## Visual roadmap maintenance
 
@@ -82,6 +137,12 @@ anchor must be in the publication allowlist or the build fails. It shows
 optional cloud alternatives, their rejoining sequence and a revision loop.
 The native HTML/CSS boxes and arrows work without JavaScript, in both themes;
 no Mermaid runtime, remote assets or arbitrary authored SVG are permitted.
+The existing small `flowchart TD` teaching diagrams are rendered as trusted
+generated inline SVG from a bounded node/edge grammar after Markdown sanitizing.
+They retain accessible text relationships and disclosed Mermaid source. Unknown
+syntax fails the build explicitly rather than exposing unexplained diagram code
+as the beginner's first illustration. The global architect picture already has
+its native equivalent, so its duplicate Mermaid source is disclosed instead.
 
 Every credential `ROADMAP.md`, including explicitly excluded research guides,
 has a managed Mermaid block and a numbered text alternative for repository

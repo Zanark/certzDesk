@@ -137,17 +137,18 @@ def route_html(items, overview_url, architect_url):
         nodes.append(f'<li class="flow-node"><ol start="{offset + 1}">{links}</ol>{detail}</li>')
         offset += len(group)
     return f"""<section class="roadmap-flow" id="{ANCHOR}" aria-labelledby="visual-roadmap-title">
-<p class="eyebrow">Start · follow · recall · retry</p>
+<div class="flow-toolbar"><p class="eyebrow">Start · follow · recall · retry</p><button type="button" data-trace-route hidden>Trace the route ↓</button></div>
 <h2 id="visual-roadmap-title">Your roadmap, as a flowchart</h2>
-<p>Follow the arrows top to bottom. Each linked box jumps to the real section below.
+<p class="flow-hint">Start at the top. Tap a step to open its lesson.</p>
+<details class="flow-legend"><summary>How to read this map</summary><p>Follow the arrows top to bottom. Each linked box jumps to the real section below.
 Numbering is <strong>guide reading order, not exam prerequisites</strong>.
-Open a box's topic list for the smaller lessons inside it.</p>
+Open a box's topic list for the smaller lessons inside it.</p></details>
 <p class="flow-memory"><strong>After every section:</strong> close the notes, recall one idea,
 compare and repair. Returning after a break? Rebuild the last example first.</p>
 <div class="flow-start"><strong>Start here</strong><br>
 <a href="{escape(overview_url, quote=True)}">Check this credential's overview and entry conditions</a></div>
 <ol class="flow-sequence" aria-label="Roadmap section reading order">{''.join(nodes)}</ol>
-<div class="flow-decision"><strong>Can you explain the ideas without notes?</strong>
+<div class="flow-decision" id="flow-recall"><strong>Can you explain the ideas without notes?</strong>
 <span>This is a self-check, not an exam-readiness assessment.</span></div>
 <div class="flow-outcomes">
 <div class="flow-retry"><strong>Not yet · loop back</strong>
@@ -211,12 +212,12 @@ def global_html(model, resolve):
             f'<p>{text(stage["description"])}</p>{links(stage["links"])}{choices}</li>'
         )
     return f"""<section class="roadmap-flow architect-flow" aria-label="Architect learning flowchart">
-<h3>{text(model["title"])}</h3><p>{text(model["intro"])}</p>
-<p class="flow-memory"><strong>Read the diagram:</strong> arrows mean suggested learning order.
+<div class="flow-toolbar"><h3>{text(model["title"])}</h3><button type="button" data-trace-route hidden>Trace the route ↓</button></div><p>{text(model["intro"])}</p>
+<details class="flow-legend"><summary>Reading order, choices & revision</summary><p>Arrows mean suggested learning order.
 The cloud fork means choose one, not complete every branch. At any checkpoint,
-follow the revision loop: recall, compare, repair, retry.</p>
+follow the revision loop: recall, compare, repair, retry.</p></details>
 <ol class="flow-sequence" aria-label="Architect learning stages">{''.join(nodes)}</ol>
-<div class="flow-decision"><strong>Can you explain your design and its limits?</strong>
+<div class="flow-decision" id="flow-recall"><strong>Can you explain your design and its limits?</strong>
 <span>Learning self-check only; no exam or job qualification is established.</span></div>
 <div class="flow-outcomes"><div class="flow-retry"><strong>Not yet · revise the missing concept</strong>
 <a href="#the-route-in-one-picture">Return to the flow and pick the box you need</a></div>
