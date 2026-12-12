@@ -1,4 +1,4 @@
-# Azure roadmap review record
+# Roadmap review record
 
 ## Architecture-library expansion - ongoing
 
@@ -18,12 +18,32 @@ renders both explicitly and labels INR as the conversion of the listed fee,
 not the entire credential path. Both roles cleared the repaired cost display.
 The seven-test suite includes that scenario, final-only FX rounding, and a
 malformed in-flight manifest excluded by the explicit release list.
+That second reviewed parent milestone was published as `848a425`; its exact
+remote branch commit was verified.
 
-Provider roadmaps, prices, waiver claims, and the final expanded table remain
-unreviewed until their own gates close. Do not treat an author report, a
-manifest, or this review procedure as proof of provider approval.
+### Azure architecture additions
 
-## Scope
+The seven new Azure routes and their source registers were independently
+reviewed against the live credential pages and blueprints: AZ-305, SC-100,
+AZ-700, DP-900, DP-600, DP-700, and AI-901. Their maps retain 420 objective
+ordinals across 77 groups. The 14-record manifest preserves the original
+routes and distinguishes current AI-200/AI-103 references from historical
+exams; every Azure amount remains null and pricing deferred.
+
+The novice returned missing rowsets/worked language operations in DP-600,
+join/grain/upsert examples in DP-900/DP-700, an annotated request envelope
+in AI-901, and local security definitions in SC-100/AZ-700. The author repaired
+them; both roles rechecked the actual examples, answers, added sources, and
+expanded Azure hub and cleared the batch. The critic independently executed
+12 SQL/arithmetic assertions and checked 172 local targets. KQL and DAX were
+inspected, not executed. These conceptual exercises do not establish hands-on
+Azure implementation or real-learner comprehension.
+
+Other provider roadmaps, prices, waiver claims, and their final rendered rows
+remain unreviewed until their own gates close. Do not treat an author report,
+a manifest, or this review procedure as proof of provider approval.
+
+## Original Azure edition - scope
 
 The first documentation pass covers the root and provider READMEs, Azure shared
 onboarding/revision/source pages, all five Azure folder roadmaps and source

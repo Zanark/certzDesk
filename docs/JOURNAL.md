@@ -43,6 +43,21 @@ The novice reviewer separately returned two missing teaching steps in the
 common architecture route. Both reviewers cleared the worked failure/retry
 repairs; the chapter was not assumed correct merely because it was long.
 
+That second reviewed milestone was pushed as `848a425`, again checking the
+remote branch against the exact local commit. The provider drafts stayed out
+of it. The release list starts empty on purpose: a partially written manifest
+must not silently turn into a recommendation on the main README.
+
+The first expanded Azure reading then exposed the same short-memory problem
+in a different form. A Fabric exercise referred to "the same fictional rows"
+without supplying the rows; other exercises asked for joins, replay-safe data
+changes, or request envelopes before showing a complete example. Acronyms also
+stood in for security explanations. The author has supplied the missing rows,
+worked answers, annotated exchanges, and local definitions. Both independent
+reviewers rechecked those repairs and the expanded Azure hub, then cleared
+the batch. The remaining provider batches are following that same author,
+critic, newcomer, and repair loop; their gates are still open.
+
 ## 2026-12-12 - A roadmap has to survive being forgotten
 
 The first independent reading pass made the difference between having a plan

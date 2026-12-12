@@ -10,7 +10,7 @@ networking, identity, and other capabilities you can use without owning the
 physical datacentre. The first guide explains those words before asking you to
 choose services.
 
-## The five folders and their meaning
+## The original five folders and their meaning
 
 Research checkpoint: **December 12, 2026**. Recheck the linked live pages before
 paying for an exam. These status notes are dated findings, not an availability
@@ -28,6 +28,28 @@ AI means artificial intelligence: software methods used for tasks such as
 recognising patterns, processing language, or generating content. DevOps means
 people and engineering practices working together to deliver and operate
 software; it is not just a pipeline tool.
+
+## Additional routes for architecture and AI systems
+
+The expanded library has **12 Azure folders**. Its catalogue also identifies
+the current AI-200 and AI-103 transitions taught inside the two historical
+folders: **14 credential or historical-exam routes**, not 14 separate awards
+you must earn. Azure fee research remains deferred for this edition.
+
+| Route | What you learn to decide | When to approach it |
+|---|---|---|
+| [AZ-305: Azure Solutions Architect Expert](AZ305/README.md) | How identity, applications, networks, data, and recovery fit into one design | After administration foundations and realistic design practice. The award requires the **Azure Administrator Associate credential**, not merely AZ-104 study, as well as AZ-305. |
+| [SC-100: Cybersecurity Architect Expert](SC100/README.md) | How access, monitoring, infrastructure, applications, AI, and data share a security strategy | After operational security foundations. Read the folder's formal prerequisite alternatives; learning this roadmap is not the same as meeting them. |
+| [AZ-700: Azure Network Engineer Associate](AZ700/README.md) | How systems communicate privately, across networks, and through application entry points | After the local addressing and networking refresher; it is a specialist branch, not compulsory before every other route. |
+| [DP-900: Azure Data Fundamentals](DP900/README.md) | Why different data shapes and workloads need different storage and analysis choices | Start here for unfamiliar data vocabulary; the exam itself is not a mandatory prerequisite for later data credentials. |
+| [AI-901: Azure AI Fundamentals](AI901/README.md) | How to recognise AI workloads, model choices, responsible use, and current implementation concepts | Use the roadmap's programming bridge before code-based exercises; the word fundamentals does not make every activity code-free. |
+| [DP-600: Fabric Analytics Engineer Associate](DP600/README.md) | How to prepare trustworthy data and reusable analytical models | After the data refresher and the local language/modeling bridges. |
+| [DP-700: Fabric Data Engineer Associate](DP700/README.md) | How to ingest, transform, schedule, monitor, and govern data workflows | After the data refresher and the local query/programming bridges. |
+
+For an AI-capable architect, data quality, network boundaries, and security are
+connected design concerns. They are not reasons to book all seven exams.
+Choose a branch when your practical project exposes that knowledge gap, then
+carry its short revision notes into the next folder.
 
 ## Choose a learning route, not a row of exams
 
