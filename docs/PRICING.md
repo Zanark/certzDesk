@@ -31,8 +31,11 @@ Do not silently treat an unavailable public fee as zero.
 | **Unverified price** | Current official public pricing could not be established |
 | **Azure pricing deferred** | Intentionally not researched in this expansion's cost pass |
 
-Professional certifications, course-completion certificates, digital badges,
-and applied-skills assessments are different credential types. "FREE" describes
+Professional certifications, exam-based knowledge certificates,
+course-completion certificates, digital badges, and applied-skills assessments
+are different credential types. Preserve the issuer's distinction: a knowledge
+certificate must not inherit a professional-certification headline merely
+because a data schema lacks its category. "FREE" describes
 the financial condition, not accreditation, employer recognition, difficulty,
 or equivalence to a professional exam.
 

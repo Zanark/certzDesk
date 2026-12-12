@@ -1,0 +1,180 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Security: architect/AI-enabling credential roadmaps; learning first, no enrollment/publication.",
+  "limitations": [
+    "Dated source-currency prices, not India checkout quotes; no INR math.",
+    "No always-free issued credential verified; conditional benefits do not erase compulsory maintenance.",
+    "Authored and mechanically checked, not independently reviewed or lab-executed.",
+    "CC: Do not use the pre-September-2026 five-domain weights. Current domain percentages are rounded and total approximately 100%. Handbook credit table was verified visually; introductory legacy outline text is not the current domain map.",
+    "CCSP: Experience, endorsement and actual approved CPE activities remain individual requirements, not supplied by these exercises. Handbook credit totals and upgrade fees were verified; an initial exam price is not the total certification cost.",
+    "CISSP: Experience, endorsement and actual approved CPE activities remain individual requirements, not supplied by these exercises. Handbook credit totals and upgrade fees were verified; an initial exam price is not the total certification cost.",
+    "CCSK: The page metadata still mentions 90 minutes, but its current v5 body and exam FAQ say 120; use the v5 exam body/FAQ and reconfirm before taking an exam. These stages group all twelve domains; subskills should be checked against the free v5 prep kit before booking. No current public universal scholarship/waiver was verified; corporate discounts are not a free entitlement.",
+    "AIGP: Legal examples are governance teaching, not jurisdiction-specific legal advice. Handbook-level eligibility and accommodation rules were linked but not fully reviewed. No current public universal exam/maintenance waiver was verified; free body of knowledge and study resources do not waive fees."
+  ],
+  "credentials": [
+    {
+      "id": "security-cc",
+      "name": "Certified in Cybersecurity (CC)",
+      "provider": "ISC2",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Foundational security decisions before AI/cloud specialization; not an advanced architect credential.",
+      "roadmap": "Security/CC/README.md",
+      "official_url": "https://www.isc2.org/certifications/cc",
+      "price": {
+        "amount": 199,
+        "currency": "USD",
+        "basis": "one standard Asia-Pacific exam attempt; annual maintenance excluded",
+        "source_url": "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+        "verified_on": "2026-12-12",
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "paid",
+      "additional_costs": "No work experience required. Pass the exam, complete certification/ethics requirements and pay the required first maintenance fee; a course completion is not the certification. Certification application must be completed within nine months of passing. Initial AMF payment follows approval, before becoming a member. CC-only AMF is USD50 initially and each year; maintain 45 Group A CPE credits per three-year cycle. Suggested 15 annually is pacing, not a separate annual member requirement. Qualifying self-study can earn CPE under handbook rules, so paid courses are not universally required. Moving from CC to a higher ISC2 certification has a USD85 upgrade fee and then the combined USD135 AMF.",
+      "waiver_summary": "The One Million program is closed to new enrollment. Existing valid exam-code holders may sit by December 31, 2026, subject to their own code expiry. This waives one exam attempt only; USD50 yearly CC maintenance remains. No currently open universal full-cost waiver was verified.",
+      "waiver_url": "https://www.isc2.org/landing/1mcc",
+      "renewal_summary": "CC-only AMF is USD50 initially and each year; maintain 45 Group A CPE credits per three-year cycle. Suggested 15 annually is pacing, not a separate annual member requirement. Qualifying self-study can earn CPE under handbook rules, so paid courses are not universally required. Moving from CC to a higher ISC2 certification has a USD85 upgrade fee and then the combined USD135 AMF.",
+      "prerequisites_summary": "No work experience required. Pass the exam, complete certification/ethics requirements and pay the required first maintenance fee; a course completion is not the certification. Certification application must be completed within nine months of passing. Initial AMF payment follows approval, before becoming a member.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.isc2.org/certifications/cc",
+        "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+        "https://www.isc2.org/policies-procedures/amfs-overview",
+        "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "https://www.isc2.org/landing/1mcc",
+        "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf",
+        "https://www.isc2.org/endorsement"
+      ]
+    },
+    {
+      "id": "security-ccsp",
+      "name": "Certified Cloud Security Professional (CCSP)",
+      "provider": "ISC2",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core cloud-security architecture: data ownership, shared responsibility, application and operational controls for AI platforms.",
+      "roadmap": "Security/CCSP/README.md",
+      "official_url": "https://www.isc2.org/certifications/ccsp",
+      "price": {
+        "amount": 599,
+        "currency": "USD",
+        "basis": "one standard Asia-Pacific exam attempt; maintenance excluded",
+        "source_url": "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+        "verified_on": "2026-12-12",
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "paid",
+      "additional_costs": "Certification requires five years cumulative full-time IT experience, including three in cybersecurity and one in a CCSP domain. A relevant degree OR CCSK can waive at most one year; an active CISSP can substitute for the full experience requirement. Passing without experience can lead to Associate of ISC2, not 'Associate CCSP'; up to six years to earn the required experience. Endorsement/approval and ethics remain separate from passing. Certification application must be completed within nine months of passing. Initial AMF payment follows approval, before becoming a member. USD135 initial/annual member AMF, one combined fee across qualifying certifications, plus 90 CPE per three-year cycle, including at least 60 Group A. The remaining credits may also be Group A, not obligatorily Group B. Annual member CPE targets are suggestions. Associates pay USD50 annually and require 15 Group A credits each one-year cycle; upgrade to full certification has a USD85 fee. The same upgrade fee applies when a CC-only member earns a higher ISC2 credential. Qualifying self-study may satisfy CPE rules without paid courses.",
+      "waiver_summary": "ISC2's November 24, 2026 Pathways to Certification recipient announcement verifies competitive awards including an exam voucher, study resources, self-paced training and first-year AMF after passing and endorsement for credentials including CCSP/CISSP. This is an awarded cohort, not evidence that applications are open today. Later AMFs/CPE remain; individual eligibility, selection and future awards are not assumed.",
+      "waiver_url": "https://www.isc2.org/Insights/2026/11/center-for-cyber-safety-and-education-announces-2026-pathways-to-certification-program-recipients",
+      "renewal_summary": "USD135 initial/annual member AMF, one combined fee across qualifying certifications, plus 90 CPE per three-year cycle, including at least 60 Group A. The remaining credits may also be Group A, not obligatorily Group B. Annual member CPE targets are suggestions. Associates pay USD50 annually and require 15 Group A credits each one-year cycle; upgrade to full certification has a USD85 fee. The same upgrade fee applies when a CC-only member earns a higher ISC2 credential. Qualifying self-study may satisfy CPE rules without paid courses.",
+      "prerequisites_summary": "Certification requires five years cumulative full-time IT experience, including three in cybersecurity and one in a CCSP domain. A relevant degree OR CCSK can waive at most one year; an active CISSP can substitute for the full experience requirement. Passing without experience can lead to Associate of ISC2, not 'Associate CCSP'; up to six years to earn the required experience. Endorsement/approval and ethics remain separate from passing. Certification application must be completed within nine months of passing. Initial AMF payment follows approval, before becoming a member.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.isc2.org/certifications/ccsp",
+        "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+        "https://www.isc2.org/policies-procedures/amfs-overview",
+        "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+        "https://www.isc2.org/certifications/ccsp/ccsp-experience-requirements",
+        "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf",
+        "https://www.isc2.org/endorsement",
+        "https://www.isc2.org/Insights/2026/11/center-for-cyber-safety-and-education-announces-2026-pathways-to-certification-program-recipients"
+      ]
+    },
+    {
+      "id": "security-cissp",
+      "name": "Certified Information Systems Security Professional (CISSP)",
+      "provider": "ISC2",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core broad security-program and architecture judgment, including organizational risk around AI-enabled systems.",
+      "roadmap": "Security/CISSP/README.md",
+      "official_url": "https://www.isc2.org/certifications/cissp",
+      "price": {
+        "amount": 749,
+        "currency": "USD",
+        "basis": "one standard Asia-Pacific exam attempt; maintenance excluded",
+        "source_url": "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+        "verified_on": "2026-12-12",
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "paid",
+      "additional_costs": "Five years cumulative full-time work in at least two of eight domains; a qualifying relevant degree OR approved credential can satisfy at most one year, not additive waivers. Passing without experience can lead to Associate of ISC2 with up to six years to accrue experience, not a CISSP designation. Endorsement, approval and ethics remain required. Certification application must be completed within nine months of passing. Initial AMF payment follows approval, before becoming a member. USD135 initial/annual member AMF, one combined fee across qualifying certifications, plus 120 CPE per three-year cycle, including at least 90 Group A. The remaining credits may also be Group A, not obligatorily Group B. Annual member CPE targets are suggestions. Associates pay USD50 annually and require 15 Group A credits each one-year cycle; upgrade to full certification has a USD85 fee. The same upgrade fee applies when a CC-only member earns a higher ISC2 credential. Qualifying self-study may satisfy CPE rules without paid courses.",
+      "waiver_summary": "ISC2's November 24, 2026 Pathways to Certification recipient announcement verifies competitive awards including an exam voucher, study resources, self-paced training and first-year AMF after passing and endorsement for credentials including CCSP/CISSP. This is an awarded cohort, not evidence that applications are open today. Later AMFs/CPE remain; individual eligibility, selection and future awards are not assumed.",
+      "waiver_url": "https://www.isc2.org/Insights/2026/11/center-for-cyber-safety-and-education-announces-2026-pathways-to-certification-program-recipients",
+      "renewal_summary": "USD135 initial/annual member AMF, one combined fee across qualifying certifications, plus 120 CPE per three-year cycle, including at least 90 Group A. The remaining credits may also be Group A, not obligatorily Group B. Annual member CPE targets are suggestions. Associates pay USD50 annually and require 15 Group A credits each one-year cycle; upgrade to full certification has a USD85 fee. The same upgrade fee applies when a CC-only member earns a higher ISC2 credential. Qualifying self-study may satisfy CPE rules without paid courses.",
+      "prerequisites_summary": "Five years cumulative full-time work in at least two of eight domains; a qualifying relevant degree OR approved credential can satisfy at most one year, not additive waivers. Passing without experience can lead to Associate of ISC2 with up to six years to accrue experience, not a CISSP designation. Endorsement, approval and ethics remain required. Certification application must be completed within nine months of passing. Initial AMF payment follows approval, before becoming a member.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.isc2.org/certifications/cissp",
+        "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+        "https://www.isc2.org/policies-procedures/amfs-overview",
+        "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+        "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+        "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf",
+        "https://www.isc2.org/endorsement",
+        "https://www.isc2.org/Insights/2026/11/center-for-cyber-safety-and-education-announces-2026-pathways-to-certification-program-recipients"
+      ]
+    },
+    {
+      "id": "security-ccsk",
+      "name": "Certificate of Cloud Security Knowledge (CCSK), v5",
+      "provider": "Cloud Security Alliance",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Foundational vendor-neutral cloud security with explicit AI/GenAI and Zero Trust relevance.",
+      "roadmap": "Security/CCSK/README.md",
+      "official_url": "https://cloudsecurityalliance.org/education/ccsk",
+      "price": {
+        "amount": 445,
+        "currency": "USD",
+        "basis": "exam and chatbot token bundle, two attempts usable within two years",
+        "source_url": "https://cloudsecurityalliance.org/education/ccsk",
+        "verified_on": "2026-12-12",
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "paid",
+      "additional_costs": "No official work experience or prior qualification required. Basic security/networking helps. CCSK is an exam-based knowledge certificate, not an experience-endorsed CCSP and not a course-completion certificate. The CCSK certificate does not expire, per the official exam FAQ. Purchased tokens expire after two years; that is not certificate expiry. No recurring renewal fee is stated; staying current with later versions is recommended.",
+      "waiver_summary": "No current public fee waiver verified in the official pages reviewed. Employer reimbursement is not a public entitlement; request written coverage of the exam and maintenance separately.",
+      "waiver_url": null,
+      "renewal_summary": "The CCSK certificate does not expire, per the official exam FAQ. Purchased tokens expire after two years; that is not certificate expiry. No recurring renewal fee is stated; staying current with later versions is recommended.",
+      "prerequisites_summary": "No official work experience or prior qualification required. Basic security/networking helps. CCSK is an exam-based knowledge certificate, not an experience-endorsed CCSP and not a course-completion certificate.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://cloudsecurityalliance.org/education/ccsk",
+        "https://exams.cloudsecurityalliance.org/en/faq"
+      ]
+    },
+    {
+      "id": "security-aigp",
+      "name": "Artificial Intelligence Governance Professional (AIGP)",
+      "provider": "IAPP",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core AI lifecycle governance: rights, accountability, evaluation and ongoing use; not a model-building or security-engineering qualification.",
+      "roadmap": "Security/AIGP/README.md",
+      "official_url": "https://iapp.org/certify/aigp",
+      "price": {
+        "amount": 799,
+        "currency": "USD",
+        "basis": "non-member exam; initial certification maintenance term included",
+        "source_url": "https://store.iapp.org/aigp-exam/",
+        "verified_on": "2026-12-12",
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory prior credential or work experience was identified in the reviewed public certification/store pages. Formal training is optional; read the candidate handbook for current eligibility and examination rules. Legal interpretation still requires appropriate expertise. Two-year term, 20 relevant continuing-education credits. The current store explicitly includes initial non-member CMF in the exam fee, then USD250 CMF at recertification. Members receive CMF coverage through paid membership; member exam USD649 does not make membership free. Do not add an extra initial USD250 based on older guidance. Included attempts, retake coverage, waiting rules and a subsequent booking price remain unverified; treat another booking as potentially paid until official purchase terms confirm it. Maintenance inclusion is not a retake entitlement.",
+      "waiver_summary": "No current public AIGP exam/maintenance waiver verified. The reviewed IAPP student event scholarship covers a conference pass/networking, not this certification exam. Member pricing requires paid membership; free BoK/study resources do not waive assessment or maintenance.",
+      "waiver_url": "https://iapp.org/community/students-academia/iapp-event-scholarships",
+      "renewal_summary": "Two-year term, 20 relevant continuing-education credits. The current store explicitly includes initial non-member CMF in the exam fee, then USD250 CMF at recertification. Members receive CMF coverage through paid membership; member exam USD649 does not make membership free. Do not add an extra initial USD250 based on older guidance.",
+      "prerequisites_summary": "No mandatory prior credential or work experience was identified in the reviewed public certification/store pages. Formal training is optional; read the candidate handbook for current eligibility and examination rules. Legal interpretation still requires appropriate expertise.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://iapp.org/certify/aigp",
+        "https://store.iapp.org/aigp-exam/",
+        "https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt0d33152fd20bc134/AIGP_Cert%20BOK.pdf",
+        "https://iapp.org/community/students-academia/iapp-event-scholarships"
+      ]
+    }
+  ]
+}

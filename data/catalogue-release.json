@@ -9,7 +9,12 @@
     "Redis/catalogue.json",
     "Cisco/catalogue.json",
     "OpenAI/catalogue.json",
-    "FreeLearning/catalogue.json"
+    "FreeLearning/catalogue.json",
+    "LinuxFoundation/catalogue.json",
+    "HashiCorp/catalogue.json",
+    "Architecture/catalogue.json",
+    "Security/catalogue.json",
+    "FinOps/catalogue.json"
   ],
   "note": "Only independently reviewed provider batches are released here. The Azure manifest preserves the original five folders and explicitly identifies their historical/current transitions. In-flight author drafts are not catalogue releases."
 }

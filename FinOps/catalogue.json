@@ -1,0 +1,44 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "FinOps: architect/AI-enabling credential roadmaps; learning first, no enrollment/publication.",
+  "limitations": [
+    "Dated source-currency prices, not India checkout quotes; no INR math.",
+    "No always-free issued credential verified; conditional benefits do not erase compulsory maintenance.",
+    "Authored and mechanically checked, not independently reviewed or lab-executed.",
+    "Practitioner: Current active availability is unverified, not retired. The official storefront/page returned HTTP403; indexed discovery is not readable current availability evidence. Search previews disagree with common third-party prices and do not qualify pricing evidence. Amount is deliberately null. This is a substantive framework-aligned learning route, not a fully verified current exam-objective/weight map; official candidate blueprint and purchase terms remain a booking blocker."
+  ],
+  "credentials": [
+    {
+      "id": "finops-practitioner",
+      "name": "FinOps Certified Practitioner",
+      "provider": "FinOps Foundation",
+      "credential_kind": "professional_certification",
+      "status": "unverified",
+      "architect_role": "Core financial accountability, unit economics and value decisions for cloud and AI services.",
+      "roadmap": "FinOps/Practitioner/README.md",
+      "official_url": "https://learn.finops.org/page/finops-certified-practitioner",
+      "price": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "exam-only price not verified: official learning storefront returned HTTP403",
+        "source_url": "https://learn.finops.org/page/finops-certified-practitioner",
+        "verified_on": null,
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "unverified",
+      "additional_costs": "Foundational practitioner route; no mandatory prior credential verified. Do not confuse this with the Professional route, which has separate prerequisites. Current exam eligibility must be confirmed with the official training team because the storefront was inaccessible. Current renewal validity, attempt allowance and renewal fee could not be verified from readable official purchase terms. Do not assume a free renewal, rely on third-party 24-month claims, or count an annual badge year as a lifetime entitlement. Confirm before paying.",
+      "waiver_summary": "An official scholarship-program page was discovered, but its full terms returned HTTP403. No current eligibility, deadline, award coverage or fee waiver was verified. Do not assume training scholarship means exam and renewal are covered.",
+      "waiver_url": "https://learn.finops.org/page/finops-foundation-scholarship-program",
+      "renewal_summary": "Current renewal validity, attempt allowance and renewal fee could not be verified from readable official purchase terms. Do not assume a free renewal, rely on third-party 24-month claims, or count an annual badge year as a lifetime entitlement. Confirm before paying.",
+      "prerequisites_summary": "Foundational practitioner route; no mandatory prior credential verified. Do not confuse this with the Professional route, which has separate prerequisites. Current exam eligibility must be confirmed with the official training team because the storefront was inaccessible.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.finops.org/page/finops-certified-practitioner",
+        "https://www.finops.org/framework/domains/",
+        "https://www.finops.org/framework/phases/",
+        "https://www.finops.org/training-certification/training-faqs/",
+        "https://learn.finops.org/page/finops-foundation-scholarship-program"
+      ]
+    }
+  ]
+}

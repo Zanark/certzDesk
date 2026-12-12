@@ -80,6 +80,15 @@ class CurrencyTests(unittest.TestCase):
         self.assertIn("A paid prerequisite exam is required", rendered)
         self.assertIn("INR for listed fee", rendered)
 
+    def test_knowledge_certificate_is_not_presented_as_professional_certification(self):
+        entry = self.example_entry()
+        entry["credential_kind"] = "knowledge_certificate"
+        rendered = CATALOG.render(
+            [entry], {"observed_on": "2026-12-11", "units_per_eur": self.rates}
+        )
+        self.assertIn("Exam-based knowledge certificate", rendered)
+        self.assertNotIn("Professional certification", rendered)
+
     def test_unreleased_inflight_manifest_is_not_read(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

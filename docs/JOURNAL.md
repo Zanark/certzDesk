@@ -79,6 +79,33 @@ and scored answers before asking for a changed-condition retry. Both roles
 cleared those repairs. Real credential issuance and real learners'
 understanding remain outside what these document checks establish.
 
+That first free batch was pushed as `28a380d`, with the exact remote commit
+verified. The next batch moves into paid platform, security, architecture,
+and cost credentials without treating scholarship announcements as standing
+free offers.
+
+Its novice review exposed a familiar shortcut: a small specialist glossary
+cannot replace a local explanation of the objects an exercise uses. The
+author supplied filled starter traces and cumulative cases across all 16
+routes. A second reading still caught a Kubernetes failure example that
+removed every backend in its conclusion even though a healthy replica could
+remain. The final repair now distinguishes lost capacity from total service
+loss and rebuilds the container, Pod, node, namespace, and permission model
+inside each specialist route that needs it. Both roles cleared the delta.
+
+Source honesty also changes how a route is presented. A blocked FinOps
+storefront is not evidence that an exam is active, retired, or free; its
+availability and price remain unverified. Scholarship deadlines, retake
+coverage, prerequisite experience, and maintenance costs stay beside the
+listed exam fee instead of disappearing behind an attractive headline.
+
+The final table reading caught another place where software could undo careful
+research. CCSK was correctly explained as a knowledge certificate in its
+roadmap, but the original metadata categories forced it into a professional
+certification label. Both reviewers rejected the public headline. Rather
+than hard-code an exception for one name, the catalogue now has a proper
+knowledge-certificate category and a regression case for the distinction.
+
 ## 2026-12-12 - A roadmap has to survive being forgotten
 
 The first independent reading pass made the difference between having a plan

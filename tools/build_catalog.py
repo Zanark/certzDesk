@@ -13,6 +13,7 @@ START = "<!-- CATALOGUE:START -->"
 END = "<!-- CATALOGUE:END -->"
 KINDS = {
     "professional_certification": "Professional certification",
+    "knowledge_certificate": "Exam-based knowledge certificate",
     "course_certificate": "Course certificate",
     "digital_badge": "Digital badge",
     "applied_skills": "Applied skills",

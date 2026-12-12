@@ -58,6 +58,37 @@ credential issuance, and free practical runtime are not verified guarantees.
 The author checked 350 local links; the critic independently parsed eight
 manifests and all 11 illustrated JSON-RPC messages.
 
+### Platform, security, architecture, and cost batch
+
+The independent roles reviewed all 16 routes under LinuxFoundation, HashiCorp,
+Architecture, Security, and FinOps. The first novice pass returned local
+prerequisite recovery, filled starter traces, checkable cumulative cases,
+and four missing mechanism-level exercises. The author added those examples
+and made TOGAF/AIGP retake uncertainty explicit across the reader pages and
+manifests. Source review corrected FinOps availability to unverified rather
+than assuming active or retired, and added the actual 2026 LiFT announcement
+with its inconsistent notification year flagged.
+
+A second novice pass caught two remaining teaching faults: one mislabeled
+replacement does not remove another healthy matching Kubernetes replica,
+and five specialist routes still assumed the Pod/container/node/namespace
+relationship. Six focused repairs corrected the failure conclusion and
+rebuilt those foundations locally, including RBAC in the security route.
+Both roles cleared that final delta.
+
+The batch has 15 paid entries and one unverified public price, not a free
+initial-certification path. Granular TOGAF/CCSK mapping limits, FinOps source
+and booking gaps, and retake uncertainty remain explicit qualifications.
+The critic independently checked five manifests, 307 local links, 96 anchors
+and two YAML parses; the final six-file delta had 60 checked links. These
+are document/fixture checks, not completed Kubernetes or security operations.
+
+Final rendered-row review caught a separate integration error: CCSK's internal
+nearest-category workaround produced a "Professional certification" headline
+despite the source-backed knowledge-certificate distinction. The repair adds
+an explicit knowledge-certificate kind to the manifest contract and renderer,
+with a regression test preventing that public overstatement.
+
 Other provider roadmaps, prices, waiver claims, and their final rendered rows
 remain unreviewed until their own gates close. Do not treat an author report,
 a manifest, or this review procedure as proof of provider approval.
