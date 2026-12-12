@@ -18,8 +18,9 @@ is deferred, not its architecture learning routes. See the
 [pricing contract](PRICING.md). The provider inventory is bounded and dated,
 not a claim to cover every credential worldwide.
 
-The canonical teaching material is the Markdown roadmap collection under
-`Azure`. This is a roadmap-documentation slice, not a request for a separate
+The canonical teaching material is the Markdown roadmap collection in provider
+folders, with [the common architecture route](../ARCHITECT_PATH.md) and
+[coverage boundaries](COVERAGE.md). This is a roadmap-documentation slice, not a request for a separate
 full engineering textbook or a PDF course. No such output is implied. The
 separate development story records how the documentation was created, not the
 learner's certification progress.

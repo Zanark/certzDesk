@@ -6,6 +6,10 @@ for building, explaining, securing, and operating a system.
 
 ## Start here
 
+**Choose a learning sequence:** [Cloud and AI architect route](ARCHITECT_PATH.md).
+It connects the credentials to practical design decisions instead of asking
+you to earn every badge.
+
 **New to cloud computing? Open [Azure: start from zero](Azure/00_START_HERE.md).**
 You do not need an Azure subscription, a credit card, or a booked exam for the
 first activities. The foundational explanations are useful even if you later
@@ -14,6 +18,7 @@ choose another cloud provider.
 | Published material | Current scope | Where to go |
 |---|---|---|
 | Microsoft Azure | Five independently agent-reviewed roadmaps, shared foundations, and revision | [Azure guide](Azure/README.md) |
+| Architecture learning route | Worked design, data/AI evaluation, failure handling, and revision | [Architect path](ARCHITECT_PATH.md) |
 | Research and pricing method | What free means, INR conversion, fee boundaries, and source dates | [Pricing policy](docs/PRICING.md) |
 
 **Expansion in progress, December 12, 2026:** additional cloud architecture,
@@ -67,6 +72,9 @@ when availability, objectives, eligibility, or requirements change.
 - [Revision, restart, and progress method](Azure/REVISION_SYSTEM.md)
 - [Shared sources and research boundaries](Azure/SOURCES.md)
 - [Pricing, free-credential classification, and INR methodology](docs/PRICING.md)
+- [Architecture learning sequence](ARCHITECT_PATH.md)
+- [Provider coverage and selection boundaries](docs/COVERAGE.md)
+- [Catalogue generation and reviewed releases](docs/CATALOGUE_MAINTENANCE.md)
 - [How to maintain and review the roadmaps](docs/README.md)
 - [The documentation's development story](docs/JOURNAL.md)
 

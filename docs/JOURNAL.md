@@ -19,14 +19,29 @@ voucher can expire or leave mandatory fees unpaid. The new pricing policy
 separates those cases and records a dated ECB reference-rate snapshot rather
 than pretending an INR estimate is an Indian checkout quote.
 
-Five disjoint authoring streams now cover major cloud providers, enterprise
+Six disjoint authoring streams now cover major cloud providers, enterprise
 AI/data platforms, platform/security/governance, genuinely free credentials,
-and additional Azure architecture routes. Their work remains subject to
+additional Azure architecture routes, and engineering-ecosystem credentials.
+Their work remains subject to
 independent critic and topic-naive reviews before being described as complete.
 The owner also explicitly authorized frequent coherent commits and pushes,
 asked that the main README remain current, and excluded creating a GitHub
 Project. Credential discovery follows the development manual; credentials and
 private continuity never belong in the public library.
+
+The first coherent milestone was pushed as `db23335`: the already reviewed
+Azure collection, updated main README, research/pricing contract, and dated
+INR methodology. The remote branch was checked against the exact local commit.
+Unfinished provider drafts and private context were not included.
+
+The next review found a less visible pricing failure in the catalogue builder:
+its data model retained renewal and prerequisite costs, but its output did not
+show them. The critic's synthetic example exposed the missing annual fee.
+The renderer now prints both fields explicitly, labels INR as the conversion
+of the listed fee, and has a regression case for the hidden-cost scenario.
+The novice reviewer separately returned two missing teaching steps in the
+common architecture route. Both reviewers cleared the worked failure/retry
+repairs; the chapter was not assumed correct merely because it was long.
 
 ## 2026-12-12 - A roadmap has to survive being forgotten
 

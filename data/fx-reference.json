@@ -1,0 +1,16 @@
+{
+  "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "observed_on": "2026-12-11",
+  "accessed_on": "2026-12-12",
+  "base_currency": "EUR",
+  "units_per_eur": {
+    "EUR": "1",
+    "INR": "100.0040",
+    "USD": "1.0820",
+    "GBP": "0.83505",
+    "CHF": "0.9297",
+    "AUD": "1.6561",
+    "CAD": "1.5524",
+    "SGD": "1.4024"
+  }
+}

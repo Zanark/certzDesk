@@ -1,5 +1,28 @@
 # Azure roadmap review record
 
+## Architecture-library expansion - ongoing
+
+The completed Azure foundation review below is not blanket approval of new
+provider drafts. The expansion uses fresh independent critic and topic-naive
+reviewers and releases only completed, cleared batches.
+
+The first four parent pages (root README, pricing policy, maintenance contract,
+and journal update) cleared both roles before publication in `db23335`.
+The common architecture route then received two novice findings: undefined
+failure-design vocabulary and retry/payment questions without explained
+feedback. Both were repaired with worked examples and independently cleared.
+
+The critic found a separate catalogue-rendering defect: mandatory maintenance
+and prerequisite fields were validated but absent from the table. The repair
+renders both explicitly and labels INR as the conversion of the listed fee,
+not the entire credential path. Both roles cleared the repaired cost display.
+The seven-test suite includes that scenario, final-only FX rounding, and a
+malformed in-flight manifest excluded by the explicit release list.
+
+Provider roadmaps, prices, waiver claims, and the final expanded table remain
+unreviewed until their own gates close. Do not treat an author report, a
+manifest, or this review procedure as proof of provider approval.
+
 ## Scope
 
 The first documentation pass covers the root and provider READMEs, Azure shared

@@ -1,0 +1,61 @@
+# Maintain the catalogue without publishing unfinished research
+
+[Library](../README.md) | [Pricing rules](PRICING.md) | [Coverage](COVERAGE.md)
+
+The provider folders contain the teaching. Their `catalogue.json` files carry
+structured identity, status, fee, waiver, prerequisite, and renewal evidence.
+The [frozen FX snapshot](../data/fx-reference.json) supplies the dated INR
+conversion. Neither a manifest nor a passing script proves its claims true.
+
+## Release a coherent reviewed batch
+
+1. Finish each credential's README, ROADMAP, and SOURCES. Verify official
+   availability, syllabus, fees, mandatory extras, and waiver conditions.
+2. Obtain separate critic and topic-naive reviews. Repair blocking findings
+   and re-review the changed teaching, costs, answers, and affected navigation.
+3. Add only cleared provider manifest paths to
+   [the release list](../data/catalogue-release.json). Keep already published
+   routes; do not silently drop the original Azure collection when generating
+   the first expanded table.
+4. Generate the table, check its reader-visible meaning, and update the
+   README's introductory counts/provider navigation to match the actual batch.
+5. Commit a coherent public-safe milestone and push using the approved manual
+   credential runner and verified Zanark identity. Verify the exact remote ref.
+
+The release list is an editorial control, not authentication or proof that
+review happened. Record the actual review in the review receipt. A manifest
+being present on disk must not automatically put unfinished content in the
+published README.
+
+## Local commands
+
+Run from the repository root with Python's standard library:
+
+```powershell
+python -m unittest discover -s tests -p test_catalog.py
+python tools\build_catalog.py
+python tools\build_catalog.py --check
+git --no-pager diff --check
+```
+
+The foundation README table is maintained manually until the first reviewed
+provider manifest release. With an empty release list, the builder deliberately
+fails instead of inventing an empty or successful-looking catalogue.
+
+Generation replaces only the `CATALOGUE:START` / `CATALOGUE:END` region in the
+main README. `--check` does not write: it fails if the generated table differs.
+Malformed manifests, duplicate IDs, missing credential files, unsupported
+currencies, and inconsistent zero/paid amounts must fail explicitly.
+
+## What the checks do not prove
+
+Decimal arithmetic and the frozen rate can make a conversion reproducible.
+They cannot establish a provider's Indian checkout fee or a learner's waiver
+eligibility. Review the rendered rows: the INR column converts the **listed
+fee only**; additional mandatory costs, prerequisites, and renewal appear
+separately and may change the actual path budget.
+
+The focused regression suite checks conversion rounding, zero fees, invalid
+amounts, missing prices, preservation of mandatory cost fields, and exclusion
+of an unfinished, unreleased manifest. It is not a live payment or scholarship
+test. No GitHub Project is created or required for this repository.
