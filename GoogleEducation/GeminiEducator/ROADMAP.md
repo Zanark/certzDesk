@@ -1,5 +1,67 @@
 # Gemini Educator: assistance with retained teacher judgment
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local capsule"]
+    R02["Official guide → stages (36 objectives)"]
+    R03["Worked fictional lesson"]
+    R04["Changed-condition retry"]
+    R05["Cumulative questions / explained answers"]
+    R06["Returning-reader revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-capsule"
+    click R02 "#official-guide--stages-36-objectives"
+    click R03 "#worked-fictional-lesson"
+    click R04 "#changed-condition-retry"
+    click R05 "#cumulative-questions--explained-answers"
+    click R06 "#returning-reader-revision"
+```
+
+**Text route and direct section links:**
+
+1. [Local capsule](#local-capsule)
+2. [Official guide → stages (36 objectives)](#official-guide--stages-36-objectives)
+3. [Worked fictional lesson](#worked-fictional-lesson)
+4. [Changed-condition retry](#changed-condition-retry)
+5. [Cumulative questions / explained answers](#cumulative-questions--explained-answers)
+6. [Returning-reader revision](#returning-reader-revision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local capsule
 
 **Generative AI** produces new text/media from learned patterns. An **LLM**, or large language model, generates language; fluency is not proof of truth. A **prompt** states what you want and the relevant constraints. **Grounding** supplies source material; it reduces unsupported answers but cannot guarantee correctness. A **hallucination** is a plausible unsupported/fabricated claim. **Bias** is a systematic skew that can unfairly affect people or conclusions. **Human-in-the-loop** means a responsible person reviews before a consequential action.

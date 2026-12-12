@@ -2,6 +2,88 @@
 
 [Credential/cost boundary](README.md) · [Sources](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Outcome and route<br/>Local refresher"]
+    R02["Blueprint-to-teaching map<br/>Stage 1 — Fundamentals of Kyverno — 18%"]
+    R03["Stage 2 — Installation, Configuration, and Upgrades — 18%<br/>Stage 3 — Kyverno CLI — 12%"]
+    R04["Stage 4 — Applying Policies — 10%<br/>Stage 5 — Writing Policies — 32%"]
+    R05["Stage 6 — Policy Management — 10%<br/>Worked decision — trace before choosing"]
+    R06["Changed-condition retry<br/>Original exercises — attempt before answers"]
+    R07["No-spend practice<br/>Revision and local returning-reader route"]
+    R08["Study pacing and readiness evidence<br/>Explained answers"]
+    R09["Cross-roadmap retrieval"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> R09
+    R09 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#outcome-and-route"
+    click R02 "#blueprint-to-teaching-map"
+    click R03 "#stage-2--installation-configuration-and-upgrades--18"
+    click R04 "#stage-4--applying-policies--10"
+    click R05 "#stage-6--policy-management--10"
+    click R06 "#changed-condition-retry"
+    click R07 "#no-spend-practice"
+    click R08 "#study-pacing-and-readiness-evidence"
+    click R09 "#cross-roadmap-retrieval"
+```
+
+**Text route and direct section links:**
+
+1. [Outcome and route](#outcome-and-route)
+2. [Local refresher](#local-refresher)
+3. [Blueprint-to-teaching map](#blueprint-to-teaching-map)
+4. [Stage 1 — Fundamentals of Kyverno — 18%](#stage-1--fundamentals-of-kyverno--18)
+5. [Stage 2 — Installation, Configuration, and Upgrades — 18%](#stage-2--installation-configuration-and-upgrades--18)
+6. [Stage 3 — Kyverno CLI — 12%](#stage-3--kyverno-cli--12)
+7. [Stage 4 — Applying Policies — 10%](#stage-4--applying-policies--10)
+8. [Stage 5 — Writing Policies — 32%](#stage-5--writing-policies--32)
+9. [Stage 6 — Policy Management — 10%](#stage-6--policy-management--10)
+10. [Worked decision — trace before choosing](#worked-decision--trace-before-choosing)
+11. [Changed-condition retry](#changed-condition-retry)
+12. [Original exercises — attempt before answers](#original-exercises--attempt-before-answers)
+13. [No-spend practice](#no-spend-practice)
+14. [Revision and local returning-reader route](#revision-and-local-returning-reader-route)
+15. [Study pacing and readiness evidence](#study-pacing-and-readiness-evidence)
+16. [Explained answers](#explained-answers)
+17. [Cross-roadmap retrieval](#cross-roadmap-retrieval)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Outcome and route
 
 You should be able to explain and defend specialist Kubernetes policy-as-code for governed, repeatable AI-platform delivery. The route goes from vocabulary to decisions, then changed-condition reasoning and independent retrieval. It does not award the provider credential.

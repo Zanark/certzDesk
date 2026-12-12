@@ -1,5 +1,67 @@
 # Healthcare AI — nonclinical assistance with a hard data boundary
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local prerequisite / refresher capsule"]
+    R02["Complete four-course outcome map"]
+    R03["Supplied fictional records and policy"]
+    R04["Changed-condition retries"]
+    R05["Cumulative exercise with explained answers"]
+    R06["Days 1/7/30 and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-prerequisite--refresher-capsule"
+    click R02 "#complete-four-course-outcome-map"
+    click R03 "#supplied-fictional-records-and-policy"
+    click R04 "#changed-condition-retries"
+    click R05 "#cumulative-exercise-with-explained-answers"
+    click R06 "#days-1730-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Local prerequisite / refresher capsule](#local-prerequisite--refresher-capsule)
+2. [Complete four-course outcome map](#complete-four-course-outcome-map)
+3. [Supplied fictional records and policy](#supplied-fictional-records-and-policy)
+4. [Changed-condition retries](#changed-condition-retries)
+5. [Cumulative exercise with explained answers](#cumulative-exercise-with-explained-answers)
+6. [Days 1/7/30 and readiness](#days-1730-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local prerequisite / refresher capsule
 
 **Protected/personal health information** can identify a person and reveal health-related information. Removing a name alone does not reliably anonymize a record. **Institutional approval** means the organization authorizes a particular environment and use, not merely that a product advertises compliance. **Clinical judgment** belongs to qualified professionals; a text model's explanation is not diagnosis or treatment.

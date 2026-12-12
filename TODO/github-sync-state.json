@@ -64,6 +64,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABn2zY4w",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ53nA",
       "last_verified_body_sha256": "e12aad3842d91378857661f6f7b8b135230f02585d50a2659983af43845e8790"
+    },
+    {
+      "id": "certz-07-visual-roadmaps",
+      "path": "TODO/07_VISUAL_ROADMAPS.todo",
+      "issue_number": 6,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/6",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABn39fPQ",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ69dI",
+      "last_verified_body_sha256": "a13d75701b395439aff7e2ea5de6579291b6fb0fe593b34e2fc095ebb028d92b"
     }
   ],
   "last_verified_on": "2026-12-13"

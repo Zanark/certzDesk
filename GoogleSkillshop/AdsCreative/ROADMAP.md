@@ -1,5 +1,67 @@
 # Creative: make the message clear, then test the right outcome
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Prerequisite capsule"]
+    R02["1. Official objective/module map"]
+    R03["2. Worked scenario: honest creative at a fixed offer"]
+    R04["3. Changed-condition retry"]
+    R05["4. Mixed-stage questions and explained answers"]
+    R06["5. Revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-prerequisite-capsule"
+    click R02 "#1-official-objectivemodule-map"
+    click R03 "#2-worked-scenario-honest-creative-at-a-fixed-offer"
+    click R04 "#3-changed-condition-retry"
+    click R05 "#4-mixed-stage-questions-and-explained-answers"
+    click R06 "#5-revision"
+```
+
+**Text route and direct section links:**
+
+1. [0. Prerequisite capsule](#0-prerequisite-capsule)
+2. [1. Official objective/module map](#1-official-objectivemodule-map)
+3. [2. Worked scenario: honest creative at a fixed offer](#2-worked-scenario-honest-creative-at-a-fixed-offer)
+4. [3. Changed-condition retry](#3-changed-condition-retry)
+5. [4. Mixed-stage questions and explained answers](#4-mixed-stage-questions-and-explained-answers)
+6. [5. Revision](#5-revision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Prerequisite capsule
 
 **Creative** means the ad's message, image/video, sound and call to action. An **asset** is a supplied component, not necessarily the complete rendered ad. A **call to action** tells the intended next step. An **experiment** changes a defined factor while controlling other relevant conditions; a before/after comparison alone is weaker causal evidence. **Conversion rate** is accepted actions divided by a named denominator, not an unqualified percentage.

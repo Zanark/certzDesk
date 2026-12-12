@@ -1,5 +1,71 @@
 # A schedule is a model of promises and constraints
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local prerequisite and refresher"]
+    R02["Actual course-to-outcome map"]
+    R03["Starter fixture: a fictional reporting pilot"]
+    R04["Annotated worked example"]
+    R05["Changed-condition retry"]
+    R06["Cumulative mixed-stage exercise"]
+    R07["Days 1/7/30 and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-prerequisite-and-refresher"
+    click R02 "#actual-course-to-outcome-map"
+    click R03 "#starter-fixture-a-fictional-reporting-pilot"
+    click R04 "#annotated-worked-example"
+    click R05 "#changed-condition-retry"
+    click R06 "#cumulative-mixed-stage-exercise"
+    click R07 "#days-1730-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Local prerequisite and refresher](#local-prerequisite-and-refresher)
+2. [Actual course-to-outcome map](#actual-course-to-outcome-map)
+3. [Starter fixture: a fictional reporting pilot](#starter-fixture-a-fictional-reporting-pilot)
+4. [Annotated worked example](#annotated-worked-example)
+5. [Changed-condition retry](#changed-condition-retry)
+6. [Cumulative mixed-stage exercise](#cumulative-mixed-stage-exercise)
+7. [Days 1/7/30 and readiness](#days-1730-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local prerequisite and refresher
 
 A **project** is bounded work producing a defined outcome; **operations** keep an ongoing service running. **Scope** defines included work and exclusions. A **stakeholder** is affected by or can affect the project; the **sponsor** authorizes major business decisions. A **deliverable** is an output; an **acceptance criterion** says how it is approved.

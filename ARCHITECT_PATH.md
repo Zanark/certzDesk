@@ -15,27 +15,87 @@ Certification can help structure learning; it does not demonstrate all of this.
 
 ## The route in one picture
 
+**Read from top to bottom.** Start at 1, follow the arrows, and choose only one
+cloud branch at 3. The other three branches are optional alternatives, not extra
+prerequisites. These are learning checkpoints, not exam-eligibility gates.
+
+<details>
+<summary>Flowchart source and revision loops (Mermaid)</summary>
+
 ```mermaid
 flowchart TD
-    A["Explain a request, data, identity, and a bill"]
-    B["Earn a relevant free learning credential and explain its limits"]
-    C["Learn one primary cloud and design an ordinary application"]
-    D["Learn data and AI: retrieval, evaluation, and uncertainty"]
-    E["Make delivery, permissions, failure handling, and cost explicit"]
-    F["Defend a complete architecture with evidence"]
-    G["Choose a paid specialist or architect credential only for a real gap"]
+    accTitle: Beginner route from zero to a cloud and AI architecture
+    accDescr: Read top to bottom through seven stages. Learn vocabulary, then IBM AI, IBM Data and Cisco Networking in that order. Choose one of four optional cloud branches and rejoin for data and AI, operational controls and a capstone. Recall and repair at every handoff. Return to a missed concept if a checkpoint fails. Pay for a credential only for an identified gap.
+    A["1. Start from zero<br/>Draw a user, application, data and permissions"]
+    B["2. Free foundations, in order<br/>IBM AI → IBM Data → Cisco Networking"]
+    C{"3. Choose ONE primary cloud<br/>Each branch is an optional alternative"}
+    AZ["Azure<br/>Ordinary application first"]
+    AWS["AWS<br/>Ordinary application first"]
+    GC["Google Cloud<br/>Ordinary application first"]
+    OCI["Oracle<br/>Ordinary application first"]
+    D["4. Data and AI reasoning<br/>Check sources, access, retrieval and answers"]
+    E["5. Operational controls<br/>Permissions, delivery, recovery, time and cost"]
+    F["6. Capstone<br/>Explain the design and test a changed condition"]
+    G{"7. Is there a specific remaining gap?"}
+    H["No exam needed now<br/>Keep improving the project and revising"]
+    I["Optional credential for that gap<br/>Check sources, eligibility and total cost first"]
+    R["Short-memory loop at EVERY handoff<br/>Recall → compare → repair only the missed topic<br/>Keep one revision queue and a four-line carry-forward card"]
     A --> B
     B --> C
-    C --> D
+    C --> AZ
+    C --> AWS
+    C --> GC
+    C --> OCI
+    AZ --> D
+    AWS --> D
+    GC --> D
+    OCI --> D
     D --> E
     E --> F
-    F --> G
+    F -->|"Can explain the choices"| G
+    F -. "Missing explanation: revisit only that topic" .-> R
+    R -. "Retry after the targeted repair" .-> F
+    G -->|"No"| H
+    G -->|"Yes; paid only if justified"| I
 ```
 
-Text alternative: foundations first, then a useful free milestone, one primary
-cloud, data/AI reasoning, operational controls, and an explained capstone.
-Pay for a credential when it contributes to that route, not because it appears
-next in an alphabetically sorted provider list.
+</details>
+
+**Linked route / text alternative:**
+
+1. **Start from zero:** [learn the vocabulary](#0-learn-the-smallest-complete-vocabulary)
+   and draw the first paper system. Explain who may read or change its data.
+2. **Free foundations in this order:**
+   [IBM AI](IBM/AIFundamentals/README.md) →
+   [IBM Data](IBM/DataFundamentals/README.md) →
+   [Cisco Networking](Cisco/NetworkingBasics/README.md).
+   Carry forward one AI limitation, one data-quality check, and one request path.
+   These are free assessment/issuance badges, not mandatory professional exams;
+   check account eligibility and keep optional infrastructure costs separate.
+3. **Choose ONE primary cloud:** [Azure](Azure/README.md),
+   [AWS](AWS/README.md), [Google Cloud](GoogleCloud/README.md), or
+   [Oracle](Oracle/README.md). Each is an optional alternative to the others.
+   [Design an ordinary application first](#2-choose-one-primary-cloud-before-collecting-cloud-badges);
+   explain what happens when its application or database fails.
+4. **Reason about data and AI:** [check sources and access](#3-understand-the-data-before-choosing-a-model),
+   then [evaluate retrieval and answers separately](#4-evaluate-the-mechanism-you-actually-changed).
+   Try a missing-policy question and explain when the assistant should abstain.
+5. **Add operational controls:** [bound actions and permissions](#5-design-the-boundary-around-actions),
+   then [plan failures, time and cost](#6-put-numbers-and-failure-behavior-into-the-design).
+   Explain a safe timeout response before adding more tools.
+6. **Defend a capstone:** [assemble the evidence package](#7-defend-a-capstone-before-buying-the-next-exam).
+   Compare with a simpler design and retry after changing one assumption.
+7. **Choose the next gap, not the next badge:** use the
+   [catalogue](README.md) and [cost rules](docs/PRICING.md) only if a credential
+   helps a specific remaining need. Paid study or an exam is optional; continuing
+   the project without another credential is a valid outcome.
+
+**Short-memory checkpoint at every arrow:** close the notes, redraw the last
+request path, and explain one "why." Compare with the worked answer; if stuck,
+repair only that concept and try a smaller fresh example before continuing.
+Keep the four-line carry-forward card below and
+[one adjustable revision queue](Azure/REVISION_SYSTEM.md). After a break,
+[rebuild the essentials](#returning-after-a-break), not the entire library.
 
 ## 0. Learn the smallest complete vocabulary
 

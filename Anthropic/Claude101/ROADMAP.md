@@ -5,6 +5,79 @@
 > Award type: **digital_badge**. This is an original teaching route based on the public
 > scope cited below, not an exam dump or a substitute for issuer-required assessment.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Zero-to-start and returning-reader refresh<br/>Local prerequisite bridge — one concrete model"]
+    R02["Public skills/outcomes → substantive teaching<br/>Stage 1 — First conversation and prompting"]
+    R03["Stage 2 — Refinement and AI Fluency<br/>Stage 3 — Chat, handoff and coding"]
+    R04["Stage 4 — Projects, skills and artifacts<br/>Stage 5 — Connected tools and role-based use"]
+    R05["Annotated worked scenario — reason before choosing a tool<br/>Changed-condition retry — do not memorize the first answer"]
+    R06["Practice with explained feedback<br/>Safe no-spend practice and actual award boundary"]
+    R07["Revision system — recall, repair, transfer<br/>Readiness and handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#zero-to-start-and-returning-reader-refresh"
+    click R02 "#public-skillsoutcomes--substantive-teaching"
+    click R03 "#stage-2--refinement-and-ai-fluency"
+    click R04 "#stage-4--projects-skills-and-artifacts"
+    click R05 "#annotated-worked-scenario--reason-before-choosing-a-tool"
+    click R06 "#practice-with-explained-feedback"
+    click R07 "#revision-system--recall-repair-transfer"
+```
+
+**Text route and direct section links:**
+
+1. [Zero-to-start and returning-reader refresh](#zero-to-start-and-returning-reader-refresh)
+2. [Local prerequisite bridge — one concrete model](#local-prerequisite-bridge--one-concrete-model)
+3. [Public skills/outcomes → substantive teaching](#public-skillsoutcomes--substantive-teaching)
+4. [Stage 1 — First conversation and prompting](#stage-1--first-conversation-and-prompting)
+5. [Stage 2 — Refinement and AI Fluency](#stage-2--refinement-and-ai-fluency)
+6. [Stage 3 — Chat, handoff and coding](#stage-3--chat-handoff-and-coding)
+7. [Stage 4 — Projects, skills and artifacts](#stage-4--projects-skills-and-artifacts)
+8. [Stage 5 — Connected tools and role-based use](#stage-5--connected-tools-and-role-based-use)
+9. [Annotated worked scenario — reason before choosing a tool](#annotated-worked-scenario--reason-before-choosing-a-tool)
+10. [Changed-condition retry — do not memorize the first answer](#changed-condition-retry--do-not-memorize-the-first-answer)
+11. [Practice with explained feedback](#practice-with-explained-feedback)
+12. [Safe no-spend practice and actual award boundary](#safe-no-spend-practice-and-actual-award-boundary)
+13. [Revision system — recall, repair, transfer](#revision-system--recall-repair-transfer)
+14. [Readiness and handoff](#readiness-and-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Zero-to-start and returning-reader refresh
 
 No AI experience is required. The course specifies a Claude account on any plan, including Free; this guide's first exercise needs only paper or a text editor.

@@ -4,6 +4,88 @@
 
 [Overview](README.md) · [Sources](SOURCES.md) · [Azure start here](../00_START_HERE.md) · [Revision system](../REVISION_SYSTEM.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["How to use this route<br/>Cloud safety gate"]
+    R02["Stage 0 - Your first session<br/>Stage 1 - Computing, Python and requests"]
+    R03["Stage 2 - What AI should and should not do<br/>Stage 3 - Design Foundry, identity, deployment and guardrails"]
+    R04["Stage 4 - Build a grounded generative application<br/>Stage 5 - Turn a chat into a guarded agent"]
+    R05["Stage 6 - Images, video and visual safety<br/>Stage 7 - Documents, search ingestion and structured extraction"]
+    R06["Stage 8 - Text, translation and speech<br/>Stage 9 - Evaluate, optimize and operate"]
+    R07["Stage 10 - Historical AI-102 service workshop<br/>Stage 11 - Capstone: a safe repair-desk assistant"]
+    R08["Stage 12 - Revision, original questions and readiness<br/>Current AI-103 objective map"]
+    R09["Historical AI-102 objective map"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> R09
+    R09 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#how-to-use-this-route"
+    click R02 "#stage-0---your-first-session"
+    click R03 "#stage-2---what-ai-should-and-should-not-do"
+    click R04 "#stage-4---build-a-grounded-generative-application"
+    click R05 "#stage-6---images-video-and-visual-safety"
+    click R06 "#stage-8---text-translation-and-speech"
+    click R07 "#stage-10---historical-ai-102-service-workshop"
+    click R08 "#stage-12---revision-original-questions-and-readiness"
+    click R09 "#historical-ai-102-objective-map"
+```
+
+**Text route and direct section links:**
+
+1. [How to use this route](#how-to-use-this-route)
+2. [Cloud safety gate](#cloud-safety-gate)
+3. [Stage 0 - Your first session](#stage-0---your-first-session)
+4. [Stage 1 - Computing, Python and requests](#stage-1---computing-python-and-requests)
+5. [Stage 2 - What AI should and should not do](#stage-2---what-ai-should-and-should-not-do)
+6. [Stage 3 - Design Foundry, identity, deployment and guardrails](#stage-3---design-foundry-identity-deployment-and-guardrails)
+7. [Stage 4 - Build a grounded generative application](#stage-4---build-a-grounded-generative-application)
+8. [Stage 5 - Turn a chat into a guarded agent](#stage-5---turn-a-chat-into-a-guarded-agent)
+9. [Stage 6 - Images, video and visual safety](#stage-6---images-video-and-visual-safety)
+10. [Stage 7 - Documents, search ingestion and structured extraction](#stage-7---documents-search-ingestion-and-structured-extraction)
+11. [Stage 8 - Text, translation and speech](#stage-8---text-translation-and-speech)
+12. [Stage 9 - Evaluate, optimize and operate](#stage-9---evaluate-optimize-and-operate)
+13. [Stage 10 - Historical AI-102 service workshop](#stage-10---historical-ai-102-service-workshop)
+14. [Stage 11 - Capstone: a safe repair-desk assistant](#stage-11---capstone-a-safe-repair-desk-assistant)
+15. [Stage 12 - Revision, original questions and readiness](#stage-12---revision-original-questions-and-readiness)
+16. [Current AI-103 objective map](#current-ai-103-objective-map)
+17. [Historical AI-102 objective map](#historical-ai-102-objective-map)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## How to use this route
 
 This is a self-contained learning sequence, not a list of exams to buy. Read the explanations, make the small artifact, then pass the exit gate **without looking**. Azure/AI foundational material is optional support; neither AZ-900 nor an AI fundamentals exam is required by this route.

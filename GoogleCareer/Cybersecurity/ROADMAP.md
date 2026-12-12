@@ -1,5 +1,71 @@
 # From suspicious event to bounded response
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local capsule: words before tools"]
+    R02["Actual course-to-outcome map"]
+    R03["Starter fixture and authority contract"]
+    R04["Annotated worked example"]
+    R05["Changed-condition retry"]
+    R06["Cumulative mixed-stage exercise"]
+    R07["Retrieval, questions and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-capsule-words-before-tools"
+    click R02 "#actual-course-to-outcome-map"
+    click R03 "#starter-fixture-and-authority-contract"
+    click R04 "#annotated-worked-example"
+    click R05 "#changed-condition-retry"
+    click R06 "#cumulative-mixed-stage-exercise"
+    click R07 "#retrieval-questions-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Local capsule: words before tools](#local-capsule-words-before-tools)
+2. [Actual course-to-outcome map](#actual-course-to-outcome-map)
+3. [Starter fixture and authority contract](#starter-fixture-and-authority-contract)
+4. [Annotated worked example](#annotated-worked-example)
+5. [Changed-condition retry](#changed-condition-retry)
+6. [Cumulative mixed-stage exercise](#cumulative-mixed-stage-exercise)
+7. [Retrieval, questions and readiness](#retrieval-questions-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local capsule: words before tools
 
 An **asset** is something valuable; a **threat** could harm it; a **vulnerability** is a weakness; **risk** combines likelihood and impact. A **control** reduces risk. **Least privilege** gives only the access needed. **IAM** means identity and access management: managing who can do what to which resources.

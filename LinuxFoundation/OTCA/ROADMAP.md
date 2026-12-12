@@ -5,6 +5,72 @@
 Four stages map all **4 official domains / 20 competency bullets**. Percentages are18/46/26/10.
 Everything below can be completed in an existing text editor or on paper.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Prerequisite capsule"]
+    R02["Supplied synthetic dataset"]
+    R03["1. Fundamentals of Observability — 18%, four bullets"]
+    R04["2. OpenTelemetry API and SDK — 46%, seven bullets"]
+    R05["3. OpenTelemetry Collector — 26%, five bullets"]
+    R06["4. Maintaining and Debugging Observability Pipelines — 10%, four bullets"]
+    R07["Cumulative case and revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-prerequisite-capsule"
+    click R02 "#supplied-synthetic-dataset"
+    click R03 "#1-fundamentals-of-observability--18-four-bullets"
+    click R04 "#2-opentelemetry-api-and-sdk--46-seven-bullets"
+    click R05 "#3-opentelemetry-collector--26-five-bullets"
+    click R06 "#4-maintaining-and-debugging-observability-pipelines--10-four-bullets"
+    click R07 "#cumulative-case-and-revision"
+```
+
+**Text route and direct section links:**
+
+1. [0. Prerequisite capsule](#0-prerequisite-capsule)
+2. [Supplied synthetic dataset](#supplied-synthetic-dataset)
+3. [1. Fundamentals of Observability — 18%, four bullets](#1-fundamentals-of-observability--18-four-bullets)
+4. [2. OpenTelemetry API and SDK — 46%, seven bullets](#2-opentelemetry-api-and-sdk--46-seven-bullets)
+5. [3. OpenTelemetry Collector — 26%, five bullets](#3-opentelemetry-collector--26-five-bullets)
+6. [4. Maintaining and Debugging Observability Pipelines — 10%, four bullets](#4-maintaining-and-debugging-observability-pipelines--10-four-bullets)
+7. [Cumulative case and revision](#cumulative-case-and-revision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Prerequisite capsule
 
 A **process** is a running program; an **endpoint** is an address and port it accepts messages on.

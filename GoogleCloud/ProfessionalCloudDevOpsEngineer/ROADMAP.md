@@ -7,6 +7,83 @@ Weights below refer to the inspected standard content blueprint, not a guarantee
 the number of questions on any form or beta. Google weights are approximate; rounded
 totals need not equal 100%. Provider material can change.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Start here: ten-minute local refresher<br/>Prerequisites rebuilt for this role"]
+    R02["Prerequisite recovery — supplied mechanism, not assumed memory<br/>How to study a stage without mistaking reading for learning"]
+    R03["Blueprint-to-learning map<br/>Stage 1 — Bootstrapping and maintaining a Google Cloud organization"]
+    R04["Stage 2 — Building and implementing CI/CD pipelines<br/>Stage 3 — Applying site reliability engineering practices"]
+    R05["Stage 4 — Implementing observability practices and troubleshooting issues<br/>Stage 5 — Optimizing performance and cost"]
+    R06["Worked case — decisions in sequence<br/>Supplied mechanism fixture — cumulative case and explained results"]
+    R07["Practice questions with explained answers<br/>Revision, retention and readiness"]
+    R08["Optional no-spend practice and stop conditions<br/>Cross-roadmap handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#start-here-ten-minute-local-refresher"
+    click R02 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
+    click R03 "#blueprint-to-learning-map"
+    click R04 "#stage-2--building-and-implementing-cicd-pipelines"
+    click R05 "#stage-4--implementing-observability-practices-and-troubleshooting-issues"
+    click R06 "#worked-case--decisions-in-sequence"
+    click R07 "#practice-questions-with-explained-answers"
+    click R08 "#optional-no-spend-practice-and-stop-conditions"
+```
+
+**Text route and direct section links:**
+
+1. [Start here: ten-minute local refresher](#start-here-ten-minute-local-refresher)
+2. [Prerequisites rebuilt for this role](#prerequisites-rebuilt-for-this-role)
+3. [Prerequisite recovery — supplied mechanism, not assumed memory](#prerequisite-recovery--supplied-mechanism-not-assumed-memory)
+4. [How to study a stage without mistaking reading for learning](#how-to-study-a-stage-without-mistaking-reading-for-learning)
+5. [Blueprint-to-learning map](#blueprint-to-learning-map)
+6. [Stage 1 — Bootstrapping and maintaining a Google Cloud organization](#stage-1--bootstrapping-and-maintaining-a-google-cloud-organization)
+7. [Stage 2 — Building and implementing CI/CD pipelines](#stage-2--building-and-implementing-cicd-pipelines)
+8. [Stage 3 — Applying site reliability engineering practices](#stage-3--applying-site-reliability-engineering-practices)
+9. [Stage 4 — Implementing observability practices and troubleshooting issues](#stage-4--implementing-observability-practices-and-troubleshooting-issues)
+10. [Stage 5 — Optimizing performance and cost](#stage-5--optimizing-performance-and-cost)
+11. [Worked case — decisions in sequence](#worked-case--decisions-in-sequence)
+12. [Supplied mechanism fixture — cumulative case and explained results](#supplied-mechanism-fixture--cumulative-case-and-explained-results)
+13. [Practice questions with explained answers](#practice-questions-with-explained-answers)
+14. [Revision, retention and readiness](#revision-retention-and-readiness)
+15. [Optional no-spend practice and stop conditions](#optional-no-spend-practice-and-stop-conditions)
+16. [Cross-roadmap handoff](#cross-roadmap-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
 
 ## Start here: ten-minute local refresher
 

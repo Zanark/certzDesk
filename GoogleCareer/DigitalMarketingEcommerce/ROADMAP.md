@@ -1,5 +1,71 @@
 # Measure value without confusing clicks, sales and permission
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local prerequisite and refresher"]
+    R02["Actual course-to-outcome map"]
+    R03["Starter fixture: fictional campaign worksheet"]
+    R04["Worked example and intermediate outcomes"]
+    R05["Changed-condition retry"]
+    R06["Cumulative mixed-stage exercise"]
+    R07["Days 1/7/30 and explained checks"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-prerequisite-and-refresher"
+    click R02 "#actual-course-to-outcome-map"
+    click R03 "#starter-fixture-fictional-campaign-worksheet"
+    click R04 "#worked-example-and-intermediate-outcomes"
+    click R05 "#changed-condition-retry"
+    click R06 "#cumulative-mixed-stage-exercise"
+    click R07 "#days-1730-and-explained-checks"
+```
+
+**Text route and direct section links:**
+
+1. [Local prerequisite and refresher](#local-prerequisite-and-refresher)
+2. [Actual course-to-outcome map](#actual-course-to-outcome-map)
+3. [Starter fixture: fictional campaign worksheet](#starter-fixture-fictional-campaign-worksheet)
+4. [Worked example and intermediate outcomes](#worked-example-and-intermediate-outcomes)
+5. [Changed-condition retry](#changed-condition-retry)
+6. [Cumulative mixed-stage exercise](#cumulative-mixed-stage-exercise)
+7. [Days 1/7/30 and explained checks](#days-1730-and-explained-checks)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local prerequisite and refresher
 
 A **channel** is a route to reach people, such as search or email. A **funnel** describes steps toward a desired outcome, not a promise everyone will buy. **SEO** (search engine optimization) improves discoverability; an ad buys placement/traffic under a platform's rules.

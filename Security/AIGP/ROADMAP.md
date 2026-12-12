@@ -2,6 +2,83 @@
 
 [Credential/cost boundary](README.md) · [Sources](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Outcome and route<br/>Local refresher"]
+    R02["Blueprint-to-teaching map<br/>Stage 1 — Domain I, I.A–I.C / Foundations of AI governance"]
+    R03["Stage 2 — Domain II, II.A–II.D / Laws, standards and frameworks<br/>Stage 3 — Domain III, III.A–III.C / Governing AI development"]
+    R04["Stage 4 — Domain IV, IV.A–IV.C / Governing deployment and use<br/>Worked decision — trace before choosing"]
+    R05["Changed-condition retry<br/>Original exercises — attempt before answers"]
+    R06["No-spend practice<br/>Revision and local returning-reader route"]
+    R07["Study pacing and readiness evidence<br/>Explained answers"]
+    R08["Cross-roadmap retrieval"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#outcome-and-route"
+    click R02 "#blueprint-to-teaching-map"
+    click R03 "#stage-2--domain-ii-iiaiid--laws-standards-and-frameworks"
+    click R04 "#stage-4--domain-iv-ivaivc--governing-deployment-and-use"
+    click R05 "#changed-condition-retry"
+    click R06 "#no-spend-practice"
+    click R07 "#study-pacing-and-readiness-evidence"
+    click R08 "#cross-roadmap-retrieval"
+```
+
+**Text route and direct section links:**
+
+1. [Outcome and route](#outcome-and-route)
+2. [Local refresher](#local-refresher)
+3. [Blueprint-to-teaching map](#blueprint-to-teaching-map)
+4. [Stage 1 — Domain I, I.A–I.C / Foundations of AI governance](#stage-1--domain-i-iaic--foundations-of-ai-governance)
+5. [Stage 2 — Domain II, II.A–II.D / Laws, standards and frameworks](#stage-2--domain-ii-iiaiid--laws-standards-and-frameworks)
+6. [Stage 3 — Domain III, III.A–III.C / Governing AI development](#stage-3--domain-iii-iiiaiiic--governing-ai-development)
+7. [Stage 4 — Domain IV, IV.A–IV.C / Governing deployment and use](#stage-4--domain-iv-ivaivc--governing-deployment-and-use)
+8. [Worked decision — trace before choosing](#worked-decision--trace-before-choosing)
+9. [Changed-condition retry](#changed-condition-retry)
+10. [Original exercises — attempt before answers](#original-exercises--attempt-before-answers)
+11. [No-spend practice](#no-spend-practice)
+12. [Revision and local returning-reader route](#revision-and-local-returning-reader-route)
+13. [Study pacing and readiness evidence](#study-pacing-and-readiness-evidence)
+14. [Explained answers](#explained-answers)
+15. [Cross-roadmap retrieval](#cross-roadmap-retrieval)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Outcome and route
 
 You should be able to explain and defend core AI lifecycle governance: rights, accountability, evaluation and ongoing use; not a model-building or security-engineering qualification. The route goes from vocabulary to decisions, then changed-condition reasoning and independent retrieval. It does not award the provider credential.

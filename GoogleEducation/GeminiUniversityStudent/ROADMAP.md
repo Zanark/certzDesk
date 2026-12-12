@@ -1,5 +1,67 @@
 # University student: retain ownership of the argument
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Refresher"]
+    R02["Official map: 41 objectives"]
+    R03["Worked fictional project"]
+    R04["Changed-condition retry"]
+    R05["Cumulative exercise and answers"]
+    R06["Revision and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#refresher"
+    click R02 "#official-map-41-objectives"
+    click R03 "#worked-fictional-project"
+    click R04 "#changed-condition-retry"
+    click R05 "#cumulative-exercise-and-answers"
+    click R06 "#revision-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Refresher](#refresher)
+2. [Official map: 41 objectives](#official-map-41-objectives)
+3. [Worked fictional project](#worked-fictional-project)
+4. [Changed-condition retry](#changed-condition-retry)
+5. [Cumulative exercise and answers](#cumulative-exercise-and-answers)
+6. [Revision and readiness](#revision-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Refresher
 
 Generative AI produces new content; an LLM generates language from learned patterns. Prompts are instructions; grounding supplies sources; hallucinations are unsupported generated claims. Bias can skew conclusions or unfairly affect people. Attribution acknowledges assistance/sources; it does not excuse a prohibited use. Version history records how drafts and decisions changed.

@@ -1,0 +1,33 @@
+ID: certz-07-visual-roadmaps
+Title: Make learning roadmaps visual, navigable and revision-aware
+Issue: https://github.com/Zanark/certzDesk/issues/6
+
+Status: In Progress
+Milestone: Top-to-bottom flowcharts in every credential roadmap and the live reader
+Dependencies: Existing reviewed guides and published static reader; workstreams01-05 complete.
+Purpose: Show a beginner where to start, what comes next and where to revise,
+without implying every cloud or paid examination is compulsory.
+
+Tasks:
+- [x] Author the seven-stage architect sequence with one-cloud alternatives.
+- [x] Implement native no-JavaScript diagrams and generated Markdown flowcharts.
+- [ ] Verify all guide/source links, generation freshness and safe rendering.
+- [ ] Repair independent critical and short-memory newcomer review findings.
+- [ ] Inspect actual mobile, desktop, themes, no-JavaScript and keyboard operation.
+- [ ] Publish verified commits; require latest successful Pages and HTTPS readback.
+- [ ] Mirror this workstream's issue body, Project membership/status and completion.
+
+Acceptance criteria:
+- Each existing credential ROADMAP has a diagram plus a numbered text alternative.
+- Diagrams follow actual guide section order and link to real teaching sections.
+- Cloud alternatives, revision loops and learning-only/eligibility holds stay clear.
+- FREE/reviewed counts and research exclusions remain truthful and unchanged.
+- No remote assets, runtime diagram library, weakened sanitization or new books.
+- Frozen2027 editions and unrelated user work remain untouched.
+- A passing test is not human comprehension, acceptance or exam readiness.
+
+Completion evidence:
+- Implementation and content authored; review and publication are pending.
+
+Completion log:
+- 2026-12-13: Owner clarified that roadmap means a flowchart showing start and next.

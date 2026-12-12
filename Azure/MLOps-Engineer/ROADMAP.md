@@ -4,6 +4,84 @@
 
 **December 12, 2026 edition; 2027 planning target, not guaranteed availability.** Everything below is paper-based. Read code as a notation; do not install Python, create a tenant, invoke a model or deploy a service.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local prerequisite capsule"]
+    R02["P1 — Infrastructure is also an input to reproducibility"]
+    R03["P2 — Train, compare and register without leakage"]
+    R04["P3 — Deploy progressively and know what rollback restores"]
+    R05["P4 — Drift is a signal, not a retrain command"]
+    R06["P5 — Add generative AI as a versioned system"]
+    R07["P6 — Evaluate and observe more than fluent text"]
+    R08["P7 — Optimize retrieval or customize for the actual failure"]
+    R09["Cumulative revision and final defense"]
+    R10["Complete AI-300 blueprint map"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> R09
+    R09 --> R10
+    R10 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-prerequisite-capsule"
+    click R02 "#p1--infrastructure-is-also-an-input-to-reproducibility"
+    click R03 "#p2--train-compare-and-register-without-leakage"
+    click R04 "#p3--deploy-progressively-and-know-what-rollback-restores"
+    click R05 "#p4--drift-is-a-signal-not-a-retrain-command"
+    click R06 "#p5--add-generative-ai-as-a-versioned-system"
+    click R07 "#p6--evaluate-and-observe-more-than-fluent-text"
+    click R08 "#p7--optimize-retrieval-or-customize-for-the-actual-failure"
+    click R09 "#cumulative-revision-and-final-defense"
+    click R10 "#complete-ai-300-blueprint-map"
+```
+
+**Text route and direct section links:**
+
+1. [Local prerequisite capsule](#local-prerequisite-capsule)
+2. [P1 — Infrastructure is also an input to reproducibility](#p1--infrastructure-is-also-an-input-to-reproducibility)
+3. [P2 — Train, compare and register without leakage](#p2--train-compare-and-register-without-leakage)
+4. [P3 — Deploy progressively and know what rollback restores](#p3--deploy-progressively-and-know-what-rollback-restores)
+5. [P4 — Drift is a signal, not a retrain command](#p4--drift-is-a-signal-not-a-retrain-command)
+6. [P5 — Add generative AI as a versioned system](#p5--add-generative-ai-as-a-versioned-system)
+7. [P6 — Evaluate and observe more than fluent text](#p6--evaluate-and-observe-more-than-fluent-text)
+8. [P7 — Optimize retrieval or customize for the actual failure](#p7--optimize-retrieval-or-customize-for-the-actual-failure)
+9. [Cumulative revision and final defense](#cumulative-revision-and-final-defense)
+10. [Complete AI-300 blueprint map](#complete-ai-300-blueprint-map)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local prerequisite capsule
 
 **Machine learning** learns patterns from examples. A **feature** is an input available at prediction time; a **label/target** is the outcome to predict. **Training** learns parameters; **validation** helps choose settings; a held-out **test set** estimates performance after choices are fixed. **Leakage** occurs when future/outcome information slips into features or evaluation choices.

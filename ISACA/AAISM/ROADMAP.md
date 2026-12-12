@@ -5,6 +5,72 @@ Map: **3 current domains /13 areas /22 supporting tasks**. The official page ann
 outline effective18May2027. This file is **not** a fabricated map of that future outline.
 For a sitting on/after that date, stop the exam plan until the replacement is fully verified/remapped.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Eligibility gate and beginner-local capsules"]
+    R02["Supplied synthetic enterprise case"]
+    R03["1. AI Governance and Program Management —31%, five areas"]
+    R04["2. AI Risk Management —31%, three areas"]
+    R05["3. AI Technologies and Controls —38%, five areas"]
+    R06["All22 supporting tasks — explicit traceability"]
+    R07["Cumulative capstone and revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-eligibility-gate-and-beginner-local-capsules"
+    click R02 "#supplied-synthetic-enterprise-case"
+    click R03 "#1-ai-governance-and-program-management-31-five-areas"
+    click R04 "#2-ai-risk-management-31-three-areas"
+    click R05 "#3-ai-technologies-and-controls-38-five-areas"
+    click R06 "#all22-supporting-tasks--explicit-traceability"
+    click R07 "#cumulative-capstone-and-revision"
+```
+
+**Text route and direct section links:**
+
+1. [0. Eligibility gate and beginner-local capsules](#0-eligibility-gate-and-beginner-local-capsules)
+2. [Supplied synthetic enterprise case](#supplied-synthetic-enterprise-case)
+3. [1. AI Governance and Program Management —31%, five areas](#1-ai-governance-and-program-management-31-five-areas)
+4. [2. AI Risk Management —31%, three areas](#2-ai-risk-management-31-three-areas)
+5. [3. AI Technologies and Controls —38%, five areas](#3-ai-technologies-and-controls-38-five-areas)
+6. [All22 supporting tasks — explicit traceability](#all22-supporting-tasks--explicit-traceability)
+7. [Cumulative capstone and revision](#cumulative-capstone-and-revision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Eligibility gate and beginner-local capsules
 
 Before spending, record one of: `active CISM verified`, `active CISSP verified`, or `not verified`.

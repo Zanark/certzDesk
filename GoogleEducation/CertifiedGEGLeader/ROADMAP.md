@@ -1,5 +1,63 @@
 # GEG Leader: a sustained community, not a badge shortcut
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Capsule"]
+    R02["Published requirement/outcome map"]
+    R03["Supplied fictional plan"]
+    R04["Changed-condition retry"]
+    R05["Cumulative questions / explained answers"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#capsule"
+    click R02 "#published-requirementoutcome-map"
+    click R03 "#supplied-fictional-plan"
+    click R04 "#changed-condition-retry"
+    click R05 "#cumulative-questions--explained-answers"
+```
+
+**Text route and direct section links:**
+
+1. [Capsule](#capsule)
+2. [Published requirement/outcome map](#published-requirementoutcome-map)
+3. [Supplied fictional plan](#supplied-fictional-plan)
+4. [Changed-condition retry](#changed-condition-retry)
+5. [Cumulative questions / explained answers](#cumulative-questions--explained-answers)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Capsule
 
 A **GEG** is a Google Educator Group. A **nomination** means an authorized existing leader/Googler puts a candidate forward; it is not acceptance. An **annual plan** sets community goals/events; **post-event evidence** records what happened. Champion is umbrella recognition, not an extra exam.

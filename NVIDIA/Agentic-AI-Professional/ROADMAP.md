@@ -6,6 +6,80 @@ The official credential and objective text exist, but availability/weights confl
 This is concept preparation with **10 domains and 53 mapped PDF objectives**, not a claimed complete
 exam-ready implementation route. Nothing below requires an install, account, GPU or paid lab.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Beginner-local prerequisite capsule"]
+    R02["Supplied fictional fixture — use it throughout"]
+    R03["Complete objective map"]
+    R04["A. Design state and memory before choosing a framework"]
+    R05["B. Build a deterministic tool and retrieval contract on paper"]
+    R06["C. Evaluate task success, not attractive text"]
+    R07["D. Capacity and the NVIDIA-specific bet"]
+    R08["E. Operate, govern and explain"]
+    R09["Revision and honest exit gate"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> R09
+    R09 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-beginner-local-prerequisite-capsule"
+    click R02 "#supplied-fictional-fixture--use-it-throughout"
+    click R03 "#complete-objective-map"
+    click R04 "#a-design-state-and-memory-before-choosing-a-framework"
+    click R05 "#b-build-a-deterministic-tool-and-retrieval-contract-on-paper"
+    click R06 "#c-evaluate-task-success-not-attractive-text"
+    click R07 "#d-capacity-and-the-nvidia-specific-bet"
+    click R08 "#e-operate-govern-and-explain"
+    click R09 "#revision-and-honest-exit-gate"
+```
+
+**Text route and direct section links:**
+
+1. [0. Beginner-local prerequisite capsule](#0-beginner-local-prerequisite-capsule)
+2. [Supplied fictional fixture — use it throughout](#supplied-fictional-fixture--use-it-throughout)
+3. [Complete objective map](#complete-objective-map)
+4. [A. Design state and memory before choosing a framework](#a-design-state-and-memory-before-choosing-a-framework)
+5. [B. Build a deterministic tool and retrieval contract on paper](#b-build-a-deterministic-tool-and-retrieval-contract-on-paper)
+6. [C. Evaluate task success, not attractive text](#c-evaluate-task-success-not-attractive-text)
+7. [D. Capacity and the NVIDIA-specific bet](#d-capacity-and-the-nvidia-specific-bet)
+8. [E. Operate, govern and explain](#e-operate-govern-and-explain)
+9. [Revision and honest exit gate](#revision-and-honest-exit-gate)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Beginner-local prerequisite capsule
 
 An **agent** repeatedly chooses a next action toward a goal; an LLM is a model it may call, not the

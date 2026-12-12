@@ -5,6 +5,76 @@ This route maps **5 domains /18 competency bullets**. The official exam is perfo
 the supplied paper exercises teach reasoning but do not establish terminal speed, execution skill
 or readiness for the real remote environment.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Beginner-local prerequisite capsules"]
+    R02["Supplied synthetic platform records"]
+    R03["1. Platform Architecture and Infrastructure —15%, three bullets"]
+    R04["2. GitOps and Continuous Delivery —25%, three bullets"]
+    R05["3. Platform APIs and Self-Service Capabilities —25%, four bullets"]
+    R06["4. Observability and Operations —20%, three bullets"]
+    R07["5. Security and Policy Enforcement —15%, five bullets"]
+    R08["Cumulative capstone and retrieval/revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-beginner-local-prerequisite-capsules"
+    click R02 "#supplied-synthetic-platform-records"
+    click R03 "#1-platform-architecture-and-infrastructure-15-three-bullets"
+    click R04 "#2-gitops-and-continuous-delivery-25-three-bullets"
+    click R05 "#3-platform-apis-and-self-service-capabilities-25-four-bullets"
+    click R06 "#4-observability-and-operations-20-three-bullets"
+    click R07 "#5-security-and-policy-enforcement-15-five-bullets"
+    click R08 "#cumulative-capstone-and-retrievalrevision"
+```
+
+**Text route and direct section links:**
+
+1. [0. Beginner-local prerequisite capsules](#0-beginner-local-prerequisite-capsules)
+2. [Supplied synthetic platform records](#supplied-synthetic-platform-records)
+3. [1. Platform Architecture and Infrastructure —15%, three bullets](#1-platform-architecture-and-infrastructure-15-three-bullets)
+4. [2. GitOps and Continuous Delivery —25%, three bullets](#2-gitops-and-continuous-delivery-25-three-bullets)
+5. [3. Platform APIs and Self-Service Capabilities —25%, four bullets](#3-platform-apis-and-self-service-capabilities-25-four-bullets)
+6. [4. Observability and Operations —20%, three bullets](#4-observability-and-operations-20-three-bullets)
+7. [5. Security and Policy Enforcement —15%, five bullets](#5-security-and-policy-enforcement-15-five-bullets)
+8. [Cumulative capstone and retrieval/revision](#cumulative-capstone-and-retrievalrevision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Beginner-local prerequisite capsules
 
 ### A. Linux, network and Kubernetes in one page

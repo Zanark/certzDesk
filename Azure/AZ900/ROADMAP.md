@@ -5,6 +5,75 @@
 **Source cutoff: 2026-12-12.** Source IDs refer to the [register](SOURCES.md#register). The teaching scenario is an independently fictional community library. It has a catalogue website, staff accounts, book-cover pictures, and a monthly spending limit. You will repeatedly change its requirements rather than memorize a product list.
 
 <a id="route"></a>
+
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["How to use the route<br/>M0 — what is a computer service?"]
+    R02["M1 — why use a cloud, and who still does the work?<br/>M2 — where Azure resources belong"]
+    R03["M3 — choose compute, then trace the network<br/>M4 — store the right data, survive the right failure"]
+    R04["M5 — identify the caller, then authorize the action<br/>M6 — estimate costs and govern resources"]
+    R05["M7 — make a repeatable change and notice a failure<br/>M8 — integrate, retrieve, and decide whether to book"]
+    R06["Original retrieval questions — attempt before opening answers<br/>Explained answers — compare reasoning, not just keywords"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#how-to-use-the-route"
+    click R02 "#m1--why-use-a-cloud-and-who-still-does-the-work"
+    click R03 "#m3--choose-compute-then-trace-the-network"
+    click R04 "#m5--identify-the-caller-then-authorize-the-action"
+    click R05 "#m7--make-a-repeatable-change-and-notice-a-failure"
+    click R06 "#original-retrieval-questions--attempt-before-opening-answers"
+```
+
+**Text route and direct section links:**
+
+1. [How to use the route](#how-to-use-the-route)
+2. [M0 — what is a computer service?](#m0--what-is-a-computer-service)
+3. [M1 — why use a cloud, and who still does the work?](#m1--why-use-a-cloud-and-who-still-does-the-work)
+4. [M2 — where Azure resources belong](#m2--where-azure-resources-belong)
+5. [M3 — choose compute, then trace the network](#m3--choose-compute-then-trace-the-network)
+6. [M4 — store the right data, survive the right failure](#m4--store-the-right-data-survive-the-right-failure)
+7. [M5 — identify the caller, then authorize the action](#m5--identify-the-caller-then-authorize-the-action)
+8. [M6 — estimate costs and govern resources](#m6--estimate-costs-and-govern-resources)
+9. [M7 — make a repeatable change and notice a failure](#m7--make-a-repeatable-change-and-notice-a-failure)
+10. [M8 — integrate, retrieve, and decide whether to book](#m8--integrate-retrieve-and-decide-whether-to-book)
+11. [Original retrieval questions — attempt before opening answers](#original-retrieval-questions--attempt-before-opening-answers)
+12. [Explained answers — compare reasoning, not just keywords](#explained-answers--compare-reasoning-not-just-keywords)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## How to use the route
 
 Follow M0 → M1 → M2 → M3 → M4 → M5 → M6 → M7 → M8. Before each new milestone, close the previous page and explain its main decision aloud. If you cannot, use that milestone's **Re-entry** paragraph, retry its exercise, and continue only after the gate. This is repair, not starting the entire course again.

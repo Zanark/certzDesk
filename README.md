@@ -19,6 +19,13 @@ build; the footer identifies the actual deployed source.
 The [first verified Pages publication](docs/REVIEW.md#first-public-pages-delivery---december-13-2026)
 records the deployed source and real HTTPS checks.
 
+**Prefer boxes and arrows?** Follow the
+[visual architect learning flow](ARCHITECT_PATH.md#the-route-in-one-picture):
+start from zero, try the free foundations, choose ONE cloud, then build and
+defend an AI-aware design. Each credential's Roadmap has a linked top-to-bottom
+section flow, a recall/retry loop and a numbered text alternative. These show
+suggested learning/reading order, not compulsory exams or issuer prerequisites.
+
 ## Start here
 
 **Project tracking:** [workstreams](TODO/00_INDEX.todo),

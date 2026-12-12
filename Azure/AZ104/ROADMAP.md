@@ -7,6 +7,85 @@
 The recurring example is a community library with a public catalogue, private catalogue data, staff and visiting reviewers, a legacy VM, a containerized image processor, and a recovery requirement. Each milestone changes one requirement so the answer must be reasoned again.
 
 <a id="sequence"></a>
+
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Your route and evidence notebook<br/>Non-negotiable practice boundary"]
+    R02["A0 — rebuild the foundations before administering them<br/>A1 — create identities without handing out the whole subscription"]
+    R03["A2 — govern a change at the right boundary<br/>A3 — predict the packet path before opening access"]
+    R04["A4 — storage is a service, a network boundary, and a recovery problem<br/>A5 — understand a deployment before repeating it"]
+    R05["A6 — operate virtual machines as related resources<br/>A7 — containers need images, hosting, identity, and a scale policy"]
+    R06["A8 — App Service separates the application from its hosting plan<br/>A9 — prove telemetry exists before interpreting it"]
+    R07["A10 — a recoverable backup is more than an enabled checkbox<br/>A11 — cumulative administration, not disconnected product recall"]
+    R08["Original questions — attempt without the worked examples<br/>Explained answers — inspect the mechanism"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#your-route-and-evidence-notebook"
+    click R02 "#a0--rebuild-the-foundations-before-administering-them"
+    click R03 "#a2--govern-a-change-at-the-right-boundary"
+    click R04 "#a4--storage-is-a-service-a-network-boundary-and-a-recovery-problem"
+    click R05 "#a6--operate-virtual-machines-as-related-resources"
+    click R06 "#a8--app-service-separates-the-application-from-its-hosting-plan"
+    click R07 "#a10--a-recoverable-backup-is-more-than-an-enabled-checkbox"
+    click R08 "#original-questions--attempt-without-the-worked-examples"
+```
+
+**Text route and direct section links:**
+
+1. [Your route and evidence notebook](#your-route-and-evidence-notebook)
+2. [Non-negotiable practice boundary](#non-negotiable-practice-boundary)
+3. [A0 — rebuild the foundations before administering them](#a0--rebuild-the-foundations-before-administering-them)
+4. [A1 — create identities without handing out the whole subscription](#a1--create-identities-without-handing-out-the-whole-subscription)
+5. [A2 — govern a change at the right boundary](#a2--govern-a-change-at-the-right-boundary)
+6. [A3 — predict the packet path before opening access](#a3--predict-the-packet-path-before-opening-access)
+7. [A4 — storage is a service, a network boundary, and a recovery problem](#a4--storage-is-a-service-a-network-boundary-and-a-recovery-problem)
+8. [A5 — understand a deployment before repeating it](#a5--understand-a-deployment-before-repeating-it)
+9. [A6 — operate virtual machines as related resources](#a6--operate-virtual-machines-as-related-resources)
+10. [A7 — containers need images, hosting, identity, and a scale policy](#a7--containers-need-images-hosting-identity-and-a-scale-policy)
+11. [A8 — App Service separates the application from its hosting plan](#a8--app-service-separates-the-application-from-its-hosting-plan)
+12. [A9 — prove telemetry exists before interpreting it](#a9--prove-telemetry-exists-before-interpreting-it)
+13. [A10 — a recoverable backup is more than an enabled checkbox](#a10--a-recoverable-backup-is-more-than-an-enabled-checkbox)
+14. [A11 — cumulative administration, not disconnected product recall](#a11--cumulative-administration-not-disconnected-product-recall)
+15. [Original questions — attempt without the worked examples](#original-questions--attempt-without-the-worked-examples)
+16. [Explained answers — inspect the mechanism](#explained-answers--inspect-the-mechanism)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Your route and evidence notebook
 
 Follow A0 → A1 → A2 → A3 → A4 → A5 → A6 → A7 → A8 → A9 → A10 → A11. Budget several sittings for a milestone if needed; there is no fixed pass-date promise. The sequence is a study recommendation, not Microsoft's formal certification requirements.

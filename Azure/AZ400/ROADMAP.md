@@ -4,6 +4,83 @@
 
 **Retirement warning:** exam AZ-400, DevOps Engineer Expert and renewal assessments retire **February 1, 2027**. The beginner route below is a skills-acquisition sequence, **not a promise to reach expert readiness before that deadline**. If the deadline passes, keep learning and re-plan the credential separately.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Choose your destination, then follow the sequence<br/>Stage 0 Words before tools"]
+    R02["Stage 1 Know what the pipeline will build<br/>Stage 2 Plan work, trace value and communicate"]
+    R03["Stage 3 Source control as a recovery and collaboration system<br/>Stage 4 Version packages and design meaningful tests"]
+    R04["Stage 5 Build CI pipelines in two platforms<br/>Stage 6 Deliver safely and recover deliberately"]
+    R05["Stage 7 Infrastructure as code and configuration<br/>Stage 8 Secure the delivery system"]
+    R06["Stage 9 Instrument, investigate and maintain pipelines<br/>Stage 10 Capstone — deliver a change and handle its failure"]
+    R07["Stage 11 Credential decision and verified successor boundary<br/>Optional practical modes and safety boundaries"]
+    R08["Official AZ-400 objective crosswalk"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#choose-your-destination-then-follow-the-sequence"
+    click R02 "#stage-1-know-what-the-pipeline-will-build"
+    click R03 "#stage-3-source-control-as-a-recovery-and-collaboration-system"
+    click R04 "#stage-5-build-ci-pipelines-in-two-platforms"
+    click R05 "#stage-7-infrastructure-as-code-and-configuration"
+    click R06 "#stage-9-instrument-investigate-and-maintain-pipelines"
+    click R07 "#stage-11-credential-decision-and-verified-successor-boundary"
+    click R08 "#official-az-400-objective-crosswalk"
+```
+
+**Text route and direct section links:**
+
+1. [Choose your destination, then follow the sequence](#choose-your-destination-then-follow-the-sequence)
+2. [Stage 0 Words before tools](#stage-0-words-before-tools)
+3. [Stage 1 Know what the pipeline will build](#stage-1-know-what-the-pipeline-will-build)
+4. [Stage 2 Plan work, trace value and communicate](#stage-2-plan-work-trace-value-and-communicate)
+5. [Stage 3 Source control as a recovery and collaboration system](#stage-3-source-control-as-a-recovery-and-collaboration-system)
+6. [Stage 4 Version packages and design meaningful tests](#stage-4-version-packages-and-design-meaningful-tests)
+7. [Stage 5 Build CI pipelines in two platforms](#stage-5-build-ci-pipelines-in-two-platforms)
+8. [Stage 6 Deliver safely and recover deliberately](#stage-6-deliver-safely-and-recover-deliberately)
+9. [Stage 7 Infrastructure as code and configuration](#stage-7-infrastructure-as-code-and-configuration)
+10. [Stage 8 Secure the delivery system](#stage-8-secure-the-delivery-system)
+11. [Stage 9 Instrument, investigate and maintain pipelines](#stage-9-instrument-investigate-and-maintain-pipelines)
+12. [Stage 10 Capstone — deliver a change and handle its failure](#stage-10-capstone--deliver-a-change-and-handle-its-failure)
+13. [Stage 11 Credential decision and verified successor boundary](#stage-11-credential-decision-and-verified-successor-boundary)
+14. [Optional practical modes and safety boundaries](#optional-practical-modes-and-safety-boundaries)
+15. [Official AZ-400 objective crosswalk](#official-az-400-objective-crosswalk)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Choose your destination, then follow the sequence
 
 1. **Skills-first, recommended for a new learner:** stages 0–10. No booking required.

@@ -1,5 +1,69 @@
 # Cloud Engineering — make the design survive a change
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+**Excluded research - outside the reviewed catalogue.** Partial institutional programme guide: current-cohort module and assessment mapping remains unverified; generic activities do not establish that cohort's award requirements.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Local prerequisite / refresher capsule"]
+    R02["1. Complete published six-course/outcome map; current cohort partial"]
+    R03["2. Supplied original engineering fixture"]
+    R04["3. Changed-condition retries and answers"]
+    R05["4. Cumulative exercise with explained answers"]
+    R06["5. Revision and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-local-prerequisite--refresher-capsule"
+    click R02 "#1-complete-published-six-courseoutcome-map-current-cohort-partial"
+    click R03 "#2-supplied-original-engineering-fixture"
+    click R04 "#3-changed-condition-retries-and-answers"
+    click R05 "#4-cumulative-exercise-with-explained-answers"
+    click R06 "#5-revision-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [0. Local prerequisite / refresher capsule](#0-local-prerequisite--refresher-capsule)
+2. [1. Complete published six-course/outcome map; current cohort partial](#1-complete-published-six-courseoutcome-map-current-cohort-partial)
+3. [2. Supplied original engineering fixture](#2-supplied-original-engineering-fixture)
+4. [3. Changed-condition retries and answers](#3-changed-condition-retries-and-answers)
+5. [4. Cumulative exercise with explained answers](#4-cumulative-exercise-with-explained-answers)
+6. [5. Revision and readiness](#5-revision-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Local prerequisite / refresher capsule
 
 A **process** is a running program; a **file system** stores named data. A **port** distinguishes a service on a network endpoint. An HTTP browser request reaches a server through addressing, routing and permitted traffic; application identity still controls data access.

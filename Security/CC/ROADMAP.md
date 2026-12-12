@@ -2,6 +2,84 @@
 
 [Credential/cost boundary](README.md) · [Sources](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Outcome and route<br/>Local refresher"]
+    R02["Blueprint-to-teaching map<br/>Stage 1 — 1.1–1.5 / Security Principles — 24%"]
+    R03["Stage 2 — 2.1–2.4 / Security Governance — 17.3%<br/>Stage 3 — 3.1–3.2 / Identity and Access Management Concepts — 20%"]
+    R04["Stage 4 — 4.1–4.3 / Networking and Cloud Security Concepts — 21.3%<br/>Stage 5 — 5.1–5.5 / Security Operations and Incident Response — 17.3%"]
+    R05["Worked decision — trace before choosing<br/>Changed-condition retry"]
+    R06["Original exercises — attempt before answers<br/>No-spend practice"]
+    R07["Revision and local returning-reader route<br/>Study pacing and readiness evidence"]
+    R08["Explained answers<br/>Cross-roadmap retrieval"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#outcome-and-route"
+    click R02 "#blueprint-to-teaching-map"
+    click R03 "#stage-2--2124--security-governance--173"
+    click R04 "#stage-4--4143--networking-and-cloud-security-concepts--213"
+    click R05 "#worked-decision--trace-before-choosing"
+    click R06 "#original-exercises--attempt-before-answers"
+    click R07 "#revision-and-local-returning-reader-route"
+    click R08 "#explained-answers"
+```
+
+**Text route and direct section links:**
+
+1. [Outcome and route](#outcome-and-route)
+2. [Local refresher](#local-refresher)
+3. [Blueprint-to-teaching map](#blueprint-to-teaching-map)
+4. [Stage 1 — 1.1–1.5 / Security Principles — 24%](#stage-1--1115--security-principles--24)
+5. [Stage 2 — 2.1–2.4 / Security Governance — 17.3%](#stage-2--2124--security-governance--173)
+6. [Stage 3 — 3.1–3.2 / Identity and Access Management Concepts — 20%](#stage-3--3132--identity-and-access-management-concepts--20)
+7. [Stage 4 — 4.1–4.3 / Networking and Cloud Security Concepts — 21.3%](#stage-4--4143--networking-and-cloud-security-concepts--213)
+8. [Stage 5 — 5.1–5.5 / Security Operations and Incident Response — 17.3%](#stage-5--5155--security-operations-and-incident-response--173)
+9. [Worked decision — trace before choosing](#worked-decision--trace-before-choosing)
+10. [Changed-condition retry](#changed-condition-retry)
+11. [Original exercises — attempt before answers](#original-exercises--attempt-before-answers)
+12. [No-spend practice](#no-spend-practice)
+13. [Revision and local returning-reader route](#revision-and-local-returning-reader-route)
+14. [Study pacing and readiness evidence](#study-pacing-and-readiness-evidence)
+15. [Explained answers](#explained-answers)
+16. [Cross-roadmap retrieval](#cross-roadmap-retrieval)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Outcome and route
 
 You should be able to explain and defend foundational security decisions before AI/cloud specialization; not an advanced architect credential. The route goes from vocabulary to decisions, then changed-condition reasoning and independent retrieval. It does not award the provider credential.

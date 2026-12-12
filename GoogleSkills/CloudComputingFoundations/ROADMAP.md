@@ -1,5 +1,67 @@
 # Cloud Foundations — understand the moving parts before deploying
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Local prerequisite and returning-reader capsule"]
+    R02["1. Complete named path map"]
+    R03["2. Original worked architecture fixture"]
+    R04["3. Changed-condition retries"]
+    R05["4. Cumulative exercise and explained answers"]
+    R06["5. Revision and handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-local-prerequisite-and-returning-reader-capsule"
+    click R02 "#1-complete-named-path-map"
+    click R03 "#2-original-worked-architecture-fixture"
+    click R04 "#3-changed-condition-retries"
+    click R05 "#4-cumulative-exercise-and-explained-answers"
+    click R06 "#5-revision-and-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [0. Local prerequisite and returning-reader capsule](#0-local-prerequisite-and-returning-reader-capsule)
+2. [1. Complete named path map](#1-complete-named-path-map)
+3. [2. Original worked architecture fixture](#2-original-worked-architecture-fixture)
+4. [3. Changed-condition retries](#3-changed-condition-retries)
+5. [4. Cumulative exercise and explained answers](#4-cumulative-exercise-and-explained-answers)
+6. [5. Revision and handoff](#5-revision-and-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Local prerequisite and returning-reader capsule
 
 - A **server** runs a service; a **virtual machine (VM)** is an isolated software computer sharing physical hardware. A **container** packages an application and its dependencies; Kubernetes coordinates containers.
@@ -31,6 +93,53 @@ Sources S1/S2. Four core course titles and four badge titles come from the live 
 | Prepare Data for ML APIs on Google Cloud | Dataflow/Spark processing plus language, speech and video APIs | Record input consent/classification and validate outputs |
 
 These are eight **path activities**, not eight core courses, and not eight certifications. Current account-specific requirements/lab versions are unverified. Local work below does not award badges.
+
+Read the four course topics below in this order, then combine your sketches in
+the Bluebird Library fixture. This is a suggested local reading order, not a
+new issuer completion rule. Each checkpoint is a paper exercise; no additional
+paid lab, SDK installation or billed cloud project is needed.
+
+### Cloud Computing Fundamentals
+
+Start with cloud versus traditional hosting and IaaS/PaaS/SaaS, then study
+projects/billing, console/CLI/SDK/API access and the compute options in the
+[official course](https://www.skills.google/course_templates/153) (S3).
+For Bluebird Library, sketch the project boundary and compare a managed web
+service with a VM. Write who patches the server and who controls application
+permissions; add a cost-stop plan before considering deployment.
+Carry this responsibility sketch into the infrastructure topic.
+
+### Infrastructure in Google Cloud
+
+Next, study storage types, relational and non-relational services, APIs/Pub/Sub,
+encryption and IAM in the
+[official course](https://www.skills.google/course_templates/154) (S4).
+Separate Bluebird's event rows, poster objects and private registration records.
+Draw which identity may read or write each store and how an accepted
+registration becomes an event for later processing. Check that the public
+web-reader cannot list emails; keep this storage/permission sketch for the
+networking topic.
+
+### Networking & Security in Google Cloud
+
+With the data and identities marked, read VPCs, addresses, routes/firewalls,
+hybrid networks, load balancing, infrastructure as code and observability in the
+[official course](https://www.skills.google/course_templates/155) (S5).
+Trace browser → public app → authorized storage operation. Mark one denied
+network path and one denied identity operation: reachability does not grant
+data access. Record Mira's change approval and an alert for request failures
+or latency. Carry these boundaries into the data pipeline.
+
+### Data, ML, and AI in Google Cloud
+
+Finally, study Spark processing, Dataflow batch/stream pipelines, BigQuery and
+training models versus using prebuilt AI APIs in the
+[official course](https://www.skills.google/course_templates/156) (S6).
+Trace registration records into de-identified counts: the fixture's duplicate
+`r2` must not turn two unique registrations into three. Explain why counting
+these rows needs no predictive model, then name an output check you would need
+if adding a prediction. Close the notes and redraw the data lifecycle before
+working through the full fixture below.
 
 ## 2. Original worked architecture fixture
 

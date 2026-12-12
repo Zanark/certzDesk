@@ -121,6 +121,21 @@ class WebsiteTests(unittest.TestCase):
         cls.write("data/catalogue-release.json", json.dumps(cls.release))
         for path in site.PUBLIC_DOCS:
             cls.write(path, "# Public reference\n\n## Read next\n\nPublic navigation.\n")
+        cls.write("ARCHITECT_PATH.md", "# Architect path\n\n"
+                  "## The route in one picture\n\nRead the flow.\n\n## Read next\n\nBegin here.\n")
+        cls.flow_model = {
+            "title": "A small architect route", "intro": "Choose one branch; revise after a break.",
+            "stages": [{
+                "id": "start-from-zero", "title": "Start with a free foundation",
+                "description": "First understand the example; no paid exam is compulsory.",
+                "links": [{"label": "Free overview", "target": "Example/free/README.md#start-here"}],
+                "choices": [{
+                    "title": "One optional cloud", "description": "Not every cloud is required.",
+                    "links": [{"label": "Read the route", "target": "Example/free/ROADMAP.md#visual-roadmap"}],
+                }],
+            }],
+        }
+        cls.write(site.flows.DATA_PATH, json.dumps(cls.flow_model))
         cls.write("README.md", """# Library
 
 ## Read next
@@ -273,6 +288,68 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn('aria-live="polite"', rendered)
         self.assertIn("prefers-reduced-motion", self.text("assets/site.css"))
 
+    def test_native_flow_links_order_revisions_and_research_warning(self):
+        rendered = self.text("read/Example/free/ROADMAP.html")
+        self.assertIn('id="visual-roadmap"', rendered)
+        self.assertIn('aria-label="Roadmap section reading order"', rendered)
+        self.assertIn('href="#start-here"', rendered)
+        self.assertIn("Not yet · loop back", rendered)
+        self.assertIn("not exam prerequisites", rendered)
+        self.assertIn("ARCHITECT_PATH.html", rendered)
+        self.assertNotIn("<svg", rendered)
+        self.assertEqual(self.report["visual_roadmaps"], 9)
+        partial = self.text("read/Example/partial-three/ROADMAP.html")
+        self.assertLess(partial.index("Excluded research"), partial.index('id="visual-roadmap"'))
+        architect = self.text("read/ARCHITECT_PATH.html")
+        self.assertIn('class="flow-choices"', architect)
+        self.assertIn('id="flow-start-from-zero"', architect)
+        self.assertIn("ROADMAP.html#visual-roadmap", architect)
+
+    def test_managed_mermaid_is_idempotent_preserves_intro_and_has_text_route(self):
+        source = "# Example\n\n**Learning only: booking is unavailable.**\n\n## Recall first\n\nMemory.\n\n## Retry\n\nPractice.\n"
+        heads = [("h1", "example", "Example"), ("h2", "recall-first", "Recall first"),
+                 ("h3", "one-detail", "One detail"), ("h2", "retry", "Retry")]
+        updated = site.flows.update_source(source, heads)
+        self.assertEqual(updated, site.flows.update_source(updated, heads))
+        self.assertLess(updated.index("booking is unavailable"), updated.index(site.flows.START))
+        self.assertIn("accTitle:", updated)
+        self.assertIn("accDescr:", updated)
+        self.assertIn('click R01 "#recall-first"', updated)
+        self.assertIn("[Retry](#retry)", updated)
+        self.assertIn('RECALL -->|"Not yet"| REPAIR', updated)
+        self.assertNotIn('RECALL -->|"Not yet"| R01', updated)
+        self.assertIn("[Open this credential's overview](README.md)", updated)
+        excluded = site.flows.update_source(source, heads, ["Partial teaching map; not cleared."])
+        self.assertLess(excluded.index("Excluded research"), excluded.index("```mermaid"))
+        self.assertEqual(site.flows.strip_managed(updated), source)
+        rendered = site.flows.route_html(site.flows.sections(heads), "README.html", "../ARCHITECT_PATH.html")
+        self.assertLess(rendered.index("Recall first"), rendered.index(">Retry</a>"))
+        self.assertIn('href="#one-detail"', rendered)
+        self.assertLessEqual(len(site.flows.groups([{}] * 19)), 10)
+        for invalid in (site.flows.START, site.flows.END + site.flows.START):
+            with self.assertRaises(ValueError):
+                site.flows.strip_managed(invalid)
+        with self.assertRaises(ValueError):
+            site.flows.sections([("h2", "visual-roadmap", "Reserved")])
+
+    def test_flow_data_fails_closed_and_escapes_labels(self):
+        broken = copy.deepcopy(self.flow_model)
+        broken["stages"][0]["links"][0]["target"] = ".agent-context/STATE.md"
+        with self.assertRaises(ValueError):
+            site.flows.global_html(broken, lambda _: None)
+        for target in ("https://example.org/", "//example.org/path", "../README.md", "README.md?key=value"):
+            broken["stages"][0]["links"][0]["target"] = target
+            with self.assertRaises(ValueError):
+                site.flows.global_html(broken, lambda _: "allowed.html")
+        broken = copy.deepcopy(self.flow_model)
+        broken["stages"][0]["title"] = '<script>alert("no")</script>'
+        rendered = site.flows.global_html(broken, lambda _: "allowed.html")
+        self.assertNotIn("<script>", rendered)
+        self.assertIn("&lt;script&gt;", rendered)
+        broken["stages"].append(broken["stages"][0])
+        with self.assertRaises(ValueError):
+            site.flows.global_html(broken, lambda _: "allowed.html")
+
     def test_actual_filter_predicate_combines_search_provider_kind_and_cost(self):
         node = shutil.which("node")
         if not node:
@@ -347,6 +424,9 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
             target = fixture / "site" / name
             target.parent.mkdir(exist_ok=True)
             target.write_bytes((ROOT / "site" / name).read_bytes())
+        flow_data = fixture / Path(site.flows.DATA_PATH)
+        flow_data.parent.mkdir(exist_ok=True)
+        flow_data.write_bytes((ROOT / Path(site.flows.DATA_PATH)).read_bytes())
         command(fixture, "init", "-q")
         command(fixture, "config", "user.name", "Offline corpus fixture")
         command(fixture, "config", "user.email", "fixture@example.invalid")

@@ -10,6 +10,83 @@ totals need not equal 100%. Provider material can change.
 
 **Version/availability caution:** The official credential page explicitly lists MLA-C02 as English-only beta, delivery from September 29, 2026, with GA dates TBD. MLA-C01 English ended September 28, 2026; Korean, Japanese and Simplified Chinese C01 remain until C02 GA. This route teaches C02, not an invented universally available C01. The page's overview has a conflicting ME1-C02 table cell; its heading, timeline and linked guide say MLA-C02. The guide's normal question-count/scoring text explicitly excludes beta where noted; use the credential page for beta logistics.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Start here: ten-minute local refresher<br/>Prerequisites rebuilt for this role"]
+    R02["Prerequisite recovery — supplied mechanism, not assumed memory<br/>How to study a stage without mistaking reading for learning"]
+    R03["Blueprint-to-learning map<br/>Stage 1 — Data Preparation for ML and AI"]
+    R04["Stage 2 — ML Model and Foundation Model Development<br/>Stage 3 — Deployment and Orchestration of ML and AI Workflows"]
+    R05["Stage 4 — Operating, Monitoring, and Securing ML and AI Solutions<br/>Worked case — decisions in sequence"]
+    R06["Supplied mechanism fixture — cumulative case and explained results<br/>Practice questions with explained answers"]
+    R07["Revision, retention and readiness<br/>Optional no-spend practice and stop conditions"]
+    R08["Cross-roadmap handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#start-here-ten-minute-local-refresher"
+    click R02 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
+    click R03 "#blueprint-to-learning-map"
+    click R04 "#stage-2--ml-model-and-foundation-model-development"
+    click R05 "#stage-4--operating-monitoring-and-securing-ml-and-ai-solutions"
+    click R06 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
+    click R07 "#revision-retention-and-readiness"
+    click R08 "#cross-roadmap-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [Start here: ten-minute local refresher](#start-here-ten-minute-local-refresher)
+2. [Prerequisites rebuilt for this role](#prerequisites-rebuilt-for-this-role)
+3. [Prerequisite recovery — supplied mechanism, not assumed memory](#prerequisite-recovery--supplied-mechanism-not-assumed-memory)
+4. [How to study a stage without mistaking reading for learning](#how-to-study-a-stage-without-mistaking-reading-for-learning)
+5. [Blueprint-to-learning map](#blueprint-to-learning-map)
+6. [Stage 1 — Data Preparation for ML and AI](#stage-1--data-preparation-for-ml-and-ai)
+7. [Stage 2 — ML Model and Foundation Model Development](#stage-2--ml-model-and-foundation-model-development)
+8. [Stage 3 — Deployment and Orchestration of ML and AI Workflows](#stage-3--deployment-and-orchestration-of-ml-and-ai-workflows)
+9. [Stage 4 — Operating, Monitoring, and Securing ML and AI Solutions](#stage-4--operating-monitoring-and-securing-ml-and-ai-solutions)
+10. [Worked case — decisions in sequence](#worked-case--decisions-in-sequence)
+11. [Supplied mechanism fixture — cumulative case and explained results](#supplied-mechanism-fixture--cumulative-case-and-explained-results)
+12. [Practice questions with explained answers](#practice-questions-with-explained-answers)
+13. [Revision, retention and readiness](#revision-retention-and-readiness)
+14. [Optional no-spend practice and stop conditions](#optional-no-spend-practice-and-stop-conditions)
+15. [Cross-roadmap handoff](#cross-roadmap-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Start here: ten-minute local refresher
 
 Use paper or an existing plain-text editor. **Do not create a cloud account or resource.**

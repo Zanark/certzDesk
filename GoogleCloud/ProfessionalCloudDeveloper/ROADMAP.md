@@ -2,6 +2,76 @@
 
 [Entry/cost/version](README.md) · [Sources](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Recover the vocabulary locally"]
+    R02["Full post-April objective map"]
+    R03["S1. Worked fictional fixture — Hazel Parcel API"]
+    R04["S2. Build trust and test the right boundary"]
+    R05["S3. Changed-condition retry — push is not exactly-once pull"]
+    R06["S4. Bounded API integration"]
+    R07["Cumulative mixed-stage exercise"]
+    R08["Explained questions and revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-recover-the-vocabulary-locally"
+    click R02 "#full-post-april-objective-map"
+    click R03 "#s1-worked-fictional-fixture--hazel-parcel-api"
+    click R04 "#s2-build-trust-and-test-the-right-boundary"
+    click R05 "#s3-changed-condition-retry--push-is-not-exactly-once-pull"
+    click R06 "#s4-bounded-api-integration"
+    click R07 "#cumulative-mixed-stage-exercise"
+    click R08 "#explained-questions-and-revision"
+```
+
+**Text route and direct section links:**
+
+1. [0. Recover the vocabulary locally](#0-recover-the-vocabulary-locally)
+2. [Full post-April objective map](#full-post-april-objective-map)
+3. [S1. Worked fictional fixture — Hazel Parcel API](#s1-worked-fictional-fixture--hazel-parcel-api)
+4. [S2. Build trust and test the right boundary](#s2-build-trust-and-test-the-right-boundary)
+5. [S3. Changed-condition retry — push is not exactly-once pull](#s3-changed-condition-retry--push-is-not-exactly-once-pull)
+6. [S4. Bounded API integration](#s4-bounded-api-integration)
+7. [Cumulative mixed-stage exercise](#cumulative-mixed-stage-exercise)
+8. [Explained questions and revision](#explained-questions-and-revision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Recover the vocabulary locally
 
 A **process** executes code; a **container image** packages an application/runtime;

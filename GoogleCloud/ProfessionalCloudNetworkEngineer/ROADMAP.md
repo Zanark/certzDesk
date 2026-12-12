@@ -2,6 +2,68 @@
 
 [Entry/cost/version](README.md) · [Evidence](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. First principles and returning-reader capsule"]
+    R02["Full post-April objective map"]
+    R03["S1–S2. Worked fictional fixture — Juniper Research"]
+    R04["S3. DNS and load balancers have independent contracts"]
+    R05["S4. Changed-condition retry — transitivity and resilience"]
+    R06["S5–S6. Cumulative exercise and explained diagnosis"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-first-principles-and-returning-reader-capsule"
+    click R02 "#full-post-april-objective-map"
+    click R03 "#s1s2-worked-fictional-fixture--juniper-research"
+    click R04 "#s3-dns-and-load-balancers-have-independent-contracts"
+    click R05 "#s4-changed-condition-retry--transitivity-and-resilience"
+    click R06 "#s5s6-cumulative-exercise-and-explained-diagnosis"
+```
+
+**Text route and direct section links:**
+
+1. [0. First principles and returning-reader capsule](#0-first-principles-and-returning-reader-capsule)
+2. [Full post-April objective map](#full-post-april-objective-map)
+3. [S1–S2. Worked fictional fixture — Juniper Research](#s1s2-worked-fictional-fixture--juniper-research)
+4. [S3. DNS and load balancers have independent contracts](#s3-dns-and-load-balancers-have-independent-contracts)
+5. [S4. Changed-condition retry — transitivity and resilience](#s4-changed-condition-retry--transitivity-and-resilience)
+6. [S5–S6. Cumulative exercise and explained diagnosis](#s5s6-cumulative-exercise-and-explained-diagnosis)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. First principles and returning-reader capsule
 
 An IP address identifies an interface; a **CIDR** prefix describes a block.

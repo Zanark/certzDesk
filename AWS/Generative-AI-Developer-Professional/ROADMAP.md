@@ -4,6 +4,80 @@
 
 **Edition: December 12, 2026; 2027 planning target.** This is an original paper apprenticeship, not a dump, live lab or claim of production competence. Keep one evolving **design card** with requirements, authorized evidence, model/prompt/index versions, safe tool rules, quality gates, failure handling and unresolved risks. A stage is complete only when you can explain its answer and the changed-condition retry without looking.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Start here: a local foundation capsule"]
+    R02["L0 — Requirements before model selection"]
+    R03["L1 — Build the evidence path, not just a vector index"]
+    R04["L2 — Prompts and tool calls are versioned contracts"]
+    R05["L3 — Integrate and deploy without hiding failure"]
+    R06["L4 — Safety is several independent boundaries"]
+    R07["L5 — Optimize only after measuring the whole path"]
+    R08["L6 — Evaluate, diagnose, and revise cumulatively"]
+    R09["Complete blueprint map"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> R09
+    R09 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#start-here-a-local-foundation-capsule"
+    click R02 "#l0--requirements-before-model-selection"
+    click R03 "#l1--build-the-evidence-path-not-just-a-vector-index"
+    click R04 "#l2--prompts-and-tool-calls-are-versioned-contracts"
+    click R05 "#l3--integrate-and-deploy-without-hiding-failure"
+    click R06 "#l4--safety-is-several-independent-boundaries"
+    click R07 "#l5--optimize-only-after-measuring-the-whole-path"
+    click R08 "#l6--evaluate-diagnose-and-revise-cumulatively"
+    click R09 "#complete-blueprint-map"
+```
+
+**Text route and direct section links:**
+
+1. [Start here: a local foundation capsule](#start-here-a-local-foundation-capsule)
+2. [L0 — Requirements before model selection](#l0--requirements-before-model-selection)
+3. [L1 — Build the evidence path, not just a vector index](#l1--build-the-evidence-path-not-just-a-vector-index)
+4. [L2 — Prompts and tool calls are versioned contracts](#l2--prompts-and-tool-calls-are-versioned-contracts)
+5. [L3 — Integrate and deploy without hiding failure](#l3--integrate-and-deploy-without-hiding-failure)
+6. [L4 — Safety is several independent boundaries](#l4--safety-is-several-independent-boundaries)
+7. [L5 — Optimize only after measuring the whole path](#l5--optimize-only-after-measuring-the-whole-path)
+8. [L6 — Evaluate, diagnose, and revise cumulatively](#l6--evaluate-diagnose-and-revise-cumulatively)
+9. [Complete blueprint map](#complete-blueprint-map)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Start here: a local foundation capsule
 
 A **foundation model (FM)** predicts/generates content. **Inference** uses an existing model; **training** changes learned parameters. A **prompt** supplies instructions and context; a **token** is a model-specific text unit, not always a word. An **API request** is a structured message to a service; a response can succeed, fail, time out or arrive incrementally (**streaming**). HTTP 400 usually signals a bad request, 403 forbidden access, 429 throttling, and 5xx service failures; these are diagnosis clues, not universal retry instructions.

@@ -1,5 +1,67 @@
 # Play listing: accurate promises before conversion claims
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local capsule"]
+    R02["Published outcomes and exam scope → stages"]
+    R03["Supplied fictional app and experiment"]
+    R04["Changed-condition retry"]
+    R05["Cumulative questions and explained answers"]
+    R06["Revision and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-capsule"
+    click R02 "#published-outcomes-and-exam-scope--stages"
+    click R03 "#supplied-fictional-app-and-experiment"
+    click R04 "#changed-condition-retry"
+    click R05 "#cumulative-questions-and-explained-answers"
+    click R06 "#revision-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Local capsule](#local-capsule)
+2. [Published outcomes and exam scope → stages](#published-outcomes-and-exam-scope--stages)
+3. [Supplied fictional app and experiment](#supplied-fictional-app-and-experiment)
+4. [Changed-condition retry](#changed-condition-retry)
+5. [Cumulative questions and explained answers](#cumulative-questions-and-explained-answers)
+6. [Revision and readiness](#revision-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local capsule
 
 A **store listing** is the app's public description/assets. **Acquisition** means gaining users; **conversion rate** here is installs divided by listing visitors, not revenue. An **experiment** compares variants; randomization and sufficient evidence matter. A **custom listing** tailors content to an audience without permitting misleading claims. **Localization** adapts language/context, not just literal word substitution.

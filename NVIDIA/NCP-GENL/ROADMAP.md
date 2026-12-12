@@ -4,6 +4,74 @@
 
 **Reader outcome:** Advanced LLM adaptation, GPU/distributed optimization and production reliability; booking status unresolved. **Cutoff:** 2026-12-12. These original explanations teach decisions and mechanisms; they are not official training or a promise of complete exam coverage where sources were blocked.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
+    R02["1. Architecture, prompts and data (6% + 13% + 9%)<br/>2. Adapt, evaluate and protect (13% + 7% + 5%)"]
+    R03["3. GPU and model optimization (17% + 14%)<br/>4. Deploy and sustain service (9% + 7%)"]
+    R04["Worked scenario: trace the mechanism<br/>Changed-condition retry"]
+    R05["Questions — attempt before the answer boundary<br/>Explained answers"]
+    R06["No-spend practice and a useful readiness record<br/>Revision and cross-roadmap handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
+    click R02 "#1-architecture-prompts-and-data-6--13--9"
+    click R03 "#3-gpu-and-model-optimization-17--14"
+    click R04 "#worked-scenario-trace-the-mechanism"
+    click R05 "#questions--attempt-before-the-answer-boundary"
+    click R06 "#no-spend-practice-and-a-useful-readiness-record"
+```
+
+**Text route and direct section links:**
+
+1. [0. Start here, or rebuild forgotten prerequisites](#0-start-here-or-rebuild-forgotten-prerequisites)
+2. [Route picture](#route-picture)
+3. [1. Architecture, prompts and data (6% + 13% + 9%)](#1-architecture-prompts-and-data-6--13--9)
+4. [2. Adapt, evaluate and protect (13% + 7% + 5%)](#2-adapt-evaluate-and-protect-13--7--5)
+5. [3. GPU and model optimization (17% + 14%)](#3-gpu-and-model-optimization-17--14)
+6. [4. Deploy and sustain service (9% + 7%)](#4-deploy-and-sustain-service-9--7)
+7. [Worked scenario: trace the mechanism](#worked-scenario-trace-the-mechanism)
+8. [Changed-condition retry](#changed-condition-retry)
+9. [Questions — attempt before the answer boundary](#questions--attempt-before-the-answer-boundary)
+10. [Explained answers](#explained-answers)
+11. [No-spend practice and a useful readiness record](#no-spend-practice-and-a-useful-readiness-record)
+12. [Revision and cross-roadmap handoff](#revision-and-cross-roadmap-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Start here, or rebuild forgotten prerequisites
 
 A **CPU** is a general-purpose processor; a **GPU** runs many parallel operations well when the workload and memory layout fit. GPU memory is finite: more compute units do not remove an out-of-memory failure. **Training** updates model weights; **inference** uses them. A neural-network **parameter** is a learned weight, while a **hyperparameter** such as batch size controls the process.

@@ -1,5 +1,67 @@
 # Display: audience, objective and delivery are different decisions
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Beginner capsule"]
+    R02["1. Official map"]
+    R03["2. Worked case"]
+    R04["3. Changed-condition retry"]
+    R05["4. Cumulative questions with explained answers"]
+    R06["5. Retrieval plan and handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-beginner-capsule"
+    click R02 "#1-official-map"
+    click R03 "#2-worked-case"
+    click R04 "#3-changed-condition-retry"
+    click R05 "#4-cumulative-questions-with-explained-answers"
+    click R06 "#5-retrieval-plan-and-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [0. Beginner capsule](#0-beginner-capsule)
+2. [1. Official map](#1-official-map)
+3. [2. Worked case](#2-worked-case)
+4. [3. Changed-condition retry](#3-changed-condition-retry)
+5. [4. Cumulative questions with explained answers](#4-cumulative-questions-with-explained-answers)
+6. [5. Retrieval plan and handoff](#5-retrieval-plan-and-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Beginner capsule
 
 **Display ads** appear in visual inventory rather than solely in response to a search query. **Prospecting** seeks potential new customers; **remarketing** addresses previous visitors/customers under applicable consent and policy. An **audience** is a targeting group, not proof of purchase intent. **CTR** = clicks/impressions; **conversion rate** must name its denominator. **CPA** = spend/accepted outcomes. A **responsive display ad** combines supplied assets into eligible layouts; review assets rather than assuming every combination communicates correctly.

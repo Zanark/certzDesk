@@ -4,6 +4,83 @@
 
 **Reader outcome:** Advanced near-real-time ingestion, transformations and scalable analytical data pipelines. **Cutoff:** 2026-12-12. These original explanations teach decisions and mechanisms; they are not official training or a promise of complete exam coverage where sources were blocked.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
+    R02["Verified blueprint-domain route<br/>1. Source and land data"]
+    R03["2. Transform, replicate and share<br/>3. Near-real-time state and scheduling"]
+    R04["4. Scalable compute and diagnostics<br/>5. Storage and data protection (14%)"]
+    R05["6. Governance and operational accountability (14%)<br/>Worked scenario: trace the mechanism"]
+    R06["Changed-condition retry<br/>Questions — attempt before the answer boundary"]
+    R07["Explained answers<br/>No-spend practice and a useful readiness record"]
+    R08["Revision and cross-roadmap handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
+    click R02 "#verified-blueprint-domain-route"
+    click R03 "#2-transform-replicate-and-share"
+    click R04 "#4-scalable-compute-and-diagnostics"
+    click R05 "#6-governance-and-operational-accountability-14"
+    click R06 "#changed-condition-retry"
+    click R07 "#explained-answers"
+    click R08 "#revision-and-cross-roadmap-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [0. Start here, or rebuild forgotten prerequisites](#0-start-here-or-rebuild-forgotten-prerequisites)
+2. [Route picture](#route-picture)
+3. [Verified blueprint-domain route](#verified-blueprint-domain-route)
+4. [1. Source and land data](#1-source-and-land-data)
+5. [2. Transform, replicate and share](#2-transform-replicate-and-share)
+6. [3. Near-real-time state and scheduling](#3-near-real-time-state-and-scheduling)
+7. [4. Scalable compute and diagnostics](#4-scalable-compute-and-diagnostics)
+8. [5. Storage and data protection (14%)](#5-storage-and-data-protection-14)
+9. [6. Governance and operational accountability (14%)](#6-governance-and-operational-accountability-14)
+10. [Worked scenario: trace the mechanism](#worked-scenario-trace-the-mechanism)
+11. [Changed-condition retry](#changed-condition-retry)
+12. [Questions — attempt before the answer boundary](#questions--attempt-before-the-answer-boundary)
+13. [Explained answers](#explained-answers)
+14. [No-spend practice and a useful readiness record](#no-spend-practice-and-a-useful-readiness-record)
+15. [Revision and cross-roadmap handoff](#revision-and-cross-roadmap-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Start here, or rebuild forgotten prerequisites
 
 Snowflake separates **storage**, **compute** and **cloud services**. A virtual **warehouse** is compute that executes queries; it is not the database storing your tables. A larger warehouse changes resources per cluster; multiple clusters primarily address concurrent demand. Neither choice fixes a logically wrong join.

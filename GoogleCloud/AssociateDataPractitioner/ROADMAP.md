@@ -2,6 +2,72 @@
 
 [Entry/cost](README.md) · [Evidence](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Returning-reader and first-time capsule"]
+    R02["Complete numbered objective map"]
+    R03["S1. Worked fictional fixture — Willow orders"]
+    R04["S2. Queries and causal interpretation"]
+    R05["S3. Retry without double counting"]
+    R06["S4. Changed-condition retry and cumulative exercise"]
+    R07["Self-check with explained answers"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-returning-reader-and-first-time-capsule"
+    click R02 "#complete-numbered-objective-map"
+    click R03 "#s1-worked-fictional-fixture--willow-orders"
+    click R04 "#s2-queries-and-causal-interpretation"
+    click R05 "#s3-retry-without-double-counting"
+    click R06 "#s4-changed-condition-retry-and-cumulative-exercise"
+    click R07 "#self-check-with-explained-answers"
+```
+
+**Text route and direct section links:**
+
+1. [0. Returning-reader and first-time capsule](#0-returning-reader-and-first-time-capsule)
+2. [Complete numbered objective map](#complete-numbered-objective-map)
+3. [S1. Worked fictional fixture — Willow orders](#s1-worked-fictional-fixture--willow-orders)
+4. [S2. Queries and causal interpretation](#s2-queries-and-causal-interpretation)
+5. [S3. Retry without double counting](#s3-retry-without-double-counting)
+6. [S4. Changed-condition retry and cumulative exercise](#s4-changed-condition-retry-and-cumulative-exercise)
+7. [Self-check with explained answers](#self-check-with-explained-answers)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Returning-reader and first-time capsule
 
 A **row** describes one event; a **schema** defines fields and types. CSV is a

@@ -4,6 +4,79 @@
 
 **Reader outcome:** Specialist governed AI applications, document processing and model lifecycle on Snowflake. **Cutoff:** 2026-12-12. These original explanations teach decisions and mechanisms; they are not official training or a promise of complete exam coverage where sources were blocked.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
+    R02["Verified blueprint-domain route<br/>1. Select a governed GenAI approach"]
+    R03["2. Use Cortex functions and LLM capabilities<br/>3. Build and adapt open models"]
+    R04["4. Extract documents reliably<br/>5. GenAI governance (29%)"]
+    R05["Worked scenario: trace the mechanism<br/>Changed-condition retry"]
+    R06["Questions — attempt before the answer boundary<br/>Explained answers"]
+    R07["No-spend practice and a useful readiness record<br/>Revision and cross-roadmap handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
+    click R02 "#verified-blueprint-domain-route"
+    click R03 "#2-use-cortex-functions-and-llm-capabilities"
+    click R04 "#4-extract-documents-reliably"
+    click R05 "#worked-scenario-trace-the-mechanism"
+    click R06 "#questions--attempt-before-the-answer-boundary"
+    click R07 "#no-spend-practice-and-a-useful-readiness-record"
+```
+
+**Text route and direct section links:**
+
+1. [0. Start here, or rebuild forgotten prerequisites](#0-start-here-or-rebuild-forgotten-prerequisites)
+2. [Route picture](#route-picture)
+3. [Verified blueprint-domain route](#verified-blueprint-domain-route)
+4. [1. Select a governed GenAI approach](#1-select-a-governed-genai-approach)
+5. [2. Use Cortex functions and LLM capabilities](#2-use-cortex-functions-and-llm-capabilities)
+6. [3. Build and adapt open models](#3-build-and-adapt-open-models)
+7. [4. Extract documents reliably](#4-extract-documents-reliably)
+8. [5. GenAI governance (29%)](#5-genai-governance-29)
+9. [Worked scenario: trace the mechanism](#worked-scenario-trace-the-mechanism)
+10. [Changed-condition retry](#changed-condition-retry)
+11. [Questions — attempt before the answer boundary](#questions--attempt-before-the-answer-boundary)
+12. [Explained answers](#explained-answers)
+13. [No-spend practice and a useful readiness record](#no-spend-practice-and-a-useful-readiness-record)
+14. [Revision and cross-roadmap handoff](#revision-and-cross-roadmap-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Start here, or rebuild forgotten prerequisites
 
 Snowflake separates **storage**, **compute** and **cloud services**. A virtual **warehouse** is compute that executes queries; it is not the database storing your tables. A larger warehouse changes resources per cluster; multiple clusters primarily address concurrent demand. Neither choice fixes a logically wrong join.

@@ -1,5 +1,59 @@
 # Trainer assessment: teaching skill before the application
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Capsule"]
+    R02["Actual public Trainer Course map"]
+    R03["Supplied worked training case"]
+    R04["Retry and cumulative answers"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#capsule"
+    click R02 "#actual-public-trainer-course-map"
+    click R03 "#supplied-worked-training-case"
+    click R04 "#retry-and-cumulative-answers"
+```
+
+**Text route and direct section links:**
+
+1. [Capsule](#capsule)
+2. [Actual public Trainer Course map](#actual-public-trainer-course-map)
+3. [Supplied worked training case](#supplied-worked-training-case)
+4. [Retry and cumulative answers](#retry-and-cumulative-answers)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Capsule
 
 A **learning objective** states what participants can do after training. An **agenda** allocates time; a **formative check** tests understanding during it. A **rubric** explains evidence/quality criteria. Training one-to-many differs from coaching one teacher over time. **Feedback** should identify a specific action and next improvement, not merely praise.

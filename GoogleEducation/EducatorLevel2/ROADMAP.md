@@ -1,5 +1,67 @@
 # Level 2: personalize without leaking or over-automating
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local refresher"]
+    R02["Exact published objective inventory → stages"]
+    R03["Supplied scenario and intermediate results"]
+    R04["Changed-condition retry"]
+    R05["Cumulative questions and explained answers"]
+    R06["Retrieval and handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-refresher"
+    click R02 "#exact-published-objective-inventory--stages"
+    click R03 "#supplied-scenario-and-intermediate-results"
+    click R04 "#changed-condition-retry"
+    click R05 "#cumulative-questions-and-explained-answers"
+    click R06 "#retrieval-and-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [Local refresher](#local-refresher)
+2. [Exact published objective inventory → stages](#exact-published-objective-inventory--stages)
+3. [Supplied scenario and intermediate results](#supplied-scenario-and-intermediate-results)
+4. [Changed-condition retry](#changed-condition-retry)
+5. [Cumulative questions and explained answers](#cumulative-questions-and-explained-answers)
+6. [Retrieval and handoff](#retrieval-and-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local refresher
 
 Drive stores files; Docs/Slides make documents/presentations; Forms collects answers; Sheets analyzes rows; Classroom distributes and collects work; Meet handles live learning. **Differentiation** changes support to meet learner needs without abandoning the learning goal. **Formative assessment** checks understanding during learning. **Flipped** learning moves initial explanation before class, leaving class time for application; **blended** combines online and other instruction. **Automation** repeats a rule; it does not decide whether the rule is appropriate.

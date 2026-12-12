@@ -4,6 +4,76 @@
 
 **January 11, 2027 announced English target, researched December 12, 2026.** This new route stands alone. No earlier roadmap, tenant access, tool install or live model is assumed. The audience expectation remains advanced; the bridge below is preparation, not a substitute for architecture experience.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local refresher: the words we will actually use"]
+    R02["S1 — Decide whether this needs an agent"]
+    R03["S2 — Check data, identity and economics together"]
+    R04["S3 — Give each component a precise job"]
+    R05["S4 — Design a release that can be reconstructed"]
+    R06["S5 — Observe outcomes and constrain risk"]
+    R07["S6 — Cumulative architecture defense"]
+    R08["Complete January 11, 2027 blueprint map"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-refresher-the-words-we-will-actually-use"
+    click R02 "#s1--decide-whether-this-needs-an-agent"
+    click R03 "#s2--check-data-identity-and-economics-together"
+    click R04 "#s3--give-each-component-a-precise-job"
+    click R05 "#s4--design-a-release-that-can-be-reconstructed"
+    click R06 "#s5--observe-outcomes-and-constrain-risk"
+    click R07 "#s6--cumulative-architecture-defense"
+    click R08 "#complete-january-11-2027-blueprint-map"
+```
+
+**Text route and direct section links:**
+
+1. [Local refresher: the words we will actually use](#local-refresher-the-words-we-will-actually-use)
+2. [S1 — Decide whether this needs an agent](#s1--decide-whether-this-needs-an-agent)
+3. [S2 — Check data, identity and economics together](#s2--check-data-identity-and-economics-together)
+4. [S3 — Give each component a precise job](#s3--give-each-component-a-precise-job)
+5. [S4 — Design a release that can be reconstructed](#s4--design-a-release-that-can-be-reconstructed)
+6. [S5 — Observe outcomes and constrain risk](#s5--observe-outcomes-and-constrain-risk)
+7. [S6 — Cumulative architecture defense](#s6--cumulative-architecture-defense)
+8. [Complete January 11, 2027 blueprint map](#complete-january-11-2027-blueprint-map)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local refresher: the words we will actually use
 
 - A **business process** is a sequence toward an outcome: customer asks, staff checks terms, manager approves, finance pays. A **requirement** states a needed behavior; a **constraint** limits acceptable solutions.

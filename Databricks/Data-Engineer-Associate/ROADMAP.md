@@ -4,6 +4,78 @@
 
 **Reader outcome:** Core governed lakehouse ingestion, transformation, orchestration and deployment. **Cutoff:** 2026-12-12. These original explanations teach decisions and mechanisms; they are not official training or a promise of complete exam coverage where sources were blocked.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
+    R02["1. Platform and compute (6%)<br/>2. Reliable ingestion (21%)"]
+    R03["3. Transformation and models (22%)<br/>4. Orchestrate and release (16% + 10%)"]
+    R04["5. Observe and govern (10% + 15%)<br/>Worked scenario: trace the mechanism"]
+    R05["Changed-condition retry<br/>Questions — attempt before the answer boundary"]
+    R06["Explained answers<br/>No-spend practice and a useful readiness record"]
+    R07["Revision and cross-roadmap handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
+    click R02 "#1-platform-and-compute-6"
+    click R03 "#3-transformation-and-models-22"
+    click R04 "#5-observe-and-govern-10--15"
+    click R05 "#changed-condition-retry"
+    click R06 "#explained-answers"
+    click R07 "#revision-and-cross-roadmap-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [0. Start here, or rebuild forgotten prerequisites](#0-start-here-or-rebuild-forgotten-prerequisites)
+2. [Route picture](#route-picture)
+3. [1. Platform and compute (6%)](#1-platform-and-compute-6)
+4. [2. Reliable ingestion (21%)](#2-reliable-ingestion-21)
+5. [3. Transformation and models (22%)](#3-transformation-and-models-22)
+6. [4. Orchestrate and release (16% + 10%)](#4-orchestrate-and-release-16--10)
+7. [5. Observe and govern (10% + 15%)](#5-observe-and-govern-10--15)
+8. [Worked scenario: trace the mechanism](#worked-scenario-trace-the-mechanism)
+9. [Changed-condition retry](#changed-condition-retry)
+10. [Questions — attempt before the answer boundary](#questions--attempt-before-the-answer-boundary)
+11. [Explained answers](#explained-answers)
+12. [No-spend practice and a useful readiness record](#no-spend-practice-and-a-useful-readiness-record)
+13. [Revision and cross-roadmap handoff](#revision-and-cross-roadmap-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Start here, or rebuild forgotten prerequisites
 
 A **table** is rows with named columns; SQL filters, joins and aggregates those rows. `SELECT tenant, SUM(amount) FROM orders GROUP BY tenant` produces one row per tenant, not one row per order. A **join** combines matching rows; two matches on each side can produce four rows. A **null** is missing/unknown, not zero. Before processing data, write its **grain**: what exactly one row means.

@@ -47,4 +47,9 @@ any validity conditions. Do not put account tokens or sensitive course responses
 
 ## Continue deliberately
 
-Next: [Data Fundamentals](../DataFundamentals/README.md), then [Neo4j graph/GenAI certification](../../Neo4j/GenerativeAI/README.md).
+On the suggested [architect starter route](../../ARCHITECT_PATH.md), continue to
+[Data Fundamentals](../DataFundamentals/README.md), then
+[Cisco Networking Basics](../../Cisco/NetworkingBasics/README.md).
+[Neo4j graph/GenAI certification](../../Neo4j/GenerativeAI/README.md) is an
+optional specialist detour for a graph-related learning gap, not a prerequisite
+for this starter route.

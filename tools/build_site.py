@@ -20,6 +20,9 @@ from markdown.treeprocessors import Treeprocessor
 
 
 ROOT = Path(__file__).resolve().parents[1]
+FLOW_SPEC = importlib.util.spec_from_file_location("roadmap_flow", ROOT / "tools" / "roadmap_flow.py")
+flows = importlib.util.module_from_spec(FLOW_SPEC)
+FLOW_SPEC.loader.exec_module(flows)
 PUBLIC_DOCS = (
     "README.md", "ARCHITECT_PATH.md", "Azure/00_START_HERE.md",
     "Azure/REVISION_SYSTEM.md", "FreeLearning/GAPS.md",
@@ -279,7 +282,7 @@ def shell(title, body, current, commit):
     prefix = "" if prefix == "." else prefix + "/"
     nav = (
         ("index.html", "Library"), ("free.html", "FREE credentials"),
-        (document_url("ARCHITECT_PATH.md"), "Learning path"),
+        (document_url("ARCHITECT_PATH.md"), "Visual learning path"),
         (document_url("docs/PRICING.md"), "Pricing & evidence"),
         (document_url("README.md"), "About"),
     )
@@ -411,6 +414,7 @@ def build(root=ROOT, ref="HEAD"):
     try:
         workspace = stage / "inputs"
         catalogue, entries, partial, fx, required = load_catalogue(snapshot, workspace)
+        flow_model = snapshot.json(flows.DATA_PATH)
         documents, frozen, downloads = publication_paths(snapshot, required, entries, partial)
         snapshot.preload(documents | frozen | downloads | {"site/" + n for n in SITE_ASSETS})
         routes = {p: document_url(p) for p in documents}
@@ -418,13 +422,22 @@ def build(root=ROOT, ref="HEAD"):
         routes.update({p: p for p in frozen})
         raw = {}
         indexes = {}
+        roadmap_sections = {}
+        roadmap_paths = {str(PurePosixPath(e["roadmap"]).with_name("ROADMAP.md"))
+                         for e in entries + partial}
         for path in sorted(documents):
+            source = snapshot.read(path).decode("utf-8-sig")
+            if path in roadmap_paths:
+                source = flows.strip_managed(source)
             raw[path] = markdown.markdown(
-                snapshot.read(path).decode("utf-8-sig"),
+                source,
                 extensions=["tables", "fenced_code", "sane_lists", HeadingExtension()],
             )
             index = DocumentIndex()
             index.feed(raw[path])
+            if path in roadmap_paths:
+                roadmap_sections[path] = flows.sections(index.headings)
+                index.ids.update((flows.ANCHOR, "visual-roadmap-title"))
             indexes[path] = index
         omitted = set()
         def rewriter(source):
@@ -460,6 +473,24 @@ def build(root=ROOT, ref="HEAD"):
             safe.feed(raw[path])
             heads = indexes[path].headings
             title = heads[0][2] if heads else PurePosixPath(path).stem
+            content = "".join(safe.output)
+            if path in roadmap_sections:
+                overview = str(PurePosixPath(path).with_name("README.md"))
+                chart = flows.route_html(
+                    roadmap_sections[path], rewriter(path)(overview.split("/")[-1]),
+                    rewriter(path)(posixpath.relpath("ARCHITECT_PATH.md", posixpath.dirname(path))),
+                )
+                content = re.sub(r"(?=<h2\b)", lambda _: chart, content, count=1)
+                heads = [heads[0], ("h2", flows.ANCHOR, "Visual roadmap"), *heads[1:]]
+            elif path == "ARCHITECT_PATH.md":
+                marker = '<h2 id="the-route-in-one-picture">The route in one picture</h2>'
+                if marker not in content:
+                    raise ValueError("Architect flow insertion heading is missing")
+                def flow_link(target):
+                    return rewriter(path)(posixpath.relpath(
+                        target.split("#", 1)[0], posixpath.dirname(path))
+                        + ("#" + target.split("#", 1)[1] if "#" in target else ""))
+                content = content.replace(marker, marker + flows.global_html(flow_model, flow_link), 1)
             toc = "".join(f'<li class="toc-{tag}"><a href="#{escape(identifier)}">{escape(text)}</a></li>'
                           for tag, identifier, text in heads)
             parent = str(PurePosixPath(path).parent)
@@ -476,7 +507,7 @@ def build(root=ROOT, ref="HEAD"):
                        + " ".join(escape(r) for r in reasons) + "</aside>") if reasons else ""
             body = f"""<main id="main" class="reader"><aside class="reader-sidebar"><a href="{posixpath.relpath('index.html', posixpath.dirname(routes[path]))}">← Back to library</a>
 <nav aria-label="On this page"><h2>On this page</h2><ol>{toc}</ol></nav></aside>
-<article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{warning}{''.join(safe.output)}
+<article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{warning}{content}
 <p class="source-note">Source: <code>{escape(path)}</code> at <code>{snapshot.commit[:12]}</code>. Links without a destination point outside this publication's explicit scope or to an unavailable anchor.</p></article></main>"""
             generated[routes[path]] = shell(title, body, routes[path], snapshot.commit).encode()
         for free_only in (False, True):
@@ -522,6 +553,7 @@ def build(root=ROOT, ref="HEAD"):
             "reviewed_guides": len({e["roadmap"] for e in entries}),
             "free_entries": sum(e["free_status"] == "always_free" for e in entries),
             "partial_entries": len(partial),
+            "visual_roadmaps": len(roadmap_sections),
             "omitted_links": [{"source": p, "target": u} for p, u in sorted(omitted)],
             "input_paths": sorted(set(snapshot.cache)),
             "generated_paths": sorted(set(generated) | {".site-build.json"}),

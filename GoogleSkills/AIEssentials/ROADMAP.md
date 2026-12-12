@@ -1,5 +1,67 @@
 # AI Essentials — a small, checkable first workflow
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Local prerequisites and refresher"]
+    R02["Complete five-module outcome map"]
+    R03["Starter fixture: fictional reading-club announcement"]
+    R04["Changed-condition retries with answers"]
+    R05["Cumulative check"]
+    R06["Days 1/7/30 and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#local-prerequisites-and-refresher"
+    click R02 "#complete-five-module-outcome-map"
+    click R03 "#starter-fixture-fictional-reading-club-announcement"
+    click R04 "#changed-condition-retries-with-answers"
+    click R05 "#cumulative-check"
+    click R06 "#days-1730-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Local prerequisites and refresher](#local-prerequisites-and-refresher)
+2. [Complete five-module outcome map](#complete-five-module-outcome-map)
+3. [Starter fixture: fictional reading-club announcement](#starter-fixture-fictional-reading-club-announcement)
+4. [Changed-condition retries with answers](#changed-condition-retries-with-answers)
+5. [Cumulative check](#cumulative-check)
+6. [Days 1/7/30 and readiness](#days-1730-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Local prerequisites and refresher
 
 **Generative AI** produces text/images and other outputs from patterns. **Augmentation** means helping a person perform a task; **automation** delegates a repeatable step to a system. A **hallucination** is plausible unsupported content. **Bias** is a systematic distortion that can disadvantage people; an aggregate quality score cannot establish fair treatment of a particular group. A **prompt** is an instruction plus context, not proof.

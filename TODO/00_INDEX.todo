@@ -12,6 +12,7 @@ Tasks:
 - 04_GITHUB_PAGES_DELIVERY.todo: README, committed release and live Pages.
 - 05_PROJECT_TRACKING.todo: mirrored issues, Project items and backlinks.
 - 06_DEVELOPMENT_LEDGER.todo: perpetual evidence history; not a feature issue.
+- 07_VISUAL_ROADMAPS.todo: linked top-to-bottom learning flows and revision loops.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

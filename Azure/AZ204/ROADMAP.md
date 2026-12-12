@@ -4,6 +4,84 @@
 
 AZ-204 is retired. **D1–D6 preserve its useful legacy developer curriculum; A1–A4 make the separate current AI-200 route actionable.** The current route is not “take the old course and book a renamed exam.”
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Route, pace and memory<br/>B0 Rebuild the basics"]
+    R02["B1 Programming, HTTP, Git and tests<br/>D1 Host code and trigger work"]
+    R03["D2 Persist and retrieve data<br/>D3 Establish identity and protect configuration"]
+    R04["D4 Connect services without coupling every failure<br/>D5 Observe and investigate"]
+    R05["D6 Legacy developer capstone and revision checkpoint<br/>How AI-200 differs — make the choice explicit"]
+    R06["A1 Python back end and container orchestration<br/>A2 AI data — vectors before vector databases"]
+    R07["A3 Resilient AI integration, secrets and telemetry<br/>A4 Current AI-200 capstone and assessment decision"]
+    R08["Optional-cloud safety contract — applies to every lab<br/>Official objective crosswalk"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#route-pace-and-memory"
+    click R02 "#b1-programming-http-git-and-tests"
+    click R03 "#d2-persist-and-retrieve-data"
+    click R04 "#d4-connect-services-without-coupling-every-failure"
+    click R05 "#d6-legacy-developer-capstone-and-revision-checkpoint"
+    click R06 "#a1-python-back-end-and-container-orchestration"
+    click R07 "#a3-resilient-ai-integration-secrets-and-telemetry"
+    click R08 "#optional-cloud-safety-contract--applies-to-every-lab"
+```
+
+**Text route and direct section links:**
+
+1. [Route, pace and memory](#route-pace-and-memory)
+2. [B0 Rebuild the basics](#b0-rebuild-the-basics)
+3. [B1 Programming, HTTP, Git and tests](#b1-programming-http-git-and-tests)
+4. [D1 Host code and trigger work](#d1-host-code-and-trigger-work)
+5. [D2 Persist and retrieve data](#d2-persist-and-retrieve-data)
+6. [D3 Establish identity and protect configuration](#d3-establish-identity-and-protect-configuration)
+7. [D4 Connect services without coupling every failure](#d4-connect-services-without-coupling-every-failure)
+8. [D5 Observe and investigate](#d5-observe-and-investigate)
+9. [D6 Legacy developer capstone and revision checkpoint](#d6-legacy-developer-capstone-and-revision-checkpoint)
+10. [How AI-200 differs — make the choice explicit](#how-ai-200-differs--make-the-choice-explicit)
+11. [A1 Python back end and container orchestration](#a1-python-back-end-and-container-orchestration)
+12. [A2 AI data — vectors before vector databases](#a2-ai-data--vectors-before-vector-databases)
+13. [A3 Resilient AI integration, secrets and telemetry](#a3-resilient-ai-integration-secrets-and-telemetry)
+14. [A4 Current AI-200 capstone and assessment decision](#a4-current-ai-200-capstone-and-assessment-decision)
+15. [Optional-cloud safety contract — applies to every lab](#optional-cloud-safety-contract--applies-to-every-lab)
+16. [Official objective crosswalk](#official-objective-crosswalk)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Route, pace and memory
 
 `B0 vocabulary → B1 code/HTTP/Git → D1 compute → D2 data → D3 identity → D4 integration → D5 observation → D6 legacy capstone → A1 orchestration → A2 AI data → A3 integration/diagnostics → A4 AI-200 capstone`

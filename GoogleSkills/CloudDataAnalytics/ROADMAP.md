@@ -1,5 +1,67 @@
 # Cloud Data Analytics — do not let clean charts hide bad joins
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Local prerequisite and returning-reader capsule"]
+    R02["1. Full public course/module outcome map"]
+    R03["2. Supplied original fixture and business contract"]
+    R04["3. Changed-condition retry"]
+    R05["4. Cumulative exercise with explained answers"]
+    R06["5. Days 1/7/30 and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-local-prerequisite-and-returning-reader-capsule"
+    click R02 "#1-full-public-coursemodule-outcome-map"
+    click R03 "#2-supplied-original-fixture-and-business-contract"
+    click R04 "#3-changed-condition-retry"
+    click R05 "#4-cumulative-exercise-with-explained-answers"
+    click R06 "#5-days-1730-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [0. Local prerequisite and returning-reader capsule](#0-local-prerequisite-and-returning-reader-capsule)
+2. [1. Full public course/module outcome map](#1-full-public-coursemodule-outcome-map)
+3. [2. Supplied original fixture and business contract](#2-supplied-original-fixture-and-business-contract)
+4. [3. Changed-condition retry](#3-changed-condition-retry)
+5. [4. Cumulative exercise with explained answers](#4-cumulative-exercise-with-explained-answers)
+6. [5. Days 1/7/30 and readiness](#5-days-1730-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Local prerequisite and returning-reader capsule
 
 A **table** contains rows/columns. A **key** identifies a record; a **join** combines rows using matching keys. If one side has duplicate keys, a join may multiply rows. A **schema** defines fields/types; **normalization** separates related entities to reduce duplication, whereas a **star schema** centers measures in a fact table linked to descriptive dimensions.

@@ -6,6 +6,78 @@
 The credential is active, but its complete current objective guide remains
 unreadable. These lessons and answers do not establish exam readiness.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+**Excluded research - outside the reviewed catalogue.** Partial Kafka skills guide: current detailed official exam blueprint was unreadable; no complete exam-domain/subskill mapping clearance.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. First action and refresher"]
+    R02["1. Verified outcomes and explicit blueprint gap"]
+    R03["2. Producers, consumers and schema boundaries"]
+    R04["3. Worked example: duplicate payment effect"]
+    R05["4. Changed-condition retry and platform choices"]
+    R06["5. No-spend practice and revision"]
+    R07["Feedback"]
+    R08["6. Cumulative case: atomic records, offsets and remapping"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-first-action-and-refresher"
+    click R02 "#1-verified-outcomes-and-explicit-blueprint-gap"
+    click R03 "#2-producers-consumers-and-schema-boundaries"
+    click R04 "#3-worked-example-duplicate-payment-effect"
+    click R05 "#4-changed-condition-retry-and-platform-choices"
+    click R06 "#5-no-spend-practice-and-revision"
+    click R07 "#feedback"
+    click R08 "#6-cumulative-case-atomic-records-offsets-and-remapping"
+```
+
+**Text route and direct section links:**
+
+1. [0. First action and refresher](#0-first-action-and-refresher)
+2. [1. Verified outcomes and explicit blueprint gap](#1-verified-outcomes-and-explicit-blueprint-gap)
+3. [2. Producers, consumers and schema boundaries](#2-producers-consumers-and-schema-boundaries)
+4. [3. Worked example: duplicate payment effect](#3-worked-example-duplicate-payment-effect)
+5. [4. Changed-condition retry and platform choices](#4-changed-condition-retry-and-platform-choices)
+6. [5. No-spend practice and revision](#5-no-spend-practice-and-revision)
+7. [Feedback](#feedback)
+8. [6. Cumulative case: atomic records, offsets and remapping](#6-cumulative-case-atomic-records-offsets-and-remapping)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. First action and refresher
 
 Write three fictional events:

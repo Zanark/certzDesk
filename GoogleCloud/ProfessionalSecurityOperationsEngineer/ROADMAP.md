@@ -2,6 +2,72 @@
 
 [Entry/fees](README.md) · [Primary evidence](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Defensive prerequisites and returning-reader capsule"]
+    R02["Full numbered objective map"]
+    R03["S1–S2. Worked fictional fixture — Maple Operations"]
+    R04["S3–S4. Hunt and detect with controlled logic"]
+    R05["S5. Changed-condition retry — approved change without blanket suppression"]
+    R06["S6. Cumulative exercise"]
+    R07["Questions, answers and revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-defensive-prerequisites-and-returning-reader-capsule"
+    click R02 "#full-numbered-objective-map"
+    click R03 "#s1s2-worked-fictional-fixture--maple-operations"
+    click R04 "#s3s4-hunt-and-detect-with-controlled-logic"
+    click R05 "#s5-changed-condition-retry--approved-change-without-blanket-suppression"
+    click R06 "#s6-cumulative-exercise"
+    click R07 "#questions-answers-and-revision"
+```
+
+**Text route and direct section links:**
+
+1. [0. Defensive prerequisites and returning-reader capsule](#0-defensive-prerequisites-and-returning-reader-capsule)
+2. [Full numbered objective map](#full-numbered-objective-map)
+3. [S1–S2. Worked fictional fixture — Maple Operations](#s1s2-worked-fictional-fixture--maple-operations)
+4. [S3–S4. Hunt and detect with controlled logic](#s3s4-hunt-and-detect-with-controlled-logic)
+5. [S5. Changed-condition retry — approved change without blanket suppression](#s5-changed-condition-retry--approved-change-without-blanket-suppression)
+6. [S6. Cumulative exercise](#s6-cumulative-exercise)
+7. [Questions, answers and revision](#questions-answers-and-revision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Defensive prerequisites and returning-reader capsule
 
 A **log event** records an occurrence; entity context describes a user/asset.

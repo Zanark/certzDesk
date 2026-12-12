@@ -2,6 +2,76 @@
 
 [Entry](README.md) · [Sources](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Stage 0: a ten-word local refresher"]
+    R02["Stage 1: shapes, storage, workloads and people"]
+    R03["Stage 2: relational design and Azure choices"]
+    R04["Stage 3: non-relational stores"]
+    R05["Stage 4: analytics from ingestion to a decision"]
+    R06["Blueprint-to-teaching map"]
+    R07["Worked example: why revenue doubled"]
+    R08["Revision and evidence gates"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#stage-0-a-ten-word-local-refresher"
+    click R02 "#stage-1-shapes-storage-workloads-and-people"
+    click R03 "#stage-2-relational-design-and-azure-choices"
+    click R04 "#stage-3-non-relational-stores"
+    click R05 "#stage-4-analytics-from-ingestion-to-a-decision"
+    click R06 "#blueprint-to-teaching-map"
+    click R07 "#worked-example-why-revenue-doubled"
+    click R08 "#revision-and-evidence-gates"
+```
+
+**Text route and direct section links:**
+
+1. [Stage 0: a ten-word local refresher](#stage-0-a-ten-word-local-refresher)
+2. [Stage 1: shapes, storage, workloads and people](#stage-1-shapes-storage-workloads-and-people)
+3. [Stage 2: relational design and Azure choices](#stage-2-relational-design-and-azure-choices)
+4. [Stage 3: non-relational stores](#stage-3-non-relational-stores)
+5. [Stage 4: analytics from ingestion to a decision](#stage-4-analytics-from-ingestion-to-a-decision)
+6. [Blueprint-to-teaching map](#blueprint-to-teaching-map)
+7. [Worked example: why revenue doubled](#worked-example-why-revenue-doubled)
+8. [Revision and evidence gates](#revision-and-evidence-gates)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Stage 0: a ten-word local refresher
 
 **Data** records observations. A **record** describes one thing/event. A **field** stores one property. A **table** organizes rows/columns. A **key** identifies a row. A **database** manages stored data and queries. A **query** asks for selected data. A **transaction** groups changes that must succeed or fail together. **Analytics** summarizes/interprets data. A **schema** describes expected structure.

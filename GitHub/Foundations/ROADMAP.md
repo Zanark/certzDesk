@@ -2,6 +2,76 @@
 
 [Overview](README.md) | [Sources](SOURCES.md) | [Supplied mixed-stage case](#6-cumulative-case-a-miniature-change-record)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. First action and returning-reader reset"]
+    R02["1. Blueprint-to-teaching route"]
+    R03["2. Worked scenario: a model-service configuration"]
+    R04["3. Changed-condition retry"]
+    R05["4. No-spend practice and revision"]
+    R06["Feedback"]
+    R07["5. Exit and handoff"]
+    R08["6. Cumulative case: a miniature change record"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-first-action-and-returning-reader-reset"
+    click R02 "#1-blueprint-to-teaching-route"
+    click R03 "#2-worked-scenario-a-model-service-configuration"
+    click R04 "#3-changed-condition-retry"
+    click R05 "#4-no-spend-practice-and-revision"
+    click R06 "#feedback"
+    click R07 "#5-exit-and-handoff"
+    click R08 "#6-cumulative-case-a-miniature-change-record"
+```
+
+**Text route and direct section links:**
+
+1. [0. First action and returning-reader reset](#0-first-action-and-returning-reader-reset)
+2. [1. Blueprint-to-teaching route](#1-blueprint-to-teaching-route)
+3. [2. Worked scenario: a model-service configuration](#2-worked-scenario-a-model-service-configuration)
+4. [3. Changed-condition retry](#3-changed-condition-retry)
+5. [4. No-spend practice and revision](#4-no-spend-practice-and-revision)
+6. [Feedback](#feedback)
+7. [5. Exit and handoff](#5-exit-and-handoff)
+8. [6. Cumulative case: a miniature change record](#6-cumulative-case-a-miniature-change-record)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. First action and returning-reader reset
 
 On paper write `price = 10` in version A and `price = 12` in version B.

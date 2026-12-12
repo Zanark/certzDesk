@@ -5,6 +5,79 @@
 > Award type: **digital_badge**. This is an original teaching route based on the public
 > scope cited below, not an exam dump or a substitute for issuer-required assessment.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Zero-to-start and returning-reader refresh<br/>Local prerequisite bridge — one concrete model"]
+    R02["Public skills/outcomes → substantive teaching<br/>Stage 1 — Steer long sessions"]
+    R03["Stage 2 — Configure instructions and skills<br/>Stage 3 — Permissions and hooks"]
+    R04["Stage 4 — Headless and team automation<br/>Stage 5 — Verify and package"]
+    R05["Annotated worked scenario — reason before choosing a tool<br/>Changed-condition retry — do not memorize the first answer"]
+    R06["Practice with explained feedback<br/>Safe no-spend practice and actual award boundary"]
+    R07["Revision system — recall, repair, transfer<br/>Readiness and handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#zero-to-start-and-returning-reader-refresh"
+    click R02 "#public-skillsoutcomes--substantive-teaching"
+    click R03 "#stage-2--configure-instructions-and-skills"
+    click R04 "#stage-4--headless-and-team-automation"
+    click R05 "#annotated-worked-scenario--reason-before-choosing-a-tool"
+    click R06 "#practice-with-explained-feedback"
+    click R07 "#revision-system--recall-repair-transfer"
+```
+
+**Text route and direct section links:**
+
+1. [Zero-to-start and returning-reader refresh](#zero-to-start-and-returning-reader-refresh)
+2. [Local prerequisite bridge — one concrete model](#local-prerequisite-bridge--one-concrete-model)
+3. [Public skills/outcomes → substantive teaching](#public-skillsoutcomes--substantive-teaching)
+4. [Stage 1 — Steer long sessions](#stage-1--steer-long-sessions)
+5. [Stage 2 — Configure instructions and skills](#stage-2--configure-instructions-and-skills)
+6. [Stage 3 — Permissions and hooks](#stage-3--permissions-and-hooks)
+7. [Stage 4 — Headless and team automation](#stage-4--headless-and-team-automation)
+8. [Stage 5 — Verify and package](#stage-5--verify-and-package)
+9. [Annotated worked scenario — reason before choosing a tool](#annotated-worked-scenario--reason-before-choosing-a-tool)
+10. [Changed-condition retry — do not memorize the first answer](#changed-condition-retry--do-not-memorize-the-first-answer)
+11. [Practice with explained feedback](#practice-with-explained-feedback)
+12. [Safe no-spend practice and actual award boundary](#safe-no-spend-practice-and-actual-award-boundary)
+13. [Revision system — recall, repair, transfer](#revision-system--recall-repair-transfer)
+14. [Readiness and handoff](#readiness-and-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Zero-to-start and returning-reader refresh
 
 The course assumes existing single-prompt Claude Code use, Git and command-line familiarity. A repository stores versioned files; a diff shows changes; a test checks a stated behavior. Do the paper review below before using a coding agent.

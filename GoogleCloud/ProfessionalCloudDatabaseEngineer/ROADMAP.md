@@ -2,6 +2,72 @@
 
 [Entry/cost](README.md) · [Sources](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Prerequisites and recovery capsule"]
+    R02["Full numbered objective map"]
+    R03["S1. Worked fictional fixture — Alder Tickets"]
+    R04["S2. Diagnose with evidence; restore to the right place"]
+    R05["S3. Migration fixture and changed-condition retry"]
+    R06["S4. Cumulative HA, cost and recovery exercise"]
+    R07["Explained questions and spaced recovery"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-prerequisites-and-recovery-capsule"
+    click R02 "#full-numbered-objective-map"
+    click R03 "#s1-worked-fictional-fixture--alder-tickets"
+    click R04 "#s2-diagnose-with-evidence-restore-to-the-right-place"
+    click R05 "#s3-migration-fixture-and-changed-condition-retry"
+    click R06 "#s4-cumulative-ha-cost-and-recovery-exercise"
+    click R07 "#explained-questions-and-spaced-recovery"
+```
+
+**Text route and direct section links:**
+
+1. [0. Prerequisites and recovery capsule](#0-prerequisites-and-recovery-capsule)
+2. [Full numbered objective map](#full-numbered-objective-map)
+3. [S1. Worked fictional fixture — Alder Tickets](#s1-worked-fictional-fixture--alder-tickets)
+4. [S2. Diagnose with evidence; restore to the right place](#s2-diagnose-with-evidence-restore-to-the-right-place)
+5. [S3. Migration fixture and changed-condition retry](#s3-migration-fixture-and-changed-condition-retry)
+6. [S4. Cumulative HA, cost and recovery exercise](#s4-cumulative-ha-cost-and-recovery-exercise)
+7. [Explained questions and spaced recovery](#explained-questions-and-spaced-recovery)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Prerequisites and recovery capsule
 
 A **transaction** groups changes that must succeed together. Atomicity means

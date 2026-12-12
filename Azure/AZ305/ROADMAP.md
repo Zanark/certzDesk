@@ -2,6 +2,76 @@
 
 [Entry](README.md) · [Evidence](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Stage 0: restart from zero"]
+    R02["Stage 1: identity, governance and monitoring"]
+    R03["Stage 2: storage and integration"]
+    R04["Stage 3: continuity and availability"]
+    R05["Stage 4: compute, applications, migrations and networks"]
+    R06["Blueprint-to-teaching map"]
+    R07["Worked architecture and changed-condition retry"]
+    R08["Revision and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#stage-0-restart-from-zero"
+    click R02 "#stage-1-identity-governance-and-monitoring"
+    click R03 "#stage-2-storage-and-integration"
+    click R04 "#stage-3-continuity-and-availability"
+    click R05 "#stage-4-compute-applications-migrations-and-networks"
+    click R06 "#blueprint-to-teaching-map"
+    click R07 "#worked-architecture-and-changed-condition-retry"
+    click R08 "#revision-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Stage 0: restart from zero](#stage-0-restart-from-zero)
+2. [Stage 1: identity, governance and monitoring](#stage-1-identity-governance-and-monitoring)
+3. [Stage 2: storage and integration](#stage-2-storage-and-integration)
+4. [Stage 3: continuity and availability](#stage-3-continuity-and-availability)
+5. [Stage 4: compute, applications, migrations and networks](#stage-4-compute-applications-migrations-and-networks)
+6. [Blueprint-to-teaching map](#blueprint-to-teaching-map)
+7. [Worked architecture and changed-condition retry](#worked-architecture-and-changed-condition-retry)
+8. [Revision and readiness](#revision-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Stage 0: restart from zero
 
 A **workload** is an application plus everything it needs to serve a purpose. A **requirement** states an outcome; a **constraint** removes choices. “Recover within an hour” is a requirement; “data must remain in this country” is a constraint. A **region** is a deployment geography; an **availability zone** is an isolated location within a supported region. Neither is a backup.

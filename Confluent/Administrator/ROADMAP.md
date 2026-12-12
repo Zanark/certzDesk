@@ -6,6 +6,78 @@
 The credential is active; current granular objectives remain unreadable.
 Worked operations traces do not establish exam readiness.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+**Excluded research - outside the reviewed catalogue.** Partial Kafka skills guide: current detailed official exam blueprint was unreadable; no complete exam-domain/subskill mapping clearance.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. First action and returning-reader refresher"]
+    R02["1. Official outcomes mapped, not an invented granular blueprint"]
+    R03["2. Configure and deploy with explicit boundaries"]
+    R04["3. Worked example: maintenance with two failures"]
+    R05["4. Changed-condition retry and diagnosis"]
+    R06["5. No-spend practice, revision and handoff"]
+    R07["Feedback"]
+    R08["6. Cumulative case: placement, leadership and a separate quorum"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-first-action-and-returning-reader-refresher"
+    click R02 "#1-official-outcomes-mapped-not-an-invented-granular-blueprint"
+    click R03 "#2-configure-and-deploy-with-explicit-boundaries"
+    click R04 "#3-worked-example-maintenance-with-two-failures"
+    click R05 "#4-changed-condition-retry-and-diagnosis"
+    click R06 "#5-no-spend-practice-revision-and-handoff"
+    click R07 "#feedback"
+    click R08 "#6-cumulative-case-placement-leadership-and-a-separate-quorum"
+```
+
+**Text route and direct section links:**
+
+1. [0. First action and returning-reader refresher](#0-first-action-and-returning-reader-refresher)
+2. [1. Official outcomes mapped, not an invented granular blueprint](#1-official-outcomes-mapped-not-an-invented-granular-blueprint)
+3. [2. Configure and deploy with explicit boundaries](#2-configure-and-deploy-with-explicit-boundaries)
+4. [3. Worked example: maintenance with two failures](#3-worked-example-maintenance-with-two-failures)
+5. [4. Changed-condition retry and diagnosis](#4-changed-condition-retry-and-diagnosis)
+6. [5. No-spend practice, revision and handoff](#5-no-spend-practice-revision-and-handoff)
+7. [Feedback](#feedback)
+8. [6. Cumulative case: placement, leadership and a separate quorum](#6-cumulative-case-placement-leadership-and-a-separate-quorum)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. First action and returning-reader refresher
 
 Draw three brokers in different failure domains and one replicated

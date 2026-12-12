@@ -1,5 +1,67 @@
 # Prompting Essentials — keep the contract while improving the prompt
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Prerequisite capsule and returning-reader refresher"]
+    R02["Full four-course / one-module-per-course map"]
+    R03["Supplied original fixture"]
+    R04["Changed-condition retry and answer"]
+    R05["Cumulative questions and explained answers"]
+    R06["Revision and readiness"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#prerequisite-capsule-and-returning-reader-refresher"
+    click R02 "#full-four-course--one-module-per-course-map"
+    click R03 "#supplied-original-fixture"
+    click R04 "#changed-condition-retry-and-answer"
+    click R05 "#cumulative-questions-and-explained-answers"
+    click R06 "#revision-and-readiness"
+```
+
+**Text route and direct section links:**
+
+1. [Prerequisite capsule and returning-reader refresher](#prerequisite-capsule-and-returning-reader-refresher)
+2. [Full four-course / one-module-per-course map](#full-four-course--one-module-per-course-map)
+3. [Supplied original fixture](#supplied-original-fixture)
+4. [Changed-condition retry and answer](#changed-condition-retry-and-answer)
+5. [Cumulative questions and explained answers](#cumulative-questions-and-explained-answers)
+6. [Revision and readiness](#revision-and-readiness)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Prerequisite capsule and returning-reader refresher
 
 A **context window** is the amount of input/output a model can consider at once; a larger window does not guarantee factual correctness. **Multimodal** means using more than text, such as an image plus text. **Sampling parameters** influence variation in generated responses; making output less variable does not make an unsupported claim true.

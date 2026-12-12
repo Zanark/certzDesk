@@ -1,0 +1,157 @@
+{
+  "title": "From zero to a cloud and AI systems architect",
+  "intro": "Follow this flow from top to bottom. At the cloud fork choose ONE branch; the other three are optional alternatives, not prerequisites. At every handoff close the notes, redraw the last request path and explain one why. Compare, repair only the missed concept and retry a smaller example. Keep a four-line card (goal, allowed data, users, one failure) and one adjustable revision queue. These are learning checkpoints, not exam-readiness or eligibility claims.",
+  "stages": [
+    {
+      "id": "start-from-zero",
+      "title": "1. Start from zero",
+      "description": "Learn what a request, server, database, model, identity and permission mean. Draw a user, application, model and approved documents on paper. Checkpoint: explain why a model cannot grant itself access. No account, payment or deployment is needed for this first task.",
+      "links": [
+        {
+          "label": "Zero-knowledge introduction",
+          "target": "Azure/00_START_HERE.md"
+        },
+        {
+          "label": "Vocabulary and first paper task",
+          "target": "ARCHITECT_PATH.md#0-learn-the-smallest-complete-vocabulary"
+        }
+      ]
+    },
+    {
+      "id": "free-foundations",
+      "title": "2. Free foundations: AI → data → networking",
+      "description": "Follow the three linked routes in order: IBM AI, then IBM Data, then Cisco Networking. Carry forward one model limitation, one data-quality check and a drawing of how a request travels. These are standing-free assessment/issuance badges, not compulsory professional exams. Check account eligibility; optional infrastructure is separate. Recall the previous example before each new route.",
+      "links": [
+        {
+          "label": "First: IBM Artificial Intelligence Fundamentals",
+          "target": "IBM/AIFundamentals/README.md"
+        },
+        {
+          "label": "Next: IBM Data Fundamentals",
+          "target": "IBM/DataFundamentals/README.md"
+        },
+        {
+          "label": "Then: Cisco Networking Basics",
+          "target": "Cisco/NetworkingBasics/README.md"
+        }
+      ]
+    },
+    {
+      "id": "choose-one-cloud",
+      "title": "3. Choose ONE primary cloud",
+      "description": "Pick the cloud that fits an actual project or role; each branch below is optional relative to the other three. Learn an ordinary application before adding AI: compute, network, storage, identity, monitoring and recovery. Checkpoint: draw an application and database, then explain each failing separately. Learning order is not a requirement to buy or pass a foundation exam.",
+      "links": [
+        {
+          "label": "Application design and failure exercise",
+          "target": "ARCHITECT_PATH.md#2-choose-one-primary-cloud-before-collecting-cloud-badges"
+        }
+      ],
+      "choices": [
+        {
+          "title": "Azure — optional branch",
+          "description": "Choose this as your primary cloud, not an additional required track. Start with its beginner foundation and continue according to the design skills you need.",
+          "links": [
+            {
+              "label": "Explore Azure learning routes",
+              "target": "Azure/README.md"
+            }
+          ]
+        },
+        {
+          "title": "AWS — optional branch",
+          "description": "Choose this instead of the other branches if it fits your project. Begin with cloud vocabulary before core architecture or operations.",
+          "links": [
+            {
+              "label": "Explore AWS learning routes",
+              "target": "AWS/README.md"
+            }
+          ]
+        },
+        {
+          "title": "Google Cloud — optional branch",
+          "description": "Choose this instead of the other branches if it fits your project. Use the foundation route and distinguish free learning from paid certification.",
+          "links": [
+            {
+              "label": "Explore Google Cloud learning routes",
+              "target": "GoogleCloud/README.md"
+            }
+          ]
+        },
+        {
+          "title": "Oracle — optional branch",
+          "description": "Choose this instead of the other branches if it fits your project. Begin with OCI foundations and check each route's award-fee and practical-access scope.",
+          "links": [
+            {
+              "label": "Explore Oracle learning routes",
+              "target": "Oracle/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-and-ai-reasoning",
+      "title": "4. Reason about data before choosing a model",
+      "description": "All cloud branches rejoin here. Check source quality, rights and user access. Learn retrieval (finding evidence) and generation (producing an answer), then test them separately. Checkpoint: use the bookshop questions to explain a supported answer, a missing-policy abstention and a staff-only boundary. If stuck, revisit that example rather than adding a bigger model.",
+      "links": [
+        {
+          "label": "Bookshop data and permission example",
+          "target": "ARCHITECT_PATH.md#3-understand-the-data-before-choosing-a-model"
+        },
+        {
+          "label": "Evaluate retrieval and answers",
+          "target": "ARCHITECT_PATH.md#4-evaluate-the-mechanism-you-actually-changed"
+        }
+      ]
+    },
+    {
+      "id": "operational-controls",
+      "title": "5. Make the system safe to operate",
+      "description": "Keep action permissions outside the model. Plan delivery changes, logging, recovery, response time and cost; these controls apply whichever cloud you chose. Checkpoint: explain what happens after a timeout and why blindly repeating a refund can be unsafe. Record what you actually tested; a paper design is not a production guarantee.",
+      "links": [
+        {
+          "label": "Bound actions, approvals and permissions",
+          "target": "ARCHITECT_PATH.md#5-design-the-boundary-around-actions"
+        },
+        {
+          "label": "Failure, retry, time and cost exercises",
+          "target": "ARCHITECT_PATH.md#6-put-numbers-and-failure-behavior-into-the-design"
+        }
+      ]
+    },
+    {
+      "id": "capstone-and-revision",
+      "title": "6. Defend a small capstone",
+      "description": "Assemble the problem, diagram, normal request, failure trace, evaluation, permissions, cost and recovery plan. Compare an ordinary search with an AI assistant; simpler can be better. Change one assumption and explain the revised design. If an explanation is missing, loop back only to that topic, repair it and retry. After a break reconstruct the diagram before continuing.",
+      "links": [
+        {
+          "label": "Capstone evidence package",
+          "target": "ARCHITECT_PATH.md#7-defend-a-capstone-before-buying-the-next-exam"
+        },
+        {
+          "label": "Restart after a break",
+          "target": "ARCHITECT_PATH.md#returning-after-a-break"
+        },
+        {
+          "label": "One adjustable short-memory revision queue",
+          "target": "Azure/REVISION_SYSTEM.md"
+        }
+      ]
+    },
+    {
+      "id": "choose-next-gap",
+      "title": "7. Is there a real remaining gap?",
+      "description": "No gap needing a credential? Keep improving the project and revising; stop collecting badges. If a specific need remains, choose only a matching route. A paid credential is optional, never the default finish line. Before paying, recheck current issuer sources, eligibility, prerequisites and total costs. This flow establishes no job qualification, exam readiness or credential eligibility.",
+      "links": [
+        {
+          "label": "Compare credential routes only for your gap",
+          "target": "README.md"
+        },
+        {
+          "label": "Check cost and genuinely-free rules",
+          "target": "docs/PRICING.md"
+        }
+      ]
+    }
+  ]
+}

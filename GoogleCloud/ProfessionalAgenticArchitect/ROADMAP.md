@@ -2,6 +2,72 @@
 
 [Entry and fees](README.md) · [Primary evidence](SOURCES.md)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Prerequisite recovery"]
+    R02["Official map and study stages"]
+    R03["S1–S2. Choose control flow before tools"]
+    R04["S3. Worked fictional fixture — Cedar Returns"]
+    R05["S4. Measure behavior and release conservatively"]
+    R06["S5. Changed-condition retry and cumulative exercise"]
+    R07["Questions, answers and revision"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-prerequisite-recovery"
+    click R02 "#official-map-and-study-stages"
+    click R03 "#s1s2-choose-control-flow-before-tools"
+    click R04 "#s3-worked-fictional-fixture--cedar-returns"
+    click R05 "#s4-measure-behavior-and-release-conservatively"
+    click R06 "#s5-changed-condition-retry-and-cumulative-exercise"
+    click R07 "#questions-answers-and-revision"
+```
+
+**Text route and direct section links:**
+
+1. [0. Prerequisite recovery](#0-prerequisite-recovery)
+2. [Official map and study stages](#official-map-and-study-stages)
+3. [S1–S2. Choose control flow before tools](#s1s2-choose-control-flow-before-tools)
+4. [S3. Worked fictional fixture — Cedar Returns](#s3-worked-fictional-fixture--cedar-returns)
+5. [S4. Measure behavior and release conservatively](#s4-measure-behavior-and-release-conservatively)
+6. [S5. Changed-condition retry and cumulative exercise](#s5-changed-condition-retry-and-cumulative-exercise)
+7. [Questions, answers and revision](#questions-answers-and-revision)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Prerequisite recovery
 
 An **API** is an application's callable interface; a **tool** exposes an operation

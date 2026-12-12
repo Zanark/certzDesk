@@ -4,6 +4,73 @@
 
 **Reader outcome:** Foundational AI compute/network/facility design and operational diagnosis for AI architects. **Cutoff:** 2026-12-12. These original explanations teach decisions and mechanisms; they are not official training or a promise of complete exam coverage where sources were blocked.
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
+    R02["1. Essential AI knowledge (38%)<br/>2. Infrastructure and facility constraints (40%)"]
+    R03["3. Operate, schedule and observe (22%)<br/>Worked scenario: trace the mechanism"]
+    R04["Changed-condition retry<br/>Questions — attempt before the answer boundary"]
+    R05["Explained answers<br/>No-spend practice and a useful readiness record"]
+    R06["Revision and cross-roadmap handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
+    click R02 "#1-essential-ai-knowledge-38"
+    click R03 "#3-operate-schedule-and-observe-22"
+    click R04 "#changed-condition-retry"
+    click R05 "#explained-answers"
+    click R06 "#revision-and-cross-roadmap-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [0. Start here, or rebuild forgotten prerequisites](#0-start-here-or-rebuild-forgotten-prerequisites)
+2. [Route picture](#route-picture)
+3. [1. Essential AI knowledge (38%)](#1-essential-ai-knowledge-38)
+4. [2. Infrastructure and facility constraints (40%)](#2-infrastructure-and-facility-constraints-40)
+5. [3. Operate, schedule and observe (22%)](#3-operate-schedule-and-observe-22)
+6. [Worked scenario: trace the mechanism](#worked-scenario-trace-the-mechanism)
+7. [Changed-condition retry](#changed-condition-retry)
+8. [Questions — attempt before the answer boundary](#questions--attempt-before-the-answer-boundary)
+9. [Explained answers](#explained-answers)
+10. [No-spend practice and a useful readiness record](#no-spend-practice-and-a-useful-readiness-record)
+11. [Revision and cross-roadmap handoff](#revision-and-cross-roadmap-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. Start here, or rebuild forgotten prerequisites
 
 A **CPU** is a general-purpose processor; a **GPU** runs many parallel operations well when the workload and memory layout fit. GPU memory is finite: more compute units do not remove an out-of-memory failure. **Training** updates model weights; **inference** uses them. A neural-network **parameter** is a learned weight, while a **hyperparameter** such as batch size controls the process.

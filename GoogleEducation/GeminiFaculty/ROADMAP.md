@@ -1,5 +1,67 @@
 # Faculty: scholarly assistance without fabricated authority
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["Refresher from zero"]
+    R02["Complete published objective map"]
+    R03["Worked fictional seminar and research case"]
+    R04["Changed-condition retry"]
+    R05["Cumulative questions / explained answers"]
+    R06["Revision, readiness and handoff"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#refresher-from-zero"
+    click R02 "#complete-published-objective-map"
+    click R03 "#worked-fictional-seminar-and-research-case"
+    click R04 "#changed-condition-retry"
+    click R05 "#cumulative-questions--explained-answers"
+    click R06 "#revision-readiness-and-handoff"
+```
+
+**Text route and direct section links:**
+
+1. [Refresher from zero](#refresher-from-zero)
+2. [Complete published objective map](#complete-published-objective-map)
+3. [Worked fictional seminar and research case](#worked-fictional-seminar-and-research-case)
+4. [Changed-condition retry](#changed-condition-retry)
+5. [Cumulative questions / explained answers](#cumulative-questions--explained-answers)
+6. [Revision, readiness and handoff](#revision-readiness-and-handoff)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## Refresher from zero
 
 **Generative AI** predicts new content; an **LLM** is a language-generating model. A **prompt** states the task and constraints. A **citation** points to a source; it is not proof that the source supports a claim. **Grounding** provides documents to constrain answers. **Academic integrity** includes honest authorship, attribution, authorized data use and explainable original reasoning. **Confounding** means another difference may explain an apparent relationship.

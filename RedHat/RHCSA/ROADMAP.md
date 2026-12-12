@@ -2,6 +2,76 @@
 
 [Overview](README.md) | [Sources](SOURCES.md) | [Supplied mixed-stage case](#6-cumulative-case-decode-storage-access-and-policy)
 
+<!-- certzdesk:roadmap-flow:start -->
+## Visual roadmap
+
+**Check award, cost and eligibility first:** [Open this credential's overview](README.md).
+Free learning is not automatically a free award; entry and booking holds still apply.
+
+Follow the arrows from top to bottom. This is the guide's **reading order**,
+not an issuer prerequisite graph or proof of exam readiness. Use the numbered
+section links below; some viewers disable diagram clicks. Grouped headings
+continue in the displayed order.
+Close the notes after each section, recall one idea, compare and repair.
+If the diagram is unavailable, the numbered links below are the same route.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TD
+    accTitle: Roadmap reading order and revision loop
+    accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
+    START(["Start here"])
+    R01["0. First action and returning-reader refresher"]
+    R02["1. RHEL 10 blueprint-to-teaching map"]
+    R03["2. Worked scenario: model mount missing after reboot"]
+    R04["3. Changed-condition retry"]
+    R05["4. No-spend practice"]
+    R06["Feedback"]
+    R07["5. Revision and handoff"]
+    R08["6. Cumulative case: decode storage, access and policy"]
+    RECALL{"Can you explain it<br/>without notes?"}
+    REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
+    NEXT(["Choose the next real learning gap"])
+    START --> R01
+    R01 --> R02
+    R02 --> R03
+    R03 --> R04
+    R04 --> R05
+    R05 --> R06
+    R06 --> R07
+    R07 --> R08
+    R08 --> RECALL
+    RECALL -->|"Not yet"| REPAIR
+    REPAIR -. "Retry after targeted repair" .-> RECALL
+    RECALL -->|"Yes: keep revising"| NEXT
+    click R01 "#0-first-action-and-returning-reader-refresher"
+    click R02 "#1-rhel-10-blueprint-to-teaching-map"
+    click R03 "#2-worked-scenario-model-mount-missing-after-reboot"
+    click R04 "#3-changed-condition-retry"
+    click R05 "#4-no-spend-practice"
+    click R06 "#feedback"
+    click R07 "#5-revision-and-handoff"
+    click R08 "#6-cumulative-case-decode-storage-access-and-policy"
+```
+
+**Text route and direct section links:**
+
+1. [0. First action and returning-reader refresher](#0-first-action-and-returning-reader-refresher)
+2. [1. RHEL 10 blueprint-to-teaching map](#1-rhel-10-blueprint-to-teaching-map)
+3. [2. Worked scenario: model mount missing after reboot](#2-worked-scenario-model-mount-missing-after-reboot)
+4. [3. Changed-condition retry](#3-changed-condition-retry)
+5. [4. No-spend practice](#4-no-spend-practice)
+6. [Feedback](#feedback)
+7. [5. Revision and handoff](#5-revision-and-handoff)
+8. [6. Cumulative case: decode storage, access and policy](#6-cumulative-case-decode-storage-access-and-policy)
+
+After a break: reconstruct the last example before moving on.
+A missed explanation means revisit that section, not restart every credential.
+<!-- certzdesk:roadmap-flow:end -->
+
 ## 0. First action and returning-reader refresher
 
 Draw `disk -> partition -> volume -> filesystem -> mount point -> file`.
