@@ -1,0 +1,6 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Cross-provider navigation and noncredential/unavailable gaps only; actual credentials occur exactly once in provider catalogues",
+  "limitations": "No credentials are double-counted here. See GAPS.md for unavailable professional certifications and learning-only offers.",
+  "credentials": []
+}

@@ -38,9 +38,10 @@ python tools\build_catalog.py --check
 git --no-pager diff --check
 ```
 
-The foundation README table is maintained manually until the first reviewed
-provider manifest release. With an empty release list, the builder deliberately
-fails instead of inventing an empty or successful-looking catalogue.
+The foundation README table was maintained manually until the first reviewed
+Azure manifest release. The published table is now generated from the explicit
+release list. With an empty list, the builder deliberately fails instead of
+inventing an empty or successful-looking catalogue.
 
 Generation replaces only the `CATALOGUE:START` / `CATALOGUE:END` region in the
 main README. `--check` does not write: it fails if the generated table differs.

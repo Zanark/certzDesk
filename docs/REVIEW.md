@@ -39,6 +39,25 @@ expanded Azure hub and cleared the batch. The critic independently executed
 inspected, not executed. These conceptual exercises do not establish hands-on
 Azure implementation or real-learner comprehension.
 
+### First standing-free credential batch
+
+Both independent roles reviewed all 20 route trios under Anthropic, Hugging
+Face, IBM, Neo4j, Redis, Cisco, and OpenAI, plus the FreeLearning inventory.
+The novice returned six affected roadmaps for missing local definitions,
+a reconstructable protocol exchange, token-security explanation, weighted
+graph inputs, or concrete evaluation fixtures and changed-rule answers.
+The author repaired them and both roles cleared the actual teaching changes.
+
+The critic also found a missing Hugging Face MCP certificate-exam page.
+Research distinguished the free assessment/issuance route from separately
+unverified practical runtime requirements. The repaired trio documents the
+broken embedded quiz and issuer-linked replacement login page. Both roles
+checked that evidence and the corrected inventory: 20 standing-free routes,
+zero conditional. Actual signed-in eligibility, assessment completion,
+credential issuance, and free practical runtime are not verified guarantees.
+The author checked 350 local links; the critic independently parsed eight
+manifests and all 11 illustrated JSON-RPC messages.
+
 Other provider roadmaps, prices, waiver claims, and their final rendered rows
 remain unreviewed until their own gates close. Do not treat an author report,
 a manifest, or this review procedure as proof of provider approval.

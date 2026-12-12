@@ -64,6 +64,27 @@ material whose actual issued credential is verified in the catalogue. Record
 whether it is a course certificate, a digital badge, or a professional exam.
 These are not interchangeable hiring signals.
 
+For a concrete free-first route, use these three small milestones:
+
+| Start | Capability to carry forward |
+|---|---|
+| [IBM Artificial Intelligence Fundamentals](IBM/AIFundamentals/README.md) | Explain an AI workload, one model limitation, and why an output still needs checking. |
+| [IBM Data Fundamentals](IBM/DataFundamentals/README.md) | Explain where the data came from, how you would check its quality, and what a misleading result would look like. |
+| [Cisco Networking Basics](Cisco/NetworkingBasics/README.md) | Trace how a request reaches another system and identify the communication boundary. |
+
+These are free digital badges, not three compulsory exam passes. Their local
+roadmaps rebuild the prerequisite vocabulary; use that restart rather than
+assuming the preceding folder is still in memory. Public assessment/issuance
+is free, but account eligibility and optional practical infrastructure remain
+separate checks. See the [complete free-first inventory](FreeLearning/README.md)
+for other interests, not a requirement to earn everything.
+
+**Carry-forward card:** before changing folders, write four lines: what the
+system must do, which data it may use, who may request it, and one failure to
+notice. For the bookshop example later in this route, a valid starter is
+"answer policy questions; approved policy text only; public readers get public
+text only; notice unsupported answers." Rebuild this card when returning.
+
 For each milestone, retain four things: the issued credential if earned,
 one example you can explain, one failure you can diagnose, and one question
 you still cannot answer. A downloaded certificate alone establishes none of

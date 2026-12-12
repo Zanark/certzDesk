@@ -8,15 +8,15 @@ The [main catalogue](../README.md) contains completed entries. The table below
 describes research lanes, not a promise that every named provider issues every
 kind of credential or that an in-progress roadmap is already reviewed.
 
-| Research lane | Providers or families under investigation | Architectural contribution |
+| Research lane | Providers or families in scope | Architectural contribution |
 |---|---|---|
 | Cloud architecture | Azure, AWS, Google Cloud, Oracle | Compute, networking, data, identity, reliability, and design tradeoffs |
 | AI and data platforms | Databricks, Snowflake, NVIDIA, MongoDB, Confluent | Data pipelines, retrieval, model workflows, serving, and evaluation |
 | Platform and delivery | Linux Foundation, HashiCorp, GitHub, Red Hat, CompTIA | Repeatable environments, automation, Linux, containers, and delivery |
 | Security and governance | ISC2, Cloud Security Alliance, IAPP, The Open Group | Security design, risk, enterprise architecture, and AI governance |
 | Cost practice | FinOps Foundation | Cost ownership, measurement, allocation, and tradeoffs |
-| Free learning credentials | Anthropic, Hugging Face, IBM SkillsBuild, Neo4j, Redis, Cisco | Carefully labelled issued course certificates, badges, or certifications |
-| Availability checks | OpenAI and changing provider programmes | Establish whether a public issued credential actually exists before recommending it |
+| Free learning credentials | Anthropic, Hugging Face, IBM SkillsBuild, Neo4j, Redis, Cisco, OpenAI Academy | Carefully labelled issued course certificates, badges, or certifications |
+| Availability checks | Announced, changing, or unverified programmes | Establish whether a public issued credential actually exists before recommending it |
 
 ## What qualifies for an individual roadmap?
 

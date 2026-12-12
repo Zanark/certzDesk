@@ -58,6 +58,27 @@ reviewers rechecked those repairs and the expanded Azure hub, then cleared
 the batch. The remaining provider batches are following that same author,
 critic, newcomer, and repair loop; their gates are still open.
 
+The expanded Azure milestone was then pushed as `b563a5d`, with its exact
+remote commit checked. Its generated catalogue preserves the original
+historical routes while adding current architecture, network, data, and
+fundamentals branches. Azure prices remain deferred rather than guessed.
+
+The first free-credential review found why even a cautious label can be wrong.
+The MCP completion draft treated uncertain integration-runtime access as a
+reason to call the credential conditional. The critic found the actual
+certificate-exam page; its embedded quiz was broken, but the issuer linked
+to a working replacement login page. Research and both rechecks separated
+free assessment and issuance from separately uncertain practical runtime.
+The corrected batch has 20 standing-free routes, not a promise that every
+project built while studying them will cost nothing.
+
+The beginner review also refused to accept an exercise that asked readers
+to invent the very evidence they needed to learn from. The repairs supply
+protocol messages, token boundaries, weighted graph paths, policy passages,
+and scored answers before asking for a changed-condition retry. Both roles
+cleared those repairs. Real credential issuance and real learners'
+understanding remain outside what these document checks establish.
+
 ## 2026-12-12 - A roadmap has to survive being forgotten
 
 The first independent reading pass made the difference between having a plan

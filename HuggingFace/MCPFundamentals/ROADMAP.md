@@ -1,0 +1,201 @@
+# Learning roadmap — MCP Course - Fundamentals certificate
+
+[Award, price and access](README.md) | [Source register](SOURCES.md)
+
+> Award type: **course_certificate**. This is an original teaching route based on the public
+> scope cited below, not an exam dump or a substitute for issuer-required assessment.
+
+## Zero-to-start and returning-reader refresh
+
+Recommended: basic AI/LLM concepts, software-development/API familiarity and a programming language. An API is an agreed request/response interface; JSON is a text representation for structured values.
+
+- **Host:** the user-facing AI application.
+- **Client:** one host-side connection to an MCP server.
+- **Server:** a capability provider.
+- **JSON-RPC:** structured requests, results, errors and notifications.
+- **Capability negotiation:** agreeing which optional features both sides support.
+- **Schema:** a contract describing allowed argument/result names, types and structure.
+
+Before continuing, explain three terms in your own words and draw one arrow showing
+which component supplies information to which other component. If that is difficult,
+read the relevant definitions again and use the worked example to anchor each term.
+Do not assume finishing a different roadmap means remembering this one.
+
+## Local prerequisite bridge — one concrete model
+
+Read a function signature as a contract. lookup(city: string) expects a city name and returns a value or a documented error. A dictionary/object groups named fields, such as {'city': 'Oslo', 'temperature_c': 4}; a list holds several records. JSON represents those structured values as text for exchange. An agent loop repeats request -> result -> decision, so it needs a stop rule and a limit. State is the information retained between iterations, not a guarantee of correct memory.
+
+```text
+Question -> bounded state -> selected allowed operation -> typed result/error -> answer or another permitted step
+```
+
+**Teach-back:** A lookup returns {'error': 'not found'}. Is it valid to treat the missing temperature as zero?
+
+**Feedback:** No. Zero is a measurement; not found means no measurement was returned. Preserve the error, abstain or follow an authorized fallback instead of inventing data.
+
+If a prerequisite still feels unfamiliar, repeat this miniature example with three
+new fictional records before proceeding. The linked provider lessons deepen the
+topic; they are not a replacement for understanding these local starting terms.
+
+## Public skills/outcomes → substantive teaching
+
+The rows summarize the issuer's public outcomes/skills in original wording. They are
+not invented exam percentages. Read the source register for hidden-syllabus/detail-page limits.
+The first source below supplies the award/scope; additional official manuals or course
+pages in [SOURCES.md](SOURCES.md) support implementation context.
+
+| Public skill/outcome group | Local teaching | Readiness evidence | Official entry |
+| --- | --- | --- | --- |
+| Integration problem and component roles | Stage 1 | Its concrete task and expected evidence below | [Official learning route](https://huggingface.co/learn/mcp-course/unit0/introduction) |
+| Tools, resources and prompts | Stage 2 | Its concrete task and expected evidence below | [Official learning route](https://huggingface.co/learn/mcp-course/unit0/introduction) |
+| Protocol lifecycle | Stage 3 | Its concrete task and expected evidence below | [Official learning route](https://huggingface.co/learn/mcp-course/unit0/introduction) |
+| SDKs, clients and integrations | Stage 4 | Its concrete task and expected evidence below | [Official learning route](https://huggingface.co/learn/mcp-course/unit0/introduction) |
+| Quiz and operational boundary | Stage 5 | Its concrete task and expected evidence below | [Official learning route](https://huggingface.co/learn/mcp-course/unit0/introduction) |
+
+## Stage 1 — Integration problem and component roles
+
+**Why it works:** M custom hosts and N custom tools can require many pair-specific adapters. A shared protocol reduces repeated wiring, while each host and server still implements security and behavior.
+
+**Primary study:** [Issuer learning route / relevant official manual](https://huggingface.co/learn/mcp-course/unit0/introduction).
+Use this stage's named topics to select the matching lessons; signed-in lesson
+details and any direct-link limits are disclosed in the source register.
+
+**Try before reading the checkpoint:** For three hosts and four tools, compare twelve pairings with three client-side and four server-side integration points.
+
+**Expected evidence and feedback:** Explain that fewer adapters does not eliminate per-tool authorization.
+If your explanation skips a condition or boundary, redraw the flow with inputs and outputs,
+then repeat this task using different fictional names. Memorizing the term is not the same as making the decision.
+
+## Stage 2 — Tools, resources and prompts
+
+**Why it works:** Tools perform operations, resources provide context and prompts package a user-selected workflow. Their distinct control roles help prevent an innocent read from becoming a hidden write.
+
+**Primary study:** [Issuer learning route / relevant official manual](https://huggingface.co/learn/mcp-course/unit0/introduction).
+Use this stage's named topics to select the matching lessons; signed-in lesson
+details and any direct-link limits are disclosed in the source register.
+
+**Try before reading the checkpoint:** Classify a calculator, a read-only policy and a report template.
+
+**Expected evidence and feedback:** The calculator is a tool; the policy is a resource; the template is a prompt.
+If your explanation skips a condition or boundary, redraw the flow with inputs and outputs,
+then repeat this task using different fictional names. Memorizing the term is not the same as making the decision.
+
+## Stage 3 — Protocol lifecycle
+
+**Why it works:** Initialization and capability negotiation precede ordinary operations. Requests carry IDs; notifications do not require a result. Error responses should be explicit enough to avoid fabricated success.
+
+**Primary study:** [Issuer learning route / relevant official manual](https://huggingface.co/learn/mcp-course/unit0/introduction).
+Use this stage's named topics to select the matching lessons; signed-in lesson
+details and any direct-link limits are disclosed in the source register.
+
+**Try before reading the checkpoint:** Draw initialization, discovery, one call, an error and shutdown.
+
+**Expected evidence and feedback:** A failed tool call is returned as failure, not silently converted to an empty successful answer.
+If your explanation skips a condition or boundary, redraw the flow with inputs and outputs,
+then repeat this task using different fictional names. Memorizing the term is not the same as making the decision.
+
+## Stage 4 — SDKs, clients and integrations
+
+**Why it works:** SDKs reduce message boilerplate; clients still need controlled credentials and result handling. Gradio and the Hugging Face MCP server are examples, not mandatory brands for every deployment.
+
+**Primary study:** [Issuer learning route / relevant official manual](https://huggingface.co/learn/mcp-course/unit0/introduction).
+Use this stage's named topics to select the matching lessons; signed-in lesson
+details and any direct-link limits are disclosed in the source register.
+
+**Try before reading the checkpoint:** Specify the same simple tool contract for two hypothetical clients.
+
+**Expected evidence and feedback:** Both agree on argument names, types and errors rather than relying on prompt wording alone.
+If your explanation skips a condition or boundary, redraw the flow with inputs and outputs,
+then repeat this task using different fictional names. Memorizing the term is not the same as making the decision.
+
+## Stage 5 — Quiz and operational boundary
+
+**Why it works:** The Unit 1 quiz recognizes fundamentals knowledge. A completed certificate does not show that the learner deployed, secured or load-tested an MCP service.
+
+**Primary study:** [Issuer learning route / relevant official manual](https://huggingface.co/learn/mcp-course/unit0/introduction).
+Use this stage's named topics to select the matching lessons; signed-in lesson
+details and any direct-link limits are disclosed in the source register.
+
+**Try before reading the checkpoint:** List what a quiz demonstrates versus what an end-to-end integration test demonstrates.
+
+**Expected evidence and feedback:** Keep theory evidence separate from deployment evidence.
+If your explanation skips a condition or boundary, redraw the flow with inputs and outputs,
+then repeat this task using different fictional names. Memorizing the term is not the same as making the decision.
+
+## Annotated worked scenario — reason before choosing a tool
+
+A fictional company has a policy lookup used by three internal AI applications. Expose one read-only policy resource with a documented URI and connect through each host's MCP client. The host authorizes the user and supplies returned policy text as data. The standardized interface removes duplicated adapters; it does not make all employees entitled to every policy.
+
+**Annotation:** identify the requirement, evidence used, decision, rejected shortcut and
+remaining limitation. Those five labels make the causal chain visible: a different
+requirement or source should sometimes lead to a different decision.
+
+## Changed-condition retry — do not memorize the first answer
+
+Cover the explanation, change the scenario as described, and decide what must change
+before comparing with this answer:
+
+Change the policy to tenant-specific confidential text. Include tenant authorization in server-side lookup and make caches tenant-scoped. Reject a request for another tenant even when the requested URI is syntactically valid. Protocol conformance and schema validity cannot substitute for authorization.
+
+**Self-check:** name the changed assumption, the failure of the original design under
+that assumption, and the smallest justified correction. A different tool name without
+an explanation of the failure is not a complete retry.
+
+## Practice with explained feedback
+
+### Question 1
+
+Is the host identical to the client?
+
+**Explained answer:** No. The host orchestrates the user-facing application; a client is its protocol component for a particular server connection.
+
+### Question 2
+
+Does an HTTP success code prove an authorized MCP result?
+
+**Explained answer:** No. Inspect the protocol result and application authorization decision. A transport success can carry an application error.
+
+## Safe no-spend practice and actual award boundary
+
+The tasks above can be done with a notebook or ordinary text editor using fictional
+data. They require no installations, account creation, API calls, bookings, uploads,
+public repository, deployment or payment. A protocol transcript or pipeline diagram
+is a design exercise, not proof that code ran.
+
+If you later choose hands-on practice, use a separately authorized disposable local
+fixture and confirm every external service's quotas/fees first. Do not add a card,
+create cloud resources, expose local tunnels, execute generated code or publish a
+Space simply because a lesson demonstrates it. A mock does not replace an issuer's
+mandatory practical assignment; see [README.md](README.md) for this award's conditions.
+
+## Revision system — recall, repair, transfer
+
+- **Same session:** close this guide and redraw the worked example from memory.
+  Explain why the tempting shortcut fails. Check against the explanation and correct
+  the specific missing step rather than rereading everything.
+- **Next day:** define the local vocabulary without looking; redo Stage 2's task with
+  new fictional inputs. Mark each answer correct, incomplete or incorrect.
+- **Day 3-4:** retry the changed-condition scenario. State which assumption changed,
+  what evidence now matters and why the original answer is no longer sufficient.
+- **Day 7:** interleave one question from this route with one from the linked next route.
+  Rebuild each route's prerequisites locally instead of assuming retained memory.
+- **After a longer break:** start again with this page's vocabulary and one scenario.
+  Use the error log to select weak stages; reset the schedule after substantial gaps.
+
+In your private study notes record the misunderstood idea, the wrong causal assumption,
+the corrected explanation and a new test example. Do not save live exam questions or
+proprietary assessment content. Schedule dates are suggestions, not a claim of mastery.
+
+## Readiness and handoff
+
+Proceed to issuer assessment only when you can explain each mapped skill, reproduce
+the worked decision, solve the changed-condition retry and answer the practice
+questions on two separated occasions. For practical awards, also meet the issuer's
+actual submission requirements; this self-check does not replace them.
+
+Complete Unit 1 and its certificate quiz. The public certificate page embeds the official quiz Space; the introduction explicitly says the certification process is completely free.
+
+Next: [MCP Course completion](../MCPCompletion/README.md); refresh protocol implementation with [Anthropic MCP](../../Anthropic/MCPIntroduction/README.md).
+Carry forward a short glossary, one design decision, one failure case and one unresolved
+question. Refresh them before the next roadmap. No job offer, accreditation, exam pass
+or production competence is guaranteed by finishing these documents.
