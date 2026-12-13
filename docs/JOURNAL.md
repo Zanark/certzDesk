@@ -6,6 +6,22 @@ Dates are recorded at day precision; no exact event time is inferred.
 
 ## 2026-12-14 - The badge directory was not the finish line
 
+The last correction was not another review loop. All nineteen provider marks
+were checked by their painted content, not merely their image-element boxes,
+and brought within half a pixel of their backgrounds' centres. The search,
+credential-type and filter controls received the same48px height. The stronger
+frosting also exposed a real tooltip regression: the first frozen candidate
+passed72of73tests but let one bubble reach x=0. First-frame positioning and
+painted-bounds clamping repaired it without relaxing the viewport assertions.
+
+The corrected implementation7dfc826 passed all73tests and exact
+Pages49167851673. Every one of868public files matched the committed build,
+and a separate public browser checked188cards, nineteen marks, navigation,
+filters and protected achievements. Nine fresh desktop/mobile screenshots
+now show the actual result in the README. This was verified publication,
+not a claim that the owner had approved the aesthetics or that every requested
+source page could be collected.
+
 The owner asked for the actual images behind a long list of issuer directories,
 then made the hidden requirement explicit: check every page, not just the first
 screen. Independent workers took disjoint provider groups while another repaired

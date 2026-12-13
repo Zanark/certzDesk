@@ -2,7 +2,7 @@ ID: certz-12-visual-polish
 Title: Unify frosted studio UI, provider logos, roadmap navigation and typography
 Issue: https://github.com/Zanark/certzDesk/issues/11
 
-Status: In Progress
+Status: Complete
 Milestone: Consistent frosted studio with clear credential types, navigation and centered company marks
 Dependencies: Existing studio/runtime; final combined source/browser qualification.
 Purpose: Correct the owner's actual screenshots, preserve lighter legible
@@ -19,8 +19,8 @@ Tasks:
 - [x] Add explicit credential-type filtering and separate overview/recommended-roadmap actions.
 - [x] Strengthen frosted-glass surfaces with reduced-transparency fallbacks.
 - [x] Remove universal white company-logo backings while preserving documented brand exceptions.
-- [ ] Center actual visible logo artwork and unify box, control and card spacing.
-- [ ] Verify final short-screen/mobile/theme behavior and exact publication.
+- [x] Center actual visible logo artwork and unify box, control and card spacing.
+- [x] Verify final short-screen/mobile/theme behavior and exact publication.
 
 Acceptance criteria:
 - Arrows join the intended nodes without clipping, gaps or lateral misalignment.
@@ -30,6 +30,16 @@ Acceptance criteria:
 - Exact frozen/public browser evidence accompanies the final release.
 
 Completion evidence:
+- Final implementation7dfc826abe5da766dafe83555733ae7a3a7842da passed all73tests,
+  strict168-asset validation and194fresh flows. Exact Pages49167851673 succeeded;
+  all868public files/17,230,551bytes matched the committed build.
+- Actual public Edge verified188visible cards at1440/390/320 widths,
+  19provider marks, aligned artwork, Google57/Azure50/FREE46 filters,
+  focused roadmap navigation, protected achievements and188no-JS entries.
+  No page/request/HTTP/external errors were observed.
+- Painted content of all19provider marks was centered within0.44px horizontal
+  and0.24px vertical in desktop/mobile and both themes. Shared controls use48px
+  height. Nine real README screenshots were refreshed after the final repair.
 - The December14source pass preserves188entries, shows111professional
   certifications separately from77other credential types and supplies distinct
   Explore credential / View recommended roadmap links. Actual source-build
@@ -45,12 +55,15 @@ Completion evidence:
   route, keyboard/touch help, reduced motion and12-step tours. That owner gate
   used explicit source overrides, not the final frozen integration.
 - Generator hooks are integrated. Artwork ownership additionally checked the
- 188-entry source build, CSP/bootstrap and memory-only demo. Parent's exact
-  combined candidate/browser and independent reviews remain pending.
+ 188-entry source build, CSP/bootstrap and memory-only demo. Final combined
+  candidate and public-browser qualification supersede earlier pending checks;
+  no further independent reviews were requested or claimed.
 - Parent retains the owner's actual arrow/hidden-help complaints as the reference;
   these technical checks do not assert human aesthetic acceptance.
 
 Completion log:
+- 2026-12-14: Final centering/uniformity and tooltip paint repair qualified and
+  published as7dfc826. The initial6687d0e failure remains recorded above.
 - 2026-12-14: Owner rejected white logo backings, requested stronger frosting,
   updated published README screenshots, centered provider marks and UI uniformity.
 - 2026-12-13: Owner rejected arrow appearance and hidden tooltip, and requested new branding/font.

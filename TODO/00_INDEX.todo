@@ -17,7 +17,7 @@ Tasks:
 - 09_AUTHENTIC_BADGE_ARTWORK.todo: issuer-specific badges, fitted recesses, real logos and all-visible cards.
 - 10_AZURE_COMPLETE_LIBRARY.todo: official Azure inventory and unique credential guides.
 - 11_INDIVIDUAL_ROADMAPS.todo: source-specific learning paths and unmerged lesson boxes.
-- 12_VISUAL_POLISH.todo: arrow geometry, tooltip layering, replacement brand and lighter typography.
+- 12_VISUAL_POLISH.todo: centered logos, uniform frosted controls, credential navigation and repaired tooltips.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
@@ -30,6 +30,9 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-14: Visual workstream12 published as7dfc826 with73passing tests,
+  exact Pages49167851673 and868matching public files. Artwork workstream09
+  remains open:69child collections and new acquisition permissions unresolved.
 - 2026-12-13: Owner rejected invented credential markers, generic recesses and
   case-logo plaques after the previous technical publication. Workstream09 is
   the corrective iteration; completed workstreams remain historical, not human approval.

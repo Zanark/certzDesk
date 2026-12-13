@@ -2,6 +2,18 @@
 
 ## December 14 source refresh and changed review policy
 
+Final UI/artwork implementation`7dfc826abe5da766dafe83555733ae7a3a7842da`
+passed all73tests, strict168-asset validation and194fresh roadmap flows.
+Exact Pages49167851673 succeeded; all868public files/17,230,551bytes
+matched the committed build. Actual public Edge verified188cards at desktop
+and short-mobile widths, nineteen marks, filters, roadmap navigation,
+protected achievements and no-JavaScript reading without observed errors.
+The initial6687d0e tooltip-margin failure was repaired through first-frame
+positioning and painted-bounds clamping; its assertions were not weakened.
+All nineteen marks' painted content was centered within half a pixel in the
+source-browser evidence, and nine real README screenshots were refreshed.
+These results supersede pending qualification below, not human acceptance.
+
 The owner explicitly discontinued further critic/newcomer loops and prioritized
 direct implementation and publication. The release `e1faaa65613b607bc44fe881123642921169396d`
 already supersedes the pending-publication statements in the historical section
