@@ -1,0 +1,43 @@
+ID: certz-13-physical-cases
+Title: Build physical 3D metal, glass and velvet badge cases
+Issue: https://github.com/Zanark/certzDesk/issues/12
+
+Status: In Progress
+Milestone: Interactive physical collector's cases replace the flat-first presentation
+Dependencies: Existing credential artwork registry and protected browser-local collection.
+Purpose: Implement the owner's physical-case reference as original CSS 3D geometry:
+brushed metallic walls, hinged transparent glazing and a unique velvet lining
+for every provider, not flat cards with decorative borders.
+
+Tasks:
+- [x] Build six-sided case geometry, hinges, a latch and a transparent moving lid.
+- [x] Give all 26 provider cases distinct velvet colours and soft-pile shading.
+- [x] Add provider switching, camera controls, stage dragging and paged pin trays.
+- [x] Let projected badges open their exact overview, sources and recommended roadmap.
+- [x] Distinguish catalogue preview from recorded achievements without writing preview state.
+- [x] Preserve earned-only viewing, exact IDs, shared/fallback labels and local save protections.
+- [x] Qualify actual projected pin clicks and fit the entire open case on narrow screens.
+- [ ] Complete combined regression and exact publication.
+
+Acceptance criteria:
+- The default presentation is an interactive physical 3D case, not the old flat tray.
+- All provider linings differ; metal, glazing and velvet remain visibly distinct.
+- Lid, orbit, tray paging, inspection and recorded-only controls work by keyboard/touch.
+- No preview action invents an achievement or modifies saved records.
+- Reduced motion, unsupported 3D, no-JS and accessible collection records remain usable.
+- README uses real current desktop/mobile open/closed screenshots, not mockups.
+
+Completion evidence:
+- Actual isolated Edge passed 1280 dark / 390 light / 320 dark open/closed geometry,
+  26 unique velvet values, keyboard camera input, tray paging, real pin clicks,
+  exact inspection links, empty and populated recorded-only views, preserved
+  local JSON and 188 no-JS entries.
+- Decorative 3D planes initially intercepted projected pin clicks; making those
+  planes noninteractive while retaining real pin-button targets repaired it.
+- Initial open-lid orientation and mobile clipping were corrected against real
+  screenshots and strict stage-bound assertions, not hidden by weaker checks.
+- Full combined qualification and public source identity remain pending.
+
+Completion log:
+- 2026-12-14: Owner rejected the flat case view and supplied a physical glass-top
+  metal case reference, explicitly requesting distinct jewellery-box velvet.

@@ -71,6 +71,22 @@ are not recursively deleted.
 
 ## Enhancement and accessibility
 
+The collection's default visual is an original CSS 3D physical case with separate
+metal walls, a velvet bed, projected enamel pins and hinged transparent glazing.
+All 26 providers have unique lining colours. A provider selector and eight-pin
+trays bound the active scene; camera sliders/reset and real badge buttons offer
+keyboard alternatives to stage dragging. Decoration does not intercept pin clicks.
+The scene is local DOM/CSS, not WebGL, a game asset, ray tracing or a remote model.
+
+Catalogue preview is explicitly not an earned collection. Recorded-only viewing
+reads the existing exact credential-ID records; preview, camera, lid and tray
+actions never write achievements. Inspection links preserve fallback/shared-art
+disclosures. Achievement mutations remain exclusively in the existing protected
+controls. The ordinary collection records remain below the scene for access,
+no-JS, unsupported 3D and forced-colour reading. Reduced motion removes transitions.
+Actual optional browser coverage is `PhysicalCabinetBrowserTests`; set
+`CABINET_SCREENSHOTS=docs\images` to capture the six real open/closed views.
+
 All credential cards and complete teaching are present without JavaScript.
 The dedicated `free.html` shelf works without JavaScript too. Search (all
 words), provider, credential type, cost and status filters combine with AND semantics.

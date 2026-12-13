@@ -196,9 +196,38 @@ def render_collection(entries, artworks):
     options = "".join(f'<option value="{escape(n)}">{escape(n)}</option>' for n in groups)
     return f'''<main id="main" class="collection-main">
 <header class="collection-intro"><p class="collection-eyebrow">The personal pin cabinet</p>
-<h1>Small pins.<br>Big milestones.</h1><p>Your provider cases start empty. Add only the achievements you choose to record.</p>
-<p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or network requests.</p>
+<h1>A home for<br>your milestones.</h1><p>Metal outside. Velvet inside. A little room for everything you have worked for.</p>
+<p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
 <p class="collection-total" data-collection-total>0 / {len(seen)} pins recorded</p></header>
+<section class="cabinet-showroom" data-cabinet-showroom aria-label="Interactive three-dimensional badge case" hidden>
+<header class="cabinet-toolbar"><div><p class="cabinet-eyebrow">The collector's vault / Metal. Glass. Velvet.</p>
+<label class="cabinet-provider-label">Open a provider's case<select data-cabinet-provider>{options}</select></label></div>
+<button type="button" class="cabinet-lid-control" data-cabinet-lid aria-pressed="false">Close glass lid</button></header>
+<p class="cabinet-preview-note" data-cabinet-preview-note>Catalogue preview — displayed badges are not recorded achievements.</p>
+<div class="cabinet-stage" data-cabinet-stage>
+<div class="cabinet-spotlight" aria-hidden="true"></div>
+<div class="cabinet-orbit" data-cabinet-orbit>
+<div class="cabinet-case" data-cabinet-case>
+<div class="cabinet-bottom" aria-hidden="true"></div>
+<div class="cabinet-wall cabinet-wall-back" aria-hidden="true"></div>
+<div class="cabinet-wall cabinet-wall-left" aria-hidden="true"></div>
+<div class="cabinet-wall cabinet-wall-right" aria-hidden="true"></div>
+<div class="cabinet-wall cabinet-wall-front" aria-hidden="true"><span class="cabinet-engraving" data-cabinet-engraving></span><i class="cabinet-lock"></i></div>
+<div class="cabinet-bed"><div class="cabinet-velvet" aria-hidden="true"></div><div class="cabinet-pins" data-cabinet-pins></div></div>
+<div class="cabinet-hinge cabinet-hinge-left" aria-hidden="true"></div><div class="cabinet-hinge cabinet-hinge-right" aria-hidden="true"></div>
+<div class="cabinet-glass-lid" aria-hidden="true"><div class="cabinet-glass-pane"></div><div class="cabinet-glass-rim"></div><span class="cabinet-lid-etching">CERTZDESK · PERSONAL COLLECTION</span></div>
+<div class="cabinet-corner cabinet-corner-left" aria-hidden="true"></div><div class="cabinet-corner cabinet-corner-right" aria-hidden="true"></div>
+</div></div></div>
+<div class="cabinet-console">
+<div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><span><strong data-cabinet-material>Velvet-lined collector's case</strong><small>Brushed metal / transparent glass / soft pile</small></span></div>
+<fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-28" max="28" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="38" max="64" value="52"></label><button type="button" data-cabinet-reset>Reset view</button></fieldset>
+<div class="cabinet-pages"><button type="button" data-cabinet-previous aria-label="Previous tray">←</button><span data-cabinet-page role="status"></span><button type="button" data-cabinet-next aria-label="Next tray">→</button></div>
+</div>
+<div class="cabinet-display-options"><label><input type="checkbox" data-cabinet-earned> Show only my recorded achievements</label><span>Drag the empty stage to turn the case. Select a badge to explore it.</span></div>
+<section class="cabinet-inspector" data-cabinet-inspector aria-label="Selected badge" hidden></section>
+</section>
+<h2 class="collection-records-heading">Your collection records</h2>
+<p class="collection-storage-note">The untransformed records below are where you manage achievements. Browsing the 3D catalogue never changes them.</p>
 <p class="collection-warning" data-collection-warning role="alert" hidden></p>
 <p class="collection-demo" data-collection-demo role="status" hidden>Tutorial demo — not earned <button type="button" data-collection-action="exit-demo">Exit demo</button></p>
 <p class="collection-readonly" data-collection-lock role="status" hidden>Tutorial is read-only. Your real collection will not be changed by tour controls.</p>

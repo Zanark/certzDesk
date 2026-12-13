@@ -118,6 +118,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoEisow",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRGXOQ",
       "last_verified_body_sha256": "863612a8616a8c56266c4b9537ff0b21ec895d6f0e69598336c8a69e38dea027"
+    },
+    {
+      "id": "certz-13-physical-cases",
+      "path": "TODO/13_PHYSICAL_BADGE_CASES.todo",
+      "issue_number": 12,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/12",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABoH3mzw",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRJecU",
+      "last_verified_body_sha256": "4956b3a71a09ec509d04d9dcdd47056d9aba4fb7c32e4963e4dcc483f877c873"
     }
   ],
   "last_verified_on": "2026-12-14"

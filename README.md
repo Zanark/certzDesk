@@ -82,9 +82,19 @@ suggested learning/reading order, not compulsory exams or issuer prerequisites.
 There are **194 credential flowcharts**: 188 individual guides and six explicitly
 excluded research guides. Their diagrams do not change admission or FREE counts.
 
-**A collection, not an issuer:** the 26 metal-and-velvet provider cases start
-empty. Only credentials you explicitly mark as earned fill their slots; records
-stay in this browser and can be exported/imported as JSON. Each credential now
+**Physical cases, not flat trays:** the collection now opens with an interactive
+3D collector's case: brushed metallic walls and corner hardware, a hinged
+transparent glass lid, cast shadows and a different velvet interior for each
+of the 26 providers. Open or close the lid, drag the stage or use the keyboard
+camera controls, change providers and turn through eight-pin trays. Select
+a badge to explore its exact credential and recommended roadmap.
+This is original local CSS 3D geometry, not a copied game asset or a remote 3D service.
+
+**A collection, not an issuer:** the recorded collection still starts empty.
+The clearly labelled **catalogue preview** shows badge artwork for browsing;
+it never marks those credentials earned. **Show only my recorded achievements**
+switches to the actual local collection. Only your explicit achievement controls
+change records, which stay in this browser and can be exported/imported as JSON. Each credential now
 has its own guide; a retired exam never awards its successor. The tour's Azure
 case selects all fifty slots in a read-only, memory-only demonstration; it is
 not your record.
@@ -100,6 +110,26 @@ Available issuer/supplied images take priority; every displayed image and
 recess share the same silhouette. This is not a claim
 that every credential's artwork is ready for public display. See the
 [artwork source and permission ledger](site/badges/README.md).
+
+### Inside the collector's vault
+
+These are real isolated Edge captures of the implemented source build. The
+five GitHub badges are labelled catalogue previews, not earned credentials.
+
+![Open physical collector's case with metallic walls, hinged glass and purple velvet](docs/images/issuer-refresh-cabinet-1280-dark-open.png)
+
+The open lid has its own 3D plane and hinges; badges rest above the shaded velvet.
+Each provider has a distinct lining, and larger collections use additional trays.
+
+![Closed transparent glass lid showing the actual badges underneath](docs/images/issuer-refresh-cabinet-1280-dark-closed.png)
+
+The closed lid remains see-through, with reflected light crossing the glazing.
+The lid button changes the physical hinge angle rather than hiding the badges.
+
+![The complete open case and its controls fitted to a narrow mobile viewport](docs/images/issuer-refresh-cabinet-390-light-open.png)
+
+Mobile keeps the complete open case inside its stage. Native controls and the
+untransformed collection records provide keyboard and non-3D alternatives.
 
 <details>
 <summary>Current issuer-refresh studio — actual desktop/mobile, light/dark captures</summary>
@@ -118,8 +148,10 @@ Award types, status, prices and the two different exploration links stay visible
 | --- | --- |
 | ![Mobile light library filtered to the Azure Fundamentals professional certification](docs/images/issuer-refresh-library-mobile-light.png) | ![Mobile dark library with a visible credential-type selector and the AZ-900 overview and roadmap links](docs/images/issuer-refresh-library-mobile-dark.png) |
 
-Fresh-browser provider cases below are empty: no earned credentials are
-fabricated. The captures show actual scrolled case headers and frosted controls.
+The collection-record headers below predate the3Dshowroom above; they remain
+the accessible achievement-management list, not the new default case view.
+Fresh-browser records are empty: no earned credentials are fabricated.
+The captures show actual scrolled case headers and frosted controls.
 Logo colours are unchanged. Dark marks use case-tinted contrast surfaces;
 Google retains its brand-required white background and clear space.
 

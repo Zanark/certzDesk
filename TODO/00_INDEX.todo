@@ -18,6 +18,7 @@ Tasks:
 - 10_AZURE_COMPLETE_LIBRARY.todo: official Azure inventory and unique credential guides.
 - 11_INDIVIDUAL_ROADMAPS.todo: source-specific learning paths and unmerged lesson boxes.
 - 12_VISUAL_POLISH.todo: centered logos, uniform frosted controls, credential navigation and repaired tooltips.
+- 13_PHYSICAL_BADGE_CASES.todo: physical 3D metal cases, hinged glass, unique velvet and safe catalogue previews.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

@@ -581,5 +581,132 @@ class SiteUIBrowserTests(unittest.TestCase):
             (output / "checks.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
 
 
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class PhysicalCabinetBrowserTests(unittest.TestCase):
+    def test_physical_case_materials_camera_lid_and_safe_preview(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, _, report, _ = build_ui_preview(self)
+        self.assertEqual(report["reviewed_entries"], 188)
+        server = ThreadingHTTPServer(("127.0.0.1", 0),
+                                     partial(QuietHandler, directory=str(fixture / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        output = ROOT / os.environ["CABINET_SCREENSHOTS"] if os.environ.get("CABINET_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        evidence = []
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, theme in ((1280, "dark"), (390, "light"), (320, "dark")):
+                context = browser.new_context(viewport={"width": width, "height": 1000}, color_scheme=theme,
+                                              reduced_motion="reduce")
+                page = context.new_page()
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
+                showroom = page.locator("[data-cabinet-showroom]")
+                showroom.wait_for(state="visible")
+                self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "GitHub")
+                self.assertEqual(page.locator(".cabinet-pin").count(), 5)
+                self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                self.assertIn("not recorded achievements", page.locator("[data-cabinet-preview-note]").inner_text())
+                page.locator(".cabinet-badge-art").evaluate_all("ns=>Promise.all(ns.map(n=>n.decode()))")
+                physical = page.locator("[data-cabinet-case]").evaluate("""n=>({
+                    transform:getComputedStyle(n).transform,
+                    preserve:getComputedStyle(n).transformStyle,
+                    walls:[...n.querySelectorAll('.cabinet-wall')].map(w=>getComputedStyle(w).transform),
+                    velvet:getComputedStyle(n).getPropertyValue('--cabinet-velvet').trim(),
+                    lid:getComputedStyle(n.querySelector('.cabinet-glass-lid')).transform
+                })""")
+                self.assertTrue(physical["transform"].startswith("matrix3d("))
+                self.assertEqual(physical["preserve"], "preserve-3d")
+                self.assertEqual(len(physical["walls"]), 4)
+                self.assertTrue(all(value.startswith("matrix3d(") for value in physical["walls"]))
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
+                frame = page.locator("[data-cabinet-stage]").bounding_box()
+                for selector in (".cabinet-glass-lid", ".cabinet-wall-front"):
+                    bounds = page.locator(selector).bounding_box()
+                    self.assertGreaterEqual(bounds["x"], frame["x"] - 1, (width, selector, bounds))
+                    self.assertGreaterEqual(bounds["y"], frame["y"] - 1, (width, selector, bounds))
+                    self.assertLessEqual(bounds["x"] + bounds["width"], frame["x"] + frame["width"] + 1,
+                                         (width, selector, bounds))
+                    self.assertLessEqual(bounds["y"] + bounds["height"], frame["y"] + frame["height"] + 1,
+                                         (width, selector, bounds))
+                if output:
+                    showroom.screenshot(path=str(output / f"issuer-refresh-cabinet-{width}-{theme}-open.png"))
+                page.locator("[data-cabinet-lid]").click()
+                self.assertEqual(page.locator("[data-cabinet-lid]").get_attribute("aria-pressed"), "true")
+                self.assertNotEqual(physical["lid"], page.locator(".cabinet-glass-lid").evaluate(
+                    "n=>getComputedStyle(n).transform"))
+                self.assertTrue(page.locator(".cabinet-badge-art").first.is_visible())
+                if output:
+                    showroom.screenshot(path=str(output / f"issuer-refresh-cabinet-{width}-{theme}-closed.png"))
+                page.locator("[data-cabinet-turn]").focus()
+                page.locator("[data-cabinet-turn]").press("End")
+                self.assertNotEqual(physical["transform"], page.locator("[data-cabinet-case]").evaluate(
+                    "n=>getComputedStyle(n).transform"))
+                page.locator("[data-cabinet-reset]").click()
+                self.assertEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
+                stage = page.locator("[data-cabinet-stage]").bounding_box()
+                page.mouse.move(stage["x"] + 4, stage["y"] + stage["height"] - 8)
+                page.mouse.down()
+                page.mouse.move(stage["x"] + 48, stage["y"] + stage["height"] - 8, steps=4)
+                page.mouse.up()
+                self.assertNotEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
+                page.locator("[data-cabinet-reset]").click()
+                page.locator("[data-cabinet-earned]").check()
+                self.assertEqual(page.locator(".cabinet-pin").count(), 0)
+                self.assertIn("No achievements recorded", page.locator(".cabinet-empty").inner_text())
+                page.locator("[data-cabinet-earned]").uncheck()
+                page.locator("[data-cabinet-provider]").select_option("Azure")
+                self.assertEqual(page.locator(".cabinet-pin").count(), 8)
+                first = page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin")
+                page.locator("[data-cabinet-next]").click()
+                self.assertNotEqual(first, page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin"))
+                self.assertIn("Tray 2 / 7", page.locator("[data-cabinet-page]").inner_text())
+                page.locator(".cabinet-pin").first.click()
+                self.assertEqual(errors, [])
+                self.assertTrue(page.locator("[data-cabinet-inspector] .pin-title").is_visible(),
+                                page.locator("[data-cabinet-inspector]").evaluate("n=>n.outerHTML"))
+                self.assertTrue(page.get_by_role("link", name="View recommended roadmap", exact=True).is_visible())
+                roadmap = page.get_by_role("link", name="View recommended roadmap", exact=True).get_attribute("href")
+                self.assertEqual(page.request.get(f"http://127.0.0.1:{server.server_port}/{roadmap}").status, 200)
+                colors = []
+                for provider in page.locator("[data-cabinet-provider] option").evaluate_all("ns=>ns.map(n=>n.value)"):
+                    page.locator("[data-cabinet-provider]").select_option(provider)
+                    colors.append(page.locator("[data-cabinet-case]").evaluate(
+                        "n=>getComputedStyle(n).getPropertyValue('--cabinet-velvet').trim()"))
+                self.assertEqual(len(colors), 26)
+                self.assertEqual(len(set(colors)), 26)
+                self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                self.assertEqual(errors, [])
+                page.locator("[data-cabinet-provider]").select_option("GitHub")
+                recorded = page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin")
+                raw = json.dumps({"schema_version": 2, "earned": [recorded]})
+                page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+                page.reload()
+                page.locator("[data-cabinet-showroom]").wait_for(state="visible")
+                page.locator("[data-cabinet-earned]").check()
+                self.assertEqual(page.locator(".cabinet-pin").count(), 1)
+                self.assertEqual(page.locator(".cabinet-pin-record").inner_text(), "Recorded")
+                self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                evidence.append({"width": width, "theme": theme, "materials": physical,
+                                 "unique_velvets": len(set(colors)), "unchanged_achievements": True})
+                context.close()
+            context = browser.new_context(java_script_enabled=False)
+            page = context.new_page()
+            page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
+            self.assertFalse(page.locator("[data-cabinet-showroom]").is_visible())
+            self.assertEqual(page.locator("[data-pin-id]").count(), 188)
+            browser.close()
+        if output:
+            (output / "cabinet-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
+
+
 if __name__ == "__main__":
     unittest.main()

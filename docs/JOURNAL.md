@@ -4,6 +4,29 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-14 - A tray was not a case
+
+The owner looked at the published badge page and said the flat view was boring.
+Their reference explained the missing idea more clearly than another adjective
+could: a physical collector's case with metallic walls, a glass lid and the soft
+velvet interior of a jewellery box. Different colours alone had never supplied
+the depth they were asking for.
+
+The replacement uses separate three-dimensional planes for the metal walls,
+the lining, the pins and the hinged glazing. Every provider gets a different
+velvet colour. A catalogue preview lets a visitor see real available artwork
+without pretending those credentials were earned; recorded-only viewing still
+starts empty and reads the existing protected collection.
+
+The first render exposed practical failures, not just styling preferences.
+The lid initially opened away from the useful viewing angle, the mobile case
+clipped outside its stage, and decorative projected planes intercepted a real
+pin click. Those were corrected against actual browser images, strict frame
+bounds and physical pointer events. Keyboard camera controls, tray paging and
+the ordinary collection records remain alternatives to dragging a 3D scene.
+Source qualification is separate from the final public deployment recorded
+in the workstream; no new critic/newcomer cycle was introduced.
+
 ## 2026-12-14 - The badge directory was not the finish line
 
 The last correction was not another review loop. All nineteen provider marks

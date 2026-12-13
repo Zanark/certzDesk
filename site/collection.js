@@ -293,10 +293,164 @@
     return tourActive;
   }
   root.CertzCollection = {setDemo, showCase, setTourActive};
+  function initCabinet() {
+    const showroom = doc.querySelector("[data-cabinet-showroom]");
+    if (!showroom || !root.CSS || !root.CSS.supports("transform-style", "preserve-3d")) return;
+    const find = name => showroom.querySelector("[data-cabinet-" + name + "]");
+    const provider = find("provider"), model = find("case"), pins = find("pins");
+    const inspector = find("inspector"), stage = find("stage"), turn = find("turn"), tilt = find("tilt");
+    const boxes = all("[data-case-provider]");
+    if (!boxes.length) return;
+    const PAGE_SIZE = 8;
+    let page = 0, selectedId = null, dragging = null;
+    function currentBox() {
+      return boxes.find(box => box.dataset.caseProvider === provider.value);
+    }
+    function camera() {
+      model.style.setProperty("--cabinet-turn", turn.value + "deg");
+      model.style.setProperty("--cabinet-tilt", tilt.value + "deg");
+    }
+    function inspect(id) {
+      const box = currentBox();
+      const slot = box && Array.from(box.querySelectorAll("[data-pin-id]")).find(n => n.dataset.pinId === id);
+      if (!slot) return;
+      selectedId = id;
+      inspector.replaceChildren();
+      const heading = doc.createElement("h2"), link = slot.querySelector(".pin-title").cloneNode(true);
+      heading.append(link);
+      const state = doc.createElement("p");
+      state.className = "cabinet-inspector-state";
+      state.textContent = slot.querySelector(".pin-state").textContent;
+      const source = slot.querySelector(".pin-provenance").cloneNode(true);
+      source.removeAttribute("class");
+      const actions = doc.createElement("div");
+      actions.className = "cabinet-inspector-actions";
+      const roadmap = doc.createElement("a");
+      roadmap.href = link.getAttribute("href").replace(/README\.html$/, "ROADMAP.html");
+      roadmap.textContent = "View recommended roadmap";
+      const manage = doc.createElement("button");
+      manage.type = "button";
+      manage.textContent = "Manage this achievement";
+      manage.addEventListener("click", () => {
+        box.open = true;
+        slot.querySelector(".pin-inspector").open = true;
+        slot.scrollIntoView({block: "center", behavior: "auto"});
+        slot.querySelector(".pin-trigger").focus({preventScroll: true});
+      });
+      actions.append(roadmap, manage);
+      inspector.append(heading, state, source, actions);
+      inspector.hidden = false;
+      pins.querySelectorAll("button").forEach(button => button.setAttribute("aria-pressed",
+        String(button.dataset.cabinetPin === id)));
+    }
+    function draw() {
+      const box = currentBox();
+      if (!box) return;
+      const profile = Array.from(box.classList).find(name => name.startsWith("case-") && name !== "case-shell");
+      model.className = "cabinet-case " + (profile || "case-custom");
+      const allPins = Array.from(box.querySelectorAll("[data-pin-id]"));
+      // Preview never changes the collection or represents these pins as earned.
+      const shown = find("earned").checked ? allPins.filter(n => n.classList.contains("pin-earned")) : allPins;
+      const pages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
+      page = Math.max(0, Math.min(page, pages - 1));
+      const tray = shown.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE);
+      pins.replaceChildren();
+      pins.classList.toggle("cabinet-pins-sparse", tray.length <= 6);
+      for (const slot of tray) {
+        const button = doc.createElement("button");
+        button.type = "button";
+        button.className = "cabinet-pin";
+        button.dataset.cabinetPin = slot.dataset.pinId;
+        button.setAttribute("aria-label", slot.querySelector(".pin-trigger").getAttribute("aria-label"));
+        button.setAttribute("aria-pressed", String(selectedId === slot.dataset.pinId));
+        button.classList.toggle("cabinet-pin-earned", slot.classList.contains("pin-earned"));
+        const image = slot.querySelector(".pin-art");
+        if (image) {
+          const art = image.cloneNode();
+          art.className = "cabinet-badge-art";
+          art.loading = "eager";
+          button.append(art);
+        }
+        const code = doc.createElement("span");
+        code.className = "cabinet-pin-code";
+        code.textContent = slot.querySelector(".pin-code").textContent;
+        const record = doc.createElement("span");
+        record.className = "cabinet-pin-record";
+        record.textContent = slot.classList.contains("pin-earned") ?
+          (demo ? "Demo · not earned" : "Recorded") : "Preview · not earned";
+        const disclosure = slot.querySelector(".artwork-fallback-label,.artwork-reference-label");
+        if (disclosure) {
+          button.title = disclosure.textContent;
+          button.setAttribute("aria-description", disclosure.textContent);
+          const note = doc.createElement("span");
+          note.className = "cabinet-artwork-note";
+          note.textContent = disclosure.classList.contains("artwork-fallback-label") ? "STUDY artwork" : "Shared reference";
+          button.append(note);
+        }
+        button.append(code, record);
+        button.addEventListener("click", () => inspect(slot.dataset.pinId));
+        pins.append(button);
+      }
+      if (!tray.length) {
+        const empty = doc.createElement("p");
+        empty.className = "cabinet-empty";
+        empty.textContent = "Your velvet is waiting. No achievements recorded for this provider.";
+        pins.append(empty);
+      }
+      find("engraving").textContent = provider.value.toUpperCase();
+      find("material").textContent = provider.value + " / velvet-lined case";
+      find("swatch").style.backgroundColor = getComputedStyle(model).getPropertyValue("--cabinet-velvet");
+      find("page").textContent = shown.length ? "Tray " + (page + 1) + " / " + pages + " · " + shown.length + " pins" : "0 recorded pins";
+      find("previous").disabled = page === 0;
+      find("next").disabled = page >= pages - 1;
+      find("preview-note").textContent = find("earned").checked ?
+        "Your self-reported collection — not verified by an issuer." :
+        "Catalogue preview — displayed badges are not recorded achievements. STUDY and shared artwork stay labelled.";
+      if (selectedId && tray.some(slot => slot.dataset.pinId === selectedId)) inspect(selectedId);
+      else { inspector.hidden = true; selectedId = null; }
+    }
+    provider.value = boxes.some(box => box.dataset.caseProvider === "GitHub") ? "GitHub" : boxes[0].dataset.caseProvider;
+    provider.addEventListener("change", () => { page = 0; selectedId = null; draw(); });
+    find("earned").addEventListener("change", () => { page = 0; draw(); });
+    find("previous").addEventListener("click", () => { page--; draw(); });
+    find("next").addEventListener("click", () => { page++; draw(); });
+    find("lid").addEventListener("click", () => {
+      const closed = showroom.classList.toggle("cabinet-closed");
+      find("lid").setAttribute("aria-pressed", String(closed));
+      find("lid").textContent = closed ? "Open glass lid" : "Close glass lid";
+    });
+    for (const input of [turn, tilt]) input.addEventListener("input", camera);
+    find("reset").addEventListener("click", () => { turn.value = "-12"; tilt.value = "52"; camera(); });
+    stage.addEventListener("pointerdown", event => {
+      if (event.button !== 0 || event.target.closest("button,a")) return;
+      dragging = {id: event.pointerId, x: event.clientX, y: event.clientY,
+        turn: Number(turn.value), tilt: Number(tilt.value)};
+      stage.setPointerCapture(event.pointerId);
+      stage.classList.add("cabinet-dragging");
+    });
+    stage.addEventListener("pointermove", event => {
+      if (!dragging || event.pointerId !== dragging.id) return;
+      turn.value = String(Math.max(-28, Math.min(28, dragging.turn + (event.clientX - dragging.x) * .16)));
+      if (event.pointerType === "mouse") tilt.value = String(Math.max(38, Math.min(64,
+        dragging.tilt - (event.clientY - dragging.y) * .12)));
+      camera();
+    });
+    function release() { dragging = null; stage.classList.remove("cabinet-dragging"); }
+    stage.addEventListener("pointerup", release);
+    stage.addEventListener("pointercancel", release);
+    stage.addEventListener("lostpointercapture", release);
+    const observer = new root.MutationObserver(draw);
+    boxes.forEach(box => box.querySelectorAll("[data-pin-id]").forEach(slot =>
+      observer.observe(slot, {attributes: true, attributeFilter: ["class"]})));
+    showroom.hidden = false;
+    camera();
+    draw();
+  }
   function init() {
     if (hydrateCatalogue()) load();
     ready = true;
     render(false);
+    initCabinet();
     if (!locksAvailable) warnLock("Web Locks cross-tab protection is unavailable in this browser or context. Recording, import and clearing are disabled rather than risking lost updates. Existing valid records can still be exported.");
     doc.addEventListener("change", async event => {
       const input = event.target;
