@@ -2,7 +2,7 @@ ID: certz-08-badge-studio
 Title: Rebuild the certification desk as a glass-and-blue visual learning studio
 Issue: https://github.com/Zanark/certzDesk/issues/7
 
-Status: In Progress
+Status: Done
 Milestone: Published minimal browser, animated routes, guided tour and badge cases
 Dependencies: Workstream07 visual routes and existing reviewed catalogue/publication.
 Purpose: Make the library enjoyable and easy to navigate without losing evidence,
@@ -10,14 +10,14 @@ eligibility/cost warnings or the distinction between learning and earned credent
 
 Tasks:
 - [x] Study the actual CareerOS minimalism and complete active glass reference.
-- [ ] Rebuild blue/frosted-glass navigation, search and compact sticker-badge cards.
-- [ ] Improve every native roadmap's directional sequence, lesson disclosure and revision.
-- [ ] Source attributed badge artwork; distinguish original markers from official art.
-- [ ] Build a unique metal/velvet case for each provider with explicit local achievements.
-- [ ] Add a guided website tour with isolated, non-persistent filled-Azure demonstration.
-- [ ] Verify keyboard, mobile, motion/transparency fallbacks, persistence and recovery.
-- [ ] Repair independent critical and short-memory newcomer review findings.
-- [ ] Update README, sources/story and exact issue/Project mirror; publish verified Pages.
+- [x] Rebuild blue/frosted-glass navigation, search and compact sticker-badge cards.
+- [x] Improve every native roadmap's directional sequence, lesson disclosure and revision.
+- [x] Source attributed badge artwork; distinguish original markers from official art.
+- [x] Build a unique metal/velvet case for each provider with explicit local achievements.
+- [x] Add a guided website tour with isolated, non-persistent filled-Azure demonstration.
+- [x] Verify keyboard, mobile, motion/transparency fallbacks, persistence and recovery.
+- [x] Repair independent critical and short-memory newcomer review findings.
+- [x] Update README, sources/story and exact issue/Project mirror; publish verified Pages.
 
 Acceptance criteria:
 - Search finds exam codes despite punctuation and combines meaningful filters.
@@ -44,10 +44,29 @@ Completion evidence:
   Repairs address distinct-credential identity, first-click loss after search,
   initial lifecycle erasing the filled demo, stale read-only copy, small-viewport
   coaching overlap, Windows byte validation and raw teaching-diagram source.
-- Next candidate, visual artwork/case refinement and publication remain pending.
+- Second gate 3f4f86b passed 62 tests but both roles rejected promotion:
+  simultaneous-tab compare/write lost a saved ID and mobile step5 hid Next.
+- Third gate dcb2836 cleared both roles after exclusive Web Locks and viewport
+  clamping. Critic retained both achievements in 10/10 simultaneous-tab rounds;
+  newcomer and parent independently completed all 12 steps at 390x430.
+- Both roles verified c2e7016 changes only byte-preserving whitespace attributes
+  and carried clearance forward. Its exact tree became published feature
+  61eedf27df38df45b9a8bb7e7f78e140bb9c80db.
+- Exact Pages49043204614 succeeded, including all62tests/art/158flows.
+- All753public HTTPS files/12,984,633bytes match the exact committed-ref build.
+- Actual public Edge159 passed first search clicks, durable saves,16visible
+  demo pins/clean exit,161images,26cases,20route-width pairs, all12short-mobile
+  steps and reduced-motion/transparency/forced-color/noJS boundaries.
+- No request failures, HTTP errors, page/console errors or external requests
+  were observed in the final public gate. Full public receipt: docs/REVIEW.md.
+- 147original study markers,10reusable issuer illustrations, suppliedAZ900
+  and7provider logos retain explicit provenance; not all artwork is official.
+- Agent/browser qualification does not establish human acceptance or mastery.
 
 Completion log:
 - 2026-12-13: Owner requested a complete playful visual redesign with collectible cases.
 - 2026-12-13: Owner explicitly added frosted/liquid-glass treatment throughout the site.
 - 2026-12-13: First actual-browser/reviewer gate rejected the candidate; no redesign
-  release was published. A second bounded implementation/review loop is active.
+  release was published at that point. A second bounded loop also found blockers.
+- 2026-12-13: Third loop cleared both roles; exact feature61eedf2 reached verified
+  main, successful Pages and actual public browser/all-file HTTPS qualification.

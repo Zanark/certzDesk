@@ -1,7 +1,7 @@
 certzDesk workstream index
 
 Status: Active
-Milestone: Published free-first roadmap browser with visual learning flows
+Milestone: Published free-first blue glass studio with visual flows and badge cases
 Dependencies: The finite workstreams below carry their actual prerequisites.
 Purpose: Keep implementation, review and delivery distinct and resumable.
 
@@ -26,6 +26,9 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-13: Glass-studio workstream08 published as61eedf2; issue7 CLOSED and
+  its existing Project21 item Done, with exact guarded body/state/status readback.
+  The original six completed workstreams were not reopened or rewritten.
 - 2026-12-13: Visual workstream07 published; issue6closed and actual Project itemDone
   with exact guarded body/state/status readback. The original five remain complete.
 - 2026-12-13: Owner explicitly requested a Project and appropriate TODOs.

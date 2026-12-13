@@ -4,6 +4,38 @@ Newest entries first. This story covers the December 12-13, 2026 library and web
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 - A case worth opening, and a Next button worth trusting
+
+The third loop was smaller than the redesign and more important than another
+coat of glass. Saving needed one protected turn, not two tabs politely checking
+the same old value. The repaired collection serializes cooperating edits,
+checks the fresh record inside that boundary and confirms the written result
+before reporting success. If that protection is unavailable, the page says so
+instead of pretending. Ten simultaneous-tab rounds retained both achievements.
+
+The tutorial needed the same kind of honesty. A scrollbar could not rescue a
+coach placed below the screen; the whole panel now stays inside the viewport.
+The newcomer and parent each finished all twelve short-mobile steps. The filled
+Azure case actually showed sixteen pins, remained visibly a demonstration and
+left no sample achievements behind. Original study emblems finally looked like
+badges rather than miniature document covers, without being passed off as
+official awards. The README now shows real, captioned browser captures.
+
+Both independent roles cleared the repaired immutable build, then checked the
+last attribute-only change without claiming another full journey. That exact
+tree became `61eedf2`. Its exact Pages run `49043204614` succeeded, and every one
+of 753 public files matched the committed build over real HTTPS. The actual
+public browser journey also completed without observed request, HTTP, page,
+console or external-request errors. The known-good site was not replaced until
+the new candidate had earned its release gate.
+
+The result is a quieter blue desk, not less information: free awards are still
+prominent, costs and caveats remain reachable, and arrows lead to small lessons
+with revision rather than to another wall of prose. The cases start empty
+because reading a roadmap is not earning a credential. Publication proves
+what was delivered; it does not prove what the owner has learned. Books and
+the frozen report stay untouched.
+
 ## 2026-12-13 - Two tabs both said saved
 
 The second studio could finally show the filled case it promised. Its new

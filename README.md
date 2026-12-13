@@ -21,8 +21,8 @@ stay visible. Static reading works without JavaScript; light/dark controls inclu
 sun and moon icons, and decorative motion can be paused.
 [Website maintenance](site/README.md) explains the committed-ref
 build; the footer identifies the actual deployed source.
-The [first verified Pages publication](docs/REVIEW.md#first-public-pages-delivery---december-13-2026)
-records the deployed source and real HTTPS checks.
+The [glass studio release record](docs/REVIEW.md#glass-studio-release---december-13-2026)
+records the published source, independent review and actual HTTPS checks.
 
 **Prefer boxes and arrows?** Open the live
 [visual architect learning flow](https://zanark.github.io/certzDesk/read/ARCHITECT_PATH.html#the-route-in-one-picture)

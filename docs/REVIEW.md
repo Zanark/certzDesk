@@ -1,5 +1,63 @@
 # Roadmap review record
 
+## Glass studio release - December 13, 2026
+
+The blue glass desk is published at https://zanark.github.io/certzDesk/.
+Its compact sticker cards, combined search, focused lessons and animated
+top-to-bottom flows preserve 154 reviewed entries, 46 standing-free awards
+and six separate research exclusions. Twenty-six provider cases use different
+geometry, tinted metal, velvet recesses and enamel-style pins. Normal cases
+start empty; only explicit, self-reported browser-local achievements fill them.
+The twelve-step tutorial fills sixteen Azure slots in memory only, with visible
+demonstration labels and no saved awards. The root README includes captioned
+actual-browser images; original study markers are not official issuer badges.
+
+The third iteration repaired both second-gate blockers. Cooperating tabs use
+an exclusive Web Lock around fresh validation, per-ID mutation/merge and
+write/read-back; an unavailable guarantee is an explicit refusal, not an unsafe
+fallback save. Replacement imports still validate their baseline. HTTPS or
+localhost and a supported modern browser are required for writes; this is not
+cross-device synchronization or protection from noncooperating older code.
+The coach's final geometry is clamped inside the visible viewport.
+
+Both independent roles cleared immutable
+`dcb2836846fdc62b6432080f320cc0b336dab97d`. The critic retained both
+achievements in ten actual simultaneous-tab rounds and confirmed timeout/
+unsupported-browser refusal. The short-memory newcomer completed all twelve
+steps at 390x430 with ordinary pointer clicks and checked the beginner/revision
+handoffs. Both then verified that final candidate
+`c2e70166bfb01bd8f129aa14aba6153d192cccc7` changes only whitespace
+attributes, not product or artwork bytes, and carried their clearance forward.
+Pinned upstream bytes retain intentional CRLF and existing SVG trailing blanks.
+
+The exact final tree became published feature
+`61eedf27df38df45b9a8bb7e7f78e140bb9c80db`.
+[Its exact Pages run](https://github.com/Zanark/certzDesk/actions/runs/49043204614)
+passed the full 62-test Linux workflow, artwork checks and 158 source-flow
+freshness checks before deployment. All 753 public files, totaling 12,984,633
+bytes, matched an exact committed-ref build over actual HTTPS. The staged
+536-Markdown/5,320-local-link audit and a genuinely fresh Windows artwork
+checkout also passed. Fourteen additional isolated browser state/failure
+scenarios passed against an explicit source override; its runtime SHA-256
+was then verified equal to the exact committed `collection.js` bytes. That
+override run is not misrepresented as a frozen-release walkthrough.
+
+The parent repeated the full actual public Edge159 gate: equivalent exam-code
+aliases, first physical clicks after focused search, durable saves, sixteen
+visible demo pins, clean demo exit, 161 decoded images and all 26 case captures.
+Five routes at 320/390/768/1440px, both themes, all twelve short-mobile tutorial
+steps, reduced motion/transparency, forced colors and no-JavaScript reading
+passed. No request failures, HTTP errors, page/console errors or external
+requests were observed. The successful quiet local gate is recorded separately
+from an earlier noisy fixture run with three connection refusals; no exact TCP
+cause is claimed.
+
+These are bounded software and independent agent qualifications, not human
+acceptance, demonstrated comprehension, an exhaustive assistive-technology
+audit, issuer verification or exam readiness. Books remain deferred and frozen
+2027 report editions were not modified. Later receipt-only pushes retain exact
+source/run/HTTPS readback rather than borrowing this feature's deployment.
+
 ## Glass studio: second review gate - December 13, 2026
 
 Immutable `3f4f86b280fef3973a82dc9931c3a621b1f9da26` passed all 62
