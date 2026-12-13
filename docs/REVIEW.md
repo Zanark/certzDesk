@@ -1,5 +1,43 @@
 # Roadmap review record
 
+## Complete browsing correction - December 13, 2026
+
+The owner rejected the previous release's invented credential markers,
+generic recesses and company-icon plaques. That feedback supersedes any
+interpretation of the earlier technical review as human design acceptance.
+Authentic-artwork and fitted-case work remains a separate, active correction.
+
+The independently working browsing slice was reviewed as immutable
+`45f5896eee73baf6e732abafe831d14dea20ede2`. Both the code critic and the
+short-memory newcomer cleared that narrow scope. The newcomer independently
+used an isolated actual browser; Project/API state and artwork were not its
+approval target. The critic did not independently test physical clicks and
+could not read private Project 21 with its default scope. Exact issue #8 body,
+OPEN state and real In Progress membership were separately verified by the
+parent using the approved credential runner.
+
+Its exact tree became normally pushed
+`843fc628c846f03e79b17fcf5263c68954c06d2a`.
+[The exact Pages run](https://github.com/Zanark/certzDesk/actions/runs/49130463849)
+passed all 62 tests on hosted Linux and built that exact source. Local Windows
+qualification encountered MAX_PATH in a long private clone and a transient
+external fixture-cleanup lock in a shorter one; the 17 website tests subsequently
+passed in the short owned checkout. The focused Node regression proves 154
+initial visible cards, every matching synthetic provider record, reset and
+unchanged-filter caching.
+
+The actual published Edge 159 journey verified 154 visible cards at
+1440/390/320px, all 57 Google-family and 16 Azure matches, 46 FREE entries,
+the first physical AZ-400 navigation after focused search, reset/history
+and no-JavaScript reading. It observed no request, HTTP, page, console or
+external-request errors. All 753 public files match
+12,993,620 bytes of the exact committed-ref build. The initial all-file byte
+audit encountered one HTTP 503; a narrow follow-up of that single Oracle
+roadmap returned the matching bytes, retaining the original failed-scope record.
+The browser helper also now awaits the native reset's asynchronous update
+rather than sampling the DOM before its timer. These are bounded browsing
+qualifications, not approval of the still-active artwork correction.
+
 ## Glass studio release - December 13, 2026
 
 The blue glass desk is published at https://zanark.github.io/certzDesk/.

@@ -95,15 +95,19 @@ demonstrated learner understanding.
 
 `data/badge-artwork.json` references exact local assets and
 `site/badges/provenance.json` records sources, permissions, processing and hashes.
-The builder validates complete guide coverage and the safe asset namespace.
+The builder validates complete stable-credential-ID coverage and the safe
+asset namespace; a shared guide never merges distinct award artwork.
 SVG artwork rejects active content, external references and unsafe styles;
 raster signatures are checked. Only explicitly referenced artwork is published,
 not an arbitrary directory crawl. `.gitattributes` preserves exact badge bytes
 across Windows newline conversion.
 
-Original study markers are intentionally not issuer badges. Provider logos are
-used only with recorded reuse evidence; other cases use original identity
-treatments. Read [the complete artwork limitations](badges/README.md).
+Invented study emblems and typographic logo substitutes have been removed from
+the corrective version. Source identity and public-display permission are
+separate gates. Unavailable artwork is labelled without an invented badge or
+recess; an uncleared company logo leaves an ordinary provider-name heading.
+Available pins and their recesses use the same actual alpha, aspect ratio and
+centred bounds. Read [the complete artwork limitations](badges/README.md).
 
 There are 154 separate credential slots across 26 provider cases, not 152
 folder-derived achievements. Retired/current credentials sharing a guide retain
@@ -126,7 +130,8 @@ Older/noncooperating editing tabs must reload after an update.
 
 The twelve-step nonmodal tour leaves its highlighted real control usable. It
 locks achievement/import/clear mutations independently of demo rendering.
-Its filled Azure case exists only in memory. Exit, navigation and history
+Its Azure achievement selections exist only in memory; only cleared artwork
+is displayed, and unresolved artwork remains labelled. Exit, navigation and history
 restoration remove preview state without changing saved achievements; initial
 page lifecycle must not erase a newly started demonstration.
 

@@ -1,10 +1,12 @@
 """Build the public site from allowlisted blobs in a committed Git snapshot."""
 
 import argparse
+import hashlib
 from collections import Counter
 import html
 from html.parser import HTMLParser
 import importlib.util
+from io import BytesIO
 import json
 from pathlib import Path, PurePosixPath
 import posixpath
@@ -348,9 +350,9 @@ def library(entries, partial, catalogue, fx, commit, artworks, tour_example, fre
 
 def load_artwork(snapshot, entries):
     registry = snapshot.json("data/badge-artwork.json")
-    if registry.get("schema_version") != 1 or not isinstance(registry.get("badges"), dict):
+    if registry.get("schema_version") != 2 or not isinstance(registry.get("badges"), dict):
         raise ValueError("Invalid badge artwork registry")
-    required = {experience.folder(e) for e in entries}
+    required = {e["id"] for e in entries}
     missing = required - registry["badges"].keys()
     if missing:
         raise ValueError(f"Missing badge artwork: {', '.join(sorted(missing))}")
@@ -363,29 +365,41 @@ def load_artwork(snapshot, entries):
         raise ValueError("Provider artwork must belong to a released provider")
     assets = set()
     selected = {}
+    provenance = snapshot.json("site/badges/provenance.json")
     records = [(folder, registry["badges"][folder], False) for folder in sorted(required)]
     records += [(name, record, True) for name, record in sorted(providers.items())]
     for folder, record, provider in records:
+        if not provider and isinstance(record, dict) and record.get("status") in {"unresolved", "no-badge"}:
+            if (record.get("asset") is not None or record.get("kind") != "unavailable"
+                    or not isinstance(record.get("label"), str) or not record["label"].strip()):
+                raise ValueError(f"Unavailable artwork cannot include a substitute: {folder}")
+            selected[folder] = record
+            continue
         if (not isinstance(record, dict)
-                or record.get("kind") not in ({"provider-identity"} if provider else
-                                              {"issuer-art", "user-supplied", "original-marker"})
+                or record.get("kind") not in ({"provider-identity", "user-supplied"} if provider else
+                                              {"issuer-art", "user-supplied"})
+                or (not provider and record.get("status") != "verified")
                 or not isinstance(record.get("label"), str) or not record["label"].strip()):
             raise ValueError(f"Invalid badge artwork record: {folder}")
         source = record.get("source_url")
-        if record["kind"] in {"issuer-art", "provider-identity"} and (
-                not isinstance(source, str) or urlsplit(source).scheme != "https"
-                or not urlsplit(source).netloc):
+        if (provider or record["kind"] == "issuer-art") and not cases._source_link(source):
             raise ValueError(f"Issuer artwork requires an HTTPS source: {folder}")
         asset = public_path(record["asset"])
-        if not asset.startswith("site/badges/") or PurePosixPath(asset).suffix.lower() not in {
-                ".svg", ".png", ".webp", ".jpg", ".jpeg"}:
+        if not re.fullmatch(r"site/badges/[a-z0-9-]+\.(?:svg|png|webp)", asset):
             raise ValueError(f"Unsafe badge artwork asset: {asset}")
+        details = provenance.get("assets", {}).get(asset, {})
+        if (not details.get("permission_basis")
+                or folder not in details.get("provider_names" if provider else "credential_ids", [])):
+            raise ValueError(f"Missing exact-identity reuse scope: {folder}")
         assets.add(asset)
         if not provider:
             selected[folder] = record
     snapshot.preload(assets)
     for asset in assets:
         data = snapshot.read(asset)
+        if (len(data) > 2 * 1024 * 1024
+                or hashlib.sha256(data).hexdigest() != provenance["assets"][asset].get("sha256")):
+            raise ValueError(f"Artwork differs from provenance: {asset}")
         suffix = PurePosixPath(asset).suffix.lower()
         if suffix == ".svg":
             if b"<!DOCTYPE" in data.upper() or b"<!ENTITY" in data.upper():
@@ -414,7 +428,18 @@ def load_artwork(snapshot, entries):
                   or (suffix == ".webp" and data[:4] == b"RIFF" and data[8:12] == b"WEBP")
                   or (suffix in {".jpg", ".jpeg"} and data.startswith(b"\xff\xd8\xff"))):
             raise ValueError(f"Badge image does not match its format: {asset}")
-    return {"schema_version": 1, "badges": selected, "providers": providers}, assets
+        else:
+            from PIL import Image
+            with Image.open(BytesIO(data)) as image:
+                image.verify()
+            with Image.open(BytesIO(data)) as image:
+                if image.width * image.height > 16_000_000:
+                    raise ValueError(f"Oversized badge dimensions: {asset}")
+                badge_asset = any(record.get("asset") == asset for record in selected.values())
+                alpha = image.convert("RGBA").getchannel("A")
+                if badge_asset and (alpha.getextrema()[0] != 0 or alpha.getbbox() is None):
+                    raise ValueError(f"Badge has no usable transparent silhouette: {asset}")
+    return {"schema_version": 2, "badges": selected, "providers": providers}, assets
 
 
 def build(root=ROOT, ref="HEAD"):

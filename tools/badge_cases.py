@@ -70,17 +70,18 @@ def provider_key(entry):
     return str(entry.get("provider", lane))
 
 
-def _artwork(artworks, folder, section="badges"):
-    if not isinstance(artworks, dict) or artworks.get("schema_version") != 1:
+def _artwork(artworks, identifier, section="badges"):
+    if not isinstance(artworks, dict) or artworks.get("schema_version") != 2:
         return None
     badges = artworks.get(section)
-    item = badges.get(folder, {}) if isinstance(badges, dict) else {}
+    item = badges.get(identifier, {}) if isinstance(badges, dict) else {}
     if not isinstance(item, dict):
         return None
     asset = item.get("asset", "")
-    kinds = ({"issuer-art", "provider-identity", "original-marker"} if section == "providers"
-             else {"issuer-art", "user-supplied", "original-marker"})
+    kinds = ({"provider-identity", "user-supplied"} if section == "providers"
+             else {"issuer-art", "user-supplied"})
     if (item.get("kind") not in kinds
+            or (section == "badges" and item.get("status") != "verified")
             or not isinstance(asset, str)
             or not re.fullmatch(r"site/badges/[A-Za-z0-9][A-Za-z0-9._-]*\.(?:svg|png|webp|jpg|jpeg)", asset)):
         return None
@@ -92,8 +93,9 @@ def _source_link(source):
         parsed = urlsplit(source)
         return (parsed.scheme == "https" and bool(parsed.netloc)
                 and not parsed.username and not parsed.password
+                and parsed.port in (None, 443) and not parsed.query
                 and not any(ord(char) < 33 for char in source))
-    except ValueError:
+    except (ValueError, TypeError):
         return False
 
 
@@ -117,45 +119,53 @@ def render_collection(entries, artworks):
         _, design, style = PROFILES.get(name, (
             "".join(word[0] for word in name.split())[:3], "Collector's engraved cabinet", "custom"))
         logo = _artwork(artworks, name, "providers")
-        if logo and logo["kind"] in {"issuer-art", "provider-identity"} and _source_link(str(logo.get("source_url", ""))):
+        if logo and _source_link(str(logo.get("source_url", ""))):
             plaque = (f'<a class="case-plaque case-plaque-logo" href="{escape(logo["source_url"])}" '
                       f'rel="noopener noreferrer" aria-label="{escape(str(logo.get("label") or name))} — provider identity source">'
                       f'<img src="assets/badges/{escape(logo["asset"].split("/")[-1])}" '
                       f'alt="{escape(str(logo.get("label") or name))}" loading="lazy" decoding="async"></a>')
             identity_note = (escape(str(logo.get("label") or name)) +
-                             ". Provider identity artwork. The plaque links to its source; it is not proof of an achievement.")
+                             (". User-supplied provider reference; the link identifies the company, not an independently downloaded image."
+                              if logo["kind"] == "user-supplied" else
+                              ". Provider identity artwork. The plaque links to its source; it is not proof of an achievement."))
         else:
-            plaque = (f'<span class="case-plaque case-plaque-original" '
-                      f'title="Original typographic plaque, not a company logo">{escape(name)}</span>')
-            identity_note = "Original typographic provider-name plaque, not a company logo or issuer endorsement."
+            plaque = ""
+            identity_note = "Company logo not cleared for display. The case uses the provider name only; no substitute logo is invented."
         slots = []
         for folder, entry in sorted(groups[name], key=lambda pair: pair[1]["name"]):
-            art = _artwork(artworks, folder)
+            art = _artwork(artworks, entry["id"])
             label = str(entry.get("exam") or folder.split("/")[-1])
             if len(label) > 24:
                 label = folder.split("/")[-1]
             if art:
+                asset_url = "assets/badges/" + art["asset"].split("/")[-1]
                 visual = (f'<img class="pin-art" src="assets/badges/{escape(art["asset"].split("/")[-1])}" '
                           f'alt="{escape(str(art.get("label") or entry["name"]))}" loading="lazy" decoding="async">')
                 kind = art["kind"]
                 description = escape(str(art.get("label") or entry["name"])) + ". " + {
                                "issuer-art": "Issuer artwork; local record is not issuer-verified.",
                                "user-supplied": "User-supplied artwork; local record is not issuer-verified.",
-                               "original-marker": "Original collection marker — not an official award."}[kind]
+                               }[kind]
                 source = str(art.get("source_url", ""))
-                attribution = (f' <a href="{escape(source)}" rel="noopener noreferrer">Artwork source</a>'
+                source_label = "Credential information" if kind == "user-supplied" else "Artwork source"
+                attribution = (f' <a href="{escape(source)}" rel="noopener noreferrer">{source_label}</a>'
                                if _source_link(source) else "")
                 if kind == "issuer-art" and attribution:
                     visual = (f'<a class="pin-art-link" href="{escape(source)}" rel="noopener noreferrer" '
                               f'aria-label="{escape(str(art.get("label") or entry["name"]))} — programme artwork, not proof of earning">{visual}</a>')
             else:
-                visual = f'<span class="pin-monogram" aria-hidden="true">{escape(label[:9])}</span>'
-                description = "Original collection marker — not an official award."
+                visual = ""
+                record = (artworks or {}).get("badges", {}).get(entry["id"], {})
+                description = escape(str(record.get("label") or "Credential artwork unresolved; no replacement invented."))
                 attribution = ""
+            recess = ('<span class="pin-recess">'
+                      f'<img class="pin-silhouette" src="{escape(asset_url)}" alt="" aria-hidden="true" '
+                      'loading="lazy" decoding="async">'
+                      f'<span class="pin-enamel">{visual}</span></span>' if art else
+                      '<span class="pin-art-unavailable">Artwork unavailable</span>')
             slots.append(f'''<li class="pin-slot" data-pin-id="{escape(entry["id"])}" data-pin-directory="{escape(folder)}">
 <details class="pin-inspector"><summary class="pin-trigger" aria-label="Inspect {escape(label)} — {escape(entry["name"])}">
-<span class="pin-recess"><span class="pin-silhouette" aria-hidden="true">◇</span>
-<span class="pin-enamel">{visual}</span></span>
+{recess}
 <span class="pin-code">{escape(label)}</span><span class="pin-mark" aria-hidden="true">○</span></summary>
 <div class="pin-information"><a class="pin-title" href="read/{quote(folder, safe='/')}/README.html">{escape(entry["name"])}</a>
 <span class="pin-state">Empty slot</span>
@@ -180,7 +190,7 @@ def render_collection(entries, artworks):
 <details class="collection-help" data-collection-help><summary>How this collection works</summary>
 <p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
 Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
-This is your personal checklist, not an issuer record. Artwork can be issuer programme art, user-supplied art, or an original marker; each pin discloses its source. Original markers are not official awards.</p>
+This is your personal checklist, not an issuer record. Each displayable badge discloses its exact credential source and reuse scope. Unresolved artwork and credentials with no badge have no invented replacement or recess.</p>
 <p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p></details>
 <section class="collection-tools" aria-label="Find your pins">
 <label>Find a pin <input type="search" data-collection-search maxlength="160" placeholder="Credential or provider"></label>

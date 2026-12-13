@@ -27,9 +27,14 @@ records the published source, independent review and actual HTTPS checks.
 **Artwork correction in progress:** the owner rejected the invented study
 emblems, generic badge recesses and case-logo plaques. The corrective
 [workstream09](TODO/09_AUTHENTIC_BADGE_ARTWORK.todo) researches exact issuer
-artwork per credential, fits each recess to the same silhouette, uses real
-company marks and removes credential batching. The existing release record
-is technical publication evidence, not human acceptance of those designs.
+artwork per credential and separates source identity from public-display
+permission. This corrective version removes invented emblems and logo plaques,
+fits available badges to their own silhouettes, and keeps all 154 cards visible.
+It includes the supplied AZ-900/AZ-400 badges and AWS cloud mark: **12 credential
+images and 18 provider marks** have documented display scope. **142 reviewed
+credentials still have unavailable artwork; eight cases use plain provider
+names.** Those gaps are not replaced with fake badges or claimed complete.
+The release record is technical evidence, not human design acceptance.
 
 **Prefer boxes and arrows?** Open the live
 [visual architect learning flow](https://zanark.github.io/certzDesk/read/ARCHITECT_PATH.html#the-route-in-one-picture)
@@ -48,24 +53,28 @@ do not merge distinct credentials or award a retired exam's successor. The tour'
 fully filled Azure case is a read-only, memory-only demonstration, not your record.
 Safe recording needs a supported modern browser on HTTPS or localhost;
 unsupported browser storage stays visibly read-only.
-Artwork provenance is available in every card and pin: verified reusable issuer
-art and the supplied AZ-900 sticker are distinguished from original **study
-markers**, which are not official badges or proof of an award. See the
+Artwork provenance is available in every card and pin. The corrective version
+uses credential-ID-bound issuer art with documented display scope and supplied
+reference artwork, not generated study emblems. Exact badge sources have been
+investigated separately from public reuse permissions: unresolved artwork has
+an explicit explanation and no invented badge or recess. This is not a claim
+that every credential's artwork is ready for public display. See the
 [artwork source and permission ledger](site/badges/README.md).
 
 <details>
-<summary>See the desk and tutorial badge case</summary>
+<summary>Previous studio captures — artwork rejected by the owner</summary>
 
 ![Blue glass credential browser with free-first sticker cards](docs/images/studio-library.png)
 
-Actual browser capture: search and provider shortcuts sit above compact cards;
-cost conditions and supporting explanations open on demand.
+Historical browser capture: search and provider shortcuts sit above compact
+cards. Its invented badge artwork was rejected; this is not a preview of the
+authentic-artwork correction.
 
 ![Azure metal-and-velvet case filled with sixteen labelled tutorial pins](docs/images/azure-tutorial-case.png)
 
-Actual tutorial capture, **not earned credentials**: sixteen memory-only sample
-pins show the completed case. Original study markers remain labelled
-**STUDY / NOT ISSUED**; verified and supplied art retain their separate provenance.
+Historical tutorial capture, **not earned credentials**: sixteen memory-only
+sample pins show the previous case. The owner rejected its study markers and
+generic recesses; those designs are being replaced, not endorsed here.
 
 </details>
 

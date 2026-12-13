@@ -47,17 +47,32 @@ class StudioTests(unittest.TestCase):
             experience.lessons(source, [("h2", "other", "Other")])
 
     def test_badge_record_is_required_and_path_cannot_escape_asset_namespace(self):
-        entry = {"roadmap": "Azure/AZ900/README.md"}
-        with self.assertRaisesRegex(ValueError, "Missing badge"):
+        entry = {"id": "az900", "roadmap": "Azure/AZ900/README.md"}
+        with self.assertRaisesRegex(ValueError, "Missing credential"):
             experience.badge(entry, {"badges": {}})
-        record = {"kind": "original-marker", "label": "Not an issued award",
+        record = {"kind": "issuer-art", "status": "verified", "label": "Not an issued award",
                   "asset": "site/badges/../private.svg"}
         with self.assertRaisesRegex(ValueError, "Unsafe badge"):
-            experience.badge(entry, {"badges": {"Azure/AZ900": record}})
+            experience.badge(entry, {"badges": {"az900": record}})
         record["asset"] = "site/badges/example.svg"
-        rendered = experience.badge(entry, {"badges": {"Azure/AZ900": record}}, "../../../")
+        rendered = experience.badge(entry, {"badges": {"az900": record}}, "../../../")
         self.assertIn('src="../../../assets/badges/example.svg"', rendered)
-        self.assertIn("official badge artwork not verified", rendered)
+        self.assertIn("Official issuer artwork", rendered)
+        record["kind"] = "original-marker"
+        with self.assertRaisesRegex(ValueError, "Unsupported verified"):
+            experience.badge(entry, {"badges": {"az900": record}})
+
+    def test_unresolved_has_no_image_and_shared_guide_uses_exact_ids(self):
+        entry = {"id": "new", "roadmap": "Azure/AZ204/README.md"}
+        records = {"badges": {"old": {"status": "verified", "kind": "issuer-art",
+                    "asset": "site/badges/old.svg", "label": "Old badge"},
+                    "new": {"status": "unresolved", "asset": None, "label": "Artwork unresolved"}}}
+        rendered = experience.badge(entry, records)
+        self.assertNotIn("<img", rendered)
+        self.assertIn('title="Artwork unresolved"', rendered)
+        self.assertIn(">Artwork unavailable</span>", rendered)
+        self.assertNotIn(">Artwork unresolved</span>", rendered)
+        self.assertIn("old.svg", experience.badge({**entry, "id": "old"}, records))
 
     def test_shared_guide_achievements_keep_distinct_catalogue_identities(self):
         old = {"id": "azure-az204", "name": "Developer Associate", "roadmap": "Azure/AZ204/README.md"}

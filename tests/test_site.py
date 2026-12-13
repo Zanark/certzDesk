@@ -9,6 +9,7 @@ from pathlib import Path, PurePosixPath
 import shutil
 import stat
 import subprocess
+import time
 import unittest
 from urllib.parse import unquote, urlsplit
 import uuid
@@ -51,7 +52,14 @@ def command(root, *args):
 def remove_fixture(path):
     def writable_then_remove(function, target, _error):
         os.chmod(target, stat.S_IWRITE)
-        function(target)
+        for attempt in range(20):
+            try:
+                function(target)
+                return
+            except PermissionError as error:
+                if getattr(error, "winerror", None) != 32 or attempt == 19:
+                    raise
+                time.sleep(0.05)
     shutil.rmtree(path, onexc=writable_then_remove)
 
 
@@ -114,13 +122,18 @@ class WebsiteTests(unittest.TestCase):
         cls.write("site/badges/fixture.svg",
                   '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64">'
                   '<circle cx="32" cy="32" r="28" fill="#1465ca"/></svg>')
-        cls.artworks = {"schema_version": 1, "badges": {
-            str(PurePosixPath(e["roadmap"]).parent): {
-                "asset": "site/badges/fixture.svg", "kind": "original-marker",
-                "source_url": None, "label": "Original fixture study marker",
+        cls.artworks = {"schema_version": 2, "badges": {
+            e["id"]: {
+                "asset": "site/badges/fixture.svg", "kind": "issuer-art", "status": "verified",
+                "source_url": "https://example.org/", "label": "Synthetic test fixture only",
             } for e in cls.entries}}
         cls.write("data/badge-artwork.json", json.dumps(cls.artworks))
-        cls.write("site/badges/provenance.json", json.dumps({"fixture": "Synthetic artwork only"}))
+        cls.write("site/badges/provenance.json", json.dumps({"assets": {
+            "site/badges/fixture.svg": {
+                "credential_ids": [e["id"] for e in cls.entries],
+                "permission_basis": "Synthetic test fixture, not actual credential artwork",
+                "sha256": site.hashlib.sha256((cls.fixture / "site/badges/fixture.svg").read_bytes()).hexdigest(),
+            }}}))
         cls.release = {"manifests": ["Example/catalogue.json"],
                        "deferred_credentials": [
                            {"id": e["id"], "reason": (
@@ -215,6 +228,19 @@ class WebsiteTests(unittest.TestCase):
                        b"UNRELEASED_DRAFT_SENTINEL"):
             self.assertNotIn(marker, combined)
         self.assertNotIn(".agent-context/STATE.md", self.report["input_paths"])
+
+    def test_supplied_art_links_identify_the_credential_not_image_provenance(self):
+        snapshot = site.Snapshot(self.fixture, "HEAD")
+        catalogue, _, _, fx, _ = site.load_catalogue(snapshot, self.fixture / "source-link-inputs")
+        row = self.entries[0]
+        artwork = copy.deepcopy(self.artworks)
+        artwork["badges"][row["id"]]["kind"] = "user-supplied"
+        rendered = site.experience.card(row, catalogue, fx["units_per_eur"], artwork, site.cases.provider_key)
+        self.assertIn(">Credential information ↗</a>", rendered)
+        self.assertNotIn(">Artwork source ↗</a>", rendered)
+        artwork["badges"][row["id"]]["kind"] = "issuer-art"
+        rendered = site.experience.card(row, catalogue, fx["units_per_eur"], artwork, site.cases.provider_key)
+        self.assertIn(">Artwork source ↗</a>", rendered)
         self.assertFalse((self.fixture / "_site" / "read" / "unreleased").exists())
 
     def test_docs_are_readable_with_toc_tabs_and_rewritten_links(self):
@@ -435,7 +461,7 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
             target.parent.mkdir(exist_ok=True)
             target.write_bytes((ROOT / "site" / name).read_bytes())
         artwork = json.loads((ROOT / "data" / "badge-artwork.json").read_text(encoding="utf-8"))
-        art_paths = {record["asset"] for record in artwork["badges"].values()}
+        art_paths = {record["asset"] for record in artwork["badges"].values() if record.get("asset")}
         art_paths.update(record["asset"] for record in artwork.get("providers", {}).values())
         for path in art_paths | {"data/badge-artwork.json", "site/badges/provenance.json",
                                  "site/badges/README.md"}:
@@ -457,6 +483,7 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         self.assertEqual(report["partial_entries"], len(partial))
         self.assertTrue(all(not p.startswith(".agent-context/") for p in report["input_paths"]))
         output = fixture / "_site"
+        self.assertNotIn("load-more", (output / "index.html").read_text(encoding="utf-8"))
         indexes = {}
         for path in output.rglob("*.html"):
             index = Links()

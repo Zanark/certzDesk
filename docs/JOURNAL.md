@@ -4,6 +4,30 @@ Newest entries first. This story covers the December 12-13, 2026 library and web
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 evening - Finding an original was not the last gate
+
+The first repair did reach the public desk: every matching credential stays
+visible, without another button to reveal the rest. Its own critic and
+short-memory newcomer reviewed that slice, and the exact Pages release
+`843fc62` was checked against all 753 public files. That did not quietly turn
+into approval of the still-wrong badge collection.
+
+The artwork research found many real originals, but a download answered only
+one question. It did not establish permission to redistribute every issuer's
+design. The integration review also caught a smaller, revealing discrepancy:
+an issuer's Machine Learning Associate page supplied artwork reading Machine
+Learning Engineer Associate. We retained the direct source and the actual
+wording instead of inventing an established rename.
+
+The corrective candidate now binds artwork to credential IDs and gives each
+available pin and recess the same alpha and centred dimensions. Missing
+display scope produces an explicit artwork gap, not another attractive fake.
+The supplied AZ-900 original was still present in the upload directory; checking
+that exact file avoided treating an old processed derivative as our only source.
+The supplied AZ-400 and AWS references are likewise separate from claims of an
+independently licensed issuer download. Public-display restrictions and remaining
+source gaps are genuine unfinished work, not a successful full-badge release.
+
 ## 2026-12-13 evening - An honest label did not make it the right badge
 
 The owner brought the actual AZ400 badge and the generated study emblem

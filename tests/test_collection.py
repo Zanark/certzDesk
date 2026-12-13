@@ -51,23 +51,28 @@ class CollectionTests(unittest.TestCase):
         self.assertIn('data-collection-backup', html)
 
     def test_only_bounded_local_art_and_safe_source_links(self):
-        registry = {"schema_version": 1, "badges": {
-            "Azure/AZ900": {"asset": "site/badges/az900.svg", "kind": "issuer-art",
+        registry = {"schema_version": 2, "badges": {
+            "azure-az900": {"asset": "site/badges/az900.svg", "kind": "issuer-art", "status": "verified",
                             "label": "Programme art", "source_url": "https://example.org/programme"}}}
         html = cases.render_collection([entry()], registry)
         self.assertIn('src="assets/badges/az900.svg"', html)
         self.assertIn('class="pin-art-link" href="https://example.org/programme"', html)
         self.assertIn("not proof of earning", html)
         self.assertIn('class="pin-provenance">Programme art. Issuer artwork', html)
-        registry["badges"]["Azure/AZ900"]["asset"] = "site/badges/../../secret.svg"
+        registry["badges"]["azure-az900"]["kind"] = "user-supplied"
+        supplied = cases.render_collection([entry()], registry)
+        self.assertIn(">Credential information</a>", supplied)
+        self.assertNotIn(">Artwork source</a>", supplied)
+        registry["badges"]["azure-az900"]["kind"] = "issuer-art"
+        registry["badges"]["azure-az900"]["asset"] = "site/badges/../../secret.svg"
         html = cases.render_collection([entry()], registry)
         self.assertNotIn("<img", html)
-        self.assertIn("Original collection marker", html)
+        self.assertIn("Artwork unavailable", html)
         self.assertNotIn("https://", html)
-        registry["badges"]["Azure/AZ900"]["asset"] = "site/badges/az900.svg"
-        registry["badges"]["Azure/AZ900"]["source_url"] = "https://[broken"
+        registry["badges"]["azure-az900"]["asset"] = "site/badges/az900.svg"
+        registry["badges"]["azure-az900"]["source_url"] = "https://[broken"
         self.assertNotIn('href="https://[broken', cases.render_collection([entry()], registry))
-        registry["schema_version"] = 2
+        registry["schema_version"] = 1
         self.assertNotIn("<img", cases.render_collection([entry()], registry))
 
     def test_rejects_bad_paths_and_never_renders_remote_assets(self):
@@ -105,8 +110,8 @@ class CollectionTests(unittest.TestCase):
             self.assertIn(f'class="pin-code">{code}</span>', html)
         self.assertEqual(html.count('class="pin-inspector"'), 4)
 
-    def test_optional_permitted_provider_identity_and_typographic_fallback(self):
-        registry = {"schema_version": 1, "badges": {}, "providers": {
+    def test_optional_permitted_provider_identity_has_no_invented_fallback(self):
+        registry = {"schema_version": 2, "badges": {}, "providers": {
             "Azure": {"asset": "site/badges/azure-logo.svg", "kind": "provider-identity",
                       "source_url": "https://example.org/identity", "label": "Azure provider identity"}}}
         html = cases.render_collection([entry()], registry)
@@ -120,8 +125,26 @@ class CollectionTests(unittest.TestCase):
         registry["providers"]["Azure"]["source_url"] = "javascript:alert(1)"
         html = cases.render_collection([entry()], registry)
         self.assertNotIn("case-plaque-logo", html)
-        self.assertIn("Original typographic provider-name plaque", html)
-        self.assertIn('class="case-plaque case-plaque-original"', html)
+        self.assertIn("Company logo not cleared for display", html)
+        self.assertNotIn('class="case-plaque case-plaque-original"', html)
+
+    def test_shared_guides_use_exact_id_art_and_unresolved_has_no_recess(self):
+        rows = [entry("Azure/AZ204", id="old"), entry("Azure/AZ204", id="new"),
+                entry("Azure/AI102", id="unknown")]
+        registry = {"schema_version": 2, "badges": {
+            key: {"asset": f"site/badges/{key}.png", "kind": "issuer-art",
+                  "status": "verified", "label": key, "source_url": "https://example.org/"}
+            for key in ("old", "new")}}
+        registry["badges"]["unknown"] = {"status": "unresolved", "kind": "unavailable",
+                                           "asset": None, "label": "Unresolved exact artwork"}
+        rendered = cases.render_collection(rows, registry)
+        self.assertEqual(rendered.count('class="pin-recess"'), 2)
+        for key in ("old", "new"):
+            self.assertIn(f'src="assets/badges/{key}.png"', rendered)
+        self.assertNotIn("style=", rendered)
+        self.assertIn("Unresolved exact artwork", rendered)
+        self.assertNotIn("pin-monogram", rendered)
+        self.assertNotIn("◇", rendered)
 
 
 if __name__ == "__main__":

@@ -12,11 +12,11 @@ and make every matching credential visible without a Show more button.
 Tasks:
 - [ ] Research all160 manifest records, including the six excluded research dispositions.
 - [ ] Map original issuer/designated-platform badge artwork by stable credential ID.
-- [ ] Record exact identity, source, image, reuse/attribution and unresolved outcomes.
+- [x] Record separate identity, source, image, reuse/attribution and unresolved dispositions.
 - [ ] Use actual company/provider logos on case headers, including the supplied AWS reference.
 - [ ] Derive the fitted recess from the same silhouette and aligned bounds as its badge.
 - [x] Remove JavaScript card batching while preserving filters, ordering and first-click caching.
-- [ ] Remove generated Show more markup and update all directly affected tutorial/help copy.
+- [x] Remove generated Show more markup and update all directly affected tutorial/help copy.
 - [ ] Complete critical and short-memory newcomer review and repair blocking findings.
 - [ ] Update README, artwork evidence, development story and exact issue/Project mirrors.
 - [ ] Commit/push coherent verified milestones; verify the exact Pages release and public bytes.
@@ -37,6 +37,25 @@ Acceptance criteria:
 - No books, purchases, accounts, private recipient data or private context publication.
 
 Completion evidence:
+- The first artwork handoff records all 160 IDs and visually inspected 110
+  original image files. These are bounded source dispositions and file counts,
+  not 160 cleared badge identities or permission to redistribute the originals.
+- ID-aware validation and shared-alpha recess/enamel rendering passed 43
+  focused Python tests, 16 Node tests and an isolated actual-Edge shape/logo
+  check. The completed local safe subset contains 12 credential images and
+  18 provider marks, including the supplied AZ900/AZ400 and exact AWS reference.
+  There remain 142 unavailable-art reviewed credentials and eight plain-name
+  cases. This is a bounded corrective milestone, not the full requested artwork.
+- Public-source discovery, artwork identity and public-display permission are
+  independent gates. Remaining image/permission gaps are explicitly unresolved,
+  never labelled as proof that an issuer has no badge.
+- Browsing-only candidate45f5896 cleared critic and short-memory newcomer;
+  exact tree6e231832 became normally pushed843fc62 on verified remote main.
+- Exact Pages49130463849 passed62tests and built843fc62. All753public files/
+  12,993,620bytes match, after one narrowly rechecked initialHTTP503.
+- Actual public Edge159 passed154initial cards at1440/390/320,57Google-family
+  and16Azure matches, FREE46, first focusedAZ400link, reset/history and noJS.
+  Artwork/case approval and full corrective completion remain pending.
 - Issue8 is OPEN, with exact source-body and actual Project21 In Progress
   membership read back using the approved account. No duplicate Project was created.
 - Owner supplied actual AZ400 artwork and rejected the invented study marker.
@@ -50,4 +69,5 @@ Completion log:
 - 2026-12-13: Three independent source-research partitions cover all160 records.
   A separate asset/renderer owner implements ID-aware artwork and fitted cases.
   The parent owns full-library behavior, integration, documentation and release.
-- 2026-12-13: Prior source3d26b0b remains public; no corrective release claimed.
+- 2026-12-13: The all-visible browsing correction843fc62 is public. The
+  authentic-artwork correction remains uncommitted and is not claimed complete.

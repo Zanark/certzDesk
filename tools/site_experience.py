@@ -21,18 +21,22 @@ def folder(entry):
 
 
 def badge(entry, artworks, prefix=""):
-    record = (artworks or {}).get("badges", {}).get(folder(entry))
+    record = (artworks or {}).get("badges", {}).get(entry["id"])
     if not record:
-        raise ValueError(f"Missing badge artwork record: {folder(entry)}")
+        raise ValueError(f"Missing credential artwork record: {entry['id']}")
+    if record.get("status") != "verified":
+        return (f'<span class="credential-art-unavailable" title="{esc(record["label"])}">'
+                'Artwork unavailable</span>')
     asset = record["asset"]
     path = PurePosixPath(asset)
     if (not asset.startswith("site/badges/") or str(path) != asset
             or "\\" in asset or any(p.startswith(".") for p in path.parts)):
         raise ValueError(f"Unsafe badge asset: {asset}")
     url = prefix + "assets/badges/" + str(path.relative_to("site/badges"))
-    label = ("Official issuer artwork" if record["kind"] == "issuer-art" else
-             "User-supplied badge artwork" if record["kind"] == "user-supplied" else
-             "Study marker; official badge artwork not verified")
+    labels = {"issuer-art": "Official issuer artwork", "user-supplied": "User-supplied badge artwork"}
+    if record["kind"] not in labels:
+        raise ValueError("Unsupported verified badge artwork kind")
+    label = labels[record["kind"]]
     return (f'<img class="credential-sticker" src="{esc(url)}" '
             f'alt="{esc(record["label"])}" title="{esc(label)}" '
             'width="144" height="144" loading="lazy" decoding="async">')
@@ -64,12 +68,13 @@ def card(entry, catalogue, rates, artworks, provider_key, partial=False):
         ("Fee evidence", price.get("verified_on") or "not verified / deferred"),
     )
     details = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in fields)
-    record = artworks["badges"][folder(entry)]
+    record = artworks["badges"][entry["id"]]
     art_label = ("Issuer artwork" if record["kind"] == "issuer-art" else
                  "User-supplied artwork" if record["kind"] == "user-supplied" else
-                 "Original study marker — official badge artwork not verified")
+                 "No displayable credential artwork")
     art_source = record.get("source_url")
-    art_link = (f' · <a href="{esc(art_source)}">Artwork source ↗</a>'
+    source_label = "Artwork source" if record["kind"] == "issuer-art" else "Credential information"
+    art_link = (f' · <a href="{esc(art_source)}">{source_label} ↗</a>'
                 if art_source and urlsplit(art_source).scheme == "https" else "")
     details += f"<dt>Badge artwork</dt><dd>{esc(art_label)}. {esc(record['label'])}{art_link}</dd>"
     source = price.get("source_url")
@@ -160,7 +165,7 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
 <details class="context-help"><summary>Price & evidence notes</summary><div class="help-panel"><p>INR estimates reuse the catalogue's Decimal rules and <a href="{esc(fx['source_url'])}">{esc(fx['observed_on'])} ECB snapshot</a>. A subscription amount is not a programme total. Retired, beta and unverified labels are not booking advice.</p><a href="{reader('docs/PRICING.md')}">Full pricing method ↗</a></div></details></div>
 <noscript><p class="notice">All entries below are readable without JavaScript. Browser Find searches this page; the FREE link opens its dedicated shelf. Collection recording and the guided tour need JavaScript.</p></noscript>
 <p class="empty" hidden>No matches. Try an exam code, a broader search, or reset the filters.</p>
-<div class="card-grid">{cards}</div><button class="load-more quiet-button" type="button" hidden>Show more credentials ↓</button></section>{excluded}</main>"""
+<div class="card-grid">{cards}</div></section>{excluded}</main>"""
 
 
 def concept_diagrams(content, native_overview=False):
