@@ -82,6 +82,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABn5OELQ",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhQ8H1k",
       "last_verified_body_sha256": "85b50ead457094606a53e13a11db91714b9cb640d24c2f931d06b4626b10eba6"
+    },
+    {
+      "id": "certz-09-authentic-badge-artwork",
+      "path": "TODO/09_AUTHENTIC_BADGE_ARTWORK.todo",
+      "issue_number": 8,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/8",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABoDBzyw",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRE8IQ",
+      "last_verified_body_sha256": "5f3ae41aa01d9090dbcf5668d6035cbca706ae7969c4990c71d5b2d5a92f6b50"
     }
   ],
   "last_verified_on": "2026-12-13"

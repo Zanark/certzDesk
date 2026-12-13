@@ -1,7 +1,7 @@
 certzDesk workstream index
 
 Status: Active
-Milestone: Published free-first blue glass studio with visual flows and badge cases
+Milestone: Correct authentic credential artwork, silhouette-fitting cases and full browsing
 Dependencies: The finite workstreams below carry their actual prerequisites.
 Purpose: Keep implementation, review and delivery distinct and resumable.
 
@@ -14,6 +14,7 @@ Tasks:
 - 06_DEVELOPMENT_LEDGER.todo: perpetual evidence history; not a feature issue.
 - 07_VISUAL_ROADMAPS.todo: linked top-to-bottom learning flows and revision loops.
 - 08_BADGE_STUDIO.todo: blue glass browser, animated routes, guided tour and badge cases.
+- 09_AUTHENTIC_BADGE_ARTWORK.todo: issuer-specific badges, fitted recesses, real logos and all-visible cards.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
@@ -26,6 +27,9 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-13: Owner rejected invented credential markers, generic recesses and
+  case-logo plaques after the previous technical publication. Workstream09 is
+  the corrective iteration; completed workstreams remain historical, not human approval.
 - 2026-12-13: Glass-studio workstream08 published as61eedf2; issue7 CLOSED and
   its existing Project21 item Done, with exact guarded body/state/status readback.
   The original six completed workstreams were not reopened or rewritten.

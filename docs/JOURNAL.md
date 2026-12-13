@@ -4,6 +4,29 @@ Newest entries first. This story covers the December 12-13, 2026 library and web
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 evening - An honest label did not make it the right badge
+
+The owner brought the actual AZ400 badge and the generated study emblem
+side by side. That comparison settled the product question: an attractive,
+carefully labelled substitute was still not the credential's real badge.
+The next screenshots made the geometry just as concrete. A badge-shaped
+object needs a recess that follows that same outline, not a convenient rounded
+slot; the AWS case needs the company's actual mark, not letters on a plaque.
+
+The correction now separates source research from artwork integration. Every
+credential gets its own identity and evidence disposition, including awards
+whose exact public artwork cannot yet be verified. Unknowns must remain honest
+unknowns, not another invitation to invent a substitute. The case outline must
+come from the same original silhouette as the pin, with the same bounds and
+placement. Provider logos are a different asset type, not fallback badges.
+
+The first independent repair removes an unnecessary browsing gate: all matching
+cards now remain visible. Filter/reset behavior and the unchanged-search cache
+are preserved so a focused result does not move away just as it is clicked.
+The full artwork, independent-review and publication gates are still pending.
+The previous successful build is part of the story, not proof that the owner
+accepted the design.
+
 ## 2026-12-13 - A case worth opening, and a Next button worth trusting
 
 The third loop was smaller than the redesign and more important than another

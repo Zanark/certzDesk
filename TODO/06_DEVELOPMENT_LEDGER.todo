@@ -17,6 +17,11 @@ Completion evidence:
 - Existing publication/review story: docs/JOURNAL.md and docs/REVIEW.md.
 
 Completion log:
+- 2026-12-13: Human feedback rejected the studio's invented credential markers,
+  non-fitting recesses and generic company icons despite technical qualification.
+  Corrective workstream09 researches actual issuer art and real company marks.
+  All-visible JS browsing now passes focused regression; artwork/review/release
+  remain in progress. Previous publication is not rewritten as human acceptance.
 - 2026-12-13: Third glass-studio loop cleared critic and short-memory newcomer.
   Final metadata-only c2e7016 became exact feature61eedf2 on verified remote main;
   exact Pages49043204614 passed all62tests/art/158flows. All753public files/

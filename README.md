@@ -24,6 +24,13 @@ build; the footer identifies the actual deployed source.
 The [glass studio release record](docs/REVIEW.md#glass-studio-release---december-13-2026)
 records the published source, independent review and actual HTTPS checks.
 
+**Artwork correction in progress:** the owner rejected the invented study
+emblems, generic badge recesses and case-logo plaques. The corrective
+[workstream09](TODO/09_AUTHENTIC_BADGE_ARTWORK.todo) researches exact issuer
+artwork per credential, fits each recess to the same silhouette, uses real
+company marks and removes credential batching. The existing release record
+is technical publication evidence, not human acceptance of those designs.
+
 **Prefer boxes and arrows?** Open the live
 [visual architect learning flow](https://zanark.github.io/certzDesk/read/ARCHITECT_PATH.html#the-route-in-one-picture)
 or its [editable Markdown route](ARCHITECT_PATH.md#the-route-in-one-picture):

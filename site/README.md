@@ -75,8 +75,8 @@ All credential cards and complete teaching are present without JavaScript.
 The dedicated `free.html` shelf works without JavaScript too. Search (all
 words), provider, credential type, cost and status filters combine with AND semantics.
 Known exact exam-code aliases such as AZ900, AZ-900 and AZ 900 select the same
-credential. Twelve-card batches keep the initial shelf small; Show more preserves
-current filters. The complete static shelf remains available without scripts.
+credential. Every matching card is always visible, with no Show more button.
+The complete static shelf remains available without scripts too.
 Filter state is shareable in the URL; partial guides are deliberately separate.
 Native labels, buttons, selects, details and links support keyboard/mobile use.
 Theme switching includes both sun and moon icons, system preference, optional

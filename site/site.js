@@ -211,12 +211,8 @@
   const grid = cards.length ? cards[0].parentElement : doc.querySelector(".card-grid");
   const status = doc.querySelector(".results");
   const empty = doc.querySelector(".empty");
-  const more = doc.querySelector(".load-more");
   const keys = ["q", "provider", "kind", "cost", "status", "sort"];
-  let limit = 12;
-  let filtered = [];
   let lastFilters = null;
-  let lastLimit = 0;
   function readURL() {
     const parameters = new URLSearchParams(root.location.search);
     keys.forEach(key => {
@@ -231,17 +227,15 @@
     });
   }
   readURL();
-  function update(resetLimit = true, replaceURL = true) {
+  function update(replaceURL = true) {
     const filters = Object.fromEntries(new FormData(form));
     const signature = JSON.stringify(keys.map(key => filters[key] || ""));
-    if (resetLimit && signature !== lastFilters) limit = 12;
-    if (signature === lastFilters && limit === lastLimit) return;
+    if (signature === lastFilters) return;
     lastFilters = signature;
-    lastLimit = limit;
     const exactCode = Boolean(normalise(filters.q)) &&
       cards.some(card => (card.dataset.exam || /\d/.test(card.dataset.code)) &&
         normalise(card.dataset.code) === normalise(filters.q));
-    filtered = cards.filter(card => matches(card.dataset, filters, exactCode));
+    const filtered = cards.filter(card => matches(card.dataset, filters, exactCode));
     filtered.sort((a, b) => {
       if (filters.sort === "name") return a.dataset.title.localeCompare(b.dataset.title);
       if (filters.sort === "provider") return a.dataset.provider.localeCompare(b.dataset.provider) ||
@@ -250,17 +244,12 @@
         originalIndex.get(a) - originalIndex.get(b);
     });
     cards.forEach(card => { card.hidden = true; });
-    filtered.forEach((card, index) => {
+    filtered.forEach(card => {
       grid.appendChild(card);
-      card.hidden = index >= limit;
+      card.hidden = false;
     });
-    const shown = Math.min(limit, filtered.length);
-    status.textContent = `${filtered.length} of ${cards.length} credentials matched · showing ${shown}`;
+    status.textContent = `${filtered.length} of ${cards.length} credentials matched`;
     empty.hidden = filtered.length !== 0;
-    if (more) {
-      more.hidden = shown >= filtered.length;
-      more.textContent = `Show ${Math.min(12, filtered.length - shown)} more credentials ↓`;
-    }
     doc.querySelectorAll("[data-provider-shortcut]").forEach(button => {
       button.setAttribute("aria-pressed", String(button.dataset.providerShortcut === (filters.provider || "")));
     });
@@ -278,21 +267,14 @@
   form.addEventListener("input", () => update());
   form.addEventListener("change", () => update());
   form.addEventListener("submit", event => { event.preventDefault(); update(); });
-  form.addEventListener("reset", () => root.setTimeout(() => { limit = 12; update(false); }, 0));
+  form.addEventListener("reset", () => root.setTimeout(() => update(), 0));
   doc.querySelectorAll("[data-provider-shortcut]").forEach(button => {
     button.addEventListener("click", () => {
       form.elements.namedItem("provider").value = button.dataset.providerShortcut;
       update();
     });
   });
-  if (more) more.addEventListener("click", () => {
-    const previous = limit;
-    limit += 12;
-    update(false);
-    const next = filtered[previous] && filtered[previous].querySelector("a");
-    if (next) next.focus({ preventScroll: true });
-  });
-  root.addEventListener("popstate", () => { readURL(); update(true, false); });
+  root.addEventListener("popstate", () => { readURL(); update(false); });
   doc.addEventListener("keydown", event => {
     if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
       event.preventDefault();

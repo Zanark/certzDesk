@@ -1,0 +1,53 @@
+ID: certz-09-authentic-badge-artwork
+Title: Correct issuer badges, silhouette-fitting recesses and complete browsing
+Issue: https://github.com/Zanark/certzDesk/issues/8
+
+Status: In Progress
+Milestone: Authentic artwork and precisely fitted cases on verified GitHub Pages
+Dependencies: Existing reviewed catalogue and workstream08 studio implementation.
+Purpose: Replace invented credential emblems and case-logo plaques with verified
+issuer-specific artwork, preserve each real badge silhouette in its recess,
+and make every matching credential visible without a Show more button.
+
+Tasks:
+- [ ] Research all160 manifest records, including the six excluded research dispositions.
+- [ ] Map original issuer/designated-platform badge artwork by stable credential ID.
+- [ ] Record exact identity, source, image, reuse/attribution and unresolved outcomes.
+- [ ] Use actual company/provider logos on case headers, including the supplied AWS reference.
+- [ ] Derive the fitted recess from the same silhouette and aligned bounds as its badge.
+- [x] Remove JavaScript card batching while preserving filters, ordering and first-click caching.
+- [ ] Remove generated Show more markup and update all directly affected tutorial/help copy.
+- [ ] Complete critical and short-memory newcomer review and repair blocking findings.
+- [ ] Update README, artwork evidence, development story and exact issue/Project mirrors.
+- [ ] Commit/push coherent verified milestones; verify the exact Pages release and public bytes.
+
+Acceptance criteria:
+- No invented STUDY emblem, generic certification tier or company logo substitutes
+  for an exact credential badge. Missing/unverified artwork is explicitly identified.
+- Each released badge maps to its exact credential ID, even when guides are shared.
+- Public artwork records expose original provenance and applicable attribution;
+  public accessibility alone is not asserted as reuse permission.
+- A badge and its recess share the same silhouette, aspect ratio and placement.
+- Actual provider marks replace invented typographic case icons.
+- All154 reviewed cards are visible initially and all filtered matches remain visible.
+- Filtering/reset/URL/keyboard behavior and the first focused-search click are retained.
+- Tutorial demonstration remains memory-only; protected achievement storage is unchanged.
+- Six excluded records remain excluded; catalogue admission and pricing are unchanged.
+- Agent/browser qualification, source identity, publication and human acceptance remain distinct.
+- No books, purchases, accounts, private recipient data or private context publication.
+
+Completion evidence:
+- Issue8 is OPEN, with exact source-body and actual Project21 In Progress
+  membership read back using the approved account. No duplicate Project was created.
+- Owner supplied actual AZ400 artwork and rejected the invented study marker.
+- Owner explicitly required a badge-shaped indent and the actual AWS/company logo.
+- Focused Node regression passes154initial cards,77provider matches, reset and
+  unchanged-filter caching. Integration/artwork/publication gates remain pending.
+
+Completion log:
+- 2026-12-13: Corrective issue8 and its existing Project21 item were created and
+  independently read back. Prior seven completed issue/items remain unchanged.
+- 2026-12-13: Three independent source-research partitions cover all160 records.
+  A separate asset/renderer owner implements ID-aware artwork and fitted cases.
+  The parent owns full-library behavior, integration, documentation and release.
+- 2026-12-13: Prior source3d26b0b remains public; no corrective release claimed.
