@@ -78,6 +78,14 @@ Known exact exam-code aliases such as AZ900, AZ-900 and AZ 900 select the same
 credential. Every matching card is always visible, with no Show more button.
 The complete static shelf remains available without scripts too.
 Filter state is shareable in the URL; partial guides are deliberately separate.
+Credential type is always exposed beside search, not hidden under Filters.
+Visible labels use each entry's actual `credential_kind`; professional certifications
+are distinguished from Applied Skills, skill/digital badges, course certificates and
+exam-based knowledge certificates. Nothing is reclassified by provider, price or artwork.
+The default remains the complete shelf. **Explore credential** (also the title and
+artwork link) opens its overview; **View recommended roadmap** opens the local visual
+learning order. Cards and reader pages explain that this recommendation is not an issuer
+requirement or readiness guarantee. Both links and type labels work without scripts.
 Native labels, buttons, selects, details and links support keyboard/mobile use.
 Theme switching includes both sun and moon icons, system preference, optional
 browser-local storage and a usable storage-denied fallback. There is no motion
@@ -85,6 +93,11 @@ dependency; reduced motion is explicitly respected. Blue frosted panels and
 clearer sculpted controls use CSS over owned page content, not Apple's native
 Liquid Glass, physical refraction or desktop capture. Reduced transparency,
 forced colors, unsupported-backdrop and print have simpler material fallbacks.
+The issuer-refresh UI uses stronger static blue/aqua background blooms,
+translucent 20px-frosted panels and 26px navigation/filter frosting with fine
+highlight rims. Text and logos are never blurred. Case controls share the
+frosted treatment while their provider hardware, opaque linings and intentional
+logo contrast surfaces remain intact; no animated blur or remote asset is added.
 
 The lighter typography uses local Calibri/Calibri Light when available, then
 Candara/Segoe UI and standard sans-serif fallbacks. No remote font is loaded.
@@ -92,6 +105,12 @@ Candara/Segoe UI and standard sans-serif fallbacks. No remote font is loaded.
 blue open-route/check mark in `brand.svg` is site branding, not issuer artwork;
 `favicon.svg` uses the same original design. The header uses an empty-alt image
 inside its already-labelled home link.
+
+Provider logos in badge-case headers retain their original pixels and colours.
+Known dark/blue marks use a light surface tinted to their case metal instead of
+a universal white plaque; the red Redis mark needs no backing. Google retains
+its provenance-required white background and clear-space padding. These CSS
+surfaces are contrast treatments, not recoloured or substituted brand artwork.
 
 Help remains a native keyboard/touch disclosure. Supporting browsers show its
 content in the popover top layer, clamped to the visible viewport and repositioned

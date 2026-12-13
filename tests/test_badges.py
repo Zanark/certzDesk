@@ -80,19 +80,32 @@ class BadgeRegistryTests(unittest.TestCase):
                 self.assertEqual(self.registry["badges"][identifier]["kind"], "study-fallback")
                 self.assertTrue(record["fallback_display"]["issuer_disposition_unchanged"])
 
-    def test_official_microsoft_shared_tiers_have_exact_page_binding_and_unchanged_bytes(self):
+    def test_microsoft_named_art_and_remaining_shared_tiers_keep_exact_identity_scope(self):
         provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))
         ids = {e["id"] for folder, rows in self.grouped.items() if folder.startswith("Azure/") for e in rows}
         self.assertEqual(len(ids), 50)
-        self.assertEqual(sum(self.registry["badges"][i]["reference_tier"] == "applied-skills" for i in ids), 19)
+        named = {
+            "microsoft-azure-ai-fundamentals", "microsoft-azure-fundamentals",
+            "microsoft-azure-data-fundamentals",
+            "microsoft-security-compliance-and-identity-fundamentals",
+        }
+        self.assertEqual(sum(self.registry["badges"][i].get("reference_tier") == "applied-skills"
+                             for i in ids), 19)
         for identifier in ids:
             record = self.registry["badges"][identifier]
-            self.assertTrue(record["shared_reference"])
-            self.assertIn("not a unique named badge", record["label"])
             self.assertTrue(record["credential_source_url"].startswith("https://learn.microsoft.com/"))
             details = provenance["assets"][record["asset"]]
-            self.assertEqual(details["source_sha256"], details["sha256"])
             self.assertIn(identifier, details["credential_ids"])
+            if not record.get("shared_reference", False):
+                self.assertIn(identifier, named)
+                self.assertFalse(record.get("shared_reference", False))
+                self.assertIn("images.credly.com/", record["image_url"])
+                self.assertEqual(details["identity_evidence_url"],
+                                 "https://www.credly.com/organizations/microsoft-certification/badges")
+            else:
+                self.assertTrue(record["shared_reference"])
+                self.assertIn("not a unique named badge", record["label"])
+                self.assertEqual(details["source_sha256"], details["sha256"])
 
     def test_study_fallbacks_reuse_exact_historical_blobs_with_explicit_id_scope(self):
         provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))
@@ -116,8 +129,15 @@ class BadgeRegistryTests(unittest.TestCase):
         pending = ledger["unreviewed_google_listing_rasters"]
         self.assertEqual(len(pending), 9)
         for row in pending:
-            self.assertEqual(row["decision"], "not-displayed-pending-visual-and-reuse-review")
-            self.assertEqual(self.registry["badges"][row["id"]]["kind"], "study-fallback")
+            record = self.registry["badges"][row["id"]]
+            if row["decision"] == "superseded-by-exact-issuer-catalogue-review":
+                self.assertEqual(record["kind"], "issuer-art")
+                self.assertEqual(row["selected_asset"], record["asset"])
+                self.assertEqual(row["review_evidence"], record["source_url"])
+                self.assertFalse(record.get("shared_reference", False))
+            else:
+                self.assertEqual(row["decision"], "not-displayed-pending-visual-and-reuse-review")
+                self.assertEqual(record["kind"], "study-fallback")
             self.assertNotEqual(row["image_url"], row["previous_image_url"])
 
     def test_applied_skills_reference_does_not_clear_objective_source_conflicts(self):
@@ -131,6 +151,25 @@ class BadgeRegistryTests(unittest.TestCase):
             self.assertEqual(record["objective_source_conflict"]["guide_task_groups"], guide)
             self.assertEqual(record["objective_source_conflict"]["assessment_page_tasks"], page)
             self.assertEqual(record["local_identity_status"], "exact-page-bound-shared-tier-reference")
+
+    def test_acquisition_holds_never_select_the_review_only_candidate(self):
+        ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))
+        held = 0
+        for identifier, disposition in ledger["credentials"].items():
+            record = self.registry["badges"][identifier]
+            hold = disposition.get("acquisition_policy_hold")
+            if hold:
+                held += 1
+                self.assertNotEqual(record["asset"], hold["proposed_asset"])
+                self.assertTrue(hold["policy_url"].startswith("https://info.credly.com/"))
+            candidate = disposition.get("candidate_artwork_review")
+            if candidate:
+                self.assertNotEqual(record["asset"], candidate["proposed_registry"]["asset"])
+                self.assertIn(candidate["publication_status"], {
+                    "held-acquisition-permission-unverified",
+                    "not-selected-generic-programme-art-is-not-the-credential-badge",
+                })
+        self.assertGreater(held, 0)
 
     def test_exact_scope_and_bytes_are_enforced(self):
         identifier = next(k for k, r in self.registry["badges"].items() if r["status"] == "verified")

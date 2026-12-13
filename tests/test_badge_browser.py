@@ -98,7 +98,7 @@ def qualify_full_app(testcase, output):
                 identities = azure_pins.evaluate_all("""ns=>ns.map(n=>({
                     id:n.dataset.pinId,caption:n.querySelector('.pin-code').textContent,
                     named:n.querySelector('.pin-code').classList.contains('pin-code-name'),
-                    disclosure:n.querySelector('.artwork-reference-label').textContent
+                    disclosure:n.querySelector('.artwork-reference-label')?.textContent||null
                 }))""")
                 testcase.assertEqual({r["id"] for r in identities}, set(azure_entries))
                 testcase.assertEqual(len(identities), 50)
@@ -232,8 +232,11 @@ class BadgeBrowserTests(unittest.TestCase):
             self.assertFalse(errors)
             self.assertEqual(page.locator(".pin-art").count(), 188)
             self.assertEqual(page.locator(".pin-silhouette").count(), 188)
-            self.assertEqual(page.locator(".artwork-fallback-label").count(), 126)
-            self.assertEqual(page.locator(".artwork-reference-label").count(), 50)
+            live_records = [registry["badges"][entry["id"]] for entry in entries]
+            self.assertEqual(page.locator(".artwork-fallback-label").count(),
+                             sum(record["kind"] == "study-fallback" for record in live_records))
+            self.assertEqual(page.locator(".artwork-reference-label").count(),
+                             sum(bool(record.get("shared_reference")) for record in live_records))
             shape_page = context.new_page()
             shape_page.goto(f"http://127.0.0.1:{server.server_port}/index.html")
             checked = set()

@@ -4,6 +4,54 @@ Real/supplied references, official shared tier illustrations and explicitly requ
 original study fallbacks never prove earning or issuer verification. Company logos
 remain separate; no substitute company marks are invented.
 
+## December 14 issuer refresh
+
+The 188 live entries now contain **28 named issuer/supplied references, 50 explicitly
+shared Microsoft tier references and 110 labelled STUDY fallbacks**. The complete
+registry also retains six excluded research records. Sixteen newly selected exact
+images cover GitHub (5), Databricks (5), Snowflake (4), IAPP (1) and OpenAI (1).
+There are 168 selected image assets, including 19 company marks. An artwork
+reference is not an earned credential or a general redistribution licence.
+
+The following public listing responses were recorded before discovery of
+[Credly's automated-collection restriction](https://info.credly.com/website-terms-of-service).
+Further automated collection stopped. Newly acquired Credly candidates remain
+review-only rather than being silently published.
+
+| Issuer badge listing | Recorded pages | Observed rows |
+| --- | ---: | ---: |
+| Microsoft | 2 | 57 |
+| AWS | 5 | 202 |
+| Google Cloud | 5 | 221 |
+| Anthropic | 1 | 10 |
+| OpenAI | 1 | 1 |
+| IBM | 61 | 2,923 |
+| IBM SkillsBuild | 3 | 131 |
+| Linux Foundation | 42 | 2,000 |
+| Red Hat | 13 | 587 |
+| Cisco | 11 | 500 |
+| CompTIA | 2 | 54 |
+
+These are observed listing rows, **not all cleared artwork**. Linux Foundation
+returned one duplicate, leaving 1,999 unique IDs. HashiCorp's supplied directory
+returned 404; this is not evidence that it issues no badges. Oracle's collection
+index and its one child were exhausted, including terminal empty-page probes;
+the three Primavera awards do not establish OCI 2026 badge identities.
+
+Google/AWS/Coursera research records 34 page responses across ten named listings,
+including the relevant Google child collections. The technical-provider pass
+records 144 root-listing responses; **69 discovered child collections remain
+unfinished**, including Red Hat's explicitly supplied professional-certification
+collection. Overall all-link/all-page coverage is therefore **incomplete**, not
+silently inferred from the completed issuer roots. Microsoft Learn separately
+returned all 76 certification cards over three pages (30 + 30 + 16).
+
+Other explicit holds include AWS/ISC2 issuer-use restrictions, exact-edition or
+title mismatches, and the ISACA AAISM SVG's HTTP 403. Generic Google programme/
+product artwork was not substituted for named credential badges. Detailed page
+ranges, response hashes, identity findings and holds are retained in
+`credential-dispositions.json`; only registry-selected files enter the website.
+
 ## Offline interface
 
 `data/badge-artwork.json` uses `schema_version: 2`. Its `badges` mapping is keyed
@@ -29,16 +77,16 @@ illustration does not resolve issuer identity or public-display rights.
 The canonical fallback filename is **`asset`**, not a separate `fallback_asset`.
 Both `.pin-art` and `.pin-silhouette` use that selected asset. Enumerate displayable
 records by their validated kind/asset, not `status == verified`: that filter would
-silently lose all132 fallbacks. The126 live fallback pins/cards have visible
-`.artwork-fallback-label` text;50 Microsoft references use `.artwork-reference-label`.
-The remaining twelve live references are ten scoped issuer images and two supplied AWS crops.
+silently lose the unresolved study fallbacks. Live fallback pins/cards have visible
+`.artwork-fallback-label` text; shared Microsoft references use `.artwork-reference-label`.
+Exact named issuer images and supplied references remain separate from those shared tiers.
 Applied Skills pins visibly retain each distinctive credential name, removing only
 the common `Microsoft Applied Skills:` prefix. Names wrap without truncation;
 the shared-reference disclosure remains separate. Other pin exam-code captions,
 stable IDs, full inspector titles and source links are unchanged.
 For an immutable freeze, select every non-null `asset` from both `badges` and
 `providers`, including unresolved study fallbacks and the six excluded research
-records. The168 distinct paths exactly equal `provenance.json`'s `assets` keys.
+records. The distinct selected paths exactly equal `provenance.json`'s `assets` keys.
 Do not glob private review files or filter that allowlist by `verified`.
 Official Microsoft shared references carry `shared_reference`, `reference_tier`
 and their exact `credential_source_url`, with visible shared-tier labels.
@@ -80,9 +128,9 @@ credential ID has a separately scoped record, even when a design is reused.
 Their real alpha, including the original decorative rim, defines the recess too.
 Storage IDs, Web Locks, show-all browsing and memory-only demo isolation are unchanged.
 
-## Three later source choices
+## Historical source choices before the issuer-directory refresh
 
-- **Official Microsoft Learn:** all fifty exact Microsoft-family credential pages returned
+- **Official Microsoft Learn:** at the earlier shared-reference milestone, all fifty exact Microsoft-family credential pages returned
   HTTP200 and publish unchanged official fundamentals/associate/expert/specialty
   or Applied Skills
   SVGs. The two retired guides link to their actual named certification pages;

@@ -218,40 +218,32 @@
       "issuer_artwork_source_url": "https://www.confluent.io/certification/"
     },
     "databricks-data-engineer-associate": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/databricks-data-engineer-associate-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-data-engineer-associate-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Data Engineer Associate",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/data-engineer-associate"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-databricks-data-engineer-associate.png",
+      "source_url": "https://www.credential.net/group/353856",
+      "label": "Databricks Certified Data Engineer Associate: Databricks programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Databricks."
     },
     "databricks-data-engineer-professional": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/databricks-data-engineer-professional-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-data-engineer-professional-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Data Engineer Professional",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/data-engineer-professional"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-databricks-data-engineer-professional.png",
+      "source_url": "https://www.credential.net/group/331743",
+      "label": "Databricks Certified Data Engineer Professional: Databricks programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Databricks."
     },
     "databricks-generative-ai-engineer-associate": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/databricks-generative-ai-engineer-associate-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-generative-ai-engineer-associate-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Generative AI Engineer Associate",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/genai-engineer-associate"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-databricks-generative-ai-engineer-associate.png",
+      "source_url": "https://www.credential.net/group/583499",
+      "label": "Databricks Certified Generative AI Engineer Associate: Databricks programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Databricks."
     },
     "databricks-generative-ai-fundamentals": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/databricks-generative-ai-fundamentals-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-generative-ai-fundamentals-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Generative AI Fundamentals",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-databricks-generative-ai-fundamentals.png",
+      "source_url": "https://www.credential.net/group/473432",
+      "label": "Databricks Generative AI Fundamentals: Databricks programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Databricks."
     },
     "databricks-machine-learning-associate": {
       "status": "unresolved",
@@ -263,13 +255,11 @@
       "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/machine-learning-associate"
     },
     "databricks-machine-learning-professional": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/databricks-machine-learning-professional-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-machine-learning-professional-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Machine Learning Professional",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/machine-learning-professional"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-databricks-machine-learning-professional.png",
+      "source_url": "https://www.credential.net/group/357057",
+      "label": "Databricks Certified Machine Learning Professional: Databricks programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Databricks."
     },
     "finops-practitioner": {
       "asset": "site/badges/finops-practitioner-issuer.png",
@@ -279,49 +269,49 @@
       "status": "verified"
     },
     "github-actions": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/github-actions-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-actions-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Actions",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-parent-github-actions.svg",
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/",
+      "label": "Official credential image identifying GitHub Actions; not proof of earning or issuer endorsement.",
+      "image_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-actions.svg",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/"
     },
     "github-administration": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/github-administration-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-administration-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Administration",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-parent-github-administration.svg",
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/",
+      "label": "Official credential image identifying GitHub Administration; not proof of earning or issuer endorsement.",
+      "image_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-administration.svg",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/"
     },
     "github-advanced-security": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/github-advancedsecurity-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-advancedsecurity-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Advanced Security",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-parent-github-advanced-security.svg",
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/",
+      "label": "Official credential image identifying GitHub Advanced Security; not proof of earning or issuer endorsement.",
+      "image_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-advanced-security.svg",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/"
     },
     "github-copilot": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/github-copilot-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-copilot-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Copilot",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-parent-github-copilot.svg",
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+      "label": "Official credential image identifying GitHub Copilot; not proof of earning or issuer endorsement.",
+      "image_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-copilot.svg",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"
     },
     "github-foundations": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/github-foundations-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-foundations-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Foundations",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-parent-github-foundations.svg",
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/",
+      "label": "Official credential image identifying GitHub Foundations; not proof of earning or issuer endorsement.",
+      "image_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-foundations.svg",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/"
     },
     "google-accelerate-job-search-ai": {
       "status": "unresolved",
@@ -1284,13 +1274,11 @@
       "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/"
     },
     "openai-aifoundations": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/openai-aifoundations-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/openai-aifoundations-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Foundations - OpenAI Academy badge",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-technical-openai-aifoundations.png",
+      "source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+      "label": "OpenAI's published AI Foundations course-badge example; educational identification reference only, not a certification or proof of earning."
     },
     "openai-apipathway": {
       "status": "unresolved",
@@ -1401,13 +1389,11 @@
       "issuer_artwork_source_url": "https://redis.io/tutorials/university/"
     },
     "security-aigp": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/security-aigp-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-aigp-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Artificial Intelligence Governance Professional (AIGP)",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://iapp.org/certify/aigp"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-security-aigp.png",
+      "source_url": "https://iapp.org/certify",
+      "label": "Artificial Intelligence Governance Professional (AIGP): IAPP programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to IAPP."
     },
     "security-cc": {
       "status": "unresolved",
@@ -1446,40 +1432,32 @@
       "issuer_artwork_source_url": "https://www.isc2.org/certifications/cissp"
     },
     "snowflake-snowpro-architect": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/snowflake-snowpro-architect-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-architect-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Advanced: Architect",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-architect-c02/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-snowflake-snowpro-architect.png",
+      "source_url": "https://www.credential.net/group/513828",
+      "label": "SnowPro Advanced: Architect: Snowflake programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Snowflake."
     },
     "snowflake-snowpro-core": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/snowflake-snowpro-core-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-core-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Core Certification",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-core-c03/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-snowflake-snowpro-core.png",
+      "source_url": "https://www.credential.net/group/513324",
+      "label": "SnowPro Core Certification: Snowflake programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Snowflake."
     },
     "snowflake-snowpro-data-engineer": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/snowflake-snowpro-data-engineer-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-data-engineer-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Advanced: Data Engineer",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-dataengineer-C02/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-snowflake-snowpro-data-engineer.png",
+      "source_url": "https://www.credential.net/group/513831",
+      "label": "SnowPro Advanced: Data Engineer: Snowflake programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Snowflake."
     },
     "snowflake-snowpro-gen-ai": {
-      "status": "unresolved",
-      "kind": "study-fallback",
-      "asset": "site/badges/snowflake-snowpro-gen-ai-marker.svg",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-gen-ai-marker.svg",
-      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Specialty: Gen AI",
-      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
-      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/"
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/source-alternative-snowflake-snowpro-gen-ai.png",
+      "source_url": "https://www.credential.net/group/700655",
+      "label": "SnowPro Specialty: Gen AI: Snowflake programme artwork for independent educational identification only; not proof of earning, affiliation or endorsement. Relevant marks belong to Snowflake."
     },
     "microsoft-ai-agent-builder-associate": {
       "status": "verified",

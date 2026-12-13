@@ -1,7 +1,11 @@
 """Optional Edge checks on a generated snapshot with explicit local UI overrides."""
 
 from functools import partial
+from collections import Counter
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import hashlib
+import importlib.util
+from io import BytesIO
 import json
 import os
 from pathlib import Path
@@ -9,6 +13,7 @@ import re
 import shutil
 import threading
 import unittest
+from unittest.mock import patch
 import uuid
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +23,289 @@ EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_args):
         pass
+
+
+def capture_provider_headers(page, output, width, theme):
+    """Keep actual browser pixels; compose a labelled sheet without recolouring."""
+    from PIL import Image, ImageDraw
+    captures = []
+    for logo in page.locator(".case-plaque-logo").all():
+        header = logo.locator("..")
+        provider = logo.evaluate("n=>n.closest('[data-case-provider]').dataset.caseProvider")
+        name = f"header-{width}-{theme}-{re.sub('[^a-z0-9]+', '-', provider.lower()).strip('-')}.png"
+        image = Image.open(BytesIO(header.screenshot(animations="disabled"))).convert("RGB")
+        image.save(output / name)
+        captures.append((provider, name, image))
+    tile_width = max(image.width for _, _, image in captures) + 16
+    tile_height = max(image.height for _, _, image in captures) + 38
+    sheet = Image.new("RGB", (tile_width * 3, tile_height * ((len(captures) + 2) // 3) + 36),
+                      "#142235" if theme == "dark" else "#eaf2ff")
+    draw = ImageDraw.Draw(sheet)
+    ink = "#f3f8ff" if theme == "dark" else "#14294d"
+    draw.text((8, 10), f"Actual built collection headers | {width}px | {theme} | {len(captures)} marks", fill=ink)
+    for index, (provider, _, image) in enumerate(captures):
+        x, y = (index % 3) * tile_width + 8, (index // 3) * tile_height + 36
+        draw.text((x, y + 4), provider, fill=ink)
+        sheet.paste(image, (x, y + 24))
+    sheet_name = f"provider-headers-{width}-{theme}.png"
+    sheet.save(output / sheet_name)
+    nvidia = page.locator('[data-case-provider="NVIDIA"] .case-plaque-logo')
+    plaque = Image.open(BytesIO(nvidia.screenshot(animations="disabled"))).convert("RGB")
+    plaque_name = f"nvidia-plaque-{width}-{theme}.png"
+    plaque.save(output / plaque_name)
+    access = plaque.load()
+    pixels = [access[x, y] for y in range(plaque.height) for x in range(plaque.width)]
+    surface = Counter(pixels).most_common(1)[0][0]
+    linear = [value / 255 / 12.92 if value / 255 <= .04045 else
+              ((value / 255 + .055) / 1.055) ** 2.4 for value in surface]
+    contrast = (sum(value * weight for value, weight in zip(linear, (.2126, .7152, .0722))) + .05) / .05
+    return {
+        "width": width, "theme": page.locator("html").get_attribute("data-theme"),
+        "contact_sheet": sheet_name, "headers": [name for _, name, _ in captures],
+        "nvidia_plaque": plaque_name,
+        "nvidia_black_pixels": sum(max(pixel) < 20 for pixel in pixels),
+        "nvidia_white_pixels": sum(min(pixel) > 245 for pixel in pixels),
+        "nvidia_dominant_surface_rgb": surface,
+        "nvidia_surface_contrast_to_black": round(contrast, 2),
+        "surfaces": page.locator(".case-plaque-logo").evaluate_all("""logos=>Object.fromEntries(logos.map(n=>[
+          n.closest('[data-case-provider]').dataset.caseProvider,{
+            background:getComputedStyle(n).backgroundColor,
+            source:n.querySelector('img').getAttribute('src'),
+            filter:getComputedStyle(n.querySelector('img')).filter
+          }]))"""),
+    }
+
+
+def capture_readme_views(browser, base, output):
+    output.mkdir(parents=True, exist_ok=True)
+    evidence = []
+    for width, label in ((390, "mobile"), (1440, "desktop")):
+        for theme in ("light", "dark"):
+            context = browser.new_context(viewport={"width": width, "height": 1100}, color_scheme=theme)
+            page = context.new_page()
+            query = "?provider=Azure&kind=professional_certification&q=" + (
+                "AZ900" if label == "mobile" else "fundamentals")
+            page.goto(base + "/index.html" + query)
+            page.locator("[data-card]:visible img").evaluate_all(
+                "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+            if label == "desktop":
+                region = page.locator(".library").evaluate("""n=>{
+                  const first=n.querySelector('[data-card]:not([hidden])');
+                  const top=n.querySelector('.section-heading').getBoundingClientRect().top+scrollY-20;
+                  return {top,height:Math.ceil(first.getBoundingClientRect().bottom+scrollY-top+8)};
+                }""")
+                page.set_viewport_size({"width": width, "height": region["height"]})
+                page.evaluate("y=>window.scrollTo(0,y)", region["top"])
+            else:
+                page.set_viewport_size({"width": width, "height": page.evaluate("document.documentElement.scrollHeight")})
+                page.evaluate("window.scrollTo(0,0)")
+            name = f"issuer-refresh-library-{label}-{theme}.png"
+            page.screenshot(path=str(output / name), animations="disabled")
+            evidence.append({"file": name, "page": "index.html" + query, "width": width,
+                             "theme": page.locator("html").get_attribute("data-theme"),
+                             "visible_cards": page.locator("[data-card]:visible").count()})
+            page.goto(base + "/collection.html")
+            page.set_viewport_size({"width": width, "height": 1100})
+            page.locator(".case-plaque-logo img").evaluate_all(
+                "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+            page.locator(".collection-cases").scroll_into_view_if_needed()
+            page.evaluate("window.scrollBy(0,-90)")
+            name = f"issuer-refresh-cases-{label}-{theme}.png"
+            page.screenshot(path=str(output / name), animations="disabled")
+            evidence.append({"file": name, "page": "collection.html", "width": width,
+                             "theme": page.locator("html").get_attribute("data-theme"),
+                             "earned": page.locator(".pin-earned").count(), "scroll_y": page.evaluate("scrollY")})
+            if label == "desktop" and theme == "dark":
+                page.goto(base + "/index.html?provider=GitHub")
+                page.locator("[data-card]:visible img").evaluate_all(
+                    "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+                region = page.locator(".library").evaluate("""n=>{
+                  const first=n.querySelector('[data-card]:not([hidden])');
+                  const top=n.querySelector('.section-heading').getBoundingClientRect().top+scrollY-20;
+                  return {top,height:Math.ceil(first.getBoundingClientRect().bottom+scrollY-top+8)};
+                }""")
+                page.set_viewport_size({"width": width, "height": region["height"]})
+                page.evaluate("y=>window.scrollTo(0,y)", region["top"])
+                name = "issuer-refresh-github-desktop-dark.png"
+                page.screenshot(path=str(output / name), animations="disabled")
+                evidence.append({"file": name, "page": "index.html?provider=GitHub", "width": width,
+                                 "theme": theme, "visible_cards": page.locator("[data-card]:visible").count()})
+            context.close()
+    return evidence
+
+
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class CredentialExplorationBrowserTests(unittest.TestCase):
+    def test_exact_types_links_history_nojs_and_protected_storage(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        spec = importlib.util.spec_from_file_location("credential_ui_site", ROOT / "tools" / "build_site.py")
+        site = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(site)
+        fixture = ROOT / (".u-" + uuid.uuid4().hex[:8])
+        fixture.mkdir()
+        self.addCleanup(shutil.rmtree, fixture)
+        snapshot = site.Snapshot(ROOT, "HEAD")
+        # Explicit preview: committed catalogue, current generator/UI/artwork inputs.
+        registry = json.loads((ROOT / "data" / "badge-artwork.json").read_text("utf-8"))
+        preview_paths = {"site/" + name for name in site.SITE_ASSETS}
+        preview_paths.update(("data/badge-artwork.json", "site/badges/provenance.json"))
+        preview_paths.update(record["asset"] for group in ("badges", "providers")
+                             for record in registry[group].values() if record.get("asset"))
+        for path in preview_paths:
+            snapshot.files[path] = "explicit-working-preview"
+            snapshot.cache[path] = (ROOT / path).read_bytes()
+        with patch.object(site, "Snapshot", return_value=snapshot):
+            report = site.build(fixture)
+        self.assertEqual(report["reviewed_entries"], 188)
+        output = ROOT / os.environ["UI_LOGO_SCREENSHOTS"] if os.environ.get("UI_LOGO_SCREENSHOTS") else None
+        evidence = {"preview": "Actual built fixture: committed catalogue with current generator, UI and artwork overrides",
+                    "catalogue_commit": snapshot.commit,
+                    "generator_sha256": {path: hashlib.sha256((ROOT / path).read_bytes()).hexdigest()
+                                         for path in ("tools/build_site.py", "tools/site_experience.py")},
+                    "input_sha256": {path: hashlib.sha256(snapshot.cache[path]).hexdigest()
+                                     for path in sorted(preview_paths)},
+                    "brand_required_white_exceptions": {
+                        "Google": "Provenance requires full colour, white background and one G-width clear space."},
+                    "checks": []}
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        url = f"http://127.0.0.1:{server.server_port}"
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, theme in ((320, "light"), (320, "dark"), (1280, "light"), (1280, "dark")):
+                with self.subTest(width=width, theme=theme):
+                    context = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=theme)
+                    page = context.new_page()
+                    errors = []
+                    page.on("pageerror", lambda error: errors.append(str(error)))
+                    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                    page.goto(url)
+                    # Preserve a protected malformed collection while filtering/navigating.
+                    page.evaluate("localStorage.setItem('certzdesk.collection.v2','protected-invalid-record')")
+                    page.reload()
+                    self.assertEqual(page.locator("[data-card]:visible").count(), 188)
+                    self.assertTrue(page.locator('select[name="kind"]').is_visible())
+                    self.assertFalse(page.locator(".filter-disclosure").evaluate("n=>n.open"))
+                    self.assertEqual(page.locator(".credential-kind:visible").count(), 188)
+                    counts = page.locator("[data-card]").evaluate_all("""cards=>cards.reduce((out,c)=>{
+                      out[c.dataset.kind]=(out[c.dataset.kind]||0)+1; return out;
+                    },{})""")
+                    for kind, count in counts.items():
+                        page.select_option('select[name="kind"]', kind)
+                        self.assertEqual(page.locator("[data-card]:visible").count(), count)
+                        self.assertEqual(page.locator(f'[data-card][data-kind="{kind}"]:visible').count(), count)
+                        self.assertIn("kind=" + kind, page.url)
+                    page.select_option('select[name="kind"]', "applied_skills")
+                    page.locator(".filter-disclosure>summary").click()
+                    page.select_option('select[name="provider"]', "Azure")
+                    skills_count = page.locator("[data-card]:visible").count()
+                    self.assertGreater(skills_count, 0)
+                    self.assertEqual(page.locator('[data-card]:visible:not([data-kind="applied_skills"])').count(), 0)
+                    card = page.locator("[data-card]:visible").first
+                    overview = card.locator(".explore-credential").get_attribute("href")
+                    roadmap = card.locator(".open-route").get_attribute("href")
+                    self.assertTrue(overview.endswith("/README.html"))
+                    self.assertTrue(roadmap.endswith("/ROADMAP.html#visual-roadmap"))
+                    self.assertEqual(card.locator(".sticker-stage").get_attribute("href"), overview)
+                    card.locator(".explore-credential").focus()
+                    page.keyboard.press("Enter")
+                    page.wait_for_url(url + "/" + overview)
+                    self.assertIn("Applied Skills", page.locator(".credential-context").inner_text())
+                    page.locator(".reading-tabs a", has_text="View recommended roadmap").click()
+                    self.assertIn("/ROADMAP.html", page.url)
+                    self.assertTrue(page.locator("#visual-roadmap").is_visible())
+                    page.go_back()
+                    page.go_back()
+                    self.assertEqual(page.locator("[data-card]:visible").count(), skills_count)
+                    self.assertEqual(page.input_value('select[name="kind"]'), "applied_skills")
+                    page.reload()
+                    self.assertEqual(page.locator("[data-card]:visible").count(), skills_count)
+                    page.locator('button[type="reset"]').click()
+                    page.wait_for_function("()=>document.querySelectorAll('[data-card]:not([hidden])').length===188")
+                    self.assertNotIn("kind=", page.url)
+                    self.assertNotIn("provider=", page.url)
+                    before = page.locator("html").get_attribute("data-theme")
+                    page.locator(".theme-toggle").click()
+                    self.assertNotEqual(page.locator("html").get_attribute("data-theme"), before)
+                    self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), "protected-invalid-record")
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+                    page.goto(url + "/free.html")
+                    self.assertEqual(page.locator("[data-card]:visible").count(), report["free_entries"])
+                    self.assertEqual(page.locator('[data-card]:not([data-cost="always_free"])').count(), 0)
+                    page.goto(url + "/collection.html")
+                    self.assertEqual(page.locator(".case-plaque-logo img").count(), 19)
+                    if output:
+                        if page.locator("html").get_attribute("data-theme") != theme:
+                            page.locator(".theme-toggle").click()
+                        page.locator(".case-plaque-logo img").evaluate_all(
+                            "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+                        capture = capture_provider_headers(page, output, width, theme)
+                        self.assertEqual(capture["theme"], theme)
+                        self.assertEqual(len(capture["headers"]), 19)
+                        self.assertGreater(capture["nvidia_black_pixels"], 10)
+                        self.assertEqual(capture["nvidia_white_pixels"], 0)
+                        self.assertGreater(capture["nvidia_surface_contrast_to_black"], 7)
+                        evidence["checks"].append(capture)
+                    for reduced_transparency in (False, True):
+                        if reduced_transparency:
+                            context.new_cdp_session(page).send("Emulation.setEmulatedMedia", {
+                                "features": [{"name": "prefers-reduced-transparency", "value": "reduce"}]})
+                        backdrop = page.locator(".collection-tools").evaluate("n=>getComputedStyle(n).backdropFilter")
+                        self.assertEqual(backdrop == "none", reduced_transparency)
+                        self.assertEqual(page.locator(".site-header").evaluate(
+                            "n=>getComputedStyle(n).backdropFilter") == "none", reduced_transparency)
+                        surfaces = page.locator(".case-plaque-logo").evaluate_all("""logos=>Object.fromEntries(logos.map(logo=>{
+                          const s=getComputedStyle(logo),img=getComputedStyle(logo.querySelector('img'));
+                          return [logo.closest('[data-case-provider]').dataset.caseProvider,{
+                            background:s.backgroundColor,image:s.backgroundImage,shadow:s.boxShadow,
+                            padding:parseFloat(s.paddingLeft),filter:img.filter,fit:img.objectFit
+                          }];
+                        }))""")
+                        self.assertEqual(surfaces["NVIDIA"]["background"], "rgb(187, 217, 121)")
+                        self.assertEqual(surfaces["NVIDIA"]["image"], "none")
+                        self.assertEqual(surfaces["NVIDIA"]["shadow"], "none")
+                        self.assertEqual(surfaces["Google"]["background"], "rgb(255, 255, 255)")
+                        self.assertGreaterEqual(surfaces["Google"]["padding"], 12)
+                        self.assertEqual(surfaces["Redis"]["background"], "rgba(0, 0, 0, 0)")
+                        self.assertTrue(all(s["filter"] == "none" and s["fit"] == "contain"
+                                            for s in surfaces.values()))
+                    self.assertFalse(errors, errors)
+                    context.close()
+            context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
+            page = context.new_page()
+            page.goto(url)
+            self.assertEqual(page.locator("[data-card]:visible").count(), 188)
+            self.assertEqual(page.locator(".credential-kind:visible").count(), 188)
+            self.assertTrue(page.locator("#credential-types").is_visible())
+            card = page.locator("[data-card]").first
+            overview = card.locator(".explore-credential").get_attribute("href")
+            roadmap = card.locator(".open-route").get_attribute("href")
+            card.locator(".explore-credential").click()
+            self.assertTrue(page.url.endswith(overview))
+            self.assertTrue(page.locator(".credential-context").is_visible())
+            page.go_back()
+            page.locator("[data-card] .open-route").first.click()
+            self.assertTrue(page.url.endswith(roadmap))
+            self.assertTrue(page.locator("#visual-roadmap").is_visible())
+            context.close()
+            if os.environ.get("UI_README_SCREENSHOTS"):
+                captures = capture_readme_views(browser, url, ROOT / os.environ["UI_README_SCREENSHOTS"])
+                if output:
+                    for capture in captures:
+                        capture["sha256"] = hashlib.sha256(
+                            (ROOT / os.environ["UI_README_SCREENSHOTS"] / capture["file"]).read_bytes()).hexdigest()
+                    evidence["readme_screenshots"] = captures
+            browser.close()
+        if output:
+            (output / "provider-logo-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
 
 
 @unittest.skipUnless(EDGE.is_file() and (ROOT / "_site" / "index.html").is_file(),

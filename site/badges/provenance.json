@@ -26,13 +26,13 @@
   },
   "current_registry": {
     "credential_ids": 194,
-    "real_or_supplied": 62,
-    "study_fallback_records": 132,
+    "real_or_supplied": 78,
+    "study_fallback_records": 116,
     "provider_logos": 19,
     "issuer_statuses": {
       "no-badge": 0,
-      "unresolved": 132,
-      "verified": 62
+      "unresolved": 116,
+      "verified": 78
     }
   },
   "provider_identity_licensing": {
@@ -999,74 +999,6 @@
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "df84da99ea98cc67d82a34e20b89415e63e45094207c53edce35527f738a49c2"
     },
-    "site/badges/architecture-togaffoundation-marker.svg": {
-      "directory": "Architecture/TOGAFFoundation",
-      "credential_ids": [
-        "architecture-togaffoundation"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togaffoundation-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "b0d3eac7a388fcc4661f2f04948c1a4e5ac04963970f44ccd123d9c9ee6ca750",
-      "bytes": 2401,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Architecture",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "The Open Group",
-        "shape": "bow",
-        "motif": "compass",
-        "face_lines": [
-          "TOGAF",
-          "FND"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "b0d3eac7a388fcc4661f2f04948c1a4e5ac04963970f44ccd123d9c9ee6ca750"
-    },
-    "site/badges/architecture-togafpractitioner-marker.svg": {
-      "directory": "Architecture/TOGAFPractitioner",
-      "credential_ids": [
-        "architecture-togafpractitioner"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togafpractitioner-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "8f662deee8638edf2274fe9ed9273a481587fa467a1ad866866c66ec799b353f",
-      "bytes": 2405,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Architecture",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "The Open Group",
-        "shape": "bow",
-        "motif": "compass",
-        "face_lines": [
-          "TOGAF",
-          "PRAC"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "8f662deee8638edf2274fe9ed9273a481587fa467a1ad866866c66ec799b353f"
-    },
     "site/badges/aws-aipractitioner-marker.svg": {
       "directory": "AWS/AIPractitioner",
       "credential_ids": [
@@ -1571,142 +1503,6 @@
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "31696c2e0705aab3b6e21830cc2dc0de709966b1716693ca0563bce82b9826b3"
     },
-    "site/badges/databricks-data-engineer-associate-marker.svg": {
-      "directory": "Databricks/Data-Engineer-Associate",
-      "credential_ids": [
-        "databricks-data-engineer-associate"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-data-engineer-associate-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "a79a0c3df99a7cfcd6e12d87499ca6ff4e291bc193994a261f722227a699ccb1",
-      "bytes": 2390,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Databricks",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Databricks",
-        "shape": "arch",
-        "motif": "data",
-        "face_lines": [
-          "DATA",
-          "ASSOC"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "a79a0c3df99a7cfcd6e12d87499ca6ff4e291bc193994a261f722227a699ccb1"
-    },
-    "site/badges/databricks-data-engineer-professional-marker.svg": {
-      "directory": "Databricks/Data-Engineer-Professional",
-      "credential_ids": [
-        "databricks-data-engineer-professional"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-data-engineer-professional-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "4218ecc822cddd6dc3a15d5597c83a32957493585948fa7c78263d9fa8eb8bea",
-      "bytes": 2390,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Databricks",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Databricks",
-        "shape": "arch",
-        "motif": "data",
-        "face_lines": [
-          "DATA",
-          "PRO"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "4218ecc822cddd6dc3a15d5597c83a32957493585948fa7c78263d9fa8eb8bea"
-    },
-    "site/badges/databricks-generative-ai-engineer-associate-marker.svg": {
-      "directory": "Databricks/Generative-AI-Engineer-Associate",
-      "credential_ids": [
-        "databricks-generative-ai-engineer-associate"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-generative-ai-engineer-associate-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "d46d3baf94bde40707ebc528a36003e981bbc393c6e7e247bd73307d430c05d8",
-      "bytes": 2506,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Databricks",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Databricks",
-        "shape": "arch",
-        "motif": "chip",
-        "face_lines": [
-          "GEN AI",
-          "ASSOC"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "d46d3baf94bde40707ebc528a36003e981bbc393c6e7e247bd73307d430c05d8"
-    },
-    "site/badges/databricks-generative-ai-fundamentals-marker.svg": {
-      "directory": "Databricks/Generative-AI-Fundamentals",
-      "credential_ids": [
-        "databricks-generative-ai-fundamentals"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-generative-ai-fundamentals-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "7dd94c84a9e5330dd4decdf6af2fd5cef65118ed7e18b312eac64f17e3b75041",
-      "bytes": 2489,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Databricks",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Databricks",
-        "shape": "arch",
-        "motif": "chip",
-        "face_lines": [
-          "GEN AI",
-          "BASE"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "7dd94c84a9e5330dd4decdf6af2fd5cef65118ed7e18b312eac64f17e3b75041"
-    },
     "site/badges/databricks-machine-learning-associate-marker.svg": {
       "directory": "Databricks/Machine-Learning-Associate",
       "credential_ids": [
@@ -1740,205 +1536,6 @@
       },
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "d8541d4b14c5ac1cb8c4f504725cce66f539b36f0ec2f6ea5a682cab870dbde9"
-    },
-    "site/badges/databricks-machine-learning-professional-marker.svg": {
-      "directory": "Databricks/Machine-Learning-Professional",
-      "credential_ids": [
-        "databricks-machine-learning-professional"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-machine-learning-professional-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "b84a488314e6ea368619bc8f235ea57ce7a0db28b848b489f7b810c7afecf861",
-      "bytes": 2495,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Databricks",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Databricks",
-        "shape": "arch",
-        "motif": "chip",
-        "face_lines": [
-          "ML",
-          "PRO"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "b84a488314e6ea368619bc8f235ea57ce7a0db28b848b489f7b810c7afecf861"
-    },
-    "site/badges/github-actions-marker.svg": {
-      "directory": "GitHub/Actions",
-      "credential_ids": [
-        "github-actions"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-actions-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "e34b7350fd378800e1e7bd9d89ab8a4b2d2570ff8b158c69cc8bf6c6f8a7b90a",
-      "bytes": 2342,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "GitHub",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "GitHub",
-        "shape": "ticket",
-        "motif": "compass",
-        "face_lines": [
-          "ACTIONS"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "e34b7350fd378800e1e7bd9d89ab8a4b2d2570ff8b158c69cc8bf6c6f8a7b90a"
-    },
-    "site/badges/github-administration-marker.svg": {
-      "directory": "GitHub/Administration",
-      "credential_ids": [
-        "github-administration"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-administration-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "1e38be4498ad7bbd50080b35526f15824aa91f73eec199d09318732037ac045c",
-      "bytes": 2347,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "GitHub",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "GitHub",
-        "shape": "ticket",
-        "motif": "compass",
-        "face_lines": [
-          "ADMIN"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "1e38be4498ad7bbd50080b35526f15824aa91f73eec199d09318732037ac045c"
-    },
-    "site/badges/github-advancedsecurity-marker.svg": {
-      "directory": "GitHub/AdvancedSecurity",
-      "credential_ids": [
-        "github-advanced-security"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-advancedsecurity-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "32a4877925f99613e956e2ebf6a17f3a7ddae0533a97a5a926008f92b79b9a40",
-      "bytes": 2345,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "GitHub",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "GitHub",
-        "shape": "ticket",
-        "motif": "lock",
-        "face_lines": [
-          "SEC"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "32a4877925f99613e956e2ebf6a17f3a7ddae0533a97a5a926008f92b79b9a40"
-    },
-    "site/badges/github-copilot-marker.svg": {
-      "directory": "GitHub/Copilot",
-      "credential_ids": [
-        "github-copilot"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-copilot-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "66a03471e0b5505a8be3793673bc685956c578cc63254c0d56695ae4fc9a2be5",
-      "bytes": 2342,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "GitHub",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "GitHub",
-        "shape": "ticket",
-        "motif": "compass",
-        "face_lines": [
-          "COPILOT"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "66a03471e0b5505a8be3793673bc685956c578cc63254c0d56695ae4fc9a2be5"
-    },
-    "site/badges/github-foundations-marker.svg": {
-      "directory": "GitHub/Foundations",
-      "credential_ids": [
-        "github-foundations"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-foundations-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "81cce1bf92e6a950ca0587635bcdc2f1cd35285a339e3ec5416e77a971026f04",
-      "bytes": 2344,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "GitHub",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "GitHub",
-        "shape": "ticket",
-        "motif": "compass",
-        "face_lines": [
-          "FOUND"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "81cce1bf92e6a950ca0587635bcdc2f1cd35285a339e3ec5416e77a971026f04"
     },
     "site/badges/googleskills-jobsearchwithai-marker.svg": {
       "directory": "GoogleSkills/JobSearchWithAI",
@@ -4395,175 +3992,6 @@
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "3c9ce8b70000ebc1a030b6336007c8613979a883d18f4626efc3bad6ca00b9b7"
     },
-    "site/badges/nvidia-nca-aiio-marker.svg": {
-      "directory": "NVIDIA/NCA-AIIO",
-      "credential_ids": [
-        "nvidia-nca-aiio"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-aiio-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "ee907f5b6d86f84a5b5d7a8ffd9994097b36834f92f52187c43485f2fb612516",
-      "bytes": 2399,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "NVIDIA",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "NVIDIA",
-        "shape": "octagon",
-        "motif": "chip",
-        "face_lines": [
-          "NCA",
-          "AIIO"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "ee907f5b6d86f84a5b5d7a8ffd9994097b36834f92f52187c43485f2fb612516"
-    },
-    "site/badges/nvidia-nca-genl-marker.svg": {
-      "directory": "NVIDIA/NCA-GENL",
-      "credential_ids": [
-        "nvidia-nca-genl"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-genl-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "a95fc48ad0d93e6cfe2a0476aad710bf6f8a1521b674be133cd8fbc0c1c2efa5",
-      "bytes": 2385,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "NVIDIA",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "NVIDIA",
-        "shape": "octagon",
-        "motif": "chip",
-        "face_lines": [
-          "NCA",
-          "GENL"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "a95fc48ad0d93e6cfe2a0476aad710bf6f8a1521b674be133cd8fbc0c1c2efa5"
-    },
-    "site/badges/nvidia-agentic-ai-professional-marker.svg": {
-      "directory": "NVIDIA/Agentic-AI-Professional",
-      "credential_ids": [
-        "nvidia-ncp-aai"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-agentic-ai-professional-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "9c7012d2e73ca7a049b025e937c9a204e2594606bf0c23c5d1334a138ebd303d",
-      "bytes": 2274,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "NVIDIA",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "NVIDIA",
-        "shape": "octagon",
-        "motif": "chip",
-        "face_lines": [
-          "NCP-AAI"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "9c7012d2e73ca7a049b025e937c9a204e2594606bf0c23c5d1334a138ebd303d"
-    },
-    "site/badges/nvidia-ncp-genl-marker.svg": {
-      "directory": "NVIDIA/NCP-GENL",
-      "credential_ids": [
-        "nvidia-ncp-genl"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-ncp-genl-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "b05909a212a4993684f556ac5d6c27b1da3616036e631d6c1a3fad684e2cf98c",
-      "bytes": 2388,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "NVIDIA",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "NVIDIA",
-        "shape": "octagon",
-        "motif": "chip",
-        "face_lines": [
-          "NCP",
-          "GENL"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "b05909a212a4993684f556ac5d6c27b1da3616036e631d6c1a3fad684e2cf98c"
-    },
-    "site/badges/openai-aifoundations-marker.svg": {
-      "directory": "OpenAI/AIFoundations",
-      "credential_ids": [
-        "openai-aifoundations"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/openai-aifoundations-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "c53770926f697d1a7f55332d3284da5f6d887a38c0261610dff6cd061fd5ed36",
-      "bytes": 2390,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "OpenAI",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "OpenAI",
-        "shape": "capsule",
-        "motif": "compass",
-        "face_lines": [
-          "AI",
-          "BASE"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "c53770926f697d1a7f55332d3284da5f6d887a38c0261610dff6cd061fd5ed36"
-    },
     "site/badges/openai-apipathway-marker.svg": {
       "directory": "OpenAI/APIPathway",
       "credential_ids": [
@@ -4970,39 +4398,6 @@
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "c74121328ee8a76d80ec539d1b9ee0be733f5a117bb455ab994333fb2370d7ef"
     },
-    "site/badges/security-aigp-marker.svg": {
-      "directory": "Security/AIGP",
-      "credential_ids": [
-        "security-aigp"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-aigp-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "b4d5913b4a56c8846b53bbeea8b1ca3985e0db72fe81fe6df7841c8cd7f1e19f",
-      "bytes": 2286,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Security",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "IAPP",
-        "shape": "capsule",
-        "motif": "lock",
-        "face_lines": [
-          "AIGP"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "b4d5913b4a56c8846b53bbeea8b1ca3985e0db72fe81fe6df7841c8cd7f1e19f"
-    },
     "site/badges/security-cc-marker.svg": {
       "directory": "Security/CC",
       "credential_ids": [
@@ -5035,39 +4430,6 @@
       },
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "3b1533be84f7d261ea59637ce940fd046738e744d27ea85e1bec62b9f686073d"
-    },
-    "site/badges/security-ccsk-marker.svg": {
-      "directory": "Security/CCSK",
-      "credential_ids": [
-        "security-ccsk"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-ccsk-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "ef02ef1c4d14a1ba63b9c9d9458f04274a314a2915b0bff7198bba1b78d80b7c",
-      "bytes": 2345,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Security",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Cloud Security Alliance",
-        "shape": "opal",
-        "motif": "lock",
-        "face_lines": [
-          "CCSK"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "ef02ef1c4d14a1ba63b9c9d9458f04274a314a2915b0bff7198bba1b78d80b7c"
     },
     "site/badges/security-ccsp-marker.svg": {
       "directory": "Security/CCSP",
@@ -5134,139 +4496,6 @@
       },
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "177a7ff5d066f5a0459a24017f072681155fdadfd844da79b4341d7b52c8d0d4"
-    },
-    "site/badges/snowflake-snowpro-architect-marker.svg": {
-      "directory": "Snowflake/SnowPro-Architect",
-      "credential_ids": [
-        "snowflake-snowpro-architect"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-architect-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "3ef32615a88b8781f8f4bb98285224b8172eef502ecedd0b34807cc2f2e0caad",
-      "bytes": 2223,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Snowflake",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Snowflake",
-        "shape": "frost",
-        "motif": "compass",
-        "face_lines": [
-          "ARCH"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "3ef32615a88b8781f8f4bb98285224b8172eef502ecedd0b34807cc2f2e0caad"
-    },
-    "site/badges/snowflake-snowpro-core-marker.svg": {
-      "directory": "Snowflake/SnowPro-Core",
-      "credential_ids": [
-        "snowflake-snowpro-core"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-core-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "621f5e033dab61d0e2a6e132da3644c6a807bc20cd5661ad944fc6ae614530a7",
-      "bytes": 2222,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Snowflake",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Snowflake",
-        "shape": "frost",
-        "motif": "compass",
-        "face_lines": [
-          "CORE"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "621f5e033dab61d0e2a6e132da3644c6a807bc20cd5661ad944fc6ae614530a7"
-    },
-    "site/badges/snowflake-snowpro-data-engineer-marker.svg": {
-      "directory": "Snowflake/SnowPro-Data-Engineer",
-      "credential_ids": [
-        "snowflake-snowpro-data-engineer"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-data-engineer-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "2f5e3c7d2debbd6cb5db2a3cba698e18465c26b4181967edd9ae3a218fc71ce1",
-      "bytes": 2350,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Snowflake",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Snowflake",
-        "shape": "frost",
-        "motif": "data",
-        "face_lines": [
-          "DATA",
-          "ENG"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "2f5e3c7d2debbd6cb5db2a3cba698e18465c26b4181967edd9ae3a218fc71ce1"
-    },
-    "site/badges/snowflake-snowpro-gen-ai-marker.svg": {
-      "directory": "Snowflake/SnowPro-Gen-AI",
-      "credential_ids": [
-        "snowflake-snowpro-gen-ai"
-      ],
-      "admission": "admitted",
-      "kind": "study-fallback",
-      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-gen-ai-marker.svg",
-      "reviewed_on": "2026-12-13",
-      "sha256": "04e3fdeda6a37fd48a2d8f393b190e7f093d313a4f203a2ab743f1d4d6c61eec",
-      "bytes": 2332,
-      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
-      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
-      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
-      "fallback_research": "Snowflake",
-      "original_design": {
-        "revision": "enamel-v1",
-        "provider_profile": "Snowflake",
-        "shape": "frost",
-        "motif": "chip",
-        "face_lines": [
-          "GEN AI"
-        ],
-        "label_basis": "descriptive-alias",
-        "source_fields": [
-          "name",
-          "roadmap"
-        ],
-        "research": false
-      },
-      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-      "source_sha256": "04e3fdeda6a37fd48a2d8f393b190e7f093d313a4f203a2ab743f1d4d6c61eec"
     },
     "site/badges/aws-cloud-practitioner-user-sheet.png": {
       "kind": "user-supplied",
@@ -5447,13 +4676,726 @@
       "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
       "shared_tier_reference": true,
       "reviewed_on": "2026-12-13"
+    },
+    "site/badges/source-parent-github-actions.svg": {
+      "kind": "issuer-art",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-actions.svg",
+      "credential_ids": [
+        "github-actions"
+      ],
+      "sha256": "4374b669d8295575a94b28ca2849d2ffacb40898331d3f91b418364e4f20dd9b",
+      "source_sha256": "4374b669d8295575a94b28ca2849d2ffacb40898331d3f91b418364e4f20dd9b",
+      "reviewed_on": "2026-12-13",
+      "permission_basis": "Scoped descriptive reference to this exact credential using artwork publicly displayed by the issuer on its credential catalogue. The user explicitly requested this identification use. This is not a blanket copyright/trademark licence, affiliation, endorsement, or claim of earning; marks remain with their owners.",
+      "identity_evidence_url": "https://learn.microsoft.com/en-us/credentials/browse/?credential_types=certification",
+      "transformation": "Original issuer image bytes preserved without visual modification."
+    },
+    "site/badges/source-parent-github-administration.svg": {
+      "kind": "issuer-art",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-administration.svg",
+      "credential_ids": [
+        "github-administration"
+      ],
+      "sha256": "fd4bddc3df34823a452488992dfbac4f9634e2f32eb4453b4e47410dd3a1b434",
+      "source_sha256": "fd4bddc3df34823a452488992dfbac4f9634e2f32eb4453b4e47410dd3a1b434",
+      "reviewed_on": "2026-12-13",
+      "permission_basis": "Scoped descriptive reference to this exact credential using artwork publicly displayed by the issuer on its credential catalogue. The user explicitly requested this identification use. This is not a blanket copyright/trademark licence, affiliation, endorsement, or claim of earning; marks remain with their owners.",
+      "identity_evidence_url": "https://learn.microsoft.com/en-us/credentials/browse/?credential_types=certification",
+      "transformation": "Original issuer image bytes preserved without visual modification."
+    },
+    "site/badges/source-parent-github-advanced-security.svg": {
+      "kind": "issuer-art",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-advanced-security.svg",
+      "credential_ids": [
+        "github-advanced-security"
+      ],
+      "sha256": "337ef55a4b81341b31f6be8356a4a45b6d39a3e79d4069648cfb36eb96300e24",
+      "source_sha256": "337ef55a4b81341b31f6be8356a4a45b6d39a3e79d4069648cfb36eb96300e24",
+      "reviewed_on": "2026-12-13",
+      "permission_basis": "Scoped descriptive reference to this exact credential using artwork publicly displayed by the issuer on its credential catalogue. The user explicitly requested this identification use. This is not a blanket copyright/trademark licence, affiliation, endorsement, or claim of earning; marks remain with their owners.",
+      "identity_evidence_url": "https://learn.microsoft.com/en-us/credentials/browse/?credential_types=certification",
+      "transformation": "Original issuer image bytes preserved without visual modification."
+    },
+    "site/badges/source-parent-github-copilot.svg": {
+      "kind": "issuer-art",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-copilot.svg",
+      "credential_ids": [
+        "github-copilot"
+      ],
+      "sha256": "f27e1a2e10b1b6f1d051dbe15738b67a55382cd4f8a18f4502216320f1f46044",
+      "source_sha256": "f27e1a2e10b1b6f1d051dbe15738b67a55382cd4f8a18f4502216320f1f46044",
+      "reviewed_on": "2026-12-13",
+      "permission_basis": "Scoped descriptive reference to this exact credential using artwork publicly displayed by the issuer on its credential catalogue. The user explicitly requested this identification use. This is not a blanket copyright/trademark licence, affiliation, endorsement, or claim of earning; marks remain with their owners.",
+      "identity_evidence_url": "https://learn.microsoft.com/en-us/credentials/browse/?credential_types=certification",
+      "transformation": "Original issuer image bytes preserved without visual modification."
+    },
+    "site/badges/source-parent-github-foundations.svg": {
+      "kind": "issuer-art",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-foundations.svg",
+      "credential_ids": [
+        "github-foundations"
+      ],
+      "sha256": "2d42a671503a80e9c32bb6b7d05113df64697385f452753a353cf18a161fdbc4",
+      "source_sha256": "2d42a671503a80e9c32bb6b7d05113df64697385f452753a353cf18a161fdbc4",
+      "reviewed_on": "2026-12-13",
+      "permission_basis": "Scoped descriptive reference to this exact credential using artwork publicly displayed by the issuer on its credential catalogue. The user explicitly requested this identification use. This is not a blanket copyright/trademark licence, affiliation, endorsement, or claim of earning; marks remain with their owners.",
+      "identity_evidence_url": "https://learn.microsoft.com/en-us/credentials/browse/?credential_types=certification",
+      "transformation": "Original issuer image bytes preserved without visual modification."
+    },
+    "site/badges/source-alternative-databricks-data-engineer-associate.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "databricks-data-engineer-associate"
+      ],
+      "directory": "Databricks/Data-Engineer-Associate",
+      "sha256": "4a3ff09577c8e7be9dde2f56ec6acf2dae3379b96483d93f1ba551fa36c076e2",
+      "bytes": 38486,
+      "source_sha256": "4a3ff09577c8e7be9dde2f56ec6acf2dae3379b96483d93f1ba551fa36c076e2",
+      "source_url": "https://www.credential.net/group/353856",
+      "template_url": "https://www.credential.net/group/353856",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/353856",
+      "source_name": "Databricks Certified Data Engineer Associate",
+      "source_kind": "public-group-badge-design",
+      "owner": "Databricks",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Databricks website terms restrict copying and redistribution of Site Content; they are not cited as a reuse licence. Public Accredible issuer-group templates are used only for the requested referential catalogue purpose, not represented as generally licensed downloads. The issuer-page ML Associate image is withheld from display because the direct-site restriction independently applies.",
+      "terms_url": "https://www.databricks.com/legal/terms-of-use",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used."
+    },
+    "site/badges/source-alternative-databricks-data-engineer-professional.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "databricks-data-engineer-professional"
+      ],
+      "directory": "Databricks/Data-Engineer-Professional",
+      "sha256": "39905140a5fbc2d7c1b1d6a0ef52aab2fe461c2c5e761faac9756b395b652f0b",
+      "bytes": 34281,
+      "source_sha256": "39905140a5fbc2d7c1b1d6a0ef52aab2fe461c2c5e761faac9756b395b652f0b",
+      "source_url": "https://www.credential.net/group/331743",
+      "template_url": "https://www.credential.net/group/331743",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/331743",
+      "source_name": "Databricks Certified Data Engineer Professional",
+      "source_kind": "public-group-badge-design",
+      "owner": "Databricks",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Databricks website terms restrict copying and redistribution of Site Content; they are not cited as a reuse licence. Public Accredible issuer-group templates are used only for the requested referential catalogue purpose, not represented as generally licensed downloads. The issuer-page ML Associate image is withheld from display because the direct-site restriction independently applies.",
+      "terms_url": "https://www.databricks.com/legal/terms-of-use",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used."
+    },
+    "site/badges/source-alternative-databricks-generative-ai-engineer-associate.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "databricks-generative-ai-engineer-associate"
+      ],
+      "directory": "Databricks/Generative-AI-Engineer-Associate",
+      "sha256": "271e0a0fc2bbdf52bf67c8ecf81bccdbb81a36048f9e56b92da32bd8a7fa8c05",
+      "bytes": 41027,
+      "source_sha256": "271e0a0fc2bbdf52bf67c8ecf81bccdbb81a36048f9e56b92da32bd8a7fa8c05",
+      "source_url": "https://www.credential.net/group/583499",
+      "template_url": "https://www.credential.net/group/583499",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/583499",
+      "source_name": "Databricks Certified Generative AI Engineer Associate",
+      "source_kind": "public-group-badge-design",
+      "owner": "Databricks",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Databricks website terms restrict copying and redistribution of Site Content; they are not cited as a reuse licence. Public Accredible issuer-group templates are used only for the requested referential catalogue purpose, not represented as generally licensed downloads. The issuer-page ML Associate image is withheld from display because the direct-site restriction independently applies.",
+      "terms_url": "https://www.databricks.com/legal/terms-of-use",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used."
+    },
+    "site/badges/source-alternative-databricks-generative-ai-fundamentals.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "databricks-generative-ai-fundamentals"
+      ],
+      "directory": "Databricks/Generative-AI-Fundamentals",
+      "sha256": "92ac3a5007dd2d57d759a0c053f47bd3d06f198c8978a998a77b0bb7b339a49c",
+      "bytes": 32540,
+      "source_sha256": "92ac3a5007dd2d57d759a0c053f47bd3d06f198c8978a998a77b0bb7b339a49c",
+      "source_url": "https://www.credential.net/group/473432",
+      "template_url": "https://www.credential.net/group/473432",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/473432",
+      "source_name": "Academy Accreditation - Generative AI Fundamentals",
+      "source_kind": "public-group-badge-design",
+      "owner": "Databricks",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Databricks website terms restrict copying and redistribution of Site Content; they are not cited as a reuse licence. Public Accredible issuer-group templates are used only for the requested referential catalogue purpose, not represented as generally licensed downloads. The issuer-page ML Associate image is withheld from display because the direct-site restriction independently applies.",
+      "terms_url": "https://www.databricks.com/legal/terms-of-use",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used."
+    },
+    "site/badges/source-alternative-databricks-machine-learning-professional.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "databricks-machine-learning-professional"
+      ],
+      "directory": "Databricks/Machine-Learning-Professional",
+      "sha256": "303f1161b796139fa5870af2940f53ebd9700322ea3ada61cf3b5145a7f92708",
+      "bytes": 36564,
+      "source_sha256": "303f1161b796139fa5870af2940f53ebd9700322ea3ada61cf3b5145a7f92708",
+      "source_url": "https://www.credential.net/group/357057",
+      "template_url": "https://www.credential.net/group/357057",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/357057",
+      "source_name": "Databricks Certified Machine Learning Professional",
+      "source_kind": "public-group-badge-design",
+      "owner": "Databricks",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Databricks website terms restrict copying and redistribution of Site Content; they are not cited as a reuse licence. Public Accredible issuer-group templates are used only for the requested referential catalogue purpose, not represented as generally licensed downloads. The issuer-page ML Associate image is withheld from display because the direct-site restriction independently applies.",
+      "terms_url": "https://www.databricks.com/legal/terms-of-use",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used.",
+      "identity_qualification": "Public issuer group course_name is Databricks Certified Machine Learning Professional, course_link is the exact catalogue issuer URL; official page title and image alt bind the same credential. Badge face says Machine Learning Engineer Professional; that original text was not changed."
+    },
+    "site/badges/source-alternative-security-aigp.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "security-aigp"
+      ],
+      "directory": "Security/AIGP",
+      "sha256": "38ada95612a9398b20bb87b852162b4978947dfba91c27408a7f0a07d2e5473d",
+      "bytes": 19307,
+      "source_sha256": "38ada95612a9398b20bb87b852162b4978947dfba91c27408a7f0a07d2e5473d",
+      "source_url": "https://iapp.org/certify",
+      "template_url": "https://iapp.org/certify",
+      "download_url": "https://images.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt72b1731e5515c5b6/68cabe12250ab23068194ca0/Certification_overview_AIGP_SEAL.png",
+      "source_endpoint": null,
+      "source_name": "AIGP certification seal",
+      "source_kind": "exact-issuer-page-badge-image",
+      "owner": "IAPP",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. The exact public issuer certification overview supplies the AIGP certification seal for programme identification. No general artwork reuse licence was found in the reviewed terms; this is only the requested educational reference-use rationale, not issuer permission to claim AIGP certification.",
+      "terms_url": "https://iapp.org/about/terms-and-conditions",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        225,
+        225
+      ],
+      "source_dimensions": [
+        225,
+        225
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used.",
+      "identity_qualification": "Issuer certification overview embeds standalone image with exact alt 'AIGP certification seal' in the AIGP credential section. Original WhyCertify_all_AIGP programme illustration rejected as composite artwork."
+    },
+    "site/badges/source-alternative-snowflake-snowpro-architect.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "snowflake-snowpro-architect"
+      ],
+      "directory": "Snowflake/SnowPro-Architect",
+      "sha256": "c903a8d5cdcab37320a0e18795479232a649667ae748ddaeea0956356c22e5d6",
+      "bytes": 48098,
+      "source_sha256": "c903a8d5cdcab37320a0e18795479232a649667ae748ddaeea0956356c22e5d6",
+      "source_url": "https://www.credential.net/group/513828",
+      "template_url": "https://www.credential.net/group/513828",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/513828",
+      "source_name": "SnowPro Advanced: Architect Certification",
+      "source_kind": "public-group-badge-design",
+      "owner": "Snowflake",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Issuer-designated public Accredible group badge design, not recipient credential or certificate; no badge-specific general reuse licence established.",
+      "terms_url": "https://learn.snowflake.com/en/certifications/",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used.",
+      "identity_qualification": "The standalone public group badge design visually matches the actual seal displayed inside the exact current catalogue issuer page's programme card (C03 Core; C02 Architect/Data Engineer/Gen AI). That current page artwork was downloaded and visually inspected only as version-binding evidence, not cropped or substituted as the runtime badge. Public group course_link is unversioned for Architect, Data Engineer and Gen AI; the last two links currently return 404. Therefore the exact current issuer-page seal comparison, not the dead link alone, establishes the current identity. No version number has been invented on the unversioned badge face."
+    },
+    "site/badges/source-alternative-snowflake-snowpro-core.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "snowflake-snowpro-core"
+      ],
+      "directory": "Snowflake/SnowPro-Core",
+      "sha256": "d34cacb9109523f8736a825972aad833e2c1591ed42e29ae5bf5417f3a4271f1",
+      "bytes": 47354,
+      "source_sha256": "d34cacb9109523f8736a825972aad833e2c1591ed42e29ae5bf5417f3a4271f1",
+      "source_url": "https://www.credential.net/group/513324",
+      "template_url": "https://www.credential.net/group/513324",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/513324",
+      "source_name": "SnowPro Core Certification",
+      "source_kind": "public-group-badge-design",
+      "owner": "Snowflake",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Issuer-designated public Accredible group badge design, not recipient credential or certificate; no badge-specific general reuse licence established.",
+      "terms_url": "https://learn.snowflake.com/en/certifications/",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used.",
+      "identity_qualification": "The standalone public group badge design visually matches the actual seal displayed inside the exact current catalogue issuer page's programme card (C03 Core; C02 Architect/Data Engineer/Gen AI). That current page artwork was downloaded and visually inspected only as version-binding evidence, not cropped or substituted as the runtime badge. Public group course_link is unversioned for Architect, Data Engineer and Gen AI; the last two links currently return 404. Therefore the exact current issuer-page seal comparison, not the dead link alone, establishes the current identity. No version number has been invented on the unversioned badge face."
+    },
+    "site/badges/source-alternative-snowflake-snowpro-data-engineer.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "snowflake-snowpro-data-engineer"
+      ],
+      "directory": "Snowflake/SnowPro-Data-Engineer",
+      "sha256": "fdf9bf55bf0036ba8e408ecbad55715b44117c5ac5ea2fa0f5c7e944977b44db",
+      "bytes": 48882,
+      "source_sha256": "fdf9bf55bf0036ba8e408ecbad55715b44117c5ac5ea2fa0f5c7e944977b44db",
+      "source_url": "https://www.credential.net/group/513831",
+      "template_url": "https://www.credential.net/group/513831",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/513831",
+      "source_name": "SnowPro Advanced: Data Engineer Certification",
+      "source_kind": "public-group-badge-design",
+      "owner": "Snowflake",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Issuer-designated public Accredible group badge design, not recipient credential or certificate; no badge-specific general reuse licence established.",
+      "terms_url": "https://learn.snowflake.com/en/certifications/",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used.",
+      "identity_qualification": "The standalone public group badge design visually matches the actual seal displayed inside the exact current catalogue issuer page's programme card (C03 Core; C02 Architect/Data Engineer/Gen AI). That current page artwork was downloaded and visually inspected only as version-binding evidence, not cropped or substituted as the runtime badge. Public group course_link is unversioned for Architect, Data Engineer and Gen AI; the last two links currently return 404. Therefore the exact current issuer-page seal comparison, not the dead link alone, establishes the current identity. No version number has been invented on the unversioned badge face."
+    },
+    "site/badges/source-alternative-snowflake-snowpro-gen-ai.png": {
+      "kind": "issuer-art",
+      "admission": "admitted",
+      "credential_ids": [
+        "snowflake-snowpro-gen-ai"
+      ],
+      "directory": "Snowflake/SnowPro-Gen-AI",
+      "sha256": "5bfd328150de6d52d77572677f640ff9b533cb00f78156674ef85eff7f09abb6",
+      "bytes": 105284,
+      "source_sha256": "5bfd328150de6d52d77572677f640ff9b533cb00f78156674ef85eff7f09abb6",
+      "source_url": "https://www.credential.net/group/700655",
+      "template_url": "https://www.credential.net/group/700655",
+      "download_url": null,
+      "source_endpoint": "https://api.accredible.com/v1/credential-net/groups/700655",
+      "source_name": "SnowPro Specialty:  Gen AI Certification",
+      "source_kind": "public-group-badge-design",
+      "owner": "Snowflake",
+      "reviewed_on": "2026-12-14",
+      "permission_basis": "User-requested, narrowly scoped independent educational credential identification. This is a programme identity reference, not an earned award, certification of the site/reader, endorsement, affiliation, or a claim to issuer approval. Public source availability authenticates the design but is NOT a blanket copyright/trademark licence. No general redistribution permission or legal clearance is asserted. Issuer-designated public Accredible group badge design, not recipient credential or certificate; no badge-specific general reuse licence established.",
+      "terms_url": "https://learn.snowflake.com/en/certifications/",
+      "transformation": "None; original image bytes unchanged (including intrinsic transparent margins).",
+      "dimensions": [
+        400,
+        400
+      ],
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "conditions": [
+        "Use only for this exact catalogue credential's independent educational reference.",
+        "Link to source_url; preserve aspect ratio, colours, lettering and existing notices.",
+        "Do not represent the website, operator or reader as certified or endorsed.",
+        "Not an award record, general redistribution licence, advertisement or merchandise."
+      ],
+      "visual_review": "Current downloaded originals and final output contact sheets visually inspected 2026-12-14. Exact credential lettering and contour retained. IAPP standalone AIGP seal reviewed separately from the rejected composite illustration; NVIDIA edge-only results retain enclosed white interiors. No recipient images used.",
+      "identity_qualification": "The standalone public group badge design visually matches the actual seal displayed inside the exact current catalogue issuer page's programme card (C03 Core; C02 Architect/Data Engineer/Gen AI). That current page artwork was downloaded and visually inspected only as version-binding evidence, not cropped or substituted as the runtime badge. Public group course_link is unversioned for Architect, Data Engineer and Gen AI; the last two links currently return 404. Therefore the exact current issuer-page seal comparison, not the dead link alone, establishes the current identity. No version number has been invented on the unversioned badge face."
+    },
+    "site/badges/source-technical-openai-aifoundations.png": {
+      "credential_ids": [
+        "openai-aifoundations"
+      ],
+      "kind": "issuer-art",
+      "admission": "scoped-educational-reference",
+      "owner": "OpenAI",
+      "directory": "OpenAI/AIFoundations",
+      "source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+      "download_url": "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_9Zfw4613mlcc2jofCt7VsgOSuLJxS53Umxf2vIRZQE4/d1b1fd8f35d6fc9b9e743567b0316183/lbas_img_9Zfw4613mlcc2jofCt7VsgOSuLJxS53Umxf2vIRZQE4.png",
+      "reviewed_on": "2026-12-14",
+      "retrieved_at": "2026-12-13T21:11:10.590649+00:00",
+      "sha256": "46342398dbbf89ee02783eb98281abbe0eae7048121ca4a9165d257dfeac0972",
+      "source_sha256": "46342398dbbf89ee02783eb98281abbe0eae7048121ca4a9165d257dfeac0972",
+      "bytes": 83305,
+      "dimensions": [
+        240,
+        240
+      ],
+      "permission_basis": "Narrow independent educational credential-identification reference, not a holder/earned-award claim. The issuer help article expressly captions this exact graphic 'Example of an AI Foundations course badge.' OpenAI's current brand guidelines address publishers and other third parties, allow logos only when directly related to OpenAI services, and describe a conditional, non-exclusive, non-transferable permission for Marks, including icons and design elements. This use keeps the original unmodified example alongside its exact course name, an issuer link and explicit non-achievement wording. This is not a claim of a blanket copyright/redistribution licence, endorsement, a badge-specific express licence, or permission created merely by public availability. Source and brand conditions remain applicable.",
+      "policy_url": "https://openai.com/brand/",
+      "policy_receipt": "site/badges/.review/technical-policies/policy-6.json",
+      "source_receipt": "site/badges/.review/technical-policies/openai-help.json",
+      "download_receipt": "site/badges/.review/technical-openai-download.json",
+      "identity_basis": "Current issuer article image alt text names AI Foundations; caption explicitly identifies the course-badge example. No earner or credential-group page was used.",
+      "reference_scope": "Exact AI Foundations example, not a shared API-pathway badge and not a professional certification.",
+      "visual_review": "Viewed original 240x240 PNG: circular blue-purple gradient, concentric white rings, central white OpenAI mark, OpenAI Academy above and AI Foundations below; transparent exterior. No learner details.",
+      "transformation": "None; original PNG bytes; no resizing, redrawing, edge removal or shape changes.",
+      "conditions": [
+        "Use only for the existing AI Foundations catalogue ID with the supplied non-achievement label and official source link.",
+        "Do not represent course completion, assessment success, professional certification, holder status, endorsement or partnership.",
+        "Preserve exact colours, proportions, lettering, transparent silhouette and pixels; no recolouring, redrawing or added outline.",
+        "Keep issuer artwork subordinate to certzDesk identity; no merchandise, standalone logo distribution or sublicensing claim.",
+        "The API pathway is a separate completion certificate; this badge must not be assigned to openai-apipathway."
+      ]
+    },
+    "site/badges/architecture-togaffoundation-marker.svg": {
+      "directory": "Architecture/TOGAFFoundation",
+      "credential_ids": [
+        "architecture-togaffoundation"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togaffoundation-marker.svg",
+      "reviewed_on": "2026-12-13",
+      "sha256": "b0d3eac7a388fcc4661f2f04948c1a4e5ac04963970f44ccd123d9c9ee6ca750",
+      "bytes": 2401,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
+      "fallback_research": "Architecture",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "The Open Group",
+        "shape": "bow",
+        "motif": "compass",
+        "face_lines": [
+          "TOGAF",
+          "FND"
+        ],
+        "label_basis": "descriptive-alias",
+        "source_fields": [
+          "name",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+      "source_sha256": "b0d3eac7a388fcc4661f2f04948c1a4e5ac04963970f44ccd123d9c9ee6ca750"
+    },
+    "site/badges/architecture-togafpractitioner-marker.svg": {
+      "directory": "Architecture/TOGAFPractitioner",
+      "credential_ids": [
+        "architecture-togafpractitioner"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togafpractitioner-marker.svg",
+      "reviewed_on": "2026-12-13",
+      "sha256": "8f662deee8638edf2274fe9ed9273a481587fa467a1ad866866c66ec799b353f",
+      "bytes": 2405,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
+      "fallback_research": "Architecture",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "The Open Group",
+        "shape": "bow",
+        "motif": "compass",
+        "face_lines": [
+          "TOGAF",
+          "PRAC"
+        ],
+        "label_basis": "descriptive-alias",
+        "source_fields": [
+          "name",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+      "source_sha256": "8f662deee8638edf2274fe9ed9273a481587fa467a1ad866866c66ec799b353f"
+    },
+    "site/badges/nvidia-nca-aiio-marker.svg": {
+      "directory": "NVIDIA/NCA-AIIO",
+      "credential_ids": [
+        "nvidia-nca-aiio"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-aiio-marker.svg",
+      "reviewed_on": "2026-12-13",
+      "sha256": "ee907f5b6d86f84a5b5d7a8ffd9994097b36834f92f52187c43485f2fb612516",
+      "bytes": 2399,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
+      "fallback_research": "NVIDIA",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "NVIDIA",
+        "shape": "octagon",
+        "motif": "chip",
+        "face_lines": [
+          "NCA",
+          "AIIO"
+        ],
+        "label_basis": "descriptive-alias",
+        "source_fields": [
+          "name",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+      "source_sha256": "ee907f5b6d86f84a5b5d7a8ffd9994097b36834f92f52187c43485f2fb612516"
+    },
+    "site/badges/nvidia-nca-genl-marker.svg": {
+      "directory": "NVIDIA/NCA-GENL",
+      "credential_ids": [
+        "nvidia-nca-genl"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-genl-marker.svg",
+      "reviewed_on": "2026-12-13",
+      "sha256": "a95fc48ad0d93e6cfe2a0476aad710bf6f8a1521b674be133cd8fbc0c1c2efa5",
+      "bytes": 2385,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
+      "fallback_research": "NVIDIA",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "NVIDIA",
+        "shape": "octagon",
+        "motif": "chip",
+        "face_lines": [
+          "NCA",
+          "GENL"
+        ],
+        "label_basis": "descriptive-alias",
+        "source_fields": [
+          "name",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+      "source_sha256": "a95fc48ad0d93e6cfe2a0476aad710bf6f8a1521b674be133cd8fbc0c1c2efa5"
+    },
+    "site/badges/nvidia-agentic-ai-professional-marker.svg": {
+      "directory": "NVIDIA/Agentic-AI-Professional",
+      "credential_ids": [
+        "nvidia-ncp-aai"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-agentic-ai-professional-marker.svg",
+      "reviewed_on": "2026-12-13",
+      "sha256": "9c7012d2e73ca7a049b025e937c9a204e2594606bf0c23c5d1334a138ebd303d",
+      "bytes": 2274,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
+      "fallback_research": "NVIDIA",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "NVIDIA",
+        "shape": "octagon",
+        "motif": "chip",
+        "face_lines": [
+          "NCP-AAI"
+        ],
+        "label_basis": "descriptive-alias",
+        "source_fields": [
+          "name",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+      "source_sha256": "9c7012d2e73ca7a049b025e937c9a204e2594606bf0c23c5d1334a138ebd303d"
+    },
+    "site/badges/nvidia-ncp-genl-marker.svg": {
+      "directory": "NVIDIA/NCP-GENL",
+      "credential_ids": [
+        "nvidia-ncp-genl"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-ncp-genl-marker.svg",
+      "reviewed_on": "2026-12-13",
+      "sha256": "b05909a212a4993684f556ac5d6c27b1da3616036e631d6c1a3fad684e2cf98c",
+      "bytes": 2388,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
+      "fallback_research": "NVIDIA",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "NVIDIA",
+        "shape": "octagon",
+        "motif": "chip",
+        "face_lines": [
+          "NCP",
+          "GENL"
+        ],
+        "label_basis": "descriptive-alias",
+        "source_fields": [
+          "name",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+      "source_sha256": "b05909a212a4993684f556ac5d6c27b1da3616036e631d6c1a3fad684e2cf98c"
+    },
+    "site/badges/security-ccsk-marker.svg": {
+      "directory": "Security/CCSK",
+      "credential_ids": [
+        "security-ccsk"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-ccsk-marker.svg",
+      "reviewed_on": "2026-12-13",
+      "sha256": "ef02ef1c4d14a1ba63b9c9d9458f04274a314a2915b0bff7198bba1b78d80b7c",
+      "bytes": 2345,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Restored byte-identical from the original Git blob; no regenerated design or alpha modification.",
+      "fallback_research": "Security",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "Cloud Security Alliance",
+        "shape": "opal",
+        "motif": "lock",
+        "face_lines": [
+          "CCSK"
+        ],
+        "label_basis": "descriptive-alias",
+        "source_fields": [
+          "name",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+      "source_sha256": "ef02ef1c4d14a1ba63b9c9d9458f04274a314a2915b0bff7198bba1b78d80b7c"
     }
   },
   "fallback_illustration_review": {
     "request": "if artwork is not available for a given badge then default it to the one you created",
     "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
-    "credential_ids": 132,
-    "unique_original_assets": 132,
+    "credential_ids": 116,
+    "unique_original_assets": 116,
     "excluded_research_ids": 6,
     "visible_label": "STUDY fallback · not issuer art",
     "limits": "Issuer source, identity and reuse dispositions remain independent and unchanged; shared-guide aliases are illustrative."

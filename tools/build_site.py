@@ -333,7 +333,7 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <dialog class="guided-tour" aria-modal="false" aria-labelledby="tour-title" aria-describedby="tour-copy">
 <div class="tour-spotlight" aria-hidden="true"></div><section class="tour-panel">
 <div class="tour-top"><span class="eyebrow" id="tour-position">A quick look around</span><button type="button" data-tour-close aria-label="Exit tutorial">×</button></div>
-<h2 id="tour-title">Your certification desk</h2><p id="tour-copy"></p>
+<h2 id="tour-title">Your credential desk</h2><p id="tour-copy"></p>
 <p class="tour-demo-note" hidden>Tutorial demo · no achievements are being saved.</p>
 <button type="button" class="tour-try" data-tour-try hidden>Try the highlighted control</button>
 <div class="tour-actions"><button type="button" data-tour-back>Back</button><button type="button" data-tour-next>Next →</button></div>
@@ -564,17 +564,30 @@ def build(root=ROOT, ref="HEAD"):
             toc = "".join(f'<li class="toc-{tag}"><a href="#{escape(identifier)}">{escape(text)}</a></li>'
                           for tag, identifier, text in heads)
             parent = str(PurePosixPath(path).parent)
+            page_entries = [e for e in entries + partial if experience.folder(e) == parent]
             sibling_nav = ""
             if PurePosixPath(path).name in SOURCE_FILES and parent != ".":
                 sibling_nav = '<nav class="reading-tabs" aria-label="Guide pages">' + "".join(
-                    f'<a href="{escape(posixpath.relpath(routes[parent + "/" + name], posixpath.dirname(routes[path])))}"'
+                    f'<a href="{escape(posixpath.relpath(routes[parent + "/" + name], posixpath.dirname(routes[path])))}'
+                    f'{"#visual-roadmap" if page_entries and name == "ROADMAP.md" else ""}"'
                     f'{" aria-current=page" if name == PurePosixPath(path).name else ""}>{label}</a>'
-                    for name, label in zip(SOURCE_FILES, ("Overview", "Roadmap", "Sources"))
+                    for name, label in zip(SOURCE_FILES, (
+                        ("Explore credential", "View recommended roadmap", "Sources")
+                        if page_entries else ("Overview", "Roadmap", "Sources")))
                     if parent + "/" + name in routes) + "</nav>"
             reasons = sorted({e["deferral_reason"] for e in partial
                               if str(PurePosixPath(e["roadmap"]).parent) == parent})
             warning = ("<aside class=\"notice\"><strong>Excluded research · outside reviewed catalogue.</strong> "
                        + " ".join(escape(r) for r in reasons) + "</aside>") if reasons else ""
+            credential_context = ""
+            if page_entries:
+                kinds = " · ".join(dict.fromkeys(
+                    experience.KIND_LABELS[e["credential_kind"]] for e in page_entries))
+                credential_context = (
+                    f'<aside class="credential-context"><strong>Credential type: {escape(kinds)}</strong>'
+                    '<p>Explore credential for the overview and issuer requirements. '
+                    'View recommended roadmap for this site\'s suggested learning order; '
+                    'it is not an issuer requirement or a guarantee of readiness.</p></aside>')
             page_entries = [e for e in entries if experience.folder(e) == parent]
             reader_award = ('<div class="reader-award">' + "".join(
                             f'<div><span class="reader-award-name">{escape(e["name"])}'
@@ -584,7 +597,7 @@ def build(root=ROOT, ref="HEAD"):
                             + '">Open badge case ↗</a></div>') if page_entries else ""
             body = f"""<main id="main" class="reader"><aside class="reader-sidebar"><a href="{posixpath.relpath('index.html', posixpath.dirname(routes[path]))}">← Back to library</a>
 <details class="reader-contents"><summary>On this page <span aria-hidden="true">+</span></summary><nav aria-label="On this page"><ol>{toc}</ol></nav></details>{reader_award}</aside>
-<article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{warning}{content}
+<article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{credential_context}{warning}{content}
 <p class="source-note">Source: <code>{escape(path)}</code> at <code>{snapshot.commit[:12]}</code>. Links without a destination point outside this publication's explicit scope or to an unavailable anchor.</p></article></main>"""
             generated[routes[path]] = shell(title, body, routes[path], snapshot.commit, tour_example).encode()
         for free_only in (False, True):

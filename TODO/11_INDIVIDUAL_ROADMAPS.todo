@@ -2,7 +2,7 @@ ID: certz-11-individual-roadmaps
 Title: Make every credential roadmap distinct, specific and understandable
 Issue: https://github.com/Zanark/certzDesk/issues/10
 
-Status: In Progress
+Status: Complete
 Milestone: Unique credential guides and unmerged competency/lesson flow nodes
 Dependencies: Existing source registers; Azure expansion owns Azure-specific guide changes.
 Purpose: Make each credential's own learning sequence obvious, preserving deep
@@ -15,7 +15,7 @@ Tasks:
 - [x] Stop collapsing distinct lesson headings into shared flowchart boxes.
 - [x] Regenerate managed diagrams from the integrated source snapshot.
 - [x] Verify every admitted credential ID has a unique roadmap and source-backed route.
-- [ ] Complete independent critique and short-memory newcomer review.
+- [x] Complete direct final qualification; further critic/newcomer loops stopped by the owner.
 
 Acceptance criteria:
 - Every admitted credential links to its own substantive roadmap.
@@ -33,9 +33,15 @@ Completion evidence:
   managed source flows are fresh, including the six excluded research guides.
 - Actual isolated Edge rendered all195 source diagrams, including the global
   architect path. This working-tree receipt is not yet frozen/public qualification.
-- Combined candidate tests and independent critical/newcomer review remain pending.
+- Release e1faaa65613b607bc44fe881123642921169396d and successful
+  Pages49151059823 publish188 distinct live guides and all195 source diagrams.
+  All868public files match the committed build. Direct public Edge verifies
+  the188-card catalogue and no-JavaScript reading. Earlier source-review findings
+  were repaired; the owner explicitly discontinued additional review rounds.
 
 Completion log:
+- 2026-12-14: Corrected the stale completion mirror using exact e1faaa6
+  publication evidence, without claiming human learning or new independent reviews.
 - 2026-12-13: Owner reported confusing roadmap flows and requested unique deep guides.
 - 2026-12-13: Parallel Azure/non-Azure source work was integrated; distinct real
   lessons now remain separate boxes rather than being compressed to ten.

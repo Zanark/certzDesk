@@ -1,5 +1,23 @@
 # Roadmap review record
 
+## December 14 source refresh and changed review policy
+
+The owner explicitly discontinued further critic/newcomer loops and prioritized
+direct implementation and publication. The release `e1faaa65613b607bc44fe881123642921169396d`
+already supersedes the pending-publication statements in the historical section
+below: exact Pages49151059823 succeeded and all868public files matched its build.
+Earlier findings were repaired; no subsequent independent clearance is inferred.
+
+The next artwork refresh adds16exact independently sourced references while
+preserving explicit shared tiers, original fallbacks and excluded research IDs.
+[The artwork coverage record](../site/badges/README.md#december-14-issuer-refresh)
+states actual page totals, the69unfinished child collections and the newly
+discovered automated-collection restriction. Those are material incompleteness
+boundaries, not a successful exhaustive badge crawl or a blanket artwork licence.
+Current UI qualification uses targeted automated checks and actual isolated
+browsers, not resumed review personas. A screenshot is presentation evidence,
+not proof that an issuer granted permission or a learner completed a credential.
+
 ## Expanded integration - pre-publication qualification
 
 Four separate implementation owners completed Azure content, non-Azure

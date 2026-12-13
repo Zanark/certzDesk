@@ -24,10 +24,17 @@ build; the footer identifies the actual deployed source.
 The [glass studio release record](docs/REVIEW.md#glass-studio-release---december-13-2026)
 records the published source, independent review and actual HTTPS checks.
 
-**A clearer certification studio:** the replacement blue logo and lighter
-typography accompany continuous centred roadmap arrows and help bubbles that
-stay above the search/filter panels. All matching cards remain visible without
-a "See more" step. The [individual-roadmap workstream](TODO/11_INDIVIDUAL_ROADMAPS.todo)
+**A clearer credential studio:** every card names its actual award type, and
+the visible type selector separates professional certifications from Applied
+Skills, skill/digital badges, course certificates and knowledge certificates.
+**Explore credential** opens the overview; **View recommended roadmap** opens
+this site's suggested learning order, not an issuer requirement or readiness
+guarantee. Stronger blue/aqua frosting, translucent panels and highlighted rims
+carry through navigation, filters, cards and case controls without blurring
+text or logos. Reduced-transparency and high-contrast fallbacks remain.
+Continuous centred roadmap arrows and help bubbles stay above the search/filter
+panels. All matching cards remain visible without a "See more" step.
+The [individual-roadmap workstream](TODO/11_INDIVIDUAL_ROADMAPS.todo)
 preserves credential-specific teaching: one real lesson per flow box, with
 direct section links and recurring revision.
 
@@ -46,6 +53,20 @@ The current source has19 cleared provider marks, including the unchanged
 official Azure-A icon under Microsoft's training/documentation-use terms.
 Seven cases retain plain company names while logo-use scope or authorization
 remains unresolved; no generated company-logo fallback is used.
+
+**Latest artwork refresh:** 16 additional exact issuer images now cover GitHub,
+Databricks, Snowflake, IAPP and OpenAI. Across the 188 live entries, 28 use named
+issuer/supplied references, 50 use clearly labelled shared Microsoft tiers and
+110 retain labelled original STUDY artwork. Certification status and credential
+type are independent of whether an issuer publishes a badge image.
+
+The [source-coverage ledger](site/badges/README.md#december-14-issuer-refresh)
+records the actual pages checked, not just first-page totals. Automated Credly
+collection stopped when its explicit permission requirement was discovered;
+69 technical-provider child collections remain unfinished and newly collected
+Credly files are held out of publication. Other issuer-use restrictions,
+edition mismatches and unavailable image endpoints remain explicit.
+This update does not claim that every requested badge or page is cleared.
 
 **Prefer boxes and arrows?** Open the live
 [visual architect learning flow](https://zanark.github.io/certzDesk/read/ARCHITECT_PATH.html#the-route-in-one-picture)
@@ -77,25 +98,39 @@ that every credential's artwork is ready for public display. See the
 [artwork source and permission ledger](site/badges/README.md).
 
 <details>
-<summary>Current studio and provider cases — reviewed-source captures</summary>
+<summary>Current issuer-refresh studio — actual desktop/mobile, light/dark captures</summary>
 
-![Current lighter blue certification studio with the replacement logo](docs/images/expanded-studio-library.png)
+Actual Edge captures of the local source build, not mockups or a claim that the
+screenshots were taken on the public deployment. Desktop library views show
+the first row of the Azure fundamentals filter; mobile views focus on AZ-900.
+Filters intentionally narrow the screenshots, not the complete default library.
+Award types, status, prices and the two different exploration links stay visible.
 
-Actual reviewed-source browser capture:188 cards are available without a
-"See more" step. Shared Microsoft artwork and original STUDY fallback labels
-remain distinct; the screenshot shows the beginning of the complete library.
+| Desktop · light | Desktop · dark |
+| --- | --- |
+| ![Frosted light library with explicit award types and separate credential and roadmap links](docs/images/issuer-refresh-library-desktop-light.png) | ![The same filtered credential library in dark frosted glass](docs/images/issuer-refresh-library-desktop-dark.png) |
 
-![Azure case with its unchanged official Azure-A header and fifty demonstration pins](docs/images/expanded-azure-tutorial-case.png)
+| Mobile · light | Mobile · dark |
+| --- | --- |
+| ![Mobile light library filtered to the Azure Fundamentals professional certification](docs/images/issuer-refresh-library-mobile-light.png) | ![Mobile dark library with a visible credential-type selector and the AZ-900 overview and roadmap links](docs/images/issuer-refresh-library-mobile-dark.png) |
 
-Actual memory-only Azure demonstration: all50 slots are selected to show the
-filled case. The official header icon is unchanged; these are not earned
-credentials and the demonstration saves nothing.
+Fresh-browser provider cases below are empty: no earned credentials are
+fabricated. The captures show actual scrolled case headers and frosted controls.
+Logo colours are unchanged. Dark marks use case-tinted contrast surfaces;
+Google retains its brand-required white background and clear space.
 
-![Current AWS provider case with its supplied company mark and empty credential recesses](docs/images/expanded-aws-empty-case.png)
+| Cases · desktop light | Cases · desktop dark |
+| --- | --- |
+| ![Provider case headers and translucent collection controls in light mode](docs/images/issuer-refresh-cases-desktop-light.png) | ![Provider case headers and translucent collection controls in dark mode](docs/images/issuer-refresh-cases-desktop-dark.png) |
 
-Actual fresh-browser state: the ten AWS slots remain empty until explicitly
-recorded as earned. Their recess silhouettes match the available reference
-artwork or labelled original fallback; this is not a fabricated completed case.
+| Cases · mobile light | Cases · mobile dark |
+| --- | --- |
+| ![Mobile light provider cases with intentional company-logo contrast surfaces](docs/images/issuer-refresh-cases-mobile-light.png) | ![Mobile dark provider cases with unchanged company marks](docs/images/issuer-refresh-cases-mobile-dark.png) |
+
+![First row of the GitHub-filtered dark library with named issuer artwork](docs/images/issuer-refresh-github-desktop-dark.png)
+
+The GitHub view is another actual filtered first-row capture; artwork is not a
+record that the viewer earned a credential.
 
 </details>
 

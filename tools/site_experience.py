@@ -8,6 +8,15 @@ import textwrap
 from urllib.parse import urlsplit
 
 
+KIND_LABELS = {
+    "professional_certification": "Professional certification",
+    "applied_skills": "Applied Skills",
+    "digital_badge": "Skill / digital badge",
+    "course_certificate": "Course certificate",
+    "knowledge_certificate": "Exam-based knowledge certificate",
+}
+
+
 def esc(value):
     return html.escape(str(value), quote=True)
 
@@ -70,7 +79,7 @@ def card(entry, catalogue, rates, artworks, provider_key, partial=False):
                   else catalogue.GROUPS[category])
     fields = (
         ("Why this route", entry["architect_role"]),
-        ("Award type", catalogue.KINDS[entry["credential_kind"]]),
+        ("Award type", KIND_LABELS[entry["credential_kind"]]),
         ("Fee basis", price.get("basis") or "Not verified / deferred"),
         ("Mandatory extras & runtime", entry["additional_costs"]),
         ("Eligibility, fees & waiver conditions", entry["waiver_summary"]),
@@ -104,6 +113,7 @@ def card(entry, catalogue, rates, artworks, provider_key, partial=False):
     search = " ".join(str(entry.get(k, "")) for k in (
         "name", "provider", "architect_role", "credential_kind", "status", "id", "exam"))
     search += " " + folder(entry) + " " + provider_key(entry)
+    search += " " + KIND_LABELS[entry["credential_kind"]]
     code = ("Applied Skills" if entry.get("credential_kind") == "applied_skills"
             else entry.get("exam") or PurePosixPath(folder(entry)).name)
     fee_basis = price.get("basis") or "Fee basis not verified / deferred"
@@ -118,15 +128,18 @@ data-search="{esc(search.lower())}" data-provider="{esc(provider_key(entry))}"
 data-kind="{esc(entry['credential_kind'])}" data-cost="{esc(category)}" data-status="{esc(status)}"
 data-title="{esc(entry['name'])}" data-code="{esc(code)}" data-exam="{esc(entry.get('exam') or '')}">
 <div class="card-top"><span class="issuer-label">{esc(provider_key(entry))}</span><span class="badge">{esc(cost_label)}</span></div>
-<a class="sticker-stage" href="{esc(reader(folder(entry) + '/ROADMAP.md'))}#visual-roadmap"
-aria-label="Open {esc(entry['name'])} visual roadmap">{badge(entry, artworks)}</a>
+<a class="sticker-stage" href="{esc(reader(entry['roadmap']))}"
+aria-label="Explore credential: {esc(entry['name'])}">{badge(entry, artworks)}</a>
 <div class="card-identity"><span class="credential-code">{esc(code)}</span>
 <h3><a href="{esc(reader(entry['roadmap']))}">{esc(entry['name'])}</a></h3>
+<span class="credential-kind">{esc(KIND_LABELS[entry['credential_kind']])}</span>
 <span class="credential-status status-{esc(status)}">{esc(status)}</span></div>
 {reason}<p class="fee">{esc(original)}<span>{esc(converted)}</span><span class="fee-basis">{esc(fee_basis)}</span></p>
 <details class="card-more"><summary>Costs, conditions & prerequisites <span aria-hidden="true">+</span></summary>
 <dl>{details}</dl><p><a href="{esc(entry['official_url'])}">Official issuer page ↗</a>{fee_source}</p></details>
-<div class="card-bottom"><a class="open-route" href="{esc(reader(folder(entry) + '/ROADMAP.md'))}#visual-roadmap">View roadmap <span aria-hidden="true">↗</span></a>
+<div class="card-bottom"><div class="credential-actions">
+<a class="explore-credential" href="{esc(reader(entry['roadmap']))}">Explore credential <span aria-hidden="true">↗</span></a>
+<a class="open-route" href="{esc(reader(folder(entry) + '/ROADMAP.md'))}#visual-roadmap">View recommended roadmap <span aria-hidden="true">↗</span></a></div>
 {'' if partial else award_control(entry)}</div></article>"""
 
 
@@ -137,8 +150,9 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
     def options(values):
         return "".join(f'<option value="{esc(k)}">{esc(v)}</option>' for k, v in values)
     provider_options = options((p, p) for p in providers)
-    kind_options = options((k, v) for k, v in catalogue.KINDS.items()
+    kind_options = options((k, v) for k, v in KIND_LABELS.items()
                            if any(e["credential_kind"] == k for e in selected))
+    professional_count = sum(e["credential_kind"] == "professional_certification" for e in selected)
     cost_options = options((k, v) for k, v in catalogue.GROUPS.items()
                            if any(e["free_status"] == k for e in selected))
     states = sorted({e["status"] for e in selected})
@@ -161,7 +175,7 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
             '<div class="card-grid">' + "".join(
                 card(e, catalogue, fx["units_per_eur"], artworks, provider_key, True)
                 for e in partial) + '</div></details>')
-    hero_title = "Good skills. Zero award fees." if free_only else "Your certification desk."
+    hero_title = "Good skills. Zero award fees." if free_only else "Your credential desk."
     hero_copy = "Standing-free assessment + issuance. Not trials or promised scholarships." if free_only else "Find a credential. Follow its path. Keep what you earn."
     return f"""<main id="main" class="studio-main">
 <section class="hero studio-hero" data-tour="welcome"><div><span class="eyebrow">CLOUD / AI / ARCHITECTURE</span>
@@ -174,10 +188,14 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
 <aside class="free-callout free-mini" data-tour="free"><a href="free.html"><span class="free-spark" aria-hidden="true">✦</span> {free_count} genuinely FREE credentials <span aria-hidden="true">↗</span></a>
 <details class="context-help"><summary aria-label="What does FREE include?" title="What FREE includes">i</summary><p>FREE means no mandatory assessment or issuance fee under the dated standing programme. Runtime, optional subscriptions and future prices are separate. A collection tick is self-reported, not issuer verification.</p></details></aside>
 <section class="library" aria-labelledby="library-title"><div class="section-heading"><h2 id="library-title">{'The free shelf' if free_only else 'Find your next route'}</h2><button class="quiet-button" type="button" data-tour-open hidden>Show me around ↗</button></div>
-<form class="filters" hidden role="search" aria-label="Filter credentials"><label class="search-label"><span>Search certifications</span><input type="search" name="q" placeholder="AZ-900, cloud architect, AI…" autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
+<div class="credential-guide" id="credential-types"><p><strong>Not every credential is a professional certification.</strong>
+Professional certifications: {professional_count}. Other credential types: {len(selected) - professional_count}.
+Applied Skills assess a focused practical task; skill / digital badges, course certificates and exam-based knowledge certificates are separate award types, not equivalent professional certifications. Check each issuer's requirements.</p>
+<p><strong>Explore credential</strong> opens its overview. <strong>View recommended roadmap</strong> opens this site's suggested learning order, not an issuer requirement or guarantee of readiness.</p></div>
+<form class="filters" hidden role="search" aria-label="Filter credentials"><label class="search-label"><span>Search credentials</span><input type="search" name="q" placeholder="AZ-900, cloud architect, AI…" autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
+<label class="credential-type-filter">Credential type<select name="kind" aria-describedby="credential-types"><option value="">All credential types</option>{kind_options}</select></label>
 <details class="filter-disclosure"><summary>Filters <span aria-hidden="true">⌄</span></summary><div class="filter-fields">
 <label>Provider<select name="provider"><option value="">All providers</option>{provider_options}</select></label>
-<label>Credential type<select name="kind"><option value="">All types</option>{kind_options}</select></label>
 <label>Cost<select name="cost"><option value="">All listed costs</option>{cost_options}</select></label>
 <label>Status<select name="status"><option value="">All statuses</option>{status_options}</select></label>
 <label>Order<select name="sort"><option value="">Free first</option><option value="name">Name A–Z</option><option value="provider">Provider</option></select></label></div></details><button type="reset">Reset</button>

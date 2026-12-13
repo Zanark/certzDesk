@@ -10,6 +10,7 @@ import shutil
 import stat
 import subprocess
 import time
+from types import SimpleNamespace
 import unittest
 from urllib.parse import unquote, urlsplit
 import uuid
@@ -219,6 +220,29 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn(candidate_reason, self.text())
         self.assertIn(candidate_reason, self.text("read/Example/partial-three/README.html"))
         self.assertNotIn("partial-one", self.text("free.html"))
+
+    def test_credential_types_are_visible_and_exploration_has_distinct_destinations(self):
+        main = self.text()
+        self.assertIn("Not every credential is a professional certification.", main)
+        self.assertLess(main.index('name="kind"'), main.index('class="filter-disclosure"'))
+        self.assertEqual(main.count('name="kind"'), 1)
+        self.assertIn("Professional certifications: 5. Other credential types: 1.", main)
+        for kind, label in site.experience.KIND_LABELS.items():
+            with self.subTest(kind=kind):
+                entry = {**self.entries[0], "credential_kind": kind}
+                rendered = site.experience.card(
+                    entry, SimpleNamespace(fee_cells=lambda *_args: ("USD 0", "INR 0")), {},
+                    site.Snapshot(self.fixture, self.commit).json("data/badge-artwork.json"),
+                    site.cases.provider_key)
+                self.assertIn(f'data-kind="{kind}"', rendered)
+                self.assertIn(f'<span class="credential-kind">{label}</span>', rendered)
+                self.assertIn('href="read/Example/free/README.html">Explore credential', rendered)
+                self.assertIn('href="read/Example/free/ROADMAP.html#visual-roadmap">View recommended roadmap', rendered)
+                self.assertIn('class="sticker-stage" href="read/Example/free/README.html"', rendered)
+        reader = self.text("read/Example/azure/README.html")
+        self.assertIn("Credential type: Professional certification", reader)
+        self.assertIn('href="ROADMAP.html#visual-roadmap">View recommended roadmap', reader)
+        self.assertIn("not an issuer requirement", reader)
 
     def test_committed_ref_excludes_dirty_ignored_private_and_unreleased(self):
         self.assertEqual(self.report["commit"], self.commit)

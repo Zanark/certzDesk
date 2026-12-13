@@ -1,8 +1,54 @@
 # The certzDesk documentation notebook
 
-Newest entries first. This story covers the December 12-13, 2026 library and website
+Newest entries first. This story covers the December 12-14, 2026 library and website
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
+
+## 2026-12-14 - The badge directory was not the finish line
+
+The owner asked for the actual images behind a long list of issuer directories,
+then made the hidden requirement explicit: check every page, not just the first
+screen. Independent workers took disjoint provider groups while another repaired
+the distinction between exploring a credential and opening its recommended
+roadmap. This was parallel implementation, not another queue of critic and
+beginner review gates; the owner had explicitly stopped those.
+
+Pagination produced substantial evidence: IBM alone returned61pages, Linux
+Foundation42 and RedHat13. The original Google and Microsoft contact sheets had
+not been equivalent research: Google's used prior local downloads, while
+Microsoft's traversed its two current pages. This pass records that difference,
+actual terminal pages and duplicate IDs rather than smoothing them into one
+claim of completeness. Microsoft Learn separately returned76certification
+cards over three pages.
+
+The research also found a boundary that image download counts could not solve.
+Credly explicitly prohibits automated collection without written permission.
+Further collection stopped, leaving69technical-provider child collections
+unfinished. Newly acquired Credly candidates stayed out of publication. A real
+image with the right title was not silently upgraded into permission. AWS and
+ISC2 issuer restrictions, Oracle edition mismatches and an ISACA image endpoint
+returning403 remained distinct reasons for keeping existing fallbacks.
+Sixteen independently sourced references were selected for GitHub, Databricks,
+Snowflake, IAPP and OpenAI; source research and selected runtime artwork are
+separate ledgers.
+
+Meanwhile a tiny NVIDIA screenshot explained a much simpler visual complaint:
+the white rectangle was the website's logo plaque, not part of that SVG.
+The owner rejected the backing, then asked for stronger frosted glass and
+fresh README screenshots before returning. Those are presentation requirements,
+not permission to recolour corporate marks or mistake course badges for
+professional certifications.
+
+## 2026-12-14 - Ship instead of reviewing the review
+
+The owner stopped further critic/newcomer cycles and requested immediate
+deployment. The188-guide source reached public main as e1faaa6 after a real
+CI failure was fixed: provenance tests legitimately read an older artwork
+blob, so the pinned checkout needed full history rather than a weaker test.
+Exact Pages49151059823 succeeded, all868public files matched the committed
+build, and actual public Edge confirmed the expanded catalogue and case
+geometry. Further independent review was not claimed, and tests were not
+presented as human design acceptance.
 
 ## 2026-12-13 late evening - The second pair of eyes found a fake destination
 

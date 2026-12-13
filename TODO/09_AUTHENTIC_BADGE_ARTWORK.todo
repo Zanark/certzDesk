@@ -13,6 +13,8 @@ as explicitly labelled fallbacks where credential artwork cannot be displayed.
 Tasks:
 - [x] Research all160 manifest records, including the six excluded research dispositions.
 - [ ] Map original issuer/designated-platform badge artwork by stable credential ID.
+- [x] Add sixteen exact non-Credly issuer images with per-ID provenance.
+- [ ] Finish restricted collection traversal only after applicable written permission or authorized exports.
 - [x] Use the owner's selected official Microsoft Learn tier artwork with actual page bindings.
 - [x] Restore the original created designs as clearly labelled unavailable-art fallbacks.
 - [x] Record separate identity, source, image, reuse/attribution and unresolved dispositions.
@@ -45,6 +47,16 @@ Acceptance criteria:
 - No books, purchases, accounts, private recipient data or private context publication.
 
 Completion evidence:
+- December14source refresh selects16new exact images: GitHub5, Databricks5,
+  Snowflake4, IAPP1 and OpenAI1. Current188live entries contain28named/supplied
+  references,50shared Microsoft references and110labelled STUDY fallbacks.
+  The194-ID registry also retains6excluded research records;168selected assets
+  include19provider marks. Newly acquired Credly candidates remain review-only.
+- Actual root-page receipts cover Microsoft2/AWS5/Google5/IBM61/Linux42/Cisco11/
+  RedHat13pages plus the other documented issuers. Credly's explicit automated
+  acquisition restriction stopped further collection;69technical child collections
+  remain unfinished. HashiCorp404 is not an empty-issuer claim. All-link completion
+  and general reuse permission are not asserted; see site/badges/README.md.
 - Expanded integration reconciles all194 records, with62 reference records
   (including50 accurately shared Microsoft references),132 original fallback
   records/126 live fallbacks and167 distinct registry-selected image assets.
@@ -104,6 +116,9 @@ Completion evidence:
   safe-partial publication is not full completion or human design acceptance.
 
 Completion log:
+- 2026-12-14: Parallel source owners produced exact-page receipts and matched
+  assets; parent integrated the independently sourced reference subset and retained acquisition,
+  issuer-use, edition and endpoint blockers. No critic/newcomer loops resumed.
 - 2026-12-13: Corrective issue8 and its existing Project21 item were created and
   independently read back. Prior seven completed issue/items remain unchanged.
 - 2026-12-13: Three independent source-research partitions cover all160 records.
