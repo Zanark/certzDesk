@@ -12,8 +12,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,14 +26,21 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
-    R02["Verified blueprint-domain route<br/>1. Source and land data"]
-    R03["2. Transform, replicate and share<br/>3. Near-real-time state and scheduling"]
-    R04["4. Scalable compute and diagnostics<br/>5. Storage and data protection (14%)"]
-    R05["6. Governance and operational accountability (14%)<br/>Worked scenario: trace the mechanism"]
-    R06["Changed-condition retry<br/>Questions — attempt before the answer boundary"]
-    R07["Explained answers<br/>No-spend practice and a useful readiness record"]
-    R08["Revision and cross-roadmap handoff"]
+    R01["0. Start here, or rebuild forgotten prerequisites"]
+    R02["Route picture"]
+    R03["Verified blueprint-domain route"]
+    R04["1. Source and land data"]
+    R05["2. Transform, replicate and share"]
+    R06["3. Near-real-time state and scheduling"]
+    R07["4. Scalable compute and diagnostics"]
+    R08["5. Storage and data protection (14%)"]
+    R09["6. Governance and operational accountability (14%)"]
+    R10["Worked scenario: trace the mechanism"]
+    R11["Changed-condition retry"]
+    R12["Questions — attempt before the answer boundary"]
+    R13["Explained answers"]
+    R14["No-spend practice and a useful readiness record"]
+    R15["Revision and cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -45,18 +52,32 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
-    click R02 "#verified-blueprint-domain-route"
-    click R03 "#2-transform-replicate-and-share"
-    click R04 "#4-scalable-compute-and-diagnostics"
-    click R05 "#6-governance-and-operational-accountability-14"
-    click R06 "#changed-condition-retry"
-    click R07 "#explained-answers"
-    click R08 "#revision-and-cross-roadmap-handoff"
+    click R02 "#route-picture"
+    click R03 "#verified-blueprint-domain-route"
+    click R04 "#1-source-and-land-data"
+    click R05 "#2-transform-replicate-and-share"
+    click R06 "#3-near-real-time-state-and-scheduling"
+    click R07 "#4-scalable-compute-and-diagnostics"
+    click R08 "#5-storage-and-data-protection-14"
+    click R09 "#6-governance-and-operational-accountability-14"
+    click R10 "#worked-scenario-trace-the-mechanism"
+    click R11 "#changed-condition-retry"
+    click R12 "#questions--attempt-before-the-answer-boundary"
+    click R13 "#explained-answers"
+    click R14 "#no-spend-practice-and-a-useful-readiness-record"
+    click R15 "#revision-and-cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**

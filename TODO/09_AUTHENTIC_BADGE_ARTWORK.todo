@@ -5,39 +5,65 @@ Issue: https://github.com/Zanark/certzDesk/issues/8
 Status: In Progress
 Milestone: Authentic artwork and precisely fitted cases on verified GitHub Pages
 Dependencies: Existing reviewed catalogue and workstream08 studio implementation.
-Purpose: Replace invented credential emblems and case-logo plaques with verified
-issuer-specific artwork, preserve each real badge silhouette in its recess,
-and make every matching credential visible without a Show more button.
+Purpose: Prefer verified issuer-specific artwork and actual provider marks,
+preserve each displayed badge silhouette in its recess, and keep all matches
+visible. The owner's latest decision restores original STUDY illustrations only
+as explicitly labelled fallbacks where credential artwork cannot be displayed.
 
 Tasks:
-- [ ] Research all160 manifest records, including the six excluded research dispositions.
+- [x] Research all160 manifest records, including the six excluded research dispositions.
 - [ ] Map original issuer/designated-platform badge artwork by stable credential ID.
+- [x] Use the owner's selected official Microsoft Learn tier artwork with actual page bindings.
+- [x] Restore the original created designs as clearly labelled unavailable-art fallbacks.
 - [x] Record separate identity, source, image, reuse/attribution and unresolved dispositions.
 - [ ] Use actual company/provider logos on case headers, including the supplied AWS reference.
-- [ ] Derive the fitted recess from the same silhouette and aligned bounds as its badge.
+- [x] Derive each released badge's fitted recess from the same silhouette and aligned bounds.
 - [x] Remove JavaScript card batching while preserving filters, ordering and first-click caching.
 - [x] Remove generated Show more markup and update all directly affected tutorial/help copy.
-- [ ] Complete critical and short-memory newcomer review and repair blocking findings.
-- [ ] Update README, artwork evidence, development story and exact issue/Project mirrors.
-- [ ] Commit/push coherent verified milestones; verify the exact Pages release and public bytes.
+- [x] Complete bounded safe-partial critical/newcomer review and repair blocking findings.
+- [x] Update README, artwork evidence, development story and exact issue/Project mirrors.
+- [x] Commit/push coherent verified milestones; verify the exact Pages release and public bytes.
 
 Acceptance criteria:
-- No invented STUDY emblem, generic certification tier or company logo substitutes
-  for an exact credential badge. Missing/unverified artwork is explicitly identified.
+- Available issuer/supplied artwork takes priority. Only unavailable credential art
+  uses the owner-requested original STUDY fallback, labelled as non-issuer artwork.
+  Fallback display does not resolve its underlying issuer identity/permission gaps.
+- Shared official Microsoft tier artwork is accepted by the owner's latest
+  direction; identify it as shared tier art, not a unique named credential badge.
+  Fabricated company marks are not substitutes for actual provider logos.
 - Each released badge maps to its exact credential ID, even when guides are shared.
 - Public artwork records expose original provenance and applicable attribution;
   public accessibility alone is not asserted as reuse permission.
 - A badge and its recess share the same silhouette, aspect ratio and placement.
 - Actual provider marks replace invented typographic case icons.
-- All154 reviewed cards are visible initially and all filtered matches remain visible.
+- All188 catalogue cards are visible initially and all filtered matches remain visible.
 - Filtering/reset/URL/keyboard behavior and the first focused-search click are retained.
 - Tutorial demonstration remains memory-only; protected achievement storage is unchanged.
-- Six excluded records remain excluded; catalogue admission and pricing are unchanged.
+- Six excluded records remain excluded; Azure expansion is separately reviewed
+  in workstream10 and Azure pricing remains explicitly deferred.
 - Agent/browser qualification, source identity, publication and human acceptance remain distinct.
 - No books, purchases, accounts, private recipient data or private context publication.
 
 Completion evidence:
-- The first artwork handoff records all 160 IDs and visually inspected 110
+- Expanded integration reconciles all194 records, with62 reference records
+  (including50 accurately shared Microsoft references),132 original fallback
+  records/126 live fallbacks and167 distinct registry-selected image assets.
+  Parent's immutable1d974c7 browser checks all188 matching art/recess bounds and
+  exact source/fallback labels. This does not close underlying source/rights gaps.
+- The initial expanded runtime critic/newcomer cleared1d974c7; separate Azure
+  reviewers found real readiness/recovery defects and those four source
+  roadmaps were repaired. Fresh final review/publication remains pending.
+- Eight provider-mark gaps remain explicit at that checkpoint. Genuine
+  company marks take precedence; original fallback permission applies only
+  to credential illustrations, never invented company logos.
+- A later bounded correction adds unchanged official Azure-A artwork under
+  Microsoft's express training/documentation-use terms:19 actual marks and168
+  selected assets. Seven company marks remain blocked/unresolved: IBM SkillsBuild,
+  Oracle, CSA, FinOps Foundation, IAPP, ISACA and The Open Group. Additional
+  first-party asset/usage research does not create missing publication consent.
+  The pending final release must retain plain names and this workstream's
+  In Progress state rather than fabricate company logos or claim full clearance.
+- The final artwork handoff records all 160 IDs and visually inspected 112
   original image files. These are bounded source dispositions and file counts,
   not 160 cleared badge identities or permission to redistribute the originals.
 - ID-aware validation and shared-alpha recess/enamel rendering passed 43
@@ -55,13 +81,27 @@ Completion evidence:
   12,993,620bytes match, after one narrowly rechecked initialHTTP503.
 - Actual public Edge159 passed154initial cards at1440/390/320,57Google-family
   and16Azure matches, FREE46, first focusedAZ400link, reset/history and noJS.
-  Artwork/case approval and full corrective completion remain pending.
+  That qualification was browsing-only; later artwork evidence follows below.
 - Issue8 is OPEN, with exact source-body and actual Project21 In Progress
   membership read back using the approved account. No duplicate Project was created.
 - Owner supplied actual AZ400 artwork and rejected the invented study marker.
 - Owner explicitly required a badge-shaped indent and the actual AWS/company logo.
 - Focused Node regression passes154initial cards,77provider matches, reset and
-  unchanged-filter caching. Integration/artwork/publication gates remain pending.
+  unchanged-filter caching.
+- Critic and short-memory newcomer cleared corrected immutable f73c342 after
+  unused-inline-style/CSP and incorrect AZ400 source-link repairs. Supplied-image
+  links identify credentials without claiming image-download provenance.
+- Exact reviewed tree14d03bf6 became normally pushed6626d5c. Fresh Windows
+  qualification passed61Python tests, the included Node suites, offline artwork
+  checks and158fresh flows. The newcomer completed12steps at390x430 without saves.
+- Exact Pages49137472895 succeeded for6626d5c. All618public files/
+  12,803,721bytes match; two initialHTTP503s were narrowly rechecked and retained.
+- Exact public Edge159 passed154initial cards at1440/390/320, Google57/Azure16/
+  FREE46, focusedAZ400navigation,26cases/18logos/twelve aligned silhouettes and
+  memory-only demo isolation. Subsequent run had no observed errors; an initial
+  image-request failure is retained in the release record, not silently erased.
+- Remaining142reviewed-art/eight-logo gaps keep this workstream In Progress;
+  safe-partial publication is not full completion or human design acceptance.
 
 Completion log:
 - 2026-12-13: Corrective issue8 and its existing Project21 item were created and
@@ -70,4 +110,14 @@ Completion log:
   A separate asset/renderer owner implements ID-aware artwork and fitted cases.
   The parent owns full-library behavior, integration, documentation and release.
 - 2026-12-13: The all-visible browsing correction843fc62 is public. The
-  authentic-artwork correction remains uncommitted and is not claimed complete.
+  authentic-artwork correction was still pending at that earlier milestone.
+- 2026-12-13: Safe-partial artwork correction6626d5c is committed, pushed and
+  public, with actual README case captures and exact source/review/byte evidence.
+  Full artwork and remaining company-logo coverage are still unresolved.
+- 2026-12-13: The owner explicitly requested the previously created design whenever
+  a badge's artwork is unavailable. This supersedes the earlier no-fallback rule
+  for credential illustrations only; it does not authorize invented company logos.
+- 2026-12-13: Four supplied badge sheets are being matched to existing credentials.
+  The latest direction selects official Microsoft Learn Fundamentals/Associate
+  and corresponding tier SVGs from the credential browser. Shared official tier
+  artwork is now acceptable, with accurate source and scope labels.

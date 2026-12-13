@@ -4,8 +4,8 @@
 
 **Blueprint inspected 2026-12-12:** [SOA-C03](https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html). Active credential / published exam route.
 Weights below refer to the inspected standard content blueprint, not a guarantee of
-the number of questions on any form or beta. Google weights are approximate; rounded
-totals need not equal 100%. Provider material can change.
+the number of questions on any form or beta. AWS domain weights describe scored
+content, not a raw passing percentage. Provider material can change.
 
 
 **Version/availability caution:** SOA-C03 awards CloudOps Engineer - Associate. This replaces the old SysOps Administrator naming for new earners; existing SysOps holders are not retroactively renamed. The official guide URL still contains sysops-administrator-associate-03: that is not evidence that the credential's current name is SysOps.
@@ -18,8 +18,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -32,14 +32,22 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Start here: ten-minute local refresher<br/>Prerequisites rebuilt for this role"]
-    R02["Prerequisite recovery — supplied mechanism, not assumed memory<br/>How to study a stage without mistaking reading for learning"]
-    R03["Blueprint-to-learning map<br/>Stage 1 — Monitoring, Logging, Analysis, Remediation, and Performance Optimization"]
-    R04["Stage 2 — Reliability and Business Continuity<br/>Stage 3 — Deployment, Provisioning, and Automation"]
-    R05["Stage 4 — Security and Compliance<br/>Stage 5 — Networking and Content Delivery"]
-    R06["Worked case — decisions in sequence<br/>Supplied mechanism fixture — cumulative case and explained results"]
-    R07["Practice questions with explained answers<br/>Revision, retention and readiness"]
-    R08["Optional no-spend practice and stop conditions<br/>Cross-roadmap handoff"]
+    R01["Start here: ten-minute local refresher"]
+    R02["Prerequisites rebuilt for this role"]
+    R03["Prerequisite recovery — supplied mechanism, not assumed memory"]
+    R04["How to study a stage without mistaking reading for learning"]
+    R05["Blueprint-to-learning map"]
+    R06["Stage 1 — Monitoring, Logging, Analysis, Remediation, and Performance Optimization"]
+    R07["Stage 2 — Reliability and Business Continuity"]
+    R08["Stage 3 — Deployment, Provisioning, and Automation"]
+    R09["Stage 4 — Security and Compliance"]
+    R10["Stage 5 — Networking and Content Delivery"]
+    R11["Worked case — decisions in sequence"]
+    R12["Supplied mechanism fixture — cumulative case and explained results"]
+    R13["Practice questions with explained answers"]
+    R14["Revision, retention and readiness"]
+    R15["Optional no-spend practice and stop conditions"]
+    R16["Cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -51,18 +59,34 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#start-here-ten-minute-local-refresher"
-    click R02 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
-    click R03 "#blueprint-to-learning-map"
-    click R04 "#stage-2--reliability-and-business-continuity"
-    click R05 "#stage-4--security-and-compliance"
-    click R06 "#worked-case--decisions-in-sequence"
-    click R07 "#practice-questions-with-explained-answers"
-    click R08 "#optional-no-spend-practice-and-stop-conditions"
+    click R02 "#prerequisites-rebuilt-for-this-role"
+    click R03 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
+    click R04 "#how-to-study-a-stage-without-mistaking-reading-for-learning"
+    click R05 "#blueprint-to-learning-map"
+    click R06 "#stage-1--monitoring-logging-analysis-remediation-and-performance-optimization"
+    click R07 "#stage-2--reliability-and-business-continuity"
+    click R08 "#stage-3--deployment-provisioning-and-automation"
+    click R09 "#stage-4--security-and-compliance"
+    click R10 "#stage-5--networking-and-content-delivery"
+    click R11 "#worked-case--decisions-in-sequence"
+    click R12 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
+    click R13 "#practice-questions-with-explained-answers"
+    click R14 "#revision-retention-and-readiness"
+    click R15 "#optional-no-spend-practice-and-stop-conditions"
+    click R16 "#cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**
@@ -464,6 +488,20 @@ Use official sample questions to learn format; never use exam dumps. These are p
 self-checks, **not an official passing threshold or proof of mastery**.
 
 ## Optional no-spend practice and stop conditions
+
+### SOA-C03 award check — show operational verification, not just a green change
+
+The [SOA-C03 guide](https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html),
+re-read 2026-12-13, names **CloudOps Engineer - Associate** despite its legacy
+`sysops-administrator` URL and reports a **720 minimum scaled score**, not 72%.
+
+Rebuild a failure timeline linking monitoring/remediation, continuity,
+provisioning automation, security and network/content delivery. Change a
+successful restore job into a service with missing application records:
+job completion no longer proves recovery. Check the restored data and request
+path against the stated RTO/RPO instead of merely acknowledging the alarm.
+Fictional timestamps are not measured recovery, and this guide is not evidence
+of an executed CloudOps task or earned certification.
 
 The paper exercises are sufficient for this document's first pass: invent five records,
 three users and two failure events. Trace the expected result manually. If an appropriate

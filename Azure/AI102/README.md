@@ -1,8 +1,14 @@
-# AI-102 learning archive → AI-103 beginner roadmap
+# Historical Azure AI engineering — AI-102 archive
+
+**Canonical-route update, 2026-12-13:** AI102 remains the historical learning
+archive, including earlier transition material. The current credential now has
+its own [AI-103 folder](../AI103/README.md), [unique competency sequence](../AI103/ROADMAP.md)
+and [official objective map](../AI103/SOURCES.md). Old AI102 links remain valid
+historical references, not the canonical current credential path.
 
 > **AI-102 retired on June 30, 2026. Do not book AI-102.** Its historical Azure AI Engineer Associate material remains useful for learning, but the current replacement is **AI-103: Developing AI Apps and Agents on Azure**, leading to **Microsoft Certified: Azure AI Apps and Agents Developer Associate**. Microsoft explicitly identifies the replacement in its certification announcement, not merely a course listing. Checked **2026-12-12**. [S01–S04](SOURCES.md#certification-and-transition)
 
-The folder is `Azure\AI102`: the user confirmed that the original `AI012` name was a typo. It deliberately keeps the requested AI-102 subject while explaining the current route. Neither an old credential nor completing these notes automatically awards AI-103.
+The folder is `Azure\AI102`: the user confirmed that the original `AI012` name was a typo. It preserves the requested historical AI-102 subject and dated transition notes. The current route belongs to [Azure\AI103](../AI103/README.md), not this folder. Neither an old credential nor completing these notes automatically awards AI-103.
 
 ## Start here: your first 25 minutes
 
@@ -15,7 +21,7 @@ The folder is `Azure\AI102`: the user confirmed that the original `AI012` name w
 
 - **New to everything:** Stages 0–12 in order, then the readiness gate.
 - **Interested in the requested historical AI-102 syllabus:** do the common stages plus [the historical service workshop](ROADMAP.md#stage-10---historical-ai-102-service-workshop), then track evidence against the separate [106-bullet historical AI-102 map](ROADMAP.md#historical-ai-102-objective-map). This is an archive-learning route, not preparation to sit the retired exam.
-- **Preparing for today's credential:** common stages, especially Stages 3–9 and 11–12, then the [64-bullet AI-103 coverage map](ROADMAP.md#current-ai-103-objective-map). Stage 10 supplies legacy context, not a substitute for the current objectives.
+- **Preparing for today's credential:** follow the separate [AI-103 route](../AI103/README.md); revisit this archive's common stages if its beginner Python/AI bridge is needed. Stage 10 supplies legacy context, not a substitute for current objectives.
 - **No cloud access or budget:** use every paper/mock alternative. These teach reasoning, but **do not claim deployment, SDK, or service-operating experience**. Complete the cloud-specific evidence later if pursuing role readiness.
 
 ## Reading order

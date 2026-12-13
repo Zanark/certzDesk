@@ -72,12 +72,12 @@ another region or treat a similarly named replacement as the same syllabus.
 Azure pricing is the owner's explicit exception for this pass. It must remain
 marked deferred, never silently estimated or labelled free.
 
-## Published scope and explicit deferrals
+## Catalogue scope and explicit deferrals
 
-At the December 13, 2026 cutoff, the reviewed catalogue contains 154
-credential/historical-exam entries in 152 distinct credential folders. It includes 46
+At the December 13, 2026 cutoff, the catalogue contains 188
+credential/historical-exam entries in 188 distinct credential folders. It includes 46
 standing-free assessment/issuance routes, three conditional routes,
-81 paid entries, eight unverified-price entries, and 16 Azure pricing-deferred
+81 paid entries, eight unverified-price entries, and 50 Azure-family pricing-deferred
 entries. An unverified price does not mean an unverified credential or a zero
 fee. Published review limits remain local to each source register.
 
@@ -86,9 +86,26 @@ Kafka credentials, Google Workspace Administrator and Google's institutional
 Cloud Engineering course certificate. Advanced Omnichannel is a sixth excluded
 research record, with its current award itself unverified. Their useful
 research remains public; exact release-list deferrals keep all six outside
-the154-entry reviewed count. The [research-gap register](RESEARCH_GAPS.md)
+the188-entry catalogue count. The [research-gap register](RESEARCH_GAPS.md)
 distinguishes each closure condition. A passing schema, free price or useful
 paper example does not close an evidence gap.
+
+The [Azure inventory](../Azure/INVENTORY.md) maps all44 credentials returned by
+the documented official Azure-product browse:25 certifications and19 Applied
+Skills. Five additional exam rows are evidence, not extra awards. The Azure
+manifest has48 records after preserving four historical credentials; the wider
+website family also retains AI300/AB100 from its earlier2027 supplement, for50
+individual guides. This is exact coverage of that dated filter/result set,
+not every historical Microsoft credential or unrelated Microsoft product.
+Certification exams and Applied Skills assessments remain different types.
+Documented study-guide/credential-page task conflicts remain explicit; a local
+practice plan cannot settle conflicting official assessment inventories.
+
+The non-Azure specificity pass examined138 guide/source pairs, preserving good
+existing competency maps and repairing actual cross-provider boilerplate.
+126 entries retain their previous dated source registers. Neither this audit nor source-diagram
+rendering establishes a newly completed objective-by-objective external review
+of the whole library, executed cloud labs or human learning.
 
 The Google programme audit contains60 research records across six lanes;
 57 are admitted and22 have standing-free assessment/issuance. This includes

@@ -1,0 +1,144 @@
+{
+  "preview": "Generated _site snapshot with local CSS/JS and header/asset overrides; not final integration",
+  "checks": [
+    {
+      "width": 320,
+      "theme": "light",
+      "visibleCards": 154,
+      "connectedEdges": 17,
+      "errors": [],
+      "externalRequests": [],
+      "headingFonts": [
+        {
+          "familyName": "Calibri Light",
+          "postScriptName": "Calibri-Light",
+          "isCustomFont": false,
+          "glyphCount": 23
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "visibleCards": 154,
+      "connectedEdges": 17,
+      "errors": [],
+      "externalRequests": [],
+      "headingFonts": [
+        {
+          "familyName": "Calibri Light",
+          "postScriptName": "Calibri-Light",
+          "isCustomFont": false,
+          "glyphCount": 23
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "visibleCards": 154,
+      "connectedEdges": 17,
+      "errors": [],
+      "externalRequests": [],
+      "headingFonts": [
+        {
+          "familyName": "Calibri Light",
+          "postScriptName": "Calibri-Light",
+          "isCustomFont": false,
+          "glyphCount": 24
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "visibleCards": 154,
+      "connectedEdges": 17,
+      "errors": [],
+      "externalRequests": [],
+      "headingFonts": [
+        {
+          "familyName": "Calibri Light",
+          "postScriptName": "Calibri-Light",
+          "isCustomFont": false,
+          "glyphCount": 24
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "visibleCards": 154,
+      "connectedEdges": 17,
+      "errors": [],
+      "externalRequests": [],
+      "headingFonts": [
+        {
+          "familyName": "Calibri Light",
+          "postScriptName": "Calibri-Light",
+          "isCustomFont": false,
+          "glyphCount": 24
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "visibleCards": 154,
+      "connectedEdges": 17,
+      "errors": [],
+      "externalRequests": [],
+      "headingFonts": [
+        {
+          "familyName": "Calibri Light",
+          "postScriptName": "Calibri-Light",
+          "isCustomFont": false,
+          "glyphCount": 24
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "javascript": false,
+      "help": "in-flow",
+      "allCards": true
+    },
+    {
+      "width": 320,
+      "popoverSupport": false,
+      "help": "in-flow"
+    },
+    {
+      "width": 320,
+      "tutorialSteps": 12,
+      "savedStateUnchanged": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "tutorialSteps": 12,
+      "savedStateUnchanged": true,
+      "errors": []
+    }
+  ],
+  "screenshots": [
+    "help-320-light.png",
+    "home-320-light.png",
+    "flow-320-light.png",
+    "help-320-dark.png",
+    "home-320-dark.png",
+    "flow-320-dark.png",
+    "help-390-light.png",
+    "home-390-light.png",
+    "flow-390-light.png",
+    "help-390-dark.png",
+    "home-390-dark.png",
+    "flow-390-dark.png",
+    "help-1280-light.png",
+    "home-1280-light.png",
+    "flow-1280-light.png",
+    "help-1280-dark.png",
+    "home-1280-dark.png",
+    "flow-1280-dark.png"
+  ]
+}

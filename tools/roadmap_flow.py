@@ -1,7 +1,6 @@
 """Shared reading-order flowcharts for Markdown and the static reader."""
 
 import html
-import math
 import re
 from pathlib import PurePosixPath
 from urllib.parse import urlsplit
@@ -39,8 +38,7 @@ def sections(headings):
 
 
 def groups(items):
-    size = max(1, math.ceil(len(items) / 10))
-    return [items[i:i + size] for i in range(0, len(items), size)]
+    return [[item] for item in items]
 
 
 def mermaid_label(value):
@@ -63,8 +61,8 @@ def markdown_block(items, excluded_reasons=()):
     lines += [
         "Follow the arrows from top to bottom. This is the guide's **reading order**,",
         "not an issuer prerequisite graph or proof of exam readiness. Use the numbered",
-        "section links below; some viewers disable diagram clicks. Grouped headings",
-        "continue in the displayed order.",
+        "section links below; some viewers disable diagram clicks. Each box is one",
+        "distinct lesson in this credential's guide.",
         "Close the notes after each section, recall one idea, compare and repair.",
         "If the diagram is unavailable, the numbered links below are the same route.",
         "", "```mermaid", "---", "config:", "  theme: neutral", "---",
@@ -139,7 +137,7 @@ def route_html(items, overview_url, architect_url):
     return f"""<section class="roadmap-flow" id="{ANCHOR}" aria-labelledby="visual-roadmap-title">
 <div class="flow-toolbar"><p class="eyebrow">Start · follow · recall · retry</p><button type="button" data-trace-route hidden>Trace the route ↓</button></div>
 <h2 id="visual-roadmap-title">Your roadmap, as a flowchart</h2>
-<p class="flow-hint">Start at the top. Tap a step to open its lesson.</p>
+<p class="flow-hint">One box, one lesson. Start at the top; tap a step to open its notes.</p>
 <details class="flow-legend"><summary>How to read this map</summary><p>Follow the arrows top to bottom. Each linked box jumps to the real section below.
 Numbering is <strong>guide reading order, not exam prerequisites</strong>.
 Open a box's topic list for the smaller lessons inside it.</p></details>

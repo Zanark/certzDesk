@@ -10,8 +10,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -24,15 +24,23 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Outcome and route<br/>Local refresher"]
-    R02["Blueprint-to-teaching map<br/>Stage 1 — Overview of Cloud Native Security — 14%"]
-    R03["Stage 2 — Kubernetes Cluster Component Security — 22%<br/>Stage 3 — Kubernetes Security Fundamentals — 22%"]
-    R04["Stage 4 — Kubernetes Threat Model — 16%<br/>Stage 5 — Platform Security — 16%"]
-    R05["Stage 6 — Compliance and Security Frameworks — 10%<br/>Worked decision — trace before choosing"]
-    R06["Changed-condition retry<br/>Original exercises — attempt before answers"]
-    R07["No-spend practice<br/>Revision and local returning-reader route"]
-    R08["Study pacing and readiness evidence<br/>Explained answers"]
-    R09["Cross-roadmap retrieval"]
+    R01["Outcome and route"]
+    R02["Local refresher"]
+    R03["Blueprint-to-teaching map"]
+    R04["Stage 1 — Overview of Cloud Native Security — 14%"]
+    R05["Stage 2 — Kubernetes Cluster Component Security — 22%"]
+    R06["Stage 3 — Kubernetes Security Fundamentals — 22%"]
+    R07["Stage 4 — Kubernetes Threat Model — 16%"]
+    R08["Stage 5 — Platform Security — 16%"]
+    R09["Stage 6 — Compliance and Security Frameworks — 10%"]
+    R10["Worked decision — trace before choosing"]
+    R11["Changed-condition retry"]
+    R12["Original exercises — attempt before answers"]
+    R13["No-spend practice"]
+    R14["Revision and local returning-reader route"]
+    R15["Study pacing and readiness evidence"]
+    R16["Explained answers"]
+    R17["Cross-roadmap retrieval"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -45,19 +53,35 @@ flowchart TD
     R06 --> R07
     R07 --> R08
     R08 --> R09
-    R09 --> RECALL
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> R17
+    R17 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#outcome-and-route"
-    click R02 "#blueprint-to-teaching-map"
-    click R03 "#stage-2--kubernetes-cluster-component-security--22"
-    click R04 "#stage-4--kubernetes-threat-model--16"
-    click R05 "#stage-6--compliance-and-security-frameworks--10"
-    click R06 "#changed-condition-retry"
-    click R07 "#no-spend-practice"
-    click R08 "#study-pacing-and-readiness-evidence"
-    click R09 "#cross-roadmap-retrieval"
+    click R02 "#local-refresher"
+    click R03 "#blueprint-to-teaching-map"
+    click R04 "#stage-1--overview-of-cloud-native-security--14"
+    click R05 "#stage-2--kubernetes-cluster-component-security--22"
+    click R06 "#stage-3--kubernetes-security-fundamentals--22"
+    click R07 "#stage-4--kubernetes-threat-model--16"
+    click R08 "#stage-5--platform-security--16"
+    click R09 "#stage-6--compliance-and-security-frameworks--10"
+    click R10 "#worked-decision--trace-before-choosing"
+    click R11 "#changed-condition-retry"
+    click R12 "#original-exercises--attempt-before-answers"
+    click R13 "#no-spend-practice"
+    click R14 "#revision-and-local-returning-reader-route"
+    click R15 "#study-pacing-and-readiness-evidence"
+    click R16 "#explained-answers"
+    click R17 "#cross-roadmap-retrieval"
 ```
 
 **Text route and direct section links:**

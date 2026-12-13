@@ -12,8 +12,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,12 +26,18 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
-    R02["1. From business question to learning problem<br/>2. Learning and deep-learning foundations"]
-    R03["3. Generative AI and language-model limits<br/>4. Select OCI AI/data services responsibly"]
-    R04["Worked scenario: trace the mechanism<br/>Changed-condition retry"]
-    R05["Questions — attempt before the answer boundary<br/>Explained answers"]
-    R06["No-spend practice and a useful readiness record<br/>Revision and cross-roadmap handoff"]
+    R01["0. Start here, or rebuild forgotten prerequisites"]
+    R02["Route picture"]
+    R03["1. From business question to learning problem"]
+    R04["2. Learning and deep-learning foundations"]
+    R05["3. Generative AI and language-model limits"]
+    R06["4. Select OCI AI/data services responsibly"]
+    R07["Worked scenario: trace the mechanism"]
+    R08["Changed-condition retry"]
+    R09["Questions — attempt before the answer boundary"]
+    R10["Explained answers"]
+    R11["No-spend practice and a useful readiness record"]
+    R12["Revision and cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -41,16 +47,28 @@ flowchart TD
     R03 --> R04
     R04 --> R05
     R05 --> R06
-    R06 --> RECALL
+    R06 --> R07
+    R07 --> R08
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
-    click R02 "#1-from-business-question-to-learning-problem"
-    click R03 "#3-generative-ai-and-language-model-limits"
-    click R04 "#worked-scenario-trace-the-mechanism"
-    click R05 "#questions--attempt-before-the-answer-boundary"
-    click R06 "#no-spend-practice-and-a-useful-readiness-record"
+    click R02 "#route-picture"
+    click R03 "#1-from-business-question-to-learning-problem"
+    click R04 "#2-learning-and-deep-learning-foundations"
+    click R05 "#3-generative-ai-and-language-model-limits"
+    click R06 "#4-select-oci-aidata-services-responsibly"
+    click R07 "#worked-scenario-trace-the-mechanism"
+    click R08 "#changed-condition-retry"
+    click R09 "#questions--attempt-before-the-answer-boundary"
+    click R10 "#explained-answers"
+    click R11 "#no-spend-practice-and-a-useful-readiness-record"
+    click R12 "#revision-and-cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**

@@ -4,8 +4,8 @@
 
 **Blueprint inspected 2026-12-12:** [MLA-C02](https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html). Beta exam route; credential family is established.
 Weights below refer to the inspected standard content blueprint, not a guarantee of
-the number of questions on any form or beta. Google weights are approximate; rounded
-totals need not equal 100%. Provider material can change.
+the number of questions on any form or beta. AWS domain weights describe scored
+content, not a raw passing percentage. Provider material can change.
 
 
 **Version/availability caution:** The official credential page explicitly lists MLA-C02 as English-only beta, delivery from September 29, 2026, with GA dates TBD. MLA-C01 English ended September 28, 2026; Korean, Japanese and Simplified Chinese C01 remain until C02 GA. This route teaches C02, not an invented universally available C01. The page's overview has a conflicting ME1-C02 table cell; its heading, timeline and linked guide say MLA-C02. The guide's normal question-count/scoring text explicitly excludes beta where noted; use the credential page for beta logistics.
@@ -18,8 +18,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -32,14 +32,21 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Start here: ten-minute local refresher<br/>Prerequisites rebuilt for this role"]
-    R02["Prerequisite recovery — supplied mechanism, not assumed memory<br/>How to study a stage without mistaking reading for learning"]
-    R03["Blueprint-to-learning map<br/>Stage 1 — Data Preparation for ML and AI"]
-    R04["Stage 2 — ML Model and Foundation Model Development<br/>Stage 3 — Deployment and Orchestration of ML and AI Workflows"]
-    R05["Stage 4 — Operating, Monitoring, and Securing ML and AI Solutions<br/>Worked case — decisions in sequence"]
-    R06["Supplied mechanism fixture — cumulative case and explained results<br/>Practice questions with explained answers"]
-    R07["Revision, retention and readiness<br/>Optional no-spend practice and stop conditions"]
-    R08["Cross-roadmap handoff"]
+    R01["Start here: ten-minute local refresher"]
+    R02["Prerequisites rebuilt for this role"]
+    R03["Prerequisite recovery — supplied mechanism, not assumed memory"]
+    R04["How to study a stage without mistaking reading for learning"]
+    R05["Blueprint-to-learning map"]
+    R06["Stage 1 — Data Preparation for ML and AI"]
+    R07["Stage 2 — ML Model and Foundation Model Development"]
+    R08["Stage 3 — Deployment and Orchestration of ML and AI Workflows"]
+    R09["Stage 4 — Operating, Monitoring, and Securing ML and AI Solutions"]
+    R10["Worked case — decisions in sequence"]
+    R11["Supplied mechanism fixture — cumulative case and explained results"]
+    R12["Practice questions with explained answers"]
+    R13["Revision, retention and readiness"]
+    R14["Optional no-spend practice and stop conditions"]
+    R15["Cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -51,18 +58,32 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#start-here-ten-minute-local-refresher"
-    click R02 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
-    click R03 "#blueprint-to-learning-map"
-    click R04 "#stage-2--ml-model-and-foundation-model-development"
-    click R05 "#stage-4--operating-monitoring-and-securing-ml-and-ai-solutions"
-    click R06 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
-    click R07 "#revision-retention-and-readiness"
-    click R08 "#cross-roadmap-handoff"
+    click R02 "#prerequisites-rebuilt-for-this-role"
+    click R03 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
+    click R04 "#how-to-study-a-stage-without-mistaking-reading-for-learning"
+    click R05 "#blueprint-to-learning-map"
+    click R06 "#stage-1--data-preparation-for-ml-and-ai"
+    click R07 "#stage-2--ml-model-and-foundation-model-development"
+    click R08 "#stage-3--deployment-and-orchestration-of-ml-and-ai-workflows"
+    click R09 "#stage-4--operating-monitoring-and-securing-ml-and-ai-solutions"
+    click R10 "#worked-case--decisions-in-sequence"
+    click R11 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
+    click R12 "#practice-questions-with-explained-answers"
+    click R13 "#revision-retention-and-readiness"
+    click R14 "#optional-no-spend-practice-and-stop-conditions"
+    click R15 "#cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**
@@ -428,6 +449,21 @@ Use official sample questions to learn format; never use exam dumps. These are p
 self-checks, **not an official passing threshold or proof of mastery**.
 
 ## Optional no-spend practice and stop conditions
+
+### MLA-C02 award check — preserve the beta and language boundary
+
+The [MLA-C02 guide](https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html),
+re-read 2026-12-13, prints a **720 minimum scaled score** and explicitly qualifies
+its pass/fail designation as not applying to the beta version. Do not convert
+720 to 72% correct or promise ordinary exam reporting for the English beta.
+The selected non-English MLA-C01 route is a different version; do not silently
+apply the C02 map to it.
+
+Trace one model from point-in-time training data through baseline comparison,
+registered artifact, serving configuration and drift monitoring. Change the
+feature availability to after the prediction time: the earlier validation
+result is no longer trustworthy. Repair the data split before tuning or scaling.
+Local checks do not establish SageMaker execution, model mastery or beta results.
 
 The paper exercises are sufficient for this document's first pass: invent five records,
 three users and two failure events. Trace the expected result manually. If an appropriate

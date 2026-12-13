@@ -12,8 +12,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,13 +26,20 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
-    R02["1. Design a testable application (14%)<br/>2. Prepare evidence and retrieval (14%)"]
-    R03["3. Develop and evaluate components (30%)<br/>4. Assemble, deploy and maintain state (22%)"]
-    R04["5. Govern use and source rights (8%)<br/>6. Evaluate, monitor and control spend (12%)"]
-    R05["Worked scenario: trace the mechanism<br/>Changed-condition retry"]
-    R06["Questions — attempt before the answer boundary<br/>Explained answers"]
-    R07["No-spend practice and a useful readiness record<br/>Revision and cross-roadmap handoff"]
+    R01["0. Start here, or rebuild forgotten prerequisites"]
+    R02["Route picture"]
+    R03["1. Design a testable application (14%)"]
+    R04["2. Prepare evidence and retrieval (14%)"]
+    R05["3. Develop and evaluate components (30%)"]
+    R06["4. Assemble, deploy and maintain state (22%)"]
+    R07["5. Govern use and source rights (8%)"]
+    R08["6. Evaluate, monitor and control spend (12%)"]
+    R09["Worked scenario: trace the mechanism"]
+    R10["Changed-condition retry"]
+    R11["Questions — attempt before the answer boundary"]
+    R12["Explained answers"]
+    R13["No-spend practice and a useful readiness record"]
+    R14["Revision and cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -43,17 +50,31 @@ flowchart TD
     R04 --> R05
     R05 --> R06
     R06 --> R07
-    R07 --> RECALL
+    R07 --> R08
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
-    click R02 "#1-design-a-testable-application-14"
-    click R03 "#3-develop-and-evaluate-components-30"
-    click R04 "#5-govern-use-and-source-rights-8"
-    click R05 "#worked-scenario-trace-the-mechanism"
-    click R06 "#questions--attempt-before-the-answer-boundary"
-    click R07 "#no-spend-practice-and-a-useful-readiness-record"
+    click R02 "#route-picture"
+    click R03 "#1-design-a-testable-application-14"
+    click R04 "#2-prepare-evidence-and-retrieval-14"
+    click R05 "#3-develop-and-evaluate-components-30"
+    click R06 "#4-assemble-deploy-and-maintain-state-22"
+    click R07 "#5-govern-use-and-source-rights-8"
+    click R08 "#6-evaluate-monitor-and-control-spend-12"
+    click R09 "#worked-scenario-trace-the-mechanism"
+    click R10 "#changed-condition-retry"
+    click R11 "#questions--attempt-before-the-answer-boundary"
+    click R12 "#explained-answers"
+    click R13 "#no-spend-practice-and-a-useful-readiness-record"
+    click R14 "#revision-and-cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**

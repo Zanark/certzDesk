@@ -10,8 +10,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -24,16 +24,25 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Outcome and route<br/>Local refresher"]
-    R02["Blueprint-to-teaching map<br/>Stage 1 — 1.1–1.12 / Security and Risk Management — 16%"]
-    R03["Stage 2 — 2.1–2.6 / Asset Security — 10%<br/>Stage 3 — 3.1–3.10 / Security Architecture and Engineering — 13%"]
-    R04["Stage 4 — 4.1–4.3 / Communication and Network Security — 13%<br/>Stage 5 — 5.1–5.6 / Identity and Access Management — 13%"]
-    R05["Stage 6 — 6.1–6.5 / Security Assessment and Testing — 12%<br/>Stage 7 — 7.1–7.15 / Security Operations — 13%"]
-    R06["Stage 8 — 8.1–8.5 / Software Development Security — 10%<br/>Worked decision — trace before choosing"]
-    R07["Changed-condition retry<br/>Original exercises — attempt before answers"]
-    R08["No-spend practice<br/>Revision and local returning-reader route"]
-    R09["Study pacing and readiness evidence<br/>Explained answers"]
-    R10["Cross-roadmap retrieval"]
+    R01["Outcome and route"]
+    R02["Local refresher"]
+    R03["Blueprint-to-teaching map"]
+    R04["Stage 1 — 1.1–1.12 / Security and Risk Management — 16%"]
+    R05["Stage 2 — 2.1–2.6 / Asset Security — 10%"]
+    R06["Stage 3 — 3.1–3.10 / Security Architecture and Engineering — 13%"]
+    R07["Stage 4 — 4.1–4.3 / Communication and Network Security — 13%"]
+    R08["Stage 5 — 5.1–5.6 / Identity and Access Management — 13%"]
+    R09["Stage 6 — 6.1–6.5 / Security Assessment and Testing — 12%"]
+    R10["Stage 7 — 7.1–7.15 / Security Operations — 13%"]
+    R11["Stage 8 — 8.1–8.5 / Software Development Security — 10%"]
+    R12["Worked decision — trace before choosing"]
+    R13["Changed-condition retry"]
+    R14["Original exercises — attempt before answers"]
+    R15["No-spend practice"]
+    R16["Revision and local returning-reader route"]
+    R17["Study pacing and readiness evidence"]
+    R18["Explained answers"]
+    R19["Cross-roadmap retrieval"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -47,20 +56,38 @@ flowchart TD
     R07 --> R08
     R08 --> R09
     R09 --> R10
-    R10 --> RECALL
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> R17
+    R17 --> R18
+    R18 --> R19
+    R19 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#outcome-and-route"
-    click R02 "#blueprint-to-teaching-map"
-    click R03 "#stage-2--2126--asset-security--10"
-    click R04 "#stage-4--4143--communication-and-network-security--13"
-    click R05 "#stage-6--6165--security-assessment-and-testing--12"
-    click R06 "#stage-8--8185--software-development-security--10"
-    click R07 "#changed-condition-retry"
-    click R08 "#no-spend-practice"
-    click R09 "#study-pacing-and-readiness-evidence"
-    click R10 "#cross-roadmap-retrieval"
+    click R02 "#local-refresher"
+    click R03 "#blueprint-to-teaching-map"
+    click R04 "#stage-1--11112--security-and-risk-management--16"
+    click R05 "#stage-2--2126--asset-security--10"
+    click R06 "#stage-3--31310--security-architecture-and-engineering--13"
+    click R07 "#stage-4--4143--communication-and-network-security--13"
+    click R08 "#stage-5--5156--identity-and-access-management--13"
+    click R09 "#stage-6--6165--security-assessment-and-testing--12"
+    click R10 "#stage-7--71715--security-operations--13"
+    click R11 "#stage-8--8185--software-development-security--10"
+    click R12 "#worked-decision--trace-before-choosing"
+    click R13 "#changed-condition-retry"
+    click R14 "#original-exercises--attempt-before-answers"
+    click R15 "#no-spend-practice"
+    click R16 "#revision-and-local-returning-reader-route"
+    click R17 "#study-pacing-and-readiness-evidence"
+    click R18 "#explained-answers"
+    click R19 "#cross-roadmap-retrieval"
 ```
 
 **Text route and direct section links:**

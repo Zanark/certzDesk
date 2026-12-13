@@ -2,7 +2,12 @@
 
 **Evidence/status date: 2026-12-12.** [Start and credential warning](README.md) · [Sources](SOURCES.md) · [Shared start](../00_START_HERE.md) · [Shared revision](../REVISION_SYSTEM.md)
 
-AZ-204 is retired. **D1–D6 preserve its useful legacy developer curriculum; A1–A4 make the separate current AI-200 route actionable.** The current route is not “take the old course and book a renamed exam.”
+AZ-204 is retired. **D1–D6 preserve its useful historical developer curriculum.**
+A1–A4 and the AI-200 crosswalk below remain dated transition references, not the
+canonical current route. Current credential learning belongs to the distinct
+[AI-200 folder](../AI200/README.md), [roadmap](../AI200/ROADMAP.md) and
+[objective map](../AI200/SOURCES.md). Historical maps are preserved; this is
+not “take the old course and book a renamed exam.”
 
 <!-- certzdesk:roadmap-flow:start -->
 ## Visual roadmap
@@ -12,8 +17,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,14 +31,22 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Route, pace and memory<br/>B0 Rebuild the basics"]
-    R02["B1 Programming, HTTP, Git and tests<br/>D1 Host code and trigger work"]
-    R03["D2 Persist and retrieve data<br/>D3 Establish identity and protect configuration"]
-    R04["D4 Connect services without coupling every failure<br/>D5 Observe and investigate"]
-    R05["D6 Legacy developer capstone and revision checkpoint<br/>How AI-200 differs — make the choice explicit"]
-    R06["A1 Python back end and container orchestration<br/>A2 AI data — vectors before vector databases"]
-    R07["A3 Resilient AI integration, secrets and telemetry<br/>A4 Current AI-200 capstone and assessment decision"]
-    R08["Optional-cloud safety contract — applies to every lab<br/>Official objective crosswalk"]
+    R01["Route, pace and memory"]
+    R02["B0 Rebuild the basics"]
+    R03["B1 Programming, HTTP, Git and tests"]
+    R04["D1 Host code and trigger work"]
+    R05["D2 Persist and retrieve data"]
+    R06["D3 Establish identity and protect configuration"]
+    R07["D4 Connect services without coupling every failure"]
+    R08["D5 Observe and investigate"]
+    R09["D6 Legacy developer capstone and revision checkpoint"]
+    R10["How AI-200 differs — make the choice explicit"]
+    R11["A1 Python back end and container orchestration"]
+    R12["A2 AI data — vectors before vector databases"]
+    R13["A3 Resilient AI integration, secrets and telemetry"]
+    R14["A4 Current AI-200 capstone and assessment decision"]
+    R15["Optional-cloud safety contract — applies to every lab"]
+    R16["Official objective crosswalk"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -45,18 +58,34 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#route-pace-and-memory"
-    click R02 "#b1-programming-http-git-and-tests"
-    click R03 "#d2-persist-and-retrieve-data"
-    click R04 "#d4-connect-services-without-coupling-every-failure"
-    click R05 "#d6-legacy-developer-capstone-and-revision-checkpoint"
-    click R06 "#a1-python-back-end-and-container-orchestration"
-    click R07 "#a3-resilient-ai-integration-secrets-and-telemetry"
-    click R08 "#optional-cloud-safety-contract--applies-to-every-lab"
+    click R02 "#b0-rebuild-the-basics"
+    click R03 "#b1-programming-http-git-and-tests"
+    click R04 "#d1-host-code-and-trigger-work"
+    click R05 "#d2-persist-and-retrieve-data"
+    click R06 "#d3-establish-identity-and-protect-configuration"
+    click R07 "#d4-connect-services-without-coupling-every-failure"
+    click R08 "#d5-observe-and-investigate"
+    click R09 "#d6-legacy-developer-capstone-and-revision-checkpoint"
+    click R10 "#how-ai-200-differs--make-the-choice-explicit"
+    click R11 "#a1-python-back-end-and-container-orchestration"
+    click R12 "#a2-ai-data--vectors-before-vector-databases"
+    click R13 "#a3-resilient-ai-integration-secrets-and-telemetry"
+    click R14 "#a4-current-ai-200-capstone-and-assessment-decision"
+    click R15 "#optional-cloud-safety-contract--applies-to-every-lab"
+    click R16 "#official-objective-crosswalk"
 ```
 
 **Text route and direct section links:**

@@ -24,7 +24,10 @@ def badge(entry, artworks, prefix=""):
     record = (artworks or {}).get("badges", {}).get(entry["id"])
     if not record:
         raise ValueError(f"Missing credential artwork record: {entry['id']}")
-    if record.get("status") != "verified":
+    fallback = record.get("kind") == "study-fallback"
+    if fallback and record.get("status") not in {"unresolved", "no-badge"}:
+        raise ValueError("Fallback artwork cannot be verified issuer artwork")
+    if record.get("status") != "verified" and not fallback:
         return (f'<span class="credential-art-unavailable" title="{esc(record["label"])}">'
                 'Artwork unavailable</span>')
     asset = record["asset"]
@@ -33,13 +36,22 @@ def badge(entry, artworks, prefix=""):
             or "\\" in asset or any(p.startswith(".") for p in path.parts)):
         raise ValueError(f"Unsafe badge asset: {asset}")
     url = prefix + "assets/badges/" + str(path.relative_to("site/badges"))
-    labels = {"issuer-art": "Official issuer artwork", "user-supplied": "User-supplied badge artwork"}
+    labels = {"issuer-art": "Official issuer artwork", "user-supplied": "User-supplied badge artwork",
+              "study-fallback": "User-requested fallback illustration — not issuer artwork"}
     if record["kind"] not in labels:
         raise ValueError("Unsupported verified badge artwork kind")
     label = labels[record["kind"]]
-    return (f'<img class="credential-sticker" src="{esc(url)}" '
+    if record.get("shared_reference"):
+        label = "Official Microsoft Learn shared tier reference — not unique credential artwork"
+    image = (f'<img class="credential-sticker" src="{esc(url)}" '
             f'alt="{esc(record["label"])}" title="{esc(label)}" '
             'width="144" height="144" loading="lazy" decoding="async">')
+    if record.get("shared_reference"):
+        return (f'<span class="credential-reference">{image}<span class="artwork-reference-label">'
+                f'{esc(record.get("reference_label") or "Shared " + record["reference_tier"] + " tier reference")}</span></span>')
+    return (f'<span class="credential-fallback">{image}'
+            '<span class="artwork-fallback-label">STUDY fallback · not issuer art</span></span>'
+            if fallback else image)
 
 
 def award_control(entry):
@@ -71,12 +83,20 @@ def card(entry, catalogue, rates, artworks, provider_key, partial=False):
     record = artworks["badges"][entry["id"]]
     art_label = ("Issuer artwork" if record["kind"] == "issuer-art" else
                  "User-supplied artwork" if record["kind"] == "user-supplied" else
+                 "User-requested study fallback illustration" if record["kind"] == "study-fallback" else
                  "No displayable credential artwork")
     art_source = record.get("source_url")
-    source_label = "Artwork source" if record["kind"] == "issuer-art" else "Credential information"
+    source_label = ("Illustration source" if record["kind"] == "study-fallback" else
+                    "Artwork source" if record["kind"] == "issuer-art" else "Credential information")
     art_link = (f' · <a href="{esc(art_source)}">{source_label} ↗</a>'
                 if art_source and urlsplit(art_source).scheme == "https" else "")
     details += f"<dt>Badge artwork</dt><dd>{esc(art_label)}. {esc(record['label'])}{art_link}</dd>"
+    if record.get("shared_reference"):
+        details += (f'<dt>Official reference binding</dt><dd><a href="{esc(record["credential_source_url"])}">'
+                    'Exact named Microsoft Learn credential page ↗</a>. Shared tier artwork, not a unique named badge.</dd>')
+    if record["kind"] == "study-fallback":
+        details += (f"<dt>Issuer artwork unresolved</dt><dd>{esc(record['issuer_artwork_label'])}. "
+                    "Fallback reuse does not resolve issuer identity or permission.</dd>")
     source = price.get("source_url")
     fee_source = (f' · <a href="{esc(source)}">Fee source</a>'
                   if source and urlsplit(source).scheme == "https" else "")
@@ -84,7 +104,8 @@ def card(entry, catalogue, rates, artworks, provider_key, partial=False):
     search = " ".join(str(entry.get(k, "")) for k in (
         "name", "provider", "architect_role", "credential_kind", "status", "id", "exam"))
     search += " " + folder(entry) + " " + provider_key(entry)
-    code = entry.get("exam") or PurePosixPath(folder(entry)).name
+    code = ("Applied Skills" if entry.get("credential_kind") == "applied_skills"
+            else entry.get("exam") or PurePosixPath(folder(entry)).name)
     fee_basis = price.get("basis") or "Fee basis not verified / deferred"
     if category == "always_free":
         fee_basis = "Assessment + issued award. Optional product/runtime costs are separate."

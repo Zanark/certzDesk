@@ -14,8 +14,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -28,12 +28,18 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["How to use the route<br/>M0 — what is a computer service?"]
-    R02["M1 — why use a cloud, and who still does the work?<br/>M2 — where Azure resources belong"]
-    R03["M3 — choose compute, then trace the network<br/>M4 — store the right data, survive the right failure"]
-    R04["M5 — identify the caller, then authorize the action<br/>M6 — estimate costs and govern resources"]
-    R05["M7 — make a repeatable change and notice a failure<br/>M8 — integrate, retrieve, and decide whether to book"]
-    R06["Original retrieval questions — attempt before opening answers<br/>Explained answers — compare reasoning, not just keywords"]
+    R01["How to use the route"]
+    R02["M0 — what is a computer service?"]
+    R03["M1 — why use a cloud, and who still does the work?"]
+    R04["M2 — where Azure resources belong"]
+    R05["M3 — choose compute, then trace the network"]
+    R06["M4 — store the right data, survive the right failure"]
+    R07["M5 — identify the caller, then authorize the action"]
+    R08["M6 — estimate costs and govern resources"]
+    R09["M7 — make a repeatable change and notice a failure"]
+    R10["M8 — integrate, retrieve, and decide whether to book"]
+    R11["Original retrieval questions — attempt before opening answers"]
+    R12["Explained answers — compare reasoning, not just keywords"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -43,16 +49,28 @@ flowchart TD
     R03 --> R04
     R04 --> R05
     R05 --> R06
-    R06 --> RECALL
+    R06 --> R07
+    R07 --> R08
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#how-to-use-the-route"
-    click R02 "#m1--why-use-a-cloud-and-who-still-does-the-work"
-    click R03 "#m3--choose-compute-then-trace-the-network"
-    click R04 "#m5--identify-the-caller-then-authorize-the-action"
-    click R05 "#m7--make-a-repeatable-change-and-notice-a-failure"
-    click R06 "#original-retrieval-questions--attempt-before-opening-answers"
+    click R02 "#m0--what-is-a-computer-service"
+    click R03 "#m1--why-use-a-cloud-and-who-still-does-the-work"
+    click R04 "#m2--where-azure-resources-belong"
+    click R05 "#m3--choose-compute-then-trace-the-network"
+    click R06 "#m4--store-the-right-data-survive-the-right-failure"
+    click R07 "#m5--identify-the-caller-then-authorize-the-action"
+    click R08 "#m6--estimate-costs-and-govern-resources"
+    click R09 "#m7--make-a-repeatable-change-and-notice-a-failure"
+    click R10 "#m8--integrate-retrieve-and-decide-whether-to-book"
+    click R11 "#original-retrieval-questions--attempt-before-opening-answers"
+    click R12 "#explained-answers--compare-reasoning-not-just-keywords"
 ```
 
 **Text route and direct section links:**

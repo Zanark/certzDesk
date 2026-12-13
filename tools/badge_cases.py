@@ -79,9 +79,11 @@ def _artwork(artworks, identifier, section="badges"):
         return None
     asset = item.get("asset", "")
     kinds = ({"provider-identity", "user-supplied"} if section == "providers"
-             else {"issuer-art", "user-supplied"})
+             else {"issuer-art", "user-supplied", "study-fallback"})
     if (item.get("kind") not in kinds
-            or (section == "badges" and item.get("status") != "verified")
+            or (section == "badges" and (
+                item.get("status") not in {"unresolved", "no-badge"} if item.get("kind") == "study-fallback"
+                else item.get("status") != "verified"))
             or not isinstance(asset, str)
             or not re.fullmatch(r"site/badges/[A-Za-z0-9][A-Za-z0-9._-]*\.(?:svg|png|webp|jpg|jpeg)", asset)):
         return None
@@ -137,6 +139,10 @@ def render_collection(entries, artworks):
             label = str(entry.get("exam") or folder.split("/")[-1])
             if len(label) > 24:
                 label = folder.split("/")[-1]
+            applied_skills = entry.get("credential_kind") == "applied_skills"
+            if applied_skills:
+                label = re.sub(r"^Microsoft Applied Skills:\s*", "", str(entry["name"]), count=1)
+            caption_class = "pin-code pin-code-name" if applied_skills else "pin-code"
             if art:
                 asset_url = "assets/badges/" + art["asset"].split("/")[-1]
                 visual = (f'<img class="pin-art" src="assets/badges/{escape(art["asset"].split("/")[-1])}" '
@@ -145,9 +151,13 @@ def render_collection(entries, artworks):
                 description = escape(str(art.get("label") or entry["name"])) + ". " + {
                                "issuer-art": "Issuer artwork; local record is not issuer-verified.",
                                "user-supplied": "User-supplied artwork; local record is not issuer-verified.",
+                               "study-fallback": "User-requested original study fallback, not issuer artwork or an issued award. "
+                                                 "Guide-shared face aliases may describe an earlier edition. "
+                                                 + escape(str(art.get("issuer_artwork_label", ""))),
                                }[kind]
                 source = str(art.get("source_url", ""))
-                source_label = "Credential information" if kind == "user-supplied" else "Artwork source"
+                source_label = ("Illustration source" if kind == "study-fallback" else
+                                "Credential information" if kind == "user-supplied" else "Artwork source")
                 attribution = (f' <a href="{escape(source)}" rel="noopener noreferrer">{source_label}</a>'
                                if _source_link(source) else "")
                 if kind == "issuer-art" and attribution:
@@ -163,10 +173,15 @@ def render_collection(entries, artworks):
                       'loading="lazy" decoding="async">'
                       f'<span class="pin-enamel">{visual}</span></span>' if art else
                       '<span class="pin-art-unavailable">Artwork unavailable</span>')
+            fallback_label = ('<span class="artwork-fallback-label">STUDY fallback · not issuer art</span>'
+                              if art and art["kind"] == "study-fallback" else "")
+            if art and art.get("shared_reference"):
+                fallback_label = (f'<span class="artwork-reference-label">'
+                                  f'{escape(art.get("reference_label") or "Shared " + art["reference_tier"] + " tier reference")}</span>')
             slots.append(f'''<li class="pin-slot" data-pin-id="{escape(entry["id"])}" data-pin-directory="{escape(folder)}">
 <details class="pin-inspector"><summary class="pin-trigger" aria-label="Inspect {escape(label)} — {escape(entry["name"])}">
 {recess}
-<span class="pin-code">{escape(label)}</span><span class="pin-mark" aria-hidden="true">○</span></summary>
+<span class="{caption_class}">{escape(label)}</span>{fallback_label}<span class="pin-mark" aria-hidden="true">○</span></summary>
 <div class="pin-information"><a class="pin-title" href="read/{quote(folder, safe='/')}/README.html">{escape(entry["name"])}</a>
 <span class="pin-state">Empty slot</span>
 <span class="pin-credential-status">Reviewed credential status: {escape(str(entry.get("status", "unverified")))}</span>
@@ -190,7 +205,9 @@ def render_collection(entries, artworks):
 <details class="collection-help" data-collection-help><summary>How this collection works</summary>
 <p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
 Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
-This is your personal checklist, not an issuer record. Each displayable badge discloses its exact credential source and reuse scope. Unresolved artwork and credentials with no badge have no invented replacement or recess.</p>
+This is your personal checklist, not an issuer record. Real/supplied artwork discloses its source and reuse scope.
+Where issuer artwork is unresolved, user-requested original STUDY fallback illustrations are visibly labelled, not issuer badges.
+Fallback permission does not resolve issuer identity or rights. Shared-guide illustrations may retain an earlier edition's face alias.</p>
 <p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p></details>
 <section class="collection-tools" aria-label="Find your pins">
 <label>Find a pin <input type="search" data-collection-search maxlength="160" placeholder="Credential or provider"></label>

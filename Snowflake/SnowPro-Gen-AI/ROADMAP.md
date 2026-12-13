@@ -12,8 +12,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,13 +26,20 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
-    R02["Verified blueprint-domain route<br/>1. Select a governed GenAI approach"]
-    R03["2. Use Cortex functions and LLM capabilities<br/>3. Build and adapt open models"]
-    R04["4. Extract documents reliably<br/>5. GenAI governance (29%)"]
-    R05["Worked scenario: trace the mechanism<br/>Changed-condition retry"]
-    R06["Questions — attempt before the answer boundary<br/>Explained answers"]
-    R07["No-spend practice and a useful readiness record<br/>Revision and cross-roadmap handoff"]
+    R01["0. Start here, or rebuild forgotten prerequisites"]
+    R02["Route picture"]
+    R03["Verified blueprint-domain route"]
+    R04["1. Select a governed GenAI approach"]
+    R05["2. Use Cortex functions and LLM capabilities"]
+    R06["3. Build and adapt open models"]
+    R07["4. Extract documents reliably"]
+    R08["5. GenAI governance (29%)"]
+    R09["Worked scenario: trace the mechanism"]
+    R10["Changed-condition retry"]
+    R11["Questions — attempt before the answer boundary"]
+    R12["Explained answers"]
+    R13["No-spend practice and a useful readiness record"]
+    R14["Revision and cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -43,17 +50,31 @@ flowchart TD
     R04 --> R05
     R05 --> R06
     R06 --> R07
-    R07 --> RECALL
+    R07 --> R08
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
-    click R02 "#verified-blueprint-domain-route"
-    click R03 "#2-use-cortex-functions-and-llm-capabilities"
-    click R04 "#4-extract-documents-reliably"
-    click R05 "#worked-scenario-trace-the-mechanism"
-    click R06 "#questions--attempt-before-the-answer-boundary"
-    click R07 "#no-spend-practice-and-a-useful-readiness-record"
+    click R02 "#route-picture"
+    click R03 "#verified-blueprint-domain-route"
+    click R04 "#1-select-a-governed-genai-approach"
+    click R05 "#2-use-cortex-functions-and-llm-capabilities"
+    click R06 "#3-build-and-adapt-open-models"
+    click R07 "#4-extract-documents-reliably"
+    click R08 "#5-genai-governance-29"
+    click R09 "#worked-scenario-trace-the-mechanism"
+    click R10 "#changed-condition-retry"
+    click R11 "#questions--attempt-before-the-answer-boundary"
+    click R12 "#explained-answers"
+    click R13 "#no-spend-practice-and-a-useful-readiness-record"
+    click R14 "#revision-and-cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**

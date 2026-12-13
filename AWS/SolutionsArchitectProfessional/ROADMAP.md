@@ -4,8 +4,8 @@
 
 **Blueprint inspected 2026-12-12:** [SAP-C03](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html). Active credential / published exam route.
 Weights below refer to the inspected standard content blueprint, not a guarantee of
-the number of questions on any form or beta. Google weights are approximate; rounded
-totals need not equal 100%. Provider material can change.
+the number of questions on any form or beta. AWS domain weights describe scored
+content, not a raw passing percentage. Provider material can change.
 
 <!-- certzdesk:roadmap-flow:start -->
 ## Visual roadmap
@@ -15,8 +15,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -29,14 +29,22 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Start here: ten-minute local refresher<br/>Prerequisites rebuilt for this role"]
-    R02["Prerequisite recovery — supplied mechanism, not assumed memory<br/>How to study a stage without mistaking reading for learning"]
-    R03["Blueprint-to-learning map — SAP-C03, not renamed C02<br/>Stage 1 — Architecture Design and Implementation Built for the Cloud"]
-    R04["Stage 2 — Security, Compliance, and Governance<br/>Stage 3 — Cost-Optimized Architecture Design"]
-    R05["Stage 4 — Resilience, Migration, and Business Continuity<br/>Stage 5 — Operational Excellence and Automation"]
-    R06["Worked case — decisions in sequence<br/>Supplied mechanism fixture — cumulative case and explained results"]
-    R07["Practice questions with explained answers<br/>Revision, retention and readiness"]
-    R08["Optional no-spend practice and stop conditions<br/>Cross-roadmap handoff"]
+    R01["Start here: ten-minute local refresher"]
+    R02["Prerequisites rebuilt for this role"]
+    R03["Prerequisite recovery — supplied mechanism, not assumed memory"]
+    R04["How to study a stage without mistaking reading for learning"]
+    R05["Blueprint-to-learning map — SAP-C03, not renamed C02"]
+    R06["Stage 1 — Architecture Design and Implementation Built for the Cloud"]
+    R07["Stage 2 — Security, Compliance, and Governance"]
+    R08["Stage 3 — Cost-Optimized Architecture Design"]
+    R09["Stage 4 — Resilience, Migration, and Business Continuity"]
+    R10["Stage 5 — Operational Excellence and Automation"]
+    R11["Worked case — decisions in sequence"]
+    R12["Supplied mechanism fixture — cumulative case and explained results"]
+    R13["Practice questions with explained answers"]
+    R14["Revision, retention and readiness"]
+    R15["Optional no-spend practice and stop conditions"]
+    R16["Cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -48,18 +56,34 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#start-here-ten-minute-local-refresher"
-    click R02 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
-    click R03 "#blueprint-to-learning-map--sap-c03-not-renamed-c02"
-    click R04 "#stage-2--security-compliance-and-governance"
-    click R05 "#stage-4--resilience-migration-and-business-continuity"
-    click R06 "#worked-case--decisions-in-sequence"
-    click R07 "#practice-questions-with-explained-answers"
-    click R08 "#optional-no-spend-practice-and-stop-conditions"
+    click R02 "#prerequisites-rebuilt-for-this-role"
+    click R03 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
+    click R04 "#how-to-study-a-stage-without-mistaking-reading-for-learning"
+    click R05 "#blueprint-to-learning-map--sap-c03-not-renamed-c02"
+    click R06 "#stage-1--architecture-design-and-implementation-built-for-the-cloud"
+    click R07 "#stage-2--security-compliance-and-governance"
+    click R08 "#stage-3--cost-optimized-architecture-design"
+    click R09 "#stage-4--resilience-migration-and-business-continuity"
+    click R10 "#stage-5--operational-excellence-and-automation"
+    click R11 "#worked-case--decisions-in-sequence"
+    click R12 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
+    click R13 "#practice-questions-with-explained-answers"
+    click R14 "#revision-retention-and-readiness"
+    click R15 "#optional-no-spend-practice-and-stop-conditions"
+    click R16 "#cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**
@@ -647,6 +671,20 @@ Use official sample questions to learn format; never use exam dumps. These are p
 self-checks, **not an official passing threshold or proof of mastery**.
 
 ## Optional no-spend practice and stop conditions
+
+### SAP-C03 award check — carry requirements across the five-domain design
+
+The [SAP-C03 guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html),
+re-read 2026-12-13, reports a **750 minimum scaled score**, not 75% correct.
+Use this five-domain route, not the replaced SAP-C02 domain arrangement.
+
+Keep one explicit requirement ledger across cloud architecture, organization
+security/governance, cost, migration/continuity and operational automation.
+Change a single-region plan to a regulated multi-region migration: identify
+the data-location constraint, account/key ownership, migration cutover/rollback,
+new cost driver and operational acceptance evidence before choosing services.
+An elegant target diagram without those transitions leaves a Professional-level
+study gap. Neither the ledger nor the scaled-score explanation proves exam readiness.
 
 The paper exercises are sufficient for this document's first pass: invent five records,
 three users and two failure events. Trace the expected result manually. If an appropriate

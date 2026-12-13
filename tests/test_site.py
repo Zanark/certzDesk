@@ -66,7 +66,7 @@ def remove_fixture(path):
 class WebsiteTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.fixture = ROOT / "tests" / (".site-fixture-" + uuid.uuid4().hex)
+        cls.fixture = ROOT / "tests" / (".site-fixture-" + uuid.uuid4().hex[:8])
         cls.fixture.mkdir()
         cls.addClassCleanup(remove_fixture, cls.fixture)
         command(cls.fixture, "init", "-q")
@@ -361,12 +361,22 @@ class WebsiteTests(unittest.TestCase):
         rendered = site.flows.route_html(site.flows.sections(heads), "README.html", "../ARCHITECT_PATH.html")
         self.assertLess(rendered.index("Recall first"), rendered.index(">Retry</a>"))
         self.assertIn('href="#one-detail"', rendered)
-        self.assertLessEqual(len(site.flows.groups([{}] * 19)), 10)
+        self.assertEqual(len(site.flows.groups([{}] * 19)), 19)
         for invalid in (site.flows.START, site.flows.END + site.flows.START):
             with self.assertRaises(ValueError):
                 site.flows.strip_managed(invalid)
         with self.assertRaises(ValueError):
             site.flows.sections([("h2", "visual-roadmap", "Reserved")])
+
+    def test_distinct_skill_sections_do_not_collapse_into_shared_boxes(self):
+        sections = [{"id": f"skill-{i}", "title": f"Skill {i}", "topics": []}
+                    for i in range(1, 20)]
+        rendered = site.flows.route_html(sections, "README.html", "../ARCHITECT_PATH.html")
+        self.assertEqual(rendered.count('class="flow-node"'), 19)
+        source = site.flows.markdown_block(sections)
+        for i in range(1, 20):
+            self.assertIn(f'R{i:02d}["Skill {i}"]', source)
+            self.assertIn(f'click R{i:02d} "#skill-{i}"', source)
 
     def test_flow_data_fails_closed_and_escapes_labels(self):
         broken = copy.deepcopy(self.flow_model)
@@ -445,9 +455,17 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         self.assertFalse(list(output.glob(".build-*")))
 
     def test_committed_catalogue_rehearsal_matches_validator_and_links(self):
-        fixture = self.fixture / "corpus"
+        # Keep full credential paths below MAX_PATH even in a nested QA checkout.
+        fixture = ROOT / (".q-" + uuid.uuid4().hex[:8])
         fixture.mkdir()
+        self.addCleanup(remove_fixture, fixture)
         snapshot = site.Snapshot(ROOT, "HEAD")
+        # Freeze only the newly admitted Azure slice, not unrelated dirty root work.
+        for source in (ROOT / "Azure").rglob("*"):
+            if source.is_file() and source.suffix in {".md", ".json"}:
+                path = source.relative_to(ROOT).as_posix()
+                snapshot.files[path] = "working-azure-slice"
+                snapshot.cache[path] = source.read_bytes()
         workspace = fixture / "inputs"
         catalogue, entries, partial, fx, required = site.load_catalogue(snapshot, workspace)
         documents, frozen, downloads = site.publication_paths(snapshot, required, entries, partial)
@@ -484,6 +502,11 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         self.assertTrue(all(not p.startswith(".agent-context/") for p in report["input_paths"]))
         output = fixture / "_site"
         self.assertNotIn("load-more", (output / "index.html").read_text(encoding="utf-8"))
+        html = (output / "index.html").read_text(encoding="utf-8")
+        self.assertIn('src="assets/brand.svg"', html)
+        self.assertLess(html.index('href="assets/collection.css"'), html.index('href="assets/typography.css"'))
+        self.assertEqual((output / "assets" / "brand.svg").read_bytes(),
+                         site.git(fixture, "show", report["commit"] + ":site/brand.svg"))
         indexes = {}
         for path in output.rglob("*.html"):
             index = Links()
@@ -503,6 +526,11 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
                     self.assertIn(unquote(url.fragment), indexes[target].ids, (path, href))
         for path in frozen:
             self.assertEqual((output / Path(path)).read_bytes(), snapshot.read(path))
+        browser_spec = importlib.util.spec_from_file_location(
+            "badge_full_app_browser", ROOT / "tests" / "test_badge_browser.py")
+        browser = importlib.util.module_from_spec(browser_spec)
+        browser_spec.loader.exec_module(browser)
+        browser.qualify_full_app(self, output)
 
 
 if __name__ == "__main__":

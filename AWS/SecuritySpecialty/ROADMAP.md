@@ -4,8 +4,8 @@
 
 **Blueprint inspected 2026-12-12:** [SCS-C03](https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html). Active credential / published exam route.
 Weights below refer to the inspected standard content blueprint, not a guarantee of
-the number of questions on any form or beta. Google weights are approximate; rounded
-totals need not equal 100%. Provider material can change.
+the number of questions on any form or beta. AWS domain weights describe scored
+content, not a raw passing percentage. Provider material can change.
 
 <!-- certzdesk:roadmap-flow:start -->
 ## Visual roadmap
@@ -15,8 +15,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -29,15 +29,23 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Start here: ten-minute local refresher<br/>Prerequisites rebuilt for this role"]
-    R02["Prerequisite recovery — supplied mechanism, not assumed memory<br/>How to study a stage without mistaking reading for learning"]
-    R03["Blueprint-to-learning map<br/>Stage 1 — Detection"]
-    R04["Stage 2 — Incident Response<br/>Stage 3 — Infrastructure Security"]
-    R05["Stage 4 — Identity and Access Management<br/>Stage 5 — Data Protection"]
-    R06["Stage 6 — Security Foundations and Governance<br/>Worked case — decisions in sequence"]
-    R07["Supplied mechanism fixture — cumulative case and explained results<br/>Practice questions with explained answers"]
-    R08["Revision, retention and readiness<br/>Optional no-spend practice and stop conditions"]
-    R09["Cross-roadmap handoff"]
+    R01["Start here: ten-minute local refresher"]
+    R02["Prerequisites rebuilt for this role"]
+    R03["Prerequisite recovery — supplied mechanism, not assumed memory"]
+    R04["How to study a stage without mistaking reading for learning"]
+    R05["Blueprint-to-learning map"]
+    R06["Stage 1 — Detection"]
+    R07["Stage 2 — Incident Response"]
+    R08["Stage 3 — Infrastructure Security"]
+    R09["Stage 4 — Identity and Access Management"]
+    R10["Stage 5 — Data Protection"]
+    R11["Stage 6 — Security Foundations and Governance"]
+    R12["Worked case — decisions in sequence"]
+    R13["Supplied mechanism fixture — cumulative case and explained results"]
+    R14["Practice questions with explained answers"]
+    R15["Revision, retention and readiness"]
+    R16["Optional no-spend practice and stop conditions"]
+    R17["Cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -50,19 +58,35 @@ flowchart TD
     R06 --> R07
     R07 --> R08
     R08 --> R09
-    R09 --> RECALL
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> R17
+    R17 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#start-here-ten-minute-local-refresher"
-    click R02 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
-    click R03 "#blueprint-to-learning-map"
-    click R04 "#stage-2--incident-response"
-    click R05 "#stage-4--identity-and-access-management"
-    click R06 "#stage-6--security-foundations-and-governance"
-    click R07 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
-    click R08 "#revision-retention-and-readiness"
-    click R09 "#cross-roadmap-handoff"
+    click R02 "#prerequisites-rebuilt-for-this-role"
+    click R03 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
+    click R04 "#how-to-study-a-stage-without-mistaking-reading-for-learning"
+    click R05 "#blueprint-to-learning-map"
+    click R06 "#stage-1--detection"
+    click R07 "#stage-2--incident-response"
+    click R08 "#stage-3--infrastructure-security"
+    click R09 "#stage-4--identity-and-access-management"
+    click R10 "#stage-5--data-protection"
+    click R11 "#stage-6--security-foundations-and-governance"
+    click R12 "#worked-case--decisions-in-sequence"
+    click R13 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
+    click R14 "#practice-questions-with-explained-answers"
+    click R15 "#revision-retention-and-readiness"
+    click R16 "#optional-no-spend-practice-and-stop-conditions"
+    click R17 "#cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**
@@ -492,6 +516,21 @@ Use official sample questions to learn format; never use exam dumps. These are p
 self-checks, **not an official passing threshold or proof of mastery**.
 
 ## Optional no-spend practice and stop conditions
+
+### SCS-C03 award check — distinguish detection, authority and containment
+
+The [SCS-C03 guide](https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html),
+re-read 2026-12-13, reports a **750 minimum scaled score**, not 75% correct.
+Keep all six current domains, including detection and incident response as
+separate decisions.
+
+Trace an alert to supporting evidence, an authorized containment action,
+infrastructure boundaries, IAM permission, data/key protection and governance.
+Change a reachable encrypted object to an explicit-deny access failure:
+widening the route or granting an unrelated role does not explain the denial.
+Record the exact denied action/resource and the smallest justified correction.
+Only use fictional defensive observations here; no live permissions or response
+actions have been tested, and no readiness or award is inferred.
 
 The paper exercises are sufficient for this document's first pass: invent five records,
 three users and two failure events. Trace the expected result manually. If an appropriate

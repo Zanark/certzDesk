@@ -46,7 +46,8 @@ FROZEN_ASSETS = (
     "2027/editions/2026-12-12/report.html",
     "2027/editions/2026-12-12/report.pdf",
 )
-SITE_ASSETS = ("site.css", "studio.css", "collection.css", "site.js", "collection.js", "tour.js", "favicon.svg")
+SITE_ASSETS = ("site.css", "studio.css", "collection.css", "typography.css", "brand.svg",
+               "site.js", "collection.js", "tour.js", "favicon.svg")
 SOURCE_FILES = ("README.md", "ROADMAP.md", "SOURCES.md")
 
 
@@ -171,6 +172,10 @@ def publication_paths(snapshot, required, entries, partial):
                 documents.add(path)
     frozen = {p for p in FROZEN_ASSETS if p in snapshot.files}
     downloads = {p for p in required if p.endswith(".json")}
+    if "Azure/INVENTORY.md" in snapshot.files:
+        documents.add("Azure/INVENTORY.md")
+    if "Azure/official-inventory.json" in snapshot.files:
+        downloads.add("Azure/official-inventory.json")
     return documents, frozen, downloads
 
 
@@ -311,13 +316,14 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <link rel="stylesheet" href="{prefix}assets/site.css">
 <link rel="stylesheet" href="{prefix}assets/studio.css">
 <link rel="stylesheet" href="{prefix}assets/collection.css">
+<link rel="stylesheet" href="{prefix}assets/typography.css">
 <script src="{prefix}assets/site.js" defer></script>
 <script src="{prefix}assets/collection-data.js" defer></script>
 <script src="{prefix}assets/collection.js" defer></script>
 <script src="{prefix}assets/tour.js" defer></script></head>
 <body data-root="{prefix}" data-tour-example="{escape(tour_example)}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="{prefix}index.html" aria-label="certzDesk home"><span class="brand-mark" aria-hidden="true">cD</span>certz<span>Desk</span></a>
+<header class="site-header"><a class="brand" href="{prefix}index.html" aria-label="certzDesk home"><img class="brand-mark" src="{prefix}assets/brand.svg" alt="" width="38" height="38">certz<span>Desk</span></a>
 <nav aria-label="Main navigation">{links}</nav>
 <button class="tour-open icon-control" type="button" data-tour-open hidden aria-label="Start guided tutorial" title="Guided tutorial">?</button>
 <button class="motion-toggle icon-control" type="button" hidden aria-pressed="false" aria-label="Pause decorative motion" title="Pause motion"><span aria-hidden="true">Ⅱ</span></button>
@@ -369,7 +375,12 @@ def load_artwork(snapshot, entries):
     records = [(folder, registry["badges"][folder], False) for folder in sorted(required)]
     records += [(name, record, True) for name, record in sorted(providers.items())]
     for folder, record, provider in records:
-        if not provider and isinstance(record, dict) and record.get("status") in {"unresolved", "no-badge"}:
+        fallback = not provider and isinstance(record, dict) and record.get("kind") == "study-fallback"
+        if fallback and (record.get("status") not in {"unresolved", "no-badge"}
+                         or not isinstance(record.get("issuer_artwork_label"), str)
+                         or not record["issuer_artwork_label"].strip()):
+            raise ValueError(f"Fallback must retain unresolved issuer artwork: {folder}")
+        if not provider and not fallback and isinstance(record, dict) and record.get("status") in {"unresolved", "no-badge"}:
             if (record.get("asset") is not None or record.get("kind") != "unavailable"
                     or not isinstance(record.get("label"), str) or not record["label"].strip()):
                 raise ValueError(f"Unavailable artwork cannot include a substitute: {folder}")
@@ -377,17 +388,22 @@ def load_artwork(snapshot, entries):
             continue
         if (not isinstance(record, dict)
                 or record.get("kind") not in ({"provider-identity", "user-supplied"} if provider else
-                                              {"issuer-art", "user-supplied"})
-                or (not provider and record.get("status") != "verified")
+                                              {"issuer-art", "user-supplied", "study-fallback"})
+                or (not provider and not fallback and record.get("status") != "verified")
                 or not isinstance(record.get("label"), str) or not record["label"].strip()):
             raise ValueError(f"Invalid badge artwork record: {folder}")
         source = record.get("source_url")
-        if (provider or record["kind"] == "issuer-art") and not cases._source_link(source):
+        if (provider or record["kind"] in {"issuer-art", "study-fallback"}) and not cases._source_link(source):
             raise ValueError(f"Issuer artwork requires an HTTPS source: {folder}")
         asset = public_path(record["asset"])
         if not re.fullmatch(r"site/badges/[a-z0-9-]+\.(?:svg|png|webp)", asset):
             raise ValueError(f"Unsafe badge artwork asset: {asset}")
         details = provenance.get("assets", {}).get(asset, {})
+        if fallback and (details.get("kind") != "study-fallback"
+                         or not asset.endswith("-marker.svg")
+                         or details.get("original_design", {}).get("revision") != "enamel-v1"
+                         or details.get("source_sha256") != details.get("sha256")):
+            raise ValueError(f"Fallback must be an unchanged original study design: {folder}")
         if (not details.get("permission_basis")
                 or folder not in details.get("provider_names" if provider else "credential_ids", [])):
             raise ValueError(f"Missing exact-identity reuse scope: {folder}")

@@ -29,6 +29,37 @@ class Elements(HTMLParser):
 
 
 class CollectionTests(unittest.TestCase):
+    def test_applied_skills_captions_keep_distinctive_names_not_duplicate_award_types(self):
+        row = entry("Azure/Applied-a-very-long-official-learning-route",
+                    credential_kind="applied_skills", name="Microsoft Applied Skills: Exact learning route",
+                    exam="APL-000")
+        other = entry("Azure/Applied-second-route", credential_kind="applied_skills",
+                      name="Microsoft Applied Skills: Another <distinct> route")
+        rendered = cases.render_collection([row, other, entry(exam="AZ-900")], {})
+        self.assertIn('class="pin-code pin-code-name">Exact learning route</span>', rendered)
+        self.assertIn('class="pin-code pin-code-name">Another &lt;distinct&gt; route</span>', rendered)
+        self.assertNotIn('class="pin-code">Applied Skills</span>', rendered)
+        self.assertNotIn("APL-000", rendered)
+        self.assertIn('class="pin-code">AZ-900</span>', rendered)
+        self.assertIn("Microsoft Applied Skills: Exact learning route", rendered)
+        self.assertIn('data-pin-directory="Azure/Applied-a-very-long-official-learning-route"', rendered)
+        self.assertIn('aria-label="Inspect Exact learning route — Microsoft Applied Skills: Exact learning route"', rendered)
+
+    def test_explicit_study_fallback_has_matching_recess_without_issuer_claim(self):
+        registry = {"schema_version": 2, "badges": {"azure-az900": {
+            "kind": "study-fallback", "status": "unresolved",
+            "asset": "site/badges/azure-az900-marker.svg", "label": "User-requested original study fallback",
+            "issuer_artwork_label": "Issuer permission unresolved <safe>",
+            "source_url": "https://github.com/Zanark/certzDesk/blob/843fc62/site/badges/azure-az900-marker.svg"}}}
+        rendered = cases.render_collection([entry()], registry)
+        self.assertEqual(rendered.count('src="assets/badges/azure-az900-marker.svg"'), 2)
+        self.assertIn("STUDY fallback · not issuer art", rendered)
+        self.assertIn("Issuer permission unresolved &lt;safe&gt;", rendered)
+        self.assertNotIn("Official issuer", rendered)
+        self.assertNotIn('class="pin-art-link"', rendered)
+        registry["badges"]["azure-az900"]["status"] = "verified"
+        self.assertNotIn("pin-recess", cases.render_collection([entry()], registry))
+
     def test_dedupes_only_exact_ids_excludes_partial_and_groups_google(self):
         entries = [
             entry(),

@@ -4,6 +4,101 @@ Newest entries first. This story covers the December 12-13, 2026 library and web
 work only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-13 late evening - The second pair of eyes found a fake destination
+
+Parallel work brought the library to188 distinct live guides, including50
+Azure-family routes. The badge shelves could now show every credential, with
+shared Microsoft references clearly distinguished from the original STUDY
+fallbacks. New branding and lighter typography were integrated with the
+centred arrows and help bubbles that no longer disappear beneath the filters.
+
+The runtime critic and newcomer cleared the first frozen integration, but the
+separate Azure reviewers did not. Two readiness gates told the learner to
+review official assessment sections that did not exist. We had correctly
+recorded the disagreement in the source registers, then accidentally written
+the practical gates as though it had been settled. The repair keeps those
+page-listed lessons, exposes the disagreement locally and leaves detailed
+subtask verification unresolved. AI200/AI103 also received direct recovery
+links for the beginner programming concepts their prerequisite bridges used.
+The short-memory perspective changed the teaching, not just its appearance.
+
+The full Windows run uncovered another less glamorous obstacle: a deep
+test-owned rehearsal path exceeded the platform's filename limit. Shortening
+the temporary fixture location preserved the real credential identities and
+checks. The browser then caught failing image requests from a leftover owned
+preview listener. We identified that exact process, stopped it and qualified
+the healthy replacement rather than blaming the badge files or hiding errors.
+Neither the first clear reviews nor that repaired preview makes a later source
+tree automatically reviewed or publicly deployed.
+
+## 2026-12-13 late evening - A roadmap needs its own lessons, not fewer boxes
+
+The owner could not see a clear route through the certification plans. Looking
+at the existing AWS and Azure guides revealed a more specific problem than
+"there is no research": many lessons were already distinct, but the diagram
+builder squeezed successive headings into at most ten boxes. Different skills
+could therefore appear to be one step. We removed that ceiling so each real
+lesson keeps its own box and link, while a separate source review checks the
+actual teaching rather than replacing good material with another template.
+
+The newer requests also widened the Azure library and identified concrete
+visual defects: broken-looking arrows, a FREE tooltip beneath the filters,
+heavy typography and an unwanted logo. Those now have separate owners and
+three real issues in the existing Project21. Certifications and Applied Skills
+will remain distinguishable; the retired/successor Azure pairs must no longer
+share a guide merely because their subjects overlap.
+
+The accidental terminal interruption did not make these changes disappear,
+and it did not make them complete. We resumed the unfinished source work,
+kept the existing public release stable, and retained separate critique and
+short-memory newcomer gates before another implementation release.
+
+## 2026-12-13 evening - An intentional fallback is different from a fake issuer badge
+
+The next messages supplied four badge sheets and then selected Microsoft
+Learn's official Fundamentals, Associate and corresponding tier graphics.
+We are following that newer choice: shared official tier artwork is acceptable
+when honestly identified as shared, while supplied crops must still match the
+right credential. A Salesforce sheet does not create Salesforce roadmap entries
+in a catalogue that contains none, and an exam-only mark is not its certification.
+
+The owner made the next choice explicit: when a badge's artwork is unavailable,
+use the design we originally created. The earlier correction had removed those
+illustrations altogether. We now retain real or supplied credential artwork
+where it can be displayed and use the original STUDY designs only for the gaps.
+The label must still tell the reader which is which; a practical fallback is
+not proof of issuer authenticity or newly acquired redistribution permission.
+
+The owner also asked for the complete credential list in chat. We extracted
+all 154 actual published cards, keeping the six research-only exclusions out
+and retaining retirement, beta and unverified labels rather than hiding them
+behind a broad claim that every entry is a currently bookable certification.
+
+## 2026-12-13 evening - The right two badges, not another shelf of substitutes
+
+The corrected Azure case finally shows the owner's actual AZ-900 and AZ-400
+references, each fitted to its own outline. The AWS chest now carries the
+supplied cloud-and-orange mark. We removed the invented emblems rather than
+making another attractive imitation: twelve credential images and eighteen
+company marks can be displayed, while the remaining gaps stay plain.
+
+That smaller collection still needed another loop. The full browser caught
+obsolete inline styles that violated the site's existing policy. The critic
+then spotted an AZ-400 source link leading to the generic image we had rejected.
+Removing the unused styles and calling the supplied-image link "Credential
+information" fixed both without pretending we had downloaded or licensed it
+from that page. The newcomer walked the entire short-screen tutorial again.
+
+The exact reviewed tree became `6626d5c`, passed its own Pages deployment and
+matched every public file. Two temporary HTTP503s were retained and checked
+only at their original paths. The current README now shows real public case
+captures instead of presenting the rejected artwork as the latest design.
+
+There are still 142 reviewed artwork gaps and eight plain-name case headers.
+Issue8 stays open. Publishing a useful correction is not the same as finishing
+the owner's full badge request, and passing the technical gates is not their
+approval of the design.
+
 ## 2026-12-13 evening - Finding an original was not the last gate
 
 The first repair did reach the public desk: every matching credential stays

@@ -1,7 +1,8 @@
 # Exact credential artwork
 
-Artwork illustrates a specific credential, never proves earning or issuer
-verification. No invented study badges or substitute company logos are used.
+Real/supplied references, official shared tier illustrations and explicitly requested
+original study fallbacks never prove earning or issuer verification. Company logos
+remain separate; no substitute company marks are invented.
 
 ## Offline interface
 
@@ -14,13 +15,33 @@ Each record contains:
 - `status`: `verified` (exact record/source binding and documented local display basis),
   `unresolved` (identity, image, silhouette or reuse permission incomplete), or
   `no-badge` (affirmative issuer evidence that no badge exists).
-- `kind`: `issuer-art`, `user-supplied`, or `unavailable`.
+- `kind`: `issuer-art`, `user-supplied`, `study-fallback`, or `unavailable`.
 - `asset`: flat local `site/badges/<filename>.svg|png|webp`, or `null` for unavailable
-  artwork. No remote runtime images, nested paths or generated replacements.
+  artwork. No remote runtime images or nested paths.
 - `source_url`: public credential/template source, not an individual's award.
 - `label`: accessible identity, provenance and limitation description.
 
-`verified` is **artwork review**, not an earned credential or a legal opinion.
+`verified` is **reference/artwork review**, not an earned credential, unique
+credential-specific design, exam-version equivalence or a legal opinion.
+`study-fallback` retains `status: unresolved` and its original
+`issuer_artwork_label`/`issuer_artwork_source_url`: permission to reuse our original
+illustration does not resolve issuer identity or public-display rights.
+The canonical fallback filename is **`asset`**, not a separate `fallback_asset`.
+Both `.pin-art` and `.pin-silhouette` use that selected asset. Enumerate displayable
+records by their validated kind/asset, not `status == verified`: that filter would
+silently lose all132 fallbacks. The126 live fallback pins/cards have visible
+`.artwork-fallback-label` text;50 Microsoft references use `.artwork-reference-label`.
+The remaining twelve live references are ten scoped issuer images and two supplied AWS crops.
+Applied Skills pins visibly retain each distinctive credential name, removing only
+the common `Microsoft Applied Skills:` prefix. Names wrap without truncation;
+the shared-reference disclosure remains separate. Other pin exam-code captions,
+stable IDs, full inspector titles and source links are unchanged.
+For an immutable freeze, select every non-null `asset` from both `badges` and
+`providers`, including unresolved study fallbacks and the six excluded research
+records. The168 distinct paths exactly equal `provenance.json`'s `assets` keys.
+Do not glob private review files or filter that allowlist by `verified`.
+Official Microsoft shared references carry `shared_reference`, `reference_tier`
+and their exact `credential_source_url`, with visible shared-tier labels.
 `providers` is a separate mapping keyed by display provider name. Each entry
 has kind `provider-identity` or explicitly qualified `user-supplied`. Its logo
 links to the documented artwork source or company identification page.
@@ -36,7 +57,7 @@ publicly accessible image never grants broader reuse.
 
 Both the empty recess and earned pin use the **same actual artwork alpha**, with
 identical centred `contain` scaling and aligned bounds. There is no generic
-circle, rounded-square cutout, rotation, added metal border or opaque backing.
+circle or rounded-square placeholder, rotation or newly added backing.
 Internal white regions remain opaque. SVG artwork stays byte-identical.
 
 For the explicitly supplied AZ-400 and AZ-900 raster references, only edge-connected
@@ -48,41 +69,108 @@ The earlier AZ-900 cutline derivative was rejected. The newly supplied original
 The supplied AWS cloud/orange reference stays byte-identical, including native
 alpha and internal whites; it is not labelled as an independently official download.
 
-Unavailable sticker stages say only **Artwork unavailable**, with the reason in
-the title/existing inspector. They have neither an image nor a made-up recess. Users may
-still record that credential locally; collection storage IDs, Web Locks and
-memory-only tutorial isolation are unchanged.
+The user's later instruction, “if artwork is not available for a given badge then
+default it to the one you created”, explicitly supersedes the earlier no-fallback
+choice. Original `enamel-v1` STUDY/RESEARCH designs are restored byte-identically
+from commit `843fc628c846f03e79b17fcf5263c68954c06d2a`. They are visibly labelled
+**STUDY fallback · not issuer art**; details retain the independent unresolved
+issuer source/identity/rights. Shared-guide face aliases may refer to an older
+edition and are not successor certification/exam-code claims. Each stable
+credential ID has a separately scoped record, even when a design is reused.
+Their real alpha, including the original decorative rim, defines the recess too.
+Storage IDs, Web Locks, show-all browsing and memory-only demo isolation are unchanged.
+
+## Three later source choices
+
+- **Official Microsoft Learn:** all fifty exact Microsoft-family credential pages returned
+  HTTP200 and publish unchanged official fundamentals/associate/expert/specialty
+  or Applied Skills
+  SVGs. The two retired guides link to their actual named certification pages;
+  no successor redirect or name equivalence is inferred. These are explicitly
+  **shared tier references**, not uniquely named badges. Image and page URLs/hashes
+  and scoped user-requested reference display are recorded separately from broad
+  Microsoft redistribution rights, which are not established.
+  The fifty records comprise31 certification references and19 Applied Skills.
+  The product=Azure inventory independently maps44 awards plus five non-award exam
+  rows; historical/out-of-facet records remain separate. Applied Skills pages use
+  `applied-skill.svg?branch=main`; the query-free original was separately fetched
+  and matched byte-for-byte before becoming the canonical local source.
+  AI500's expert header is distinguished from related associate/exam cards.
+  AI200/AI103 now use separate guide folders without changing stable IDs.
+- **Four supplied sheets:** eleven exact current credential names matched. Nine
+  native-resolution crops were reviewed; the two larger prior AZ900/AZ400 supplied
+  originals were initially retained. The later Learn preference supersedes all
+  Azure crops at runtime, retaining their receipts as historical supplied-reference
+  evidence. AWS Cloud Practitioner and Solutions Architect Associate remain
+  supplied references. The latter is only64×73 pixels; it is not upscaled into a
+  supposed high-resolution source. Edge-connected near-white removal preserves
+  enclosed whites; native-alpha crops retain the badge-centred component and remove
+  disjoint neighboring fragments. The AI Engineer selection-contaminated source
+  was rejected for the clean small third-sheet image. No old exam-only badge,
+  Azure Data Engineer/Fabric successor substitution or Salesforce credential was added.
+- **AWS/Google issuer organisations:** five public template-listing pages each
+  yielded202 AWS and221 Google templates, without recipient/account access.
+  All ten AWS and fourteen Google Cloud certifications plus five other Google
+  Cloud certificate IDs have exact named source bindings. Nine Google listing
+  image URLs differ from previously inspected historical templates; these new
+  rasters are not visually cleared or silently equated to older artwork.
+  Source visibility does not grant redistribution. Eight AWS records retain
+  original fallbacks, two use the separate supplied crops; the nineteen Google
+  records retain original fallbacks pending applicable display scope.
 
 ## Coverage and limits — 2026-12-13
 
-- 160 stable credential IDs: 154 reviewed entries and six excluded research IDs.
+- 194 stable credential IDs: 188 released live entries and six excluded research IDs.
+  All188 guide identities are now unique. Reference-artwork review is not independent
+  learner/exam-course acceptance of the newly authored Azure candidates.
 - Ten existing issuer programme images retain their documented narrow display
   scope: eight Linux Foundation/CNCF credential marks, MongoDB Associate Developer
   and unversioned FinOps Practitioner. These are not all current award designs;
   FinOps's image does not establish its 2026 edition.
-- Two supplied references, AZ-400 and AZ-900: 12 credential images in the bounded
-  runtime subset, with 148 unavailable records. Source identity and reuse are
-  separate dispositions; no unsupported
-  assertion that an unresolved credential has no badge.
-- 18 provider images: seven previously reviewed identities (GitHub, Google,
+- Current194-ID runtime:62 references (50 official shared Microsoft references,
+  ten existing scoped issuer images and two supplied AWS crops),132 explicitly
+  requested study fallback records, and zero unsupported no-badge claims.
+  The188 live cards/pins comprise62 references and126 study fallbacks; six excluded
+  research IDs stay excluded.168 unique allowlisted assets comprise132 original
+  SVGs,17 reference assets and19 provider marks. Thirty-four source-catalogued
+  Microsoft records were reconciled; no uncatalogued artwork/credential was admitted.
+- 19 provider images: seven previously reviewed identities (GitHub, Google,
   Hugging Face, Linux Foundation/CNCF, MongoDB, OpenAI and Redis), the explicit
   supplied AWS reference, and ten unchanged Simple Icons contributor marks:
   Anthropic, Cisco, CompTIA, Databricks, HashiCorp, ISC2, Neo4j, NVIDIA, Red Hat
-  and Snowflake. These are company marks, not credential badge substitutes.
+  and Snowflake, plus the official Azure-A product icon. These are provider
+  identities, not credential badge substitutes.
+- Azure's unchanged `10018-icon-service-Azure-A.svg` is from Microsoft's official
+  V25 architecture-icon archive, not the earlier third-party candidate.
+  [Official icon terms](https://learn.microsoft.com/en-us/azure/architecture/icons/)
+  explicitly permit copying, distributing and displaying icons in architectural
+  diagrams, training materials or documentation. This Azure header identifies the
+  product beside its name within independent training documentation. Do not crop,
+  flip, rotate, distort or use it as our product identity. No broad Microsoft
+  corporate-logo licence, certification or endorsement is implied.
 - Simple Icons SVG contributions are CC0-1.0, with immutable source/hash
   attribution in `provenance.json`. CC0 does not license trademarks or clear
   third-party rights. They are used non-prominently for independent educational
   company identification, with no issuer-download, affiliation or earning claim.
-  Eight remaining company-mark cases retain plain company names. Three have
-  separately recorded upstream candidates; identity review and brand scope
-  remain open, not falsely labelled missing imagery or invented permission.
+  Seven remaining company-mark cases retain plain company names.
+  [IBM's official policy](https://www.ibm.com/legal/copyright-trademark) limits
+  logos to express written permission/licence and explicitly excludes logos from
+  text-only fair use. [Oracle's official policy](https://www.oracle.com/legal/logos/)
+  requires written authorization for its corporate logo/O Tag, even for partners.
+  Neither authorization is available here; existing third-party candidate assets
+  do not override these restrictions. Cloud Security Alliance, FinOps Foundation,
+  IAPP, ISACA and The Open Group still lack a verified appropriately scoped
+  corporate mark. No accounts, authorization requests or restricted downloads
+  were attempted.
 - `credential-dispositions.json` records completed source investigations for all
-  160 IDs, not 160 resolved images or licences. Integration inspected 112 original
+  the original160 IDs, with34 new exact Microsoft shared-reference/page dispositions,
+  not194 unique badge designs or licences. Integration inspected112 original
   candidate image files: 92 initial files, six historical Microsoft originals and
   twelve public GROUP badge designs, plus one direct issuer-bound Databricks ML
   image and the stronger Coursera IT Automation v1 original. These are file
   counts, not unique credentials; supplied references are separately qualified.
-  Five current Microsoft tier images were rejected; three Hugging Face originals
+  Five Microsoft tier images were rejected under the earlier unique-art choice,
+  superseded by the explicit shared-tier preference above; three Hugging Face originals
   are certificates, not badge graphics.
 - Historical Microsoft originals identify the actual credentials, including
   DevOps Engineer Expert; generic current Expert art is not an AZ-400 substitute.
@@ -108,8 +196,8 @@ memory-only tutorial isolation are unchanged.
   architecture package's dark-square white wordmark is a different asset and was
   rejected as a substitute. Historical Simple Icons have official 2011 attribution,
   but their direct Commons SVG returned HTTP403; no pixels or permission inferred.
-  No typed AWS substitute is displayed. Historical rejected-marker research in
-  provenance is explicitly archival, not current artwork or permission approval.
+  No typed AWS substitute is displayed. Historical rejected-marker research remains
+  archival; restored originals have a new explicit fallback-use record, not issuer approval.
 
 Issuer images and provider logos link directly to their sources, retain their
 aspect ratio and clear space, and do not imply sponsorship or endorsement.
@@ -127,6 +215,20 @@ not runtime assets, publishable licence evidence or private recipient awards.
 python tools\prepare_badges.py --check
 python -m unittest discover -s tests -p test_badges.py
 ```
+
+Maintenance commands are explicit and offline: `--restore-study-fallbacks` restores
+only original Git blobs; `--install-supplied-sheets` reuses archived exact inputs;
+`--install-microsoft-references` installs previously fetched/reviewed official
+page bindings. Run them in that order when reproducing this iteration. Private
+source-sheet originals are not copied into publication output.
+The194-ID rehearsal freezes the admitted Azure slice plus selected assets into an
+isolated Git fixture; root documentation and final publication remain parent-owned.
+The three objective-source conflicts stay explicit: SQL migration guide6/page5,
+Azure Monitor guide5/page6, Defender guide6/page7. The chat-app page's reference to
+the retired Create an AI agent route is not made a current prerequisite.
+Nine changed Google listing rasters are explicitly `not-displayed-pending-visual-and-reuse-review`
+in `credential-dispositions.json`; their historical sources and original fallbacks
+remain independent. None is admitted merely because a source URL changed.
 
 Validation is offline and checks exact-ID coverage, safe local files, hashes and
 documented reuse scope. It does not contact issuers, certify achievements,

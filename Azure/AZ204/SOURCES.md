@@ -1,5 +1,12 @@
 # Source register — Azure developer routes
 
+**Archive boundary, 2026-12-13:** this register preserves historical AZ-204
+evidence and the earlier AI-200 transition crosswalk. It does not make AZ204
+the current successor's folder. Current AI-200 has its own
+[overview](../AI200/README.md), [roadmap](../AI200/ROADMAP.md) and
+[source/objective register](../AI200/SOURCES.md). The older dated maps and
+source IDs below are retained, not relabelled as fresh research.
+
 **Actual access date for every entry below: 2026-12-12.** IDs are stable within this folder. Status/guide pages and named teaching pages were fetched and read, not merely inferred from search snippets. Implementation-reference landing pages were link-checked; they are navigation aids, not a claim that every nested article was read or every lab executed. No account-specific booking, entitlement or regional resource availability was tested.
 
 ## Credential evidence

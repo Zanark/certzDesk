@@ -16,8 +16,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -30,14 +30,22 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Your route and evidence notebook<br/>Non-negotiable practice boundary"]
-    R02["A0 — rebuild the foundations before administering them<br/>A1 — create identities without handing out the whole subscription"]
-    R03["A2 — govern a change at the right boundary<br/>A3 — predict the packet path before opening access"]
-    R04["A4 — storage is a service, a network boundary, and a recovery problem<br/>A5 — understand a deployment before repeating it"]
-    R05["A6 — operate virtual machines as related resources<br/>A7 — containers need images, hosting, identity, and a scale policy"]
-    R06["A8 — App Service separates the application from its hosting plan<br/>A9 — prove telemetry exists before interpreting it"]
-    R07["A10 — a recoverable backup is more than an enabled checkbox<br/>A11 — cumulative administration, not disconnected product recall"]
-    R08["Original questions — attempt without the worked examples<br/>Explained answers — inspect the mechanism"]
+    R01["Your route and evidence notebook"]
+    R02["Non-negotiable practice boundary"]
+    R03["A0 — rebuild the foundations before administering them"]
+    R04["A1 — create identities without handing out the whole subscription"]
+    R05["A2 — govern a change at the right boundary"]
+    R06["A3 — predict the packet path before opening access"]
+    R07["A4 — storage is a service, a network boundary, and a recovery problem"]
+    R08["A5 — understand a deployment before repeating it"]
+    R09["A6 — operate virtual machines as related resources"]
+    R10["A7 — containers need images, hosting, identity, and a scale policy"]
+    R11["A8 — App Service separates the application from its hosting plan"]
+    R12["A9 — prove telemetry exists before interpreting it"]
+    R13["A10 — a recoverable backup is more than an enabled checkbox"]
+    R14["A11 — cumulative administration, not disconnected product recall"]
+    R15["Original questions — attempt without the worked examples"]
+    R16["Explained answers — inspect the mechanism"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -49,18 +57,34 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#your-route-and-evidence-notebook"
-    click R02 "#a0--rebuild-the-foundations-before-administering-them"
-    click R03 "#a2--govern-a-change-at-the-right-boundary"
-    click R04 "#a4--storage-is-a-service-a-network-boundary-and-a-recovery-problem"
-    click R05 "#a6--operate-virtual-machines-as-related-resources"
-    click R06 "#a8--app-service-separates-the-application-from-its-hosting-plan"
-    click R07 "#a10--a-recoverable-backup-is-more-than-an-enabled-checkbox"
-    click R08 "#original-questions--attempt-without-the-worked-examples"
+    click R02 "#non-negotiable-practice-boundary"
+    click R03 "#a0--rebuild-the-foundations-before-administering-them"
+    click R04 "#a1--create-identities-without-handing-out-the-whole-subscription"
+    click R05 "#a2--govern-a-change-at-the-right-boundary"
+    click R06 "#a3--predict-the-packet-path-before-opening-access"
+    click R07 "#a4--storage-is-a-service-a-network-boundary-and-a-recovery-problem"
+    click R08 "#a5--understand-a-deployment-before-repeating-it"
+    click R09 "#a6--operate-virtual-machines-as-related-resources"
+    click R10 "#a7--containers-need-images-hosting-identity-and-a-scale-policy"
+    click R11 "#a8--app-service-separates-the-application-from-its-hosting-plan"
+    click R12 "#a9--prove-telemetry-exists-before-interpreting-it"
+    click R13 "#a10--a-recoverable-backup-is-more-than-an-enabled-checkbox"
+    click R14 "#a11--cumulative-administration-not-disconnected-product-recall"
+    click R15 "#original-questions--attempt-without-the-worked-examples"
+    click R16 "#explained-answers--inspect-the-mechanism"
 ```
 
 **Text route and direct section links:**

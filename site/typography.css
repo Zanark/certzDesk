@@ -1,0 +1,27 @@
+/* A light, open humanist face; no font downloads or network requests. */
+:root { --site-font: "Calibri", "Candara", "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-family: var(--site-font); font-weight: 400; }
+body, button, input, select, summary { font-family: var(--site-font); }
+h1, h2, h3, h4 { font-family: "Calibri Light", var(--site-font); font-weight: 300; letter-spacing: -.025em; }
+.brand { font-weight: 500; letter-spacing: -.035em; gap: 0; }
+.brand-mark { display: inline-block; width: 38px; height: 38px; flex: 0 0 38px; margin-right: .55rem; padding: 0; background: transparent; border-radius: 0; transform: none; object-fit: contain; }
+strong, b, dt, .stats strong, .studio-stats strong { font-weight: 600; }
+.eyebrow, .badge, .button, .text-link, .free-callout>a, .filters label,
+.filters button, .credential-card .fee, .credential-card summary, .card-links,
+.site-header nav a, .issuer-label, .flow-node>ol>li>a, .flow-rejoin,
+.reader-contents>summary, .lesson-next, .start-route, .open-route,
+.status-retired, .status-retiring, .status-unverified, .status-beta { font-weight: 500; }
+.credential-code, .lesson-number { font-weight: 500; }
+.badge, .credential-status { font-size: .65rem; }
+.site-header nav a, .card-more>summary, .library-meta .results,
+.library-meta .context-help>summary { font-size: .8rem; }
+.fee span, .collect-check, .open-route, .issuer-label { font-size: .78rem; }
+.eyebrow { font-size: .7rem; }
+@media(max-width:500px) {
+  .badge, .credential-status { font-size: .65rem; }
+  .studio-hero .hero-copy { font-size: 1rem; }
+  .studio-stats, .studio-stats strong { font-size: .8rem; }
+  .free-mini>a { font-size: .85rem; }
+  .section-heading .quiet-button { font-size: .75rem; }
+  .filters .provider-shortcuts button { font-size: .75rem; }
+  .library-meta .results, .library-meta .context-help>summary { font-size: .78rem; }
+}

@@ -1,4 +1,10 @@
-# Azure developer skills: legacy AZ-204 and the current AI-200 route
+# Historical Azure developer skills — AZ-204 archive
+
+**Canonical-route update, 2026-12-13:** this folder preserves historical AZ-204
+learning and earlier transition notes. Today's credential now has its own
+[AI-200 roadmap](../AI200/README.md), [competency sequence](../AI200/ROADMAP.md)
+and [official objective map](../AI200/SOURCES.md). Use those for current
+credential learning; old AZ204 links remain historical, not a booking route.
 
 **Status checked: 2026-12-12. This is not an AZ-204 booking plan.**
 
@@ -11,7 +17,7 @@ AZ-204 and **Microsoft Certified: Azure Developer Associate retired on July 31, 
 3. Open [B0 in the roadmap](ROADMAP.md#b0-rebuild-the-basics). Explain the six introductory words aloud before opening any cloud lab.
 4. Choose a destination **after** B0–B1, not before:
    - **Useful general Azure developer skills:** complete D1–D6, retaining the AZ-204 folder name as a historical syllabus.
-   - **Current developer certification:** complete B0–B1, the shared D stages, then A1–A4 and the AI-200 objective checklist. Recheck [the live credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/) before considering registration.
+   - **Current developer certification:** use B0–B1 here as a programming refresher if needed, then follow the separate [AI-200 route](../AI200/README.md). Recheck [the live credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/) before considering registration.
 
 The route assumes **no previous programming, cloud, HTTP or Git knowledge**. It teaches those before using them. The old exam's audience expected substantial programming experience; the new credential expects Python and back-end engineering proficiency. A short introductory course is not a substitute for that proficiency.
 

@@ -46,13 +46,20 @@ subscription's included benefit is not a free initial credential either.
 The route maps **AIF-C01** to 5 domains and
 14 task groups. Domain weights sum to
 100%. The linked guide is live, not a frozen
-historical edition; no unprinted effective date is invented. Google weights marked
-approximately in the official guide remain approximate. Totals reflect published
-rounding and are not silently rescaled.
+historical edition; no unprinted effective date is invented. AWS weights describe
+the share of scored content assigned to each domain, not a passing percentage.
 
 Availability here is for the inspected route, not every language/territory. Official pages include language-specific retirements; see the provider hub for the notices observed in this pass. Language retirement is not global credential retirement.
 
 ## Teaching, verification and remaining limitations
+
+**Focused specificity recheck, 2026-12-13:** the [AIF-C01 exam results and
+outline](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html)
+were substantively re-read. They establish the five domains weighted
+20/24/28/14/14% and a 700 minimum scaled score, not 70% correct.
+The new model-choice/privacy award check is original teaching, not deployed
+AI evidence. Removed Google-weight and unrelated Python/SQL boilerplate;
+the original financial and eligibility audit is unchanged.
 
 - The causal explanations, fictional worked case, retries, pacing and readiness gates are
   original author teaching proposals informed by the official scope; they are not provider exam questions.
@@ -61,9 +68,11 @@ Availability here is for the inspected route, not every language/territory. Offi
   every subordinate bullet has a separately executed lab.
 - No live resource, paid lab, learning-platform enrollment, account, voucher claim, eligibility
   check, checkout, tax invoice, exam booking, cloud model training or cloud recovery exercise ran.
-- Critic and simulated topic-naive findings were supplied to this author; this repair
-  adds prerequisite recovery and supplied cumulative fixtures. Both independent rechecks
-  remain pending. Structural checks do not establish human comprehension or mastery.
+- The original author repair added prerequisite recovery and supplied cumulative
+  fixtures after critic and simulated topic-naive findings. Its pending-review
+  wording was a repair-stage snapshot, not current release status; see the
+  [release review record](../../docs/REVIEW.md). This specificity audit does not
+  rerun those independent reviews or establish human comprehension or mastery.
 - Public waiver research was limited to the primary pages listed. Private employer/partner
   benefits, account-only offers and all current event/student campaigns were not audited.
 - The source-access repairs and scope-wide evidence limits are recorded in the provider hub.
@@ -74,5 +83,5 @@ Availability here is for the inspected route, not every language/territory. Offi
 The route-local prerequisite recovery and cumulative mechanism fixture supply original
 fictional inputs, intermediate states, expected outputs, rejected alternatives and a
 changed-condition answer. They are teaching artifacts, not deployed-system evidence.
-The Google ML Python and AWS data SQL examples are locally checkable with existing
-standard-library tooling; cloud behavior and production readiness remain unverified.
+The AI Practitioner model-choice and responsibility fixtures are fictional local
+learning checks; they do not verify a deployed model's quality or safety.

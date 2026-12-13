@@ -10,8 +10,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -24,14 +24,22 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Outcome and route<br/>Local refresher"]
-    R02["Blueprint-to-teaching map<br/>Stage 1 — Cluster Architecture, Installation #amp; Configuration — 25%"]
-    R03["Stage 2 — Workloads #amp; Scheduling — 15%<br/>Stage 3 — Services #amp; Networking — 20%"]
-    R04["Stage 4 — Storage — 10%<br/>Stage 5 — Troubleshooting — 30%"]
-    R05["Worked decision — trace before choosing<br/>Changed-condition retry"]
-    R06["Original exercises — attempt before answers<br/>No-spend practice"]
-    R07["Revision and local returning-reader route<br/>Study pacing and readiness evidence"]
-    R08["Explained answers<br/>Cross-roadmap retrieval"]
+    R01["Outcome and route"]
+    R02["Local refresher"]
+    R03["Blueprint-to-teaching map"]
+    R04["Stage 1 — Cluster Architecture, Installation #amp; Configuration — 25%"]
+    R05["Stage 2 — Workloads #amp; Scheduling — 15%"]
+    R06["Stage 3 — Services #amp; Networking — 20%"]
+    R07["Stage 4 — Storage — 10%"]
+    R08["Stage 5 — Troubleshooting — 30%"]
+    R09["Worked decision — trace before choosing"]
+    R10["Changed-condition retry"]
+    R11["Original exercises — attempt before answers"]
+    R12["No-spend practice"]
+    R13["Revision and local returning-reader route"]
+    R14["Study pacing and readiness evidence"]
+    R15["Explained answers"]
+    R16["Cross-roadmap retrieval"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -43,18 +51,34 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#outcome-and-route"
-    click R02 "#blueprint-to-teaching-map"
-    click R03 "#stage-2--workloads--scheduling--15"
-    click R04 "#stage-4--storage--10"
-    click R05 "#worked-decision--trace-before-choosing"
-    click R06 "#original-exercises--attempt-before-answers"
-    click R07 "#revision-and-local-returning-reader-route"
-    click R08 "#explained-answers"
+    click R02 "#local-refresher"
+    click R03 "#blueprint-to-teaching-map"
+    click R04 "#stage-1--cluster-architecture-installation--configuration--25"
+    click R05 "#stage-2--workloads--scheduling--15"
+    click R06 "#stage-3--services--networking--20"
+    click R07 "#stage-4--storage--10"
+    click R08 "#stage-5--troubleshooting--30"
+    click R09 "#worked-decision--trace-before-choosing"
+    click R10 "#changed-condition-retry"
+    click R11 "#original-exercises--attempt-before-answers"
+    click R12 "#no-spend-practice"
+    click R13 "#revision-and-local-returning-reader-route"
+    click R14 "#study-pacing-and-readiness-evidence"
+    click R15 "#explained-answers"
+    click R16 "#cross-roadmap-retrieval"
 ```
 
 **Text route and direct section links:**

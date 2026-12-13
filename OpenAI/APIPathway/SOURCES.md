@@ -14,9 +14,9 @@ because a URL returned HTTP 200. No signed-in access, enrollment or assessment o
 
 [Open the issuer's learning route](https://academy.openai.com/). Where a learning plan requires
 sign-in, the link is a destination published by the issuer, not a claim that its
-private contents were read. Neo4j's stage-specific course/manual links are drawn
-from its readable category/manual indexes; individual lesson bodies were not
-silently treated as verified exam objectives.
+private contents were read. The Academy Help Center instructions above control
+the five-course API pathway and each matching assessment/badge; an API call
+does not itself satisfy an award requirement.
 
 ## Claims and fee scope
 

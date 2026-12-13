@@ -12,8 +12,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,14 +26,21 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Choose your destination, then follow the sequence<br/>Stage 0 Words before tools"]
-    R02["Stage 1 Know what the pipeline will build<br/>Stage 2 Plan work, trace value and communicate"]
-    R03["Stage 3 Source control as a recovery and collaboration system<br/>Stage 4 Version packages and design meaningful tests"]
-    R04["Stage 5 Build CI pipelines in two platforms<br/>Stage 6 Deliver safely and recover deliberately"]
-    R05["Stage 7 Infrastructure as code and configuration<br/>Stage 8 Secure the delivery system"]
-    R06["Stage 9 Instrument, investigate and maintain pipelines<br/>Stage 10 Capstone — deliver a change and handle its failure"]
-    R07["Stage 11 Credential decision and verified successor boundary<br/>Optional practical modes and safety boundaries"]
-    R08["Official AZ-400 objective crosswalk"]
+    R01["Choose your destination, then follow the sequence"]
+    R02["Stage 0 Words before tools"]
+    R03["Stage 1 Know what the pipeline will build"]
+    R04["Stage 2 Plan work, trace value and communicate"]
+    R05["Stage 3 Source control as a recovery and collaboration system"]
+    R06["Stage 4 Version packages and design meaningful tests"]
+    R07["Stage 5 Build CI pipelines in two platforms"]
+    R08["Stage 6 Deliver safely and recover deliberately"]
+    R09["Stage 7 Infrastructure as code and configuration"]
+    R10["Stage 8 Secure the delivery system"]
+    R11["Stage 9 Instrument, investigate and maintain pipelines"]
+    R12["Stage 10 Capstone — deliver a change and handle its failure"]
+    R13["Stage 11 Credential decision and verified successor boundary"]
+    R14["Optional practical modes and safety boundaries"]
+    R15["Official AZ-400 objective crosswalk"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -45,18 +52,32 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#choose-your-destination-then-follow-the-sequence"
-    click R02 "#stage-1-know-what-the-pipeline-will-build"
-    click R03 "#stage-3-source-control-as-a-recovery-and-collaboration-system"
-    click R04 "#stage-5-build-ci-pipelines-in-two-platforms"
-    click R05 "#stage-7-infrastructure-as-code-and-configuration"
-    click R06 "#stage-9-instrument-investigate-and-maintain-pipelines"
-    click R07 "#stage-11-credential-decision-and-verified-successor-boundary"
-    click R08 "#official-az-400-objective-crosswalk"
+    click R02 "#stage-0-words-before-tools"
+    click R03 "#stage-1-know-what-the-pipeline-will-build"
+    click R04 "#stage-2-plan-work-trace-value-and-communicate"
+    click R05 "#stage-3-source-control-as-a-recovery-and-collaboration-system"
+    click R06 "#stage-4-version-packages-and-design-meaningful-tests"
+    click R07 "#stage-5-build-ci-pipelines-in-two-platforms"
+    click R08 "#stage-6-deliver-safely-and-recover-deliberately"
+    click R09 "#stage-7-infrastructure-as-code-and-configuration"
+    click R10 "#stage-8-secure-the-delivery-system"
+    click R11 "#stage-9-instrument-investigate-and-maintain-pipelines"
+    click R12 "#stage-10-capstone--deliver-a-change-and-handle-its-failure"
+    click R13 "#stage-11-credential-decision-and-verified-successor-boundary"
+    click R14 "#optional-practical-modes-and-safety-boundaries"
+    click R15 "#official-az-400-objective-crosswalk"
 ```
 
 **Text route and direct section links:**

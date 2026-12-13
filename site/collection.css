@@ -40,6 +40,13 @@
 .credential-art-unavailable{display:block;max-width:190px;text-align:center;font-size:.78rem;line-height:1.4;color:var(--muted,#526477)}
 .pin-trigger{display:block;position:relative;list-style:none;min-height:132px;padding:.3rem;cursor:pointer;border-radius:12px}.pin-trigger::-webkit-details-marker{display:none}.pin-trigger:focus-visible{outline:3px solid #97cfff;outline-offset:2px}.pin-trigger:hover{background:#ffffff08}
 .pin-code{display:block;color:#edf6ff;font:750 .73rem/1.35 Consolas,monospace;overflow-wrap:anywhere;max-width:150px;margin:auto;min-height:2.7em}
+.pin-code-name{font:650 .78rem/1.4 system-ui,sans-serif;max-width:none;text-wrap:pretty}
+.credential-fallback,.credential-reference{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;max-width:100%}
+.credential-fallback .credential-sticker,.credential-reference .credential-sticker{flex:1;min-height:0;object-fit:contain}
+.artwork-fallback-label,.artwork-reference-label{display:block;flex-shrink:0;max-width:160px;font:600 .65rem/1.35 system-ui,sans-serif;text-align:center}
+.artwork-fallback-label{color:#e7d69a}.artwork-reference-label{color:var(--ink,#a9d8ff)}
+.credential-fallback .artwork-fallback-label{color:var(--ink,#173451)}
+.pin-slot .artwork-reference-label{color:#abd9ff}
 .pin-mark{position:absolute;right:.1rem;top:.1rem;font-size:.5rem;letter-spacing:.04em;color:#a8bed3;font-weight:800}.pin-earned .pin-mark{color:#ffe0a2}.pin-earned .pin-trigger{background:#c9e8ff06}
 .pin-slot:has(>.pin-inspector[open]){grid-column:span 2}.pin-information{padding:.75rem;text-align:left;background:#11263d;border:1px solid #7fa8c455;border-radius:.7rem;box-shadow:inset 0 1px #ffffff15}
 .pin-title{font-size:.87rem;line-height:1.4;display:block;color:#f0f7ff;text-decoration:none;font-weight:650}.pin-title:hover{text-decoration:underline}
@@ -80,6 +87,7 @@
 .case-microsoft{--case-metal:#a8cbe6;--case-dark:#293e57;--case-velvet:#1c2c40;--case-radius:5px 5px 22px 22px}.case-microsoft .case-plaque{border-radius:0;border:4px double #a8cbe6;box-shadow:inset 0 0 0 3px #29415e,4px 4px #071a2c88}.case-microsoft .case-cushion{border-top:8px ridge #82a2c2;border-radius:0 0 16px 16px}
 .case-shell .case-plaque-logo{width:88px;height:68px;flex-basis:88px;border-radius:7px;clip-path:none;transform:none;writing-mode:horizontal-tb;border:2px solid var(--case-metal);padding:14px;background:#fff;box-shadow:0 3px 0 #0006}
 .case-plaque-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.case-azure .case-plaque-logo{display:flex;align-items:center;justify-content:center}
 .case-custom{--case-metal:#a9c5e1;--case-dark:#31475e}.case-custom .case-plaque{border-radius:3px 20px}
 @media(min-width:1200px){.collection-demo-active .collection-cases{padding-right:440px}.collection-demo-active .case-shell:not([data-case-provider="Azure"]){display:none}}
 /* Solid, legible defaults above remain when glass or transparency is unavailable. */

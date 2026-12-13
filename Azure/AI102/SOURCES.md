@@ -1,5 +1,12 @@
 # Official sources and evidence ledger
 
+**Archive boundary, 2026-12-13:** historical AI-102 evidence and the earlier
+AI-103 transition map remain dated references in this archive. The current
+successor has its own [AI-103 overview](../AI103/README.md),
+[roadmap](../AI103/ROADMAP.md) and [source/objective register](../AI103/SOURCES.md).
+AI102 is not its canonical current folder; historical maps and source IDs
+below remain unchanged.
+
 [Overview](README.md) · [Roadmap](ROADMAP.md) · [Azure start here](../00_START_HERE.md) · [Revision system](../REVISION_SYSTEM.md)
 
 **Actual access date for every entry: 2026-12-12.** Pages were retrieved from official Microsoft sites, not inferred from search snippets alone. Titles below reflect the retrieved content; URLs can redirect as Microsoft reorganizes Foundry documentation. IDs are stable within this folder. Original examples, pacing estimates, paper exercises, and local readiness thresholds are this roadmap's teaching choices, not Microsoft exam policy.

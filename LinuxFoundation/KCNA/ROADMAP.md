@@ -10,8 +10,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -24,14 +24,21 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Outcome and route<br/>Local refresher"]
-    R02["Blueprint-to-teaching map<br/>Stage 1 — Kubernetes Fundamentals — 44%"]
-    R03["Stage 2 — Container Orchestration — 28%<br/>Stage 3 — Cloud Native Application Delivery — 16%"]
-    R04["Stage 4 — Cloud Native Architecture — 12%<br/>Worked decision — trace before choosing"]
-    R05["Changed-condition retry<br/>Original exercises — attempt before answers"]
-    R06["No-spend practice<br/>Revision and local returning-reader route"]
-    R07["Study pacing and readiness evidence<br/>Explained answers"]
-    R08["Cross-roadmap retrieval"]
+    R01["Outcome and route"]
+    R02["Local refresher"]
+    R03["Blueprint-to-teaching map"]
+    R04["Stage 1 — Kubernetes Fundamentals — 44%"]
+    R05["Stage 2 — Container Orchestration — 28%"]
+    R06["Stage 3 — Cloud Native Application Delivery — 16%"]
+    R07["Stage 4 — Cloud Native Architecture — 12%"]
+    R08["Worked decision — trace before choosing"]
+    R09["Changed-condition retry"]
+    R10["Original exercises — attempt before answers"]
+    R11["No-spend practice"]
+    R12["Revision and local returning-reader route"]
+    R13["Study pacing and readiness evidence"]
+    R14["Explained answers"]
+    R15["Cross-roadmap retrieval"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -43,18 +50,32 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#outcome-and-route"
-    click R02 "#blueprint-to-teaching-map"
-    click R03 "#stage-2--container-orchestration--28"
-    click R04 "#stage-4--cloud-native-architecture--12"
-    click R05 "#changed-condition-retry"
-    click R06 "#no-spend-practice"
-    click R07 "#study-pacing-and-readiness-evidence"
-    click R08 "#cross-roadmap-retrieval"
+    click R02 "#local-refresher"
+    click R03 "#blueprint-to-teaching-map"
+    click R04 "#stage-1--kubernetes-fundamentals--44"
+    click R05 "#stage-2--container-orchestration--28"
+    click R06 "#stage-3--cloud-native-application-delivery--16"
+    click R07 "#stage-4--cloud-native-architecture--12"
+    click R08 "#worked-decision--trace-before-choosing"
+    click R09 "#changed-condition-retry"
+    click R10 "#original-exercises--attempt-before-answers"
+    click R11 "#no-spend-practice"
+    click R12 "#revision-and-local-returning-reader-route"
+    click R13 "#study-pacing-and-readiness-evidence"
+    click R14 "#explained-answers"
+    click R15 "#cross-roadmap-retrieval"
 ```
 
 **Text route and direct section links:**

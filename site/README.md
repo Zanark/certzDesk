@@ -86,6 +86,19 @@ clearer sculpted controls use CSS over owned page content, not Apple's native
 Liquid Glass, physical refraction or desktop capture. Reduced transparency,
 forced colors, unsupported-backdrop and print have simpler material fallbacks.
 
+The lighter typography uses local Calibri/Calibri Light when available, then
+Candara/Segoe UI and standard sans-serif fallbacks. No remote font is loaded.
+`typography.css` must load after the three existing stylesheets. The original
+blue open-route/check mark in `brand.svg` is site branding, not issuer artwork;
+`favicon.svg` uses the same original design. The header uses an empty-alt image
+inside its already-labelled home link.
+
+Help remains a native keyboard/touch disclosure. Supporting browsers show its
+content in the popover top layer, clamped to the visible viewport and repositioned
+on scroll, resize and visual-viewport changes. Escape restores summary focus;
+an outside click closes it. Without JavaScript/popover support the explanation
+stays in document flow rather than disappearing beneath filters.
+
 Top-level document sections use native disclosures with original anchors and
 Next step links. Fragment navigation reveals its lesson; Expand all notes and
 printing expose continuous content. Nothing is summarized away or treated as
@@ -142,6 +155,21 @@ anchor must be in the publication allowlist or the build fails. It shows
 optional cloud alternatives, their rejoining sequence and a revision loop.
 The native HTML/CSS boxes and arrows work without JavaScript, in both themes;
 no Mermaid runtime, remote assets or arbitrary authored SVG are permitted.
+Vertical connectors share one grid gap, are continuous and centred, and meet
+the previous box and next arrow tip even when topic disclosures change height.
+There is no ten-node styling limit. Decorative animation changes only arrow
+opacity for two calm cycles, never node or connector position; system reduced
+motion and the site's pause control stop it.
+
+Optional isolated Edge verification after generating `_site`:
+`python -m unittest discover -s tests -p test_site_ui_browser.py -v`.
+This test explicitly copies the generated snapshot and substitutes local UI
+assets plus the proposed header/style integration, not the final frozen build.
+It covers 320/390/1280 widths, both themes, keyboard/touch help, viewport
+collisions, expanded 16-node geometry, reduced motion and no-JavaScript fallback.
+Set `UI_SCREENSHOTS` to a repository-relative directory to retain labelled
+preview screenshots and `checks.json`. The test closes its owned Edge instance
+and loopback server and removes its temporary preview.
 The existing small `flowchart TD` teaching diagrams are rendered as trusted
 generated inline SVG from a bounded node/edge grammar after Markdown sanitizing.
 They retain accessible text relationships and disclosed Mermaid source. Unknown

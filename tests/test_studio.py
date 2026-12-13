@@ -73,6 +73,14 @@ class StudioTests(unittest.TestCase):
         self.assertIn(">Artwork unavailable</span>", rendered)
         self.assertNotIn(">Artwork unresolved</span>", rendered)
         self.assertIn("old.svg", experience.badge({**entry, "id": "old"}, records))
+        records["badges"]["new"].update(kind="study-fallback", asset="site/badges/original-marker.svg")
+        rendered = experience.badge(entry, records)
+        self.assertIn("original-marker.svg", rendered)
+        self.assertIn("STUDY fallback · not issuer art", rendered)
+        self.assertNotIn("Official issuer artwork", rendered)
+        records["badges"]["new"]["status"] = "verified"
+        with self.assertRaisesRegex(ValueError, "cannot be verified"):
+            experience.badge(entry, records)
 
     def test_shared_guide_achievements_keep_distinct_catalogue_identities(self):
         old = {"id": "azure-az204", "name": "Developer Associate", "roadmap": "Azure/AZ204/README.md"}

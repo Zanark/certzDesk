@@ -122,3 +122,34 @@ accommodations, and a learner's eligibility require their own current checks.
 The documents are Markdown learning guides. They do not claim a rendered PDF,
 an installed offline course, a verified exam booking, live cloud qualification,
 or a human learner's acceptance.
+
+## Azure-facet inventory extension — December 13, 2026
+
+The [full inventory](INVENTORY.md) and [structured source evidence](official-inventory.json)
+extend the earlier register above. The English Learn **product=Azure** browse
+was fetched through the first-party content-browser API using
+`(products/any(p: p eq 'azure'))`, `$top=100`, `$skip=0`.
+It returned 49 unique rows, reported count 49 and no continuation:
+**25 certifications, 19 Applied Skills and 5 standalone exam evidence rows**.
+All returned credential pages and their linked study/assessment guides were
+read; browse inclusion alone was not used to decide active status.
+
+Every newly added folder has its own source register and full factual
+objective/task map. Weighted certification domains are mapped to local
+competencies; Applied Skills retain both the credential-page task summary and
+the detailed guide. These sources differ for SQL migration (an additional
+instance-dependency group), Azure Monitor (page-only change analysis) and
+Defender regulatory compliance (page-only Log Analytics workspace). The
+differences are disclosed locally rather than treated as silently equivalent.
+
+AZ-120's January 12, 2027 and AB-620's December 18, 2026 fetched blueprints are
+future-effective at this cutoff. Knowledge-mining and create-an-AI-agent
+Applied Skills explicitly say retired despite remaining in browse.
+AI-200/AI-103 now have separate current folders; old AZ204/AI102 links remain
+historical. Existing Fabric, SC-100 and AB-100 coverage remains an adjacent
+extra, not evidence those rows occur in this exact Azure facet.
+
+**Limits:** worldwide/all-product completeness, prices, waivers, checkout,
+personal eligibility, booking readiness and live lab proficiency are not
+established. New authored candidates have not received independent exam-course
+or learner review; prior independent-review counts are unchanged.

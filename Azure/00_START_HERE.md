@@ -2,6 +2,11 @@
 
 [Azure catalogue](README.md) | [Revision system](REVISION_SYSTEM.md)
 
+The [dated complete inventory](INVENTORY.md) separates certifications from
+Applied Skills and historical material. Start with this foundation rather than
+treating every row as a compulsory exam. Current developer and AI-app routes
+are [AI-200](AI200/README.md) and [AI-103](AI103/README.md), each in its own folder.
+
 You need only a browser and somewhere to write. Do not create a paid account or
 book an exam yet. This chapter gives you the words and first exercise needed to
 start [AZ-900](AZ900/README.md), even if "cloud" currently means nothing to you.

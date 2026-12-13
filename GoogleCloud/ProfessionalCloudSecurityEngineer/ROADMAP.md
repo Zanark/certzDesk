@@ -15,8 +15,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -29,14 +29,22 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Start here: ten-minute local refresher<br/>Prerequisites rebuilt for this role"]
-    R02["Prerequisite recovery — supplied mechanism, not assumed memory<br/>How to study a stage without mistaking reading for learning"]
-    R03["Blueprint-to-learning map<br/>Stage 1 — Configuring access"]
-    R04["Stage 2 — Securing communications and establishing boundary protection<br/>Stage 3 — Ensuring data protection"]
-    R05["Stage 4 — Managing operations<br/>Stage 5 — Supporting compliance requirements"]
-    R06["Worked case — decisions in sequence<br/>Supplied mechanism fixture — cumulative case and explained results"]
-    R07["Practice questions with explained answers<br/>Revision, retention and readiness"]
-    R08["Optional no-spend practice and stop conditions<br/>Cross-roadmap handoff"]
+    R01["Start here: ten-minute local refresher"]
+    R02["Prerequisites rebuilt for this role"]
+    R03["Prerequisite recovery — supplied mechanism, not assumed memory"]
+    R04["How to study a stage without mistaking reading for learning"]
+    R05["Blueprint-to-learning map"]
+    R06["Stage 1 — Configuring access"]
+    R07["Stage 2 — Securing communications and establishing boundary protection"]
+    R08["Stage 3 — Ensuring data protection"]
+    R09["Stage 4 — Managing operations"]
+    R10["Stage 5 — Supporting compliance requirements"]
+    R11["Worked case — decisions in sequence"]
+    R12["Supplied mechanism fixture — cumulative case and explained results"]
+    R13["Practice questions with explained answers"]
+    R14["Revision, retention and readiness"]
+    R15["Optional no-spend practice and stop conditions"]
+    R16["Cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -48,18 +56,34 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#start-here-ten-minute-local-refresher"
-    click R02 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
-    click R03 "#blueprint-to-learning-map"
-    click R04 "#stage-2--securing-communications-and-establishing-boundary-protection"
-    click R05 "#stage-4--managing-operations"
-    click R06 "#worked-case--decisions-in-sequence"
-    click R07 "#practice-questions-with-explained-answers"
-    click R08 "#optional-no-spend-practice-and-stop-conditions"
+    click R02 "#prerequisites-rebuilt-for-this-role"
+    click R03 "#prerequisite-recovery--supplied-mechanism-not-assumed-memory"
+    click R04 "#how-to-study-a-stage-without-mistaking-reading-for-learning"
+    click R05 "#blueprint-to-learning-map"
+    click R06 "#stage-1--configuring-access"
+    click R07 "#stage-2--securing-communications-and-establishing-boundary-protection"
+    click R08 "#stage-3--ensuring-data-protection"
+    click R09 "#stage-4--managing-operations"
+    click R10 "#stage-5--supporting-compliance-requirements"
+    click R11 "#worked-case--decisions-in-sequence"
+    click R12 "#supplied-mechanism-fixture--cumulative-case-and-explained-results"
+    click R13 "#practice-questions-with-explained-answers"
+    click R14 "#revision-retention-and-readiness"
+    click R15 "#optional-no-spend-practice-and-stop-conditions"
+    click R16 "#cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**

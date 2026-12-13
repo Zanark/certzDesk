@@ -12,8 +12,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,14 +26,21 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["0. Start here, or rebuild forgotten prerequisites<br/>Route picture"]
-    R02["Verified blueprint-domain route<br/>1. Enterprise AI and LLM concepts (0% orientation; 10% scored)"]
-    R03["2. Agentic concepts and API loop (20%)<br/>3. Configure Enterprise AI Models (20%)"]
-    R04["4. Build OCI agents with governed resources (25%)<br/>5. Package and deploy hosted agents (15%)"]
-    R05["6. Govern and optimize (10%)<br/>Worked scenario: trace the mechanism"]
-    R06["Changed-condition retry<br/>Questions — attempt before the answer boundary"]
-    R07["Explained answers<br/>No-spend practice and a useful readiness record"]
-    R08["Revision and cross-roadmap handoff"]
+    R01["0. Start here, or rebuild forgotten prerequisites"]
+    R02["Route picture"]
+    R03["Verified blueprint-domain route"]
+    R04["1. Enterprise AI and LLM concepts (0% orientation; 10% scored)"]
+    R05["2. Agentic concepts and API loop (20%)"]
+    R06["3. Configure Enterprise AI Models (20%)"]
+    R07["4. Build OCI agents with governed resources (25%)"]
+    R08["5. Package and deploy hosted agents (15%)"]
+    R09["6. Govern and optimize (10%)"]
+    R10["Worked scenario: trace the mechanism"]
+    R11["Changed-condition retry"]
+    R12["Questions — attempt before the answer boundary"]
+    R13["Explained answers"]
+    R14["No-spend practice and a useful readiness record"]
+    R15["Revision and cross-roadmap handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -45,18 +52,32 @@ flowchart TD
     R05 --> R06
     R06 --> R07
     R07 --> R08
-    R08 --> RECALL
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#0-start-here-or-rebuild-forgotten-prerequisites"
-    click R02 "#verified-blueprint-domain-route"
-    click R03 "#2-agentic-concepts-and-api-loop-20"
-    click R04 "#4-build-oci-agents-with-governed-resources-25"
-    click R05 "#6-govern-and-optimize-10"
-    click R06 "#changed-condition-retry"
-    click R07 "#explained-answers"
-    click R08 "#revision-and-cross-roadmap-handoff"
+    click R02 "#route-picture"
+    click R03 "#verified-blueprint-domain-route"
+    click R04 "#1-enterprise-ai-and-llm-concepts-0-orientation-10-scored"
+    click R05 "#2-agentic-concepts-and-api-loop-20"
+    click R06 "#3-configure-enterprise-ai-models-20"
+    click R07 "#4-build-oci-agents-with-governed-resources-25"
+    click R08 "#5-package-and-deploy-hosted-agents-15"
+    click R09 "#6-govern-and-optimize-10"
+    click R10 "#worked-scenario-trace-the-mechanism"
+    click R11 "#changed-condition-retry"
+    click R12 "#questions--attempt-before-the-answer-boundary"
+    click R13 "#explained-answers"
+    click R14 "#no-spend-practice-and-a-useful-readiness-record"
+    click R15 "#revision-and-cross-roadmap-handoff"
 ```
 
 **Text route and direct section links:**

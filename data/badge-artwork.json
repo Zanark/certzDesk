@@ -3,213 +3,273 @@
   "badges": {
     "anthropic-aifluency": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-aifluency-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-aifluency-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Fluency: Framework and foundations",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://academy.claude.com/courses/ai-fluency-framework-foundations"
     },
     "anthropic-claude101": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://academy.claude.com/courses/claude-101",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-claude101-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-claude101-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Claude 101",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://academy.claude.com/courses/claude-101"
     },
     "anthropic-claudecodeinaction": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://academy.claude.com/courses/claude-code-in-action",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-claudecodeinaction-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-claudecodeinaction-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Claude Code in action",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://academy.claude.com/courses/claude-code-in-action"
     },
     "anthropic-mcpadvanced": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-mcpadvanced-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-mcpadvanced-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Model Context Protocol: Advanced topics",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics"
     },
     "anthropic-mcpintroduction": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://academy.claude.com/courses/introduction-to-model-context-protocol",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-mcpintroduction-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-mcpintroduction-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Introduction to Model Context Protocol",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://academy.claude.com/courses/introduction-to-model-context-protocol"
     },
     "architecture-togaffoundation": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.opengroup.org/certifications/togaf-certification-portfolio",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/architecture-togaffoundation-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togaffoundation-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: TOGAF Enterprise Architecture Foundation",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.opengroup.org/certifications/togaf-certification-portfolio"
     },
     "architecture-togafpractitioner": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.opengroup.org/certifications/togaf-certification-portfolio",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/architecture-togafpractitioner-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togafpractitioner-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: TOGAF Enterprise Architecture Practitioner",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.opengroup.org/certifications/togaf-certification-portfolio"
     },
     "aws-ai-practitioner": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-ai-practitioner/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-aipractitioner-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-aipractitioner-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified AI Practitioner",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-ai-practitioner/"
     },
     "aws-cloud-ops-engineer-associate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-cloudopsengineerassociate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-cloudopsengineerassociate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified CloudOps Engineer - Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/"
     },
     "aws-cloud-practitioner": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
+      "status": "verified",
+      "kind": "user-supplied",
+      "asset": "site/badges/aws-cloud-practitioner-user-sheet.png",
       "source_url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "label": "User-supplied reference — not issuer-verified or proof of earning: AWS Certified Cloud Practitioner. Exact named credential reference; retired labels remain retired, not successor artwork.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-cloud-practitioner/"
     },
     "aws-data-engineer-associate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-data-engineer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-dataengineerassociate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-dataengineerassociate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Data Engineer - Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-data-engineer-associate/"
     },
     "aws-dev-ops-engineer-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-devopsengineerprofessional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-devopsengineerprofessional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified DevOps Engineer - Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
     },
     "aws-generative-ai-developer-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-generative-ai-developer-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-generative-ai-developer-professional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Generative AI Developer - Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/"
     },
     "aws-machine-learning-engineer-associate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-machinelearningengineerassociate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-machinelearningengineerassociate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Machine Learning Engineer - Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/"
     },
     "aws-security-specialty": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-security-specialty/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-securityspecialty-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-securityspecialty-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Security - Specialty",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-security-specialty/"
     },
     "aws-solutions-architect-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
+      "status": "verified",
+      "kind": "user-supplied",
+      "asset": "site/badges/aws-solutions-architect-associate-user-sheet.png",
       "source_url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "label": "User-supplied reference — not issuer-verified or proof of earning: AWS Certified Solutions Architect - Associate. Exact named credential reference; retired labels remain retired, not successor artwork.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
     },
     "aws-solutions-architect-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/aws-solutionsarchitectprofessional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-solutionsarchitectprofessional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Solutions Architect - Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-solutions-architect-professional/"
     },
     "cisco-introductiondatascience": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.credly.com/org/cisco/badge/introduction-to-data-science",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/cisco-introductiondatascience-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/cisco-introductiondatascience-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Introduction to Data Science",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.credly.com/org/cisco/badge/introduction-to-data-science"
     },
     "cisco-networkingbasics": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.credly.com/org/cisco/badge/networking-basics",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/cisco-networkingbasics-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/cisco-networkingbasics-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Networking Basics",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.credly.com/org/cisco/badge/networking-basics"
     },
     "comptia-cloud-plus": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.comptia.org/en/certifications/cloud/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/comptia-cloudplus-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/comptia-cloudplus-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: CompTIA Cloud+",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.comptia.org/en/certifications/cloud/"
     },
     "comptia-linux-plus": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.comptia.org/en/certifications/linux/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/comptia-linuxplus-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/comptia-linuxplus-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: CompTIA Linux+",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.comptia.org/en/certifications/linux/"
     },
     "comptia-security-plus": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.comptia.org/en/certifications/security/v8/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/comptia-securityplus-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/comptia-securityplus-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: CompTIA Security+",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.comptia.org/en/certifications/security/v8/"
     },
     "confluent-certified-administrator-kafka": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.confluent.io/certification/",
-      "label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork."
+      "kind": "study-fallback",
+      "asset": "site/badges/confluent-administrator-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/confluent-administrator-marker.svg",
+      "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Confluent Certified Administrator for Apache Kafka",
+      "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
+      "issuer_artwork_source_url": "https://www.confluent.io/certification/"
     },
     "confluent-certified-developer-kafka": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.confluent.io/certification/",
-      "label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork."
+      "kind": "study-fallback",
+      "asset": "site/badges/confluent-developer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/confluent-developer-marker.svg",
+      "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Confluent Certified Developer for Apache Kafka",
+      "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
+      "issuer_artwork_source_url": "https://www.confluent.io/certification/"
     },
     "databricks-data-engineer-associate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.databricks.com/learn/certification/data-engineer-associate",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/databricks-data-engineer-associate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-data-engineer-associate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Data Engineer Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/data-engineer-associate"
     },
     "databricks-data-engineer-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.databricks.com/learn/certification/data-engineer-professional",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/databricks-data-engineer-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-data-engineer-professional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Data Engineer Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/data-engineer-professional"
     },
     "databricks-generative-ai-engineer-associate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/databricks-generative-ai-engineer-associate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-generative-ai-engineer-associate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Generative AI Engineer Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/genai-engineer-associate"
     },
     "databricks-generative-ai-fundamentals": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/databricks-generative-ai-fundamentals-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-generative-ai-fundamentals-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Generative AI Fundamentals",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals"
     },
     "databricks-machine-learning-associate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.databricks.com/learn/certification/machine-learning-associate",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/databricks-machine-learning-associate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-machine-learning-associate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Machine Learning Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/machine-learning-associate"
     },
     "databricks-machine-learning-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.databricks.com/learn/certification/machine-learning-professional",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/databricks-machine-learning-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-machine-learning-professional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Machine Learning Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/machine-learning-professional"
     },
     "finops-practitioner": {
       "asset": "site/badges/finops-practitioner-issuer.png",
@@ -220,528 +280,678 @@
     },
     "github-actions": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/github-actions-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-actions-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Actions",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/"
     },
     "github-administration": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/github-administration-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-administration-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Administration",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/"
     },
     "github-advanced-security": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/github-advancedsecurity-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-advancedsecurity-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Advanced Security",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/"
     },
     "github-copilot": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/github-copilot-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-copilot-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Copilot",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"
     },
     "github-foundations": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/github-foundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/github-foundations-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: GitHub Foundations",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/"
     },
     "google-accelerate-job-search-ai": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://grow.google/job-search-with-ai/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-jobsearchwithai-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-jobsearchwithai-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Accelerate Your Job Search with AI",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://grow.google/job-search-with-ai/"
     },
     "google-ai-essentials": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://grow.google/ai-essentials/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-aiessentials-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-aiessentials-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google AI Essentials",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://grow.google/ai-essentials/"
     },
     "google-ai-healthcare-professionals": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://grow.google/intl/en_in/healthcare-professionals/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-aihealthcare-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-aihealthcare-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google AI for Healthcare Professionals Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://grow.google/intl/en_in/healthcare-professionals/"
     },
     "google-ai-professional-certificate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://grow.google/ai-professional/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-aiprofessional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-aiprofessional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google AI Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://grow.google/ai-professional/"
     },
     "google-career-advanced-data-analytics": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-advanceddataanalytics-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-advanceddataanalytics-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Advanced Data Analytics Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics"
     },
     "google-career-business-intelligence": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-business-intelligence",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-businessintelligence-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-businessintelligence-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Business Intelligence Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-business-intelligence"
     },
     "google-career-cybersecurity": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-cybersecurity-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-cybersecurity-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cybersecurity Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-cybersecurity"
     },
     "google-career-data-analytics": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-data-analytics",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-dataanalytics-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-dataanalytics-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Data Analytics Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-data-analytics"
     },
     "google-career-digital-marketing-ecommerce": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-digitalmarketingecommerce-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-digitalmarketingecommerce-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Digital Marketing & E-commerce Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce"
     },
     "google-career-it-automation-python": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-it-automation",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-itautomationpython-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-itautomationpython-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google IT Automation with Python Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-it-automation"
     },
     "google-career-it-support": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-it-support",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-itsupport-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-itsupport-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google IT Support Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-it-support"
     },
     "google-career-project-management": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-project-management",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-projectmanagement-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-projectmanagement-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Project Management Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-project-management"
     },
     "google-career-ux-design": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/professional-certificates/google-ux-design",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecareer-uxdesign-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-uxdesign-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google UX Design Professional Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-ux-design"
     },
     "google-cloud-associate-cloud-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-associatecloudengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-associatecloudengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Associate Cloud Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-engineer"
     },
     "google-cloud-associate-data-practitioner": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/data-practitioner",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-associatedatapractitioner-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-associatedatapractitioner-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Associate Data Practitioner",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/data-practitioner"
     },
     "google-cloud-associate-google-workspace-administrator": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/associate-google-workspace-administrator",
-      "label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-associategoogleworkspaceadministrator-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-associategoogleworkspaceadministrator-marker.svg",
+      "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Associate Google Workspace Administrator",
+      "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/associate-google-workspace-administrator"
     },
     "google-cloud-cloud-digital-leader": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-digital-leader",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-clouddigitalleader-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-clouddigitalleader-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Cloud Digital Leader",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-digital-leader"
     },
     "google-cloud-computing-foundations-certificate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certificates",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-cloudcomputingfoundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-cloudcomputingfoundations-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cloud Computing Foundations Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
     },
     "google-cloud-cybersecurity-certificate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certificates",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-cloudcybersecurity-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-cloudcybersecurity-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cloud Cybersecurity Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
     },
     "google-cloud-data-analytics-certificate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certificates",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-clouddataanalytics-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-clouddataanalytics-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cloud Data Analytics Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
     },
     "google-cloud-engineering-certificate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certificates",
-      "label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-cloudengineering-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-cloudengineering-marker.svg",
+      "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Google Cloud Engineering Certificate",
+      "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
     },
     "google-cloud-generative-ai-leader": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/generative-ai-leader",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-generativeaileader-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-generativeaileader-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Generative AI Leader",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/generative-ai-leader"
     },
     "google-cloud-professional-agentic-architect": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/agentic-architect/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalagenticarchitect-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalagenticarchitect-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Agentic Architect",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/agentic-architect/"
     },
     "google-cloud-professional-cloud-architect": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-architect",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalcloudarchitect-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalcloudarchitect-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Architect",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-architect"
     },
     "google-cloud-professional-cloud-database-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-database-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalclouddatabaseengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalclouddatabaseengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Database Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-database-engineer"
     },
     "google-cloud-professional-cloud-dev-ops-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-devops-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalclouddevopsengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalclouddevopsengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud DevOps Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-devops-engineer"
     },
     "google-cloud-professional-cloud-developer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-developer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalclouddeveloper-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalclouddeveloper-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Developer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-developer"
     },
     "google-cloud-professional-cloud-network-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-network-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalcloudnetworkengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalcloudnetworkengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Network Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-network-engineer"
     },
     "google-cloud-professional-cloud-security-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/cloud-security-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalcloudsecurityengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalcloudsecurityengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Security Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-security-engineer"
     },
     "google-cloud-professional-data-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/data-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionaldataengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionaldataengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Data Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/data-engineer"
     },
     "google-cloud-professional-machine-learning-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/machine-learning-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalmachinelearningengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalmachinelearningengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Machine Learning Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/machine-learning-engineer"
     },
     "google-cloud-professional-security-operations-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloud.google.com/learn/certification/security-operations-engineer",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googlecloud-professionalsecurityoperationsengineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalsecurityoperationsengineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Security Operations Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/security-operations-engineer"
     },
     "google-developers-play-store-listing": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://playacademy.withgoogle.com/certificate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googledevelopers-playstorelisting-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googledevelopers-playstorelisting-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Play Store Listing Certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://playacademy.withgoogle.com/certificate/"
     },
     "google-education-certified-coach": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-coach/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-certifiedcoach-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedcoach-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google for Education Certified Coach",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-coach/"
     },
     "google-education-certified-geg-leader": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-geg-leader/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-certifiedgegleader-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedgegleader-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified GEG Leader",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-geg-leader/"
     },
     "google-education-certified-innovator": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-innovator/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-certifiedinnovator-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedinnovator-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google for Education Certified Innovator",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-innovator/"
     },
     "google-education-certified-trainer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-trainer/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-certifiedtrainer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedtrainer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google for Education Certified Trainer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-trainer/"
     },
     "google-education-educator-level1": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-educatorlevel1-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-educatorlevel1-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Certified Educator Level 1",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
     },
     "google-education-educator-level2": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-educatorlevel2-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-educatorlevel2-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Certified Educator Level 2",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
     },
     "google-education-gemini-educator": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-geminieducator-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geminieducator-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Educator",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
     },
     "google-education-gemini-faculty": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-geminifaculty-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geminifaculty-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Faculty",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
     },
     "google-education-gemini-student-k12": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-geministudentk12-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geministudentk12-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Student (K-12, 13-17)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
     },
     "google-education-gemini-university-student": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-geminiuniversitystudent-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geminiuniversitystudent-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Student (University, 18+)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
     },
     "google-education-trainer-skills-assessment": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://support.google.com/googleforeducation/answer/17376341?hl=en",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleeducation-trainerskillsassessment-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-trainerskillsassessment-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Trainer Skills Assessment",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://support.google.com/googleforeducation/answer/17376341?hl=en"
     },
     "google-prompting-essentials": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.coursera.org/specializations/prompting-essentials-google",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskills-promptingessentials-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-promptingessentials-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Prompting Essentials",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.coursera.org/specializations/prompting-essentials-google"
     },
     "google-skillshop-ads-apps": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/17287/google-ads-apps-certification",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-adsapps-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsapps-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Apps Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/17287/google-ads-apps-certification"
     },
     "google-skillshop-ads-creative": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/8992/google-ads-creative-certification",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-adscreative-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adscreative-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Creative Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8992/google-ads-creative-certification"
     },
     "google-skillshop-ads-display": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/8696/google-ads-display-certification",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-adsdisplay-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsdisplay-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Display Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8696/google-ads-display-certification"
     },
     "google-skillshop-ads-measurement": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/18539/google-ads-measurement-certification",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-adsmeasurement-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsmeasurement-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Measurement Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18539/google-ads-measurement-certification"
     },
     "google-skillshop-ads-search": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/18616/google-ads-search-certification-2026",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-adssearch-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adssearch-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Search Certification (2026)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18616/google-ads-search-certification-2026"
     },
     "google-skillshop-ads-video": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/18615/google-ads-video-certification-2026",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-adsvideo-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsvideo-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Video Certification (2026)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18615/google-ads-video-certification-2026"
     },
     "google-skillshop-advanced-omnichannel-candidate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.exceedlms.com/student/path/547898-advanced-omnichannel-certificate",
-      "label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-advancedomnichannel-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-advancedomnichannel-marker.svg",
+      "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Advanced Omnichannel Certificate",
+      "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
+      "issuer_artwork_source_url": "https://skillshop.exceedlms.com/student/path/547898-advanced-omnichannel-certificate"
     },
     "google-skillshop-ai-performance-ads": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/8510/ai-powered-performance-ads-certification",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-aiperformanceads-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-aiperformanceads-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI-Powered Performance Ads Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8510/ai-powered-performance-ads-certification"
     },
     "google-skillshop-analytics": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/18609/google-analytics-certification-2026",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-googleanalytics-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-googleanalytics-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Analytics Certification (2026)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18609/google-analytics-certification-2026"
     },
     "google-skillshop-campaign-manager-360": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/18608/campaign-manager-360-certification-2026",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-campaignmanager360-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-campaignmanager360-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Campaign manager 360 Certification (2026)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18608/campaign-manager-360-certification-2026"
     },
     "google-skillshop-conversion-optimization": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/8855/conversion-optimization-certification-exam-available-through-december-2026",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-conversionoptimization-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-conversionoptimization-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Conversion Optimization Certification Exam (Available through December 2026)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8855/conversion-optimization-certification-exam-available-through-december-2026"
     },
     "google-skillshop-display-video-360": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/18611/display-video-360-certification-2026",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-displayvideo360-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-displayvideo360-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Display & Video 360 Certification (2026)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18611/display-video-360-certification-2026"
     },
     "google-skillshop-offline-sales": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/8542/grow-offline-sales-certification",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-offlinesales-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-offlinesales-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Grow Offline Sales Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8542/grow-offline-sales-certification"
     },
     "google-skillshop-search-ads-360": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/18610/search-ads-360-certification-2026",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-searchads360-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-searchads360-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Search Ads 360 Certification (2026)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18610/search-ads-360-certification-2026"
     },
     "google-skillshop-shopping-ads": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://skillshop.docebosaas.com/learn/courses/9348/ai-powered-shopping-ads-certification",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/googleskillshop-shoppingads-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-shoppingads-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI-Powered Shopping ads Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/9348/ai-powered-shopping-ads-certification"
     },
     "hashicorp-terraformassociate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://developer.hashicorp.com/certifications/terraform-associate",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/hashicorp-terraformassociate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/hashicorp-terraformassociate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: HashiCorp Certified: Terraform Associate (004)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://developer.hashicorp.com/certifications/terraform-associate"
     },
     "hashicorp-vaultassociate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://developer.hashicorp.com/certifications/vault-associate",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/hashicorp-vaultassociate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/hashicorp-vaultassociate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: HashiCorp Certified: Vault Associate (003)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://developer.hashicorp.com/certifications/vault-associate"
     },
     "huggingface-agentscompletion": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/huggingface-agentscompletion-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-agentscompletion-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Agents Course - Certificate of completion",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction"
     },
     "huggingface-agentsfundamentals": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/huggingface-agentsfundamentals-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-agentsfundamentals-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Agents Course - Fundamentals certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction"
     },
     "huggingface-mcpcompletion": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/huggingface-mcpcompletion-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-mcpcompletion-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: MCP Course - Certificate of completion",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
     },
     "huggingface-mcpfundamentals": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/huggingface-mcpfundamentals-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-mcpfundamentals-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: MCP Course - Fundamentals certificate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
     },
     "ibm-aifundamentals": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/ibm-aifundamentals-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/ibm-aifundamentals-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Artificial Intelligence Fundamentals",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals"
     },
     "ibm-cybersecurityfundamentals": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/ibm-cybersecurityfundamentals-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/ibm-cybersecurityfundamentals-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Cybersecurity Fundamentals",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals"
     },
     "ibm-datafundamentals": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/ibm-datafundamentals-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/ibm-datafundamentals-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Data Fundamentals",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals"
     },
     "isaca-aaism": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.isaca.org/credentialing/aaism",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/isaca-aaism-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/isaca-aaism-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Advanced in AI Security Management (AAISM)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.isaca.org/credentialing/aaism"
     },
     "linuxfoundation-cka": {
       "asset": "site/badges/linuxfoundation-cka-issuer.svg",
@@ -800,116 +1010,208 @@
       "status": "verified"
     },
     "microsoft-agentic-ai-business-solutions-architect-expert": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-expert-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+      "label": "Official Microsoft Learn shared expert reference for Microsoft Certified: Agentic AI Business Solutions Architect Expert; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/",
+      "shared_reference": true,
+      "reference_tier": "expert",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/",
+      "reference_label": "Shared expert tier reference"
     },
     "microsoft-azure-administrator-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure Administrator Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-azure-ai-apps-and-agents-developer-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure AI Apps and Agents Developer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-azure-ai-cloud-developer-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure AI Cloud Developer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-azure-ai-engineer-associate-retired": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure AI Engineer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-azure-ai-fundamentals": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-fundamentals-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg",
+      "label": "Official Microsoft Learn shared fundamentals reference for Microsoft Certified: Azure AI Fundamentals; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+      "shared_reference": true,
+      "reference_tier": "fundamentals",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+      "reference_label": "Shared fundamentals tier reference"
     },
     "microsoft-azure-data-fundamentals": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-fundamentals-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg",
+      "label": "Official Microsoft Learn shared fundamentals reference for Microsoft Certified: Azure Data Fundamentals; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
+      "shared_reference": true,
+      "reference_tier": "fundamentals",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
+      "reference_label": "Shared fundamentals tier reference"
     },
     "microsoft-azure-developer-associate-retired": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-204",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure Developer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-204",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-developer/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-azure-fundamentals": {
       "status": "verified",
-      "kind": "user-supplied",
-      "asset": "site/badges/azure-az900-user-reference.png",
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
-      "label": "User-supplied original AZ-900 Fundamentals reference; edge-connected background removal only, no added cutline. Exact supplied artwork, not an independently downloaded or issuer-verified award."
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-fundamentals-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg",
+      "label": "Official Microsoft Learn shared fundamentals reference for Microsoft Certified: Azure Fundamentals; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "fundamentals",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+      "reference_label": "Shared fundamentals tier reference"
     },
     "microsoft-azure-network-engineer-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure Network Engineer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-azure-solutions-architect-expert": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-expert-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+      "label": "Official Microsoft Learn shared expert reference for Microsoft Certified: Azure Solutions Architect Expert; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+      "shared_reference": true,
+      "reference_tier": "expert",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+      "reference_label": "Shared expert tier reference"
     },
     "microsoft-cybersecurity-architect-expert": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-expert-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+      "label": "Official Microsoft Learn shared expert reference for Microsoft Certified: Cybersecurity Architect Expert; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
+      "shared_reference": true,
+      "reference_tier": "expert",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
+      "reference_label": "Shared expert tier reference"
     },
     "microsoft-devops-engineer-expert": {
       "status": "verified",
-      "kind": "user-supplied",
-      "asset": "site/badges/azure-az400-user-reference.png",
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/",
-      "label": "User-supplied Azure DevOps Engineer Expert reference. Exact credential illustration; not proof of earning or independently licensed issuer art."
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-expert-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+      "label": "Official Microsoft Learn shared expert reference for Microsoft Certified: DevOps Engineer Expert; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "expert",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/",
+      "reference_label": "Shared expert tier reference"
     },
     "microsoft-fabric-analytics-engineer-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Fabric Analytics Engineer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-fabric-data-engineer-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Fabric Data Engineer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
+      "reference_label": "Shared associate tier reference"
     },
     "microsoft-machine-learning-operations-engineer-associate": {
-      "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Machine Learning Operations Engineer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/",
+      "reference_label": "Shared associate tier reference"
     },
     "mongodb-developer-associate": {
       "asset": "site/badges/mongodb-developer-associate-issuer.png",
@@ -920,209 +1222,647 @@
     },
     "neo4j-certifiedprofessional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://graphacademy.neo4j.com/certifications",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/neo4j-certifiedprofessional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/neo4j-certifiedprofessional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Neo4j Certified Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications"
     },
     "neo4j-generativeai": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://graphacademy.neo4j.com/certifications",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/neo4j-generativeai-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/neo4j-generativeai-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Neo4j & Generative AI Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications"
     },
     "neo4j-graphdatascience": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://graphacademy.neo4j.com/certifications",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/neo4j-graphdatascience-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/neo4j-graphdatascience-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Neo4j Graph Data Science Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications"
     },
     "nvidia-nca-aiio": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/nvidia-nca-aiio-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-aiio-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Associate AI Infrastructure and Operations",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/"
     },
     "nvidia-nca-genl": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/nvidia-nca-genl-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-genl-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Associate Generative AI LLMs",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/"
     },
     "nvidia-ncp-aai": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/nvidia-agentic-ai-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-agentic-ai-professional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Professional Agentic AI (NCP-AAI)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/"
     },
     "nvidia-ncp-genl": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/nvidia-ncp-genl-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-ncp-genl-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Professional Generative AI LLMs",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/"
     },
     "openai-aifoundations": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/openai-aifoundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/openai-aifoundations-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Foundations - OpenAI Academy badge",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses"
     },
     "openai-apipathway": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/openai-apipathway-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/openai-apipathway-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: API pathway - OpenAI Academy certificate of completion",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses"
     },
     "oracle-oci-ai-foundations": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-ai-foundations-associate-1z0-1122-26/163544/271370",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/oracle-oci-ai-foundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-ai-foundations-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure AI Foundations Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-ai-foundations-associate-1z0-1122-26/163544/271370"
     },
     "oracle-oci-architect-associate": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-architect-associate-1z0-1072-26/162234/274067",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/oracle-oci-architect-associate-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-architect-associate-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-architect-associate-1z0-1072-26/162234/274067"
     },
     "oracle-oci-architect-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-architect-professional-1z0-997-26/163295/161770/271322",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/oracle-oci-architect-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-architect-professional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-architect-professional-1z0-997-26/163295/161770/271322"
     },
     "oracle-oci-data-science-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-data-science-professional-1z0-1110-26/163295/161787/271323",
-      "label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork."
+      "kind": "study-fallback",
+      "asset": "site/badges/oracle-oci-data-science-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-data-science-professional-marker.svg",
+      "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Data Science Professional",
+      "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
+      "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-data-science-professional-1z0-1110-26/163295/161787/271323"
     },
     "oracle-oci-enterprise-ai-professional": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-enterprise-ai-professional-1z0-1158-26/163295/161772/271326",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/oracle-oci-enterprise-ai-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-enterprise-ai-professional-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Enterprise AI Professional",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-enterprise-ai-professional-1z0-1158-26/163295/161772/271326"
     },
     "oracle-oci-foundations": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-foundations-associate-1z0-1085-26/163541/271368",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/oracle-oci-foundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-foundations-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Foundations Associate",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-foundations-associate-1z0-1085-26/163541/271368"
     },
     "redhat-developer-ai": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.redhat.com/en/services/training/ex267-red-hat-certified-developer-in-ai",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/redhat-openshiftai-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-openshiftai-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified Developer in AI",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.redhat.com/en/services/training/ex267-red-hat-certified-developer-in-ai"
     },
     "redhat-openshift-administrator": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/redhat-openshiftadministration-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-openshiftadministration-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified System Administrator in OpenShift",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam"
     },
     "redhat-rhce-ansible": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.redhat.com/en/services/certification/red-hat-certified-engineer-in-ansible",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/redhat-rhce-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-rhce-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified Engineer in Ansible",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.redhat.com/en/services/certification/red-hat-certified-engineer-in-ansible"
     },
     "redhat-rhcsa": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/redhat-rhcsa-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-rhcsa-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified System Administrator",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam"
     },
     "redis-getstarted": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://redis.io/tutorials/university/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/redis-getstarted-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redis-getstarted-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Get Started with Redis",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://redis.io/tutorials/university/"
     },
     "security-aigp": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://iapp.org/certify/aigp",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/security-aigp-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-aigp-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Artificial Intelligence Governance Professional (AIGP)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://iapp.org/certify/aigp"
     },
     "security-cc": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.isc2.org/certifications/cc",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/security-cc-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-cc-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified in Cybersecurity (CC)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.isc2.org/certifications/cc"
     },
     "security-ccsk": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://cloudsecurityalliance.org/education/ccsk",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/security-ccsk-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-ccsk-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certificate of Cloud Security Knowledge (CCSK), v5",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://cloudsecurityalliance.org/education/ccsk"
     },
     "security-ccsp": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.isc2.org/certifications/ccsp",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/security-ccsp-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-ccsp-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified Cloud Security Professional (CCSP)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.isc2.org/certifications/ccsp"
     },
     "security-cissp": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://www.isc2.org/certifications/cissp",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/security-cissp-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-cissp-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified Information Systems Security Professional (CISSP)",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://www.isc2.org/certifications/cissp"
     },
     "snowflake-snowpro-architect": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-architect-c02/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/snowflake-snowpro-architect-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-architect-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Advanced: Architect",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-architect-c02/"
     },
     "snowflake-snowpro-core": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.snowflake.com/en/certifications/snowpro-core-c03/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/snowflake-snowpro-core-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-core-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Core Certification",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-core-c03/"
     },
     "snowflake-snowpro-data-engineer": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-dataengineer-C02/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/snowflake-snowpro-data-engineer-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-data-engineer-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Advanced: Data Engineer",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-dataengineer-C02/"
     },
     "snowflake-snowpro-gen-ai": {
       "status": "unresolved",
-      "kind": "unavailable",
-      "asset": null,
-      "source_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
-      "label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented."
+      "kind": "study-fallback",
+      "asset": "site/badges/snowflake-snowpro-gen-ai-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/snowflake-snowpro-gen-ai-marker.svg",
+      "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: SnowPro Specialty: Gen AI",
+      "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
+      "issuer_artwork_source_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/"
+    },
+    "microsoft-ai-agent-builder-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: AI Agent Builder Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-copilot-and-agent-administration-fundamentals": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-fundamentals-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg",
+      "label": "Official Microsoft Learn shared fundamentals reference for Microsoft 365 Certified: Copilot and Agent Administration Fundamentals; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "fundamentals",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/",
+      "reference_label": "Shared fundamentals tier reference"
+    },
+    "microsoft-multi-agent-ai-solutions-expert": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-expert-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+      "label": "Official Microsoft Learn shared expert reference for Microsoft Certified: Multi-Agent AI Solutions Expert; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "expert",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/multi-agent-ai-solutions-expert/",
+      "reference_label": "Shared expert tier reference"
+    },
+    "microsoft-azure-for-sap-workloads-specialty": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-specialty-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-specialty-badge.svg",
+      "label": "Official Microsoft Learn shared specialty reference for Microsoft Certified: Azure for SAP Workloads Specialty; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "specialty",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-for-sap-workloads-specialty/",
+      "reference_label": "Shared specialty tier reference"
+    },
+    "microsoft-azure-virtual-desktop-specialty": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-specialty-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-specialty-badge.svg",
+      "label": "Official Microsoft Learn shared specialty reference for Microsoft Certified: Azure Virtual Desktop Specialty; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "specialty",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/",
+      "reference_label": "Shared specialty tier reference"
+    },
+    "microsoft-agentic-devops-engineer-expert": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-expert-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+      "label": "Official Microsoft Learn shared expert reference for Microsoft Certified: Agentic DevOps Engineer Expert; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "expert",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/",
+      "reference_label": "Shared expert tier reference"
+    },
+    "microsoft-windows-server-administrator-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Windows Server Administrator Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-applied-skills-build-a-generative-ai-chat-app": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Develop a Generative AI Chat App Using the Microsoft Foundry SDK; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-a-generative-ai-chat-app/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Build AI-powered solutions by using Microsoft Azure Database for PostgreSQL; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Configure and migrate to Azure Database for PostgreSQL; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-and-migrate-to-azure-database-for-postgresql/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Configure secure access to your workloads using Azure networking; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-secure-workloads-use-azure-virtual-networking/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-create-an-ai-agent": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Create an AI agent; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/create-an-ai-agent/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-deploy-and-configure-azure-monitor": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Deploy and configure Azure Monitor; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-and-configure-azure-monitor/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Deploy cloud-native apps using Azure Container Apps; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-cloud-native-apps-using-azure-container-apps/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-develop-an-agent-with-integrated-tools": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Develop an agent with integrated tools; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-an-agent-with-integrated-tools/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Develop data-driven applications by using Microsoft Azure SQL Database; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-data-driven-applications-by-using-microsoft-azure-sql-database/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Get started developing agents in Microsoft Foundry; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-get-started-with-azure-management-tasks": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Get started with Azure management tasks; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-azure-management-tasks/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Get started with cloud security and monitoring tasks; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Implement knowledge mining with Azure AI Search; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-knowledge-mining-with-azure-ai-search/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-implement-security-through-pipeline-using-devops": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Implement security through a pipeline using Azure DevOps; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-security-through-pipeline-using-devops/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Integrate model context protocol tools with agents in Microsoft Foundry; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Migrate SQL Server workloads to Azure SQL Database; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/migrate-sql-workloads-azure-sql-database/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-secure-ai-solutions-in-the-cloud": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Secure AI solutions in the cloud; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-ai-solutions-in-the-cloud/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-applied-skills-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Secure storage for Azure Files and Azure Blob Storage; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "applied-skills",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-storage-azure-files-azure-blob-storage/",
+      "reference_label": "Shared Applied Skills reference"
+    },
+    "microsoft-azure-database-administrator-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure Database Administrator Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-azure-cosmos-db-ai-developer-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure Cosmos DB AI Developer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-azure-databricks-data-engineer-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Azure Databricks Data Engineer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-sql-ai-developer-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: SQL AI Developer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/developing-ai-enabled-database-solutions/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-security-operations-analyst-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Security Operations Analyst Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-identity-and-access-administrator-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Identity and Access Administrator Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-cloud-and-ai-security-engineer-associate": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-associate-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "label": "Official Microsoft Learn shared associate reference for Microsoft Certified: Cloud and AI Security Engineer Associate; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "associate",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+      "reference_label": "Shared associate tier reference"
+    },
+    "microsoft-security-compliance-and-identity-fundamentals": {
+      "status": "verified",
+      "kind": "issuer-art",
+      "asset": "site/badges/microsoft-certified-fundamentals-learn.svg",
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg",
+      "label": "Official Microsoft Learn shared fundamentals reference for Microsoft Certified: Security, Compliance, and Identity Fundamentals; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+      "shared_reference": true,
+      "reference_tier": "fundamentals",
+      "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+      "reference_label": "Shared fundamentals tier reference"
     }
   },
   "providers": {
+    "Azure": {
+      "asset": "site/badges/provider-azure-architecture.svg",
+      "kind": "provider-identity",
+      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/icons/",
+      "label": "Official Azure product icon identifying Azure in independent training documentation, not our product, a certification badge or endorsement. Microsoft permits architecture icons in diagrams, training materials or documentation; all other rights reserved. Unchanged Azure-A icon from the official V25 archive."
+    },
     "AWS": {
       "asset": "site/badges/provider-aws-user-reference.png",
       "kind": "user-supplied",

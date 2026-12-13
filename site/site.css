@@ -1,4 +1,4 @@
-/* Local system fonts only. Color tokens also power the no-JavaScript theme. */
+/* Local fonts only. Color tokens also power the no-JavaScript theme. */
 :root{color-scheme:light;--bg:#f4f6f7;--panel:#fff;--panel-soft:#eaf1ee;--ink:#172b30;--muted:#4b6065;--line:#cbd7d6;--accent:#086b53;--accent-ink:#fff;--glow:#d8eee5;--shadow:0 12px 40px #173a3110;font:16px/1.65 "Segoe UI",system-ui,sans-serif}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101c20;--panel:#18292e;--panel-soft:#1c3333;--ink:#e7f2ef;--muted:#abc2c4;--line:#385155;--accent:#8fe0bc;--accent-ink:#10291e;--glow:#244b40;--shadow:0 12px 40px #0002}}
 :root[data-theme=dark]{color-scheme:dark;--bg:#101c20;--panel:#18292e;--panel-soft:#1c3333;--ink:#e7f2ef;--muted:#abc2c4;--line:#385155;--accent:#8fe0bc;--accent-ink:#10291e;--glow:#244b40;--shadow:0 12px 40px #0002}

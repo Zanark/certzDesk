@@ -60,9 +60,11 @@ The current standard PDF explicitly includes Gemini Enterprise Agent Platform, e
   every subordinate bullet has a separately executed lab.
 - No live resource, paid lab, learning-platform enrollment, account, voucher claim, eligibility
   check, checkout, tax invoice, exam booking, cloud model training or cloud recovery exercise ran.
-- Critic and simulated topic-naive findings were supplied to this author; this repair
-  adds prerequisite recovery and supplied cumulative fixtures. Both independent rechecks
-  remain pending. Structural checks do not establish human comprehension or mastery.
+- The original author repair added prerequisite recovery and supplied cumulative
+  fixtures after critic and simulated topic-naive findings. Its pending-review
+  wording was a repair-stage snapshot, not current release status; see the
+  [release review record](../../docs/REVIEW.md). This specificity audit does not
+  rerun those independent reviews or establish human comprehension or mastery.
 - Public waiver research was limited to the primary pages listed. Private employer/partner
   benefits, account-only offers and all current event/student campaigns were not audited.
 - The source-access repairs and scope-wide evidence limits are recorded in the provider hub.
@@ -73,5 +75,5 @@ The current standard PDF explicitly includes Gemini Enterprise Agent Platform, e
 The route-local prerequisite recovery and cumulative mechanism fixture supply original
 fictional inputs, intermediate states, expected outputs, rejected alternatives and a
 changed-condition answer. They are teaching artifacts, not deployed-system evidence.
-The Google ML Python and AWS data SQL examples are locally checkable with existing
-standard-library tooling; cloud behavior and production readiness remain unverified.
+The PCA design and case-study fixtures are fictional local decisions;
+they do not establish a deployed architecture or successful migration.

@@ -193,15 +193,74 @@
       });
     });
   });
-  doc.querySelectorAll(".context-help").forEach(help => {
+  const helpDisclosures = Array.from(doc.querySelectorAll(".context-help"));
+  helpDisclosures.forEach((help, index) => {
+    const summary = help.querySelector("summary");
+    const panel = Array.from(help.children).find(child => child !== summary);
+    if (!summary || !panel) return;
+    const enhanced = typeof panel.showPopover === "function";
+    if (enhanced) {
+      help.classList.add("help-enhanced");
+      panel.setAttribute("popover", "manual");
+      if (!panel.id) panel.id = "context-help-panel-" + index;
+      summary.setAttribute("aria-controls", panel.id);
+      panel.setAttribute("role", "region");
+      panel.setAttribute("aria-label", summary.getAttribute("aria-label") || summary.textContent.trim());
+    }
+    function positionPanel() {
+      if (!help.open || !enhanced || !panel.matches(":popover-open")) return;
+      const viewport = root.visualViewport;
+      const left = viewport ? viewport.offsetLeft : 0;
+      const top = viewport ? viewport.offsetTop : 0;
+      const width = viewport ? viewport.width : html.clientWidth;
+      const height = viewport ? viewport.height : root.innerHeight;
+      const padding = 12;
+      const anchor = summary.getBoundingClientRect();
+      // Top-layer panels escape the frosted ancestors' stacking and clipping.
+      panel.style.width = Math.max(0, Math.min(340, width - padding * 2)) + "px";
+      panel.style.maxHeight = Math.max(0, height - padding * 2) + "px";
+      const bounds = panel.getBoundingClientRect();
+      const below = anchor.bottom + 8;
+      const above = anchor.top - bounds.height - 8;
+      const preferAbove = below + bounds.height > top + height - padding &&
+        (above >= top + padding || anchor.top - top > top + height - anchor.bottom);
+      panel.style.left = Math.max(left + padding,
+        Math.min(anchor.right - bounds.width, left + width - bounds.width - padding)) + "px";
+      panel.style.top = Math.max(top + padding,
+        Math.min(preferAbove ? above : below, top + height - bounds.height - padding)) + "px";
+    }
+    help.addEventListener("toggle", () => {
+      summary.setAttribute("aria-expanded", String(help.open));
+      if (!enhanced) return;
+      if (help.open) {
+        helpDisclosures.forEach(other => { if (other !== help) other.open = false; });
+        if (!panel.matches(":popover-open")) panel.showPopover();
+        positionPanel();
+      } else if (panel.matches(":popover-open")) panel.hidePopover();
+    });
+    let scheduled = false;
+    function schedulePosition() {
+      if (!help.open || scheduled) return;
+      scheduled = true;
+      root.requestAnimationFrame(() => { scheduled = false; positionPanel(); });
+    }
+    root.addEventListener("resize", schedulePosition);
+    doc.addEventListener("scroll", schedulePosition, true);
+    if (root.visualViewport) {
+      root.visualViewport.addEventListener("resize", schedulePosition);
+      root.visualViewport.addEventListener("scroll", schedulePosition);
+    }
     doc.addEventListener("click", event => { if (!help.contains(event.target)) help.open = false; });
     help.addEventListener("keydown", event => {
       if (event.key === "Escape" && help.open) {
         help.open = false;
-        help.querySelector("summary").focus();
+        if (enhanced && panel.matches(":popover-open")) panel.hidePopover();
+        summary.focus();
         event.stopPropagation();
+        event.preventDefault();
       }
     });
+    summary.setAttribute("aria-expanded", String(help.open));
   });
 
   const form = doc.querySelector(".filters");

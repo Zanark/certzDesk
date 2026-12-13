@@ -9,12 +9,12 @@ Purpose: Include the official Azure-product credential inventory without silentl
 mixing in unrelated Microsoft products or claiming every historical award exists.
 
 Tasks:
-- [ ] Enumerate official current/announced Azure certifications and Applied Skills.
-- [ ] Record exact source, award type, status, prerequisites and objective/assessment scope.
-- [ ] Preserve existing retired credentials as explicitly historical routes.
-- [ ] Create a unique source-backed roadmap for every admitted Azure credential.
-- [ ] Separate AI200/AI103 from the retired AZ204/AI102 guide identities.
-- [ ] Reconcile new IDs with artwork, catalogue, provider navigation and pricing deferral.
+- [x] Enumerate official current/announced Azure certifications and Applied Skills.
+- [x] Record exact source, award type, status, prerequisites and objective/assessment scope.
+- [x] Preserve existing retired credentials as explicitly historical routes.
+- [x] Create a unique source-backed roadmap for every admitted Azure credential.
+- [x] Separate AI200/AI103 from the retired AZ204/AI102 guide identities.
+- [x] Reconcile new IDs with artwork, catalogue, provider navigation and pricing deferral.
 - [ ] Complete independent critique/newcomer review and exact publication.
 
 Acceptance criteria:
@@ -25,8 +25,18 @@ Acceptance criteria:
 - Unreviewed/incomplete candidates stay outside reviewed counts.
 
 Completion evidence:
-- An independent Azure inventory/docs owner is active; no expanded count is claimed yet.
-- The existing public catalogue contains sixteen Azure records in fourteen guide folders.
+- The Azure inventory maps all44 credentials returned by its dated official
+  Azure-product browse:25 certifications and19 Applied Skills. Five exam rows
+  remain evidence, not extra awards.
+- The manifest preserves48 records; two prior2027 supplements bring the website
+  Azure family to50 distinct guides. AI200/AI103 have their own new documents;
+  six legacy AZ204/AI102 documents identify their historical scope and replacements.
+- Official assessment/task conflicts remain explicit. Pricing remains deferred.
+- The artwork owner reconciled all50 family IDs to accurately labelled shared
+  Microsoft references. Full frozen-source review/publication remains pending;
+  the currently verified public release still has the earlier16 Azure records.
 
 Completion log:
 - 2026-12-13: Owner requested all Azure credentials and certification-specific roadmaps.
+- 2026-12-13: Independent source ownership completed36 new/current guide folders
+  and108 documents; parent integrated the194-flow source snapshot.

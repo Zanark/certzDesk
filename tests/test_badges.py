@@ -20,23 +20,48 @@ class BadgeRegistryTests(unittest.TestCase):
         cls.grouped, cls.excluded = badges.inventory()
         cls.registry = json.loads(badges.REGISTRY.read_text("utf-8"))
 
-    def test_exact_id_coverage_and_no_invented_replacements(self):
+    def test_exact_id_coverage_and_explicit_fallbacks_preserve_issuer_dispositions(self):
         identifiers = {e["id"] for rows in self.grouped.values() for e in rows}
         self.assertEqual(set(self.registry["badges"]), identifiers)
-        self.assertEqual(len(identifiers), 160)
+        self.assertEqual(len(identifiers), 194)
+        self.assertEqual(len(self.excluded), 6)
         badges.validate_registry(self.registry, self.grouped)
         for record in self.registry["badges"].values():
             self.assertNotEqual(record["kind"], "original-marker")
             if record["status"] != "verified":
-                self.assertIsNone(record["asset"])
+                self.assertEqual(record["kind"], "study-fallback")
+                self.assertTrue(record["asset"].endswith("-marker.svg"))
+                self.assertIn("not issuer artwork", record["label"])
+                self.assertTrue(record["issuer_artwork_label"])
 
     def test_shared_guides_do_not_infer_shared_art(self):
-        for folder in ("Azure/AZ204", "Azure/AI102"):
-            rows = self.grouped[folder]
-            self.assertEqual(len(rows), 2)
-            for entry in rows:
+        for old_folder, new_folder in (("Azure/AZ204", "Azure/AI200"), ("Azure/AI102", "Azure/AI103")):
+            old, new = self.grouped[old_folder], self.grouped[new_folder]
+            self.assertEqual(len(old), 1)
+            self.assertEqual(len(new), 1)
+            self.assertNotEqual(old[0]["id"], new[0]["id"])
+            for entry in old + new:
                 self.assertIn(entry["id"], self.registry["badges"])
-            self.assertNotIn(folder, self.registry["badges"])
+            self.assertNotIn(old_folder, self.registry["badges"])
+            self.assertNotIn(new_folder, self.registry["badges"])
+
+    def test_azure_product_icon_has_narrow_official_scope_and_restricted_logos_stay_blocked(self):
+        record = self.registry["providers"]["Azure"]
+        provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))
+        details = provenance["assets"][record["asset"]]
+        self.assertEqual(details["source_sha256"], details["sha256"])
+        self.assertEqual(badges.sha256((ROOT / record["asset"]).read_bytes()), details["source_sha256"])
+        self.assertEqual(record["source_url"], "https://learn.microsoft.com/en-us/azure/architecture/icons/")
+        self.assertTrue(details["archive_member"].endswith("/10018-icon-service-Azure-A.svg"))
+        self.assertIn("training materials, or documentation", details["terms_quote"])
+        self.assertIn("not a general", details["permission_basis"])
+        ledger = json.loads((ROOT / "site/badges/credential-dispositions.json").read_text("utf-8"))
+        remaining = ledger["company_logo_dispositions"]["remaining"]
+        self.assertEqual(set(remaining), {"IBM SkillsBuild", "Oracle", "Cloud Security Alliance",
+                                         "FinOps Foundation", "IAPP", "ISACA", "The Open Group"})
+        self.assertTrue(set(remaining).isdisjoint(self.registry["providers"]))
+        self.assertIn("excludes IBM logos", remaining["IBM SkillsBuild"]["permission_quote"])
+        self.assertIn("written authorization", remaining["Oracle"]["permission_quote"])
 
     def test_discovery_does_not_grant_runtime_reuse_or_title_equivalence(self):
         ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))
@@ -52,7 +77,60 @@ class BadgeRegistryTests(unittest.TestCase):
                 self.assertNotIn("signed-data", json.dumps(record))
                 self.assertTrue(record["visual_review"])
                 self.assertEqual(self.registry["badges"][identifier]["status"], "unresolved")
-                self.assertIsNone(self.registry["badges"][identifier]["asset"])
+                self.assertEqual(self.registry["badges"][identifier]["kind"], "study-fallback")
+                self.assertTrue(record["fallback_display"]["issuer_disposition_unchanged"])
+
+    def test_official_microsoft_shared_tiers_have_exact_page_binding_and_unchanged_bytes(self):
+        provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))
+        ids = {e["id"] for folder, rows in self.grouped.items() if folder.startswith("Azure/") for e in rows}
+        self.assertEqual(len(ids), 50)
+        self.assertEqual(sum(self.registry["badges"][i]["reference_tier"] == "applied-skills" for i in ids), 19)
+        for identifier in ids:
+            record = self.registry["badges"][identifier]
+            self.assertTrue(record["shared_reference"])
+            self.assertIn("not a unique named badge", record["label"])
+            self.assertTrue(record["credential_source_url"].startswith("https://learn.microsoft.com/"))
+            details = provenance["assets"][record["asset"]]
+            self.assertEqual(details["source_sha256"], details["sha256"])
+            self.assertIn(identifier, details["credential_ids"])
+
+    def test_study_fallbacks_reuse_exact_historical_blobs_with_explicit_id_scope(self):
+        provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))
+        for identifier, record in self.registry["badges"].items():
+            if record["kind"] != "study-fallback":
+                continue
+            details = provenance["assets"][record["asset"]]
+            original = badges.subprocess.check_output(
+                ["git", "-C", str(ROOT), "show", details["source_commit"] + ":" + record["asset"]])
+            self.assertEqual((ROOT / record["asset"]).read_bytes(), original)
+            self.assertIn(identifier, details["credential_ids"])
+        identifier = next(i for i, r in self.registry["badges"].items() if r["kind"] == "study-fallback")
+        for changes in ({"status": "verified"}, {"issuer_artwork_label": ""}, {"kind": "issuer-art"}):
+            altered = copy.deepcopy(self.registry)
+            altered["badges"][identifier].update(changes)
+            with self.assertRaises(ValueError):
+                badges.validate_registry(altered, self.grouped)
+
+    def test_unreviewed_google_listing_rasters_remain_separate_from_runtime(self):
+        ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))
+        pending = ledger["unreviewed_google_listing_rasters"]
+        self.assertEqual(len(pending), 9)
+        for row in pending:
+            self.assertEqual(row["decision"], "not-displayed-pending-visual-and-reuse-review")
+            self.assertEqual(self.registry["badges"][row["id"]]["kind"], "study-fallback")
+            self.assertNotEqual(row["image_url"], row["previous_image_url"])
+
+    def test_applied_skills_reference_does_not_clear_objective_source_conflicts(self):
+        ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))
+        for suffix, guide, page in (
+            ("migrate-sql-workloads-azure-sql-database", 6, 5),
+            ("deploy-and-configure-azure-monitor", 5, 6),
+            ("secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls", 6, 7),
+        ):
+            record = ledger["credentials"]["microsoft-applied-skills-" + suffix]
+            self.assertEqual(record["objective_source_conflict"]["guide_task_groups"], guide)
+            self.assertEqual(record["objective_source_conflict"]["assessment_page_tasks"], page)
+            self.assertEqual(record["local_identity_status"], "exact-page-bound-shared-tier-reference")
 
     def test_exact_scope_and_bytes_are_enforced(self):
         identifier = next(k for k, r in self.registry["badges"].items() if r["status"] == "verified")

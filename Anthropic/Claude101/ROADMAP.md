@@ -13,8 +13,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -27,13 +27,20 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["Zero-to-start and returning-reader refresh<br/>Local prerequisite bridge — one concrete model"]
-    R02["Public skills/outcomes → substantive teaching<br/>Stage 1 — First conversation and prompting"]
-    R03["Stage 2 — Refinement and AI Fluency<br/>Stage 3 — Chat, handoff and coding"]
-    R04["Stage 4 — Projects, skills and artifacts<br/>Stage 5 — Connected tools and role-based use"]
-    R05["Annotated worked scenario — reason before choosing a tool<br/>Changed-condition retry — do not memorize the first answer"]
-    R06["Practice with explained feedback<br/>Safe no-spend practice and actual award boundary"]
-    R07["Revision system — recall, repair, transfer<br/>Readiness and handoff"]
+    R01["Zero-to-start and returning-reader refresh"]
+    R02["Local prerequisite bridge — one concrete model"]
+    R03["Public skills/outcomes → substantive teaching"]
+    R04["Stage 1 — First conversation and prompting"]
+    R05["Stage 2 — Refinement and AI Fluency"]
+    R06["Stage 3 — Chat, handoff and coding"]
+    R07["Stage 4 — Projects, skills and artifacts"]
+    R08["Stage 5 — Connected tools and role-based use"]
+    R09["Annotated worked scenario — reason before choosing a tool"]
+    R10["Changed-condition retry — do not memorize the first answer"]
+    R11["Practice with explained feedback"]
+    R12["Safe no-spend practice and actual award boundary"]
+    R13["Revision system — recall, repair, transfer"]
+    R14["Readiness and handoff"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -44,17 +51,31 @@ flowchart TD
     R04 --> R05
     R05 --> R06
     R06 --> R07
-    R07 --> RECALL
+    R07 --> R08
+    R08 --> R09
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#zero-to-start-and-returning-reader-refresh"
-    click R02 "#public-skillsoutcomes--substantive-teaching"
-    click R03 "#stage-2--refinement-and-ai-fluency"
-    click R04 "#stage-4--projects-skills-and-artifacts"
-    click R05 "#annotated-worked-scenario--reason-before-choosing-a-tool"
-    click R06 "#practice-with-explained-feedback"
-    click R07 "#revision-system--recall-repair-transfer"
+    click R02 "#local-prerequisite-bridge--one-concrete-model"
+    click R03 "#public-skillsoutcomes--substantive-teaching"
+    click R04 "#stage-1--first-conversation-and-prompting"
+    click R05 "#stage-2--refinement-and-ai-fluency"
+    click R06 "#stage-3--chat-handoff-and-coding"
+    click R07 "#stage-4--projects-skills-and-artifacts"
+    click R08 "#stage-5--connected-tools-and-role-based-use"
+    click R09 "#annotated-worked-scenario--reason-before-choosing-a-tool"
+    click R10 "#changed-condition-retry--do-not-memorize-the-first-answer"
+    click R11 "#practice-with-explained-feedback"
+    click R12 "#safe-no-spend-practice-and-actual-award-boundary"
+    click R13 "#revision-system--recall-repair-transfer"
+    click R14 "#readiness-and-handoff"
 ```
 
 **Text route and direct section links:**

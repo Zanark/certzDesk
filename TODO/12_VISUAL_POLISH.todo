@@ -9,12 +9,12 @@ Purpose: Correct the owner's actual arrow and tooltip screenshots, replace the
 website logo completely, and use lighter legible typography throughout.
 
 Tasks:
-- [ ] Replace broken/misaligned dashed roadmap connectors with coherent vertical arrows.
-- [ ] Keep animation restrained and support reduced motion.
-- [ ] Fix tooltip stacking, collision and keyboard/touch access above filters.
-- [ ] Create an original replacement brand logo and favicon.
-- [ ] Apply lighter typography across the complete website without losing legibility.
-- [ ] Preserve all-visible cards, source disclosures, tutorial and achievement storage.
+- [x] Replace broken/misaligned dashed roadmap connectors with coherent vertical arrows.
+- [x] Keep animation restrained and support reduced motion.
+- [x] Fix tooltip stacking, collision and keyboard/touch access above filters.
+- [x] Create an original replacement brand logo and favicon.
+- [x] Apply lighter typography across the complete website without losing legibility.
+- [x] Preserve all-visible cards, source disclosures, tutorial and achievement storage.
 - [ ] Verify actual short-screen/mobile/theme behavior and independent reviews.
 
 Acceptance criteria:
@@ -25,8 +25,18 @@ Acceptance criteria:
 - Exact frozen/public browser evidence accompanies the final release.
 
 Completion evidence:
-- An independent visual owner is active; no screenshot repair is claimed complete yet.
-- Parent retains the actual owner screenshots as the acceptance reference.
+- The visual owner supplied an original blue logo/favicon and local lighter
+  typography, centred continuous arrows and top-layer viewport-clamped help.
+- Isolated actual Edge passed320/390/1280 widths, both themes, a16-node stress
+  route, keyboard/touch help, reduced motion and12-step tours. That owner gate
+  used explicit source overrides, not the final frozen integration.
+- Generator hooks are integrated. Artwork ownership additionally checked the
+ 188-entry source build, CSP/bootstrap and memory-only demo. Parent's exact
+  combined candidate/browser and independent reviews remain pending.
+- Parent retains the owner's actual arrow/hidden-help complaints as the reference;
+  these technical checks do not assert human aesthetic acceptance.
 
 Completion log:
 - 2026-12-13: Owner rejected arrow appearance and hidden tooltip, and requested new branding/font.
+- 2026-12-13: Independent visual implementation handed off; all four source
+  ownership streams finished without staging, committing or publishing.

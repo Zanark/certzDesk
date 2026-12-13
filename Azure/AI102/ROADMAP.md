@@ -1,4 +1,10 @@
-# From zero to Azure AI engineering: AI-102 heritage and AI-103 today
+# From zero to Azure AI engineering — historical AI-102 learning archive
+
+**Canonical-route correction, 2026-12-13:** the historical AI-102 objective map
+and earlier AI-103 transition map below remain dated references. Current
+credential learning belongs to the distinct [AI-103 folder](../AI103/README.md),
+[roadmap](../AI103/ROADMAP.md) and [objective map](../AI103/SOURCES.md), not this
+archive. Existing teaching and historical links are preserved.
 
 > **Status checked 2026-12-12:** AI-102 retired June 30, 2026. Learn its useful engineering concepts, but do not attempt to book it. Microsoft explicitly names **AI-103 / Azure AI Apps and Agents Developer Associate** as its replacement. The current guide uses **April 16, 2026** skills. [S01–S05](SOURCES.md#certification-and-transition)
 
@@ -12,8 +18,8 @@ Free learning is not automatically a free award; entry and booking holds still a
 
 Follow the arrows from top to bottom. This is the guide's **reading order**,
 not an issuer prerequisite graph or proof of exam readiness. Use the numbered
-section links below; some viewers disable diagram clicks. Grouped headings
-continue in the displayed order.
+section links below; some viewers disable diagram clicks. Each box is one
+distinct lesson in this credential's guide.
 Close the notes after each section, recall one idea, compare and repair.
 If the diagram is unavailable, the numbered links below are the same route.
 
@@ -26,15 +32,23 @@ flowchart TD
     accTitle: Roadmap reading order and revision loop
     accDescr: Read consecutive section boxes from top to bottom. After the final section, retry if recall is difficult or choose your next learning gap.
     START(["Start here"])
-    R01["How to use this route<br/>Cloud safety gate"]
-    R02["Stage 0 - Your first session<br/>Stage 1 - Computing, Python and requests"]
-    R03["Stage 2 - What AI should and should not do<br/>Stage 3 - Design Foundry, identity, deployment and guardrails"]
-    R04["Stage 4 - Build a grounded generative application<br/>Stage 5 - Turn a chat into a guarded agent"]
-    R05["Stage 6 - Images, video and visual safety<br/>Stage 7 - Documents, search ingestion and structured extraction"]
-    R06["Stage 8 - Text, translation and speech<br/>Stage 9 - Evaluate, optimize and operate"]
-    R07["Stage 10 - Historical AI-102 service workshop<br/>Stage 11 - Capstone: a safe repair-desk assistant"]
-    R08["Stage 12 - Revision, original questions and readiness<br/>Current AI-103 objective map"]
-    R09["Historical AI-102 objective map"]
+    R01["How to use this route"]
+    R02["Cloud safety gate"]
+    R03["Stage 0 - Your first session"]
+    R04["Stage 1 - Computing, Python and requests"]
+    R05["Stage 2 - What AI should and should not do"]
+    R06["Stage 3 - Design Foundry, identity, deployment and guardrails"]
+    R07["Stage 4 - Build a grounded generative application"]
+    R08["Stage 5 - Turn a chat into a guarded agent"]
+    R09["Stage 6 - Images, video and visual safety"]
+    R10["Stage 7 - Documents, search ingestion and structured extraction"]
+    R11["Stage 8 - Text, translation and speech"]
+    R12["Stage 9 - Evaluate, optimize and operate"]
+    R13["Stage 10 - Historical AI-102 service workshop"]
+    R14["Stage 11 - Capstone: a safe repair-desk assistant"]
+    R15["Stage 12 - Revision, original questions and readiness"]
+    R16["Current AI-103 objective map"]
+    R17["Historical AI-102 objective map"]
     RECALL{"Can you explain it<br/>without notes?"}
     REPAIR["Choose the section you missed<br/>Recall, compare, repair and retry"]
     NEXT(["Choose the next real learning gap"])
@@ -47,19 +61,35 @@ flowchart TD
     R06 --> R07
     R07 --> R08
     R08 --> R09
-    R09 --> RECALL
+    R09 --> R10
+    R10 --> R11
+    R11 --> R12
+    R12 --> R13
+    R13 --> R14
+    R14 --> R15
+    R15 --> R16
+    R16 --> R17
+    R17 --> RECALL
     RECALL -->|"Not yet"| REPAIR
     REPAIR -. "Retry after targeted repair" .-> RECALL
     RECALL -->|"Yes: keep revising"| NEXT
     click R01 "#how-to-use-this-route"
-    click R02 "#stage-0---your-first-session"
-    click R03 "#stage-2---what-ai-should-and-should-not-do"
-    click R04 "#stage-4---build-a-grounded-generative-application"
-    click R05 "#stage-6---images-video-and-visual-safety"
-    click R06 "#stage-8---text-translation-and-speech"
-    click R07 "#stage-10---historical-ai-102-service-workshop"
-    click R08 "#stage-12---revision-original-questions-and-readiness"
-    click R09 "#historical-ai-102-objective-map"
+    click R02 "#cloud-safety-gate"
+    click R03 "#stage-0---your-first-session"
+    click R04 "#stage-1---computing-python-and-requests"
+    click R05 "#stage-2---what-ai-should-and-should-not-do"
+    click R06 "#stage-3---design-foundry-identity-deployment-and-guardrails"
+    click R07 "#stage-4---build-a-grounded-generative-application"
+    click R08 "#stage-5---turn-a-chat-into-a-guarded-agent"
+    click R09 "#stage-6---images-video-and-visual-safety"
+    click R10 "#stage-7---documents-search-ingestion-and-structured-extraction"
+    click R11 "#stage-8---text-translation-and-speech"
+    click R12 "#stage-9---evaluate-optimize-and-operate"
+    click R13 "#stage-10---historical-ai-102-service-workshop"
+    click R14 "#stage-11---capstone-a-safe-repair-desk-assistant"
+    click R15 "#stage-12---revision-original-questions-and-readiness"
+    click R16 "#current-ai-103-objective-map"
+    click R17 "#historical-ai-102-objective-map"
 ```
 
 **Text route and direct section links:**

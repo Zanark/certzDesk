@@ -50,15 +50,23 @@ subscription's included benefit is not a free initial credential either.
 The route maps **SOA-C03** to 5 domains and
 13 task groups. Domain weights sum to
 100%. The linked guide is live, not a frozen
-historical edition; no unprinted effective date is invented. Google weights marked
-approximately in the official guide remain approximate. Totals reflect published
-rounding and are not silently rescaled.
+historical edition; no unprinted effective date is invented. AWS weights describe
+the share of scored content assigned to each domain, not a passing percentage.
 
 SOA-C03 awards CloudOps Engineer - Associate. This replaces the old SysOps Administrator naming for new earners; existing SysOps holders are not retroactively renamed. The official guide URL still contains sysops-administrator-associate-03: that is not evidence that the credential's current name is SysOps.
 
 Availability here is for the inspected route, not every language/territory. Official pages include language-specific retirements; see the provider hub for the notices observed in this pass. Language retirement is not global credential retirement.
 
 ## Teaching, verification and remaining limitations
+
+**Focused specificity recheck, 2026-12-13:** the [SOA-C03 exam results and
+outline](https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html)
+were substantively re-read. The page identifies CloudOps Engineer - Associate,
+five domains weighted 22/22/22/16/18% and a 720 minimum scaled score, not 72%.
+The legacy URL does not change the current credential name. The new restore-job
+versus application-recovery check is fictional teaching, not measured RTO/RPO.
+Removed Google-weight and unrelated Python/SQL boilerplate; the original
+financial and eligibility audit is unchanged.
 
 - The causal explanations, fictional worked case, retries, pacing and readiness gates are
   original author teaching proposals informed by the official scope; they are not provider exam questions.
@@ -67,9 +75,11 @@ Availability here is for the inspected route, not every language/territory. Offi
   every subordinate bullet has a separately executed lab.
 - No live resource, paid lab, learning-platform enrollment, account, voucher claim, eligibility
   check, checkout, tax invoice, exam booking, cloud model training or cloud recovery exercise ran.
-- Critic and simulated topic-naive findings were supplied to this author; this repair
-  adds prerequisite recovery and supplied cumulative fixtures. Both independent rechecks
-  remain pending. Structural checks do not establish human comprehension or mastery.
+- The original author repair added prerequisite recovery and supplied cumulative
+  fixtures after critic and simulated topic-naive findings. Its pending-review
+  wording was a repair-stage snapshot, not current release status; see the
+  [release review record](../../docs/REVIEW.md). This specificity audit does not
+  rerun those independent reviews or establish human comprehension or mastery.
 - Public waiver research was limited to the primary pages listed. Private employer/partner
   benefits, account-only offers and all current event/student campaigns were not audited.
 - The source-access repairs and scope-wide evidence limits are recorded in the provider hub.
@@ -84,8 +94,8 @@ It supplements stage 3; Organizations governance is not a stack-update tutorial.
 The route-local prerequisite recovery and cumulative mechanism fixture supply original
 fictional inputs, intermediate states, expected outputs, rejected alternatives and a
 changed-condition answer. They are teaching artifacts, not deployed-system evidence.
-The Google ML Python and AWS data SQL examples are locally checkable with existing
-standard-library tooling; cloud behavior and production readiness remain unverified.
+The SOA monitoring and recovery fixtures are fictional operational traces;
+they do not establish actual alarm delivery, restored service or measured recovery time.
 
 ## Paid maintenance — separate eligibility and subscription cost
 

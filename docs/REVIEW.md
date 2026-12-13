@@ -1,5 +1,151 @@
 # Roadmap review record
 
+## Expanded integration - pre-publication qualification
+
+Four separate implementation owners completed Azure content, non-Azure
+specificity, artwork integration and visual polish. The parent froze
+`1d974c700375957b5a89e5a68c8b87f080d2e035` / tree
+`8fd04dee8f3db13938b7b5da253c9f67b59bdd98`, without changing public main.
+That candidate contains188 live entries/188 unique guides,194 source flows,
+50 Azure-family records,62 documented artwork references and126 live
+explicitly labelled original STUDY fallbacks. The six research exclusions
+remain excluded, and source/rights gaps remain independent of fallback display.
+
+Runtime/non-Azure critic and short-memory newcomer separately cleared that
+exact candidate. The newcomer independently completed the12-step mobile tour,
+checked all188 cards and194 valid local roadmap fragments, and confirmed the
+demonstration saves no achievements. Parent Edge159 checked188 initial cards
+at1440/390/320, Google57/Azure50/FREE46, physical focused-AZ400 navigation,
+all26 cases/18 genuine marks, all188 aligned artwork/silhouette bounds, explicit
+shared/fallback labels and no-JavaScript reading. It observed no page, console,
+HTTP, request or external-request errors in the healthy-listener run. Six
+native routes passed section navigation, keyboard revision and both themes at
+three widths. All195 actual source Mermaid renders match that candidate's
+canonical Git source hashes.
+
+Separate Azure critic and newcomer **blocked** two Applied Skills readiness
+gates: the Monitor and Defender credential pages list tasks absent from their
+official assessment guides. The newcomer also found missing targeted beginner
+programming links in AI200/AI103. The Azure owner repaired those four roadmaps,
+preserving the page-listed tasks and marking their unmatched detailed subtask
+verification unresolved rather than inventing assessment sections. A fresh
+candidate and both Azure re-reviews are still required; runtime clearance does
+not transfer automatically to later changes.
+
+The complete Windows suite initially passed68 of69 tests. The remaining
+catalogue rehearsal exceeded Windows path length in its deep test-owned
+fixture. The artwork owner shortened only that fixture's ownership path,
+retaining credential IDs and every assertion; the targeted870-file rehearsal
+then passed at equivalent clone depth. Parent combined qualification remains
+required for the final frozen source.
+
+An initial image-decoding check encountered failed loopback requests, not
+captured SVG corruption. A replaced preview had left the original owned Python
+listener behind; its exact command/PID was verified and stopped. The replacement
+then returned the exact build receipt and passed the full-app check. These local
+failures are retained, not misrepresented as issuer-art failures or public
+deployment results. New Pages publication, final source identity and human
+design acceptance are not claimed by this pre-publication record.
+
+The subsequent Azure header correction uses the unchanged Azure-A SVG from
+Microsoft's official architecture-icon archive. Its documented terms expressly
+permit copying, distributing and displaying these icons in training materials
+or documentation; this independent educational Azure case is that bounded use,
+not a general corporate-logo licence or Microsoft endorsement. Azure-only
+contain/padding geometry was checked at1280/390 without distorting the original.
+The candidate now has19 actual provider marks/168 selected image assets.
+
+Seven other provider headers retain plain names: IBM SkillsBuild, Oracle,
+Cloud Security Alliance, FinOps Foundation, IAPP, ISACA and The Open Group.
+Additional first-party research found actual corporate-logo candidates for
+the latter five, not cleared publication permission. IBM's text-only fair-use
+guidance excludes logos; Oracle and CSA require written authorization. IAPP's
+site-content terms do not establish public redistribution permission; FinOps'
+project-specific conditions and The Open Group's editorial/copyright scope
+remain unresolved for this placement. No permission request was sent, no login
+restriction bypassed, and no generated company mark substituted. See the
+[IBM guidance](https://www.ibm.com/legal/copyright-trademark),
+[Oracle logo terms](https://www.oracle.com/legal/logos/),
+[CSA terms](https://cloudsecurityalliance.org/legal/website-terms-and-conditions),
+[FinOps logo guide](https://www.finops.org/wp-content/uploads/2024/03/F2-Logo-Usage-Guide-2024-External.pdf),
+[IAPP terms](https://iapp.org/about/conditions-of-use),
+[ISACA IP guidance](https://www.isaca.org/about-us/intellectual-property-and-licensing)
+and [The Open Group guidelines](https://www.opengroup.org/trademarks).
+
+All four retained roles subsequently cleared corrected immutable
+`e4e9cb2ecce41f0dcee9e1b698bc8daf1d7b66b8` / tree
+`ad9da3e9b97dcc369936dbd042afdcd9e639f0ee` in their separate scopes. Both Azure
+reviewers confirmed actual recovery anchors and honest unresolved subtask gates.
+The runtime critic independently matched official Azure archive bytes and terms;
+the newcomer repeated the12-step mobile tour and intact header geometry.
+The parent matched191 full source hashes and verified identical managed diagrams
+in the four changed bodies, qualifying all195 previously rendered diagrams
+without redundantly rendering unchanged code. Six native routes passed again.
+
+The corrected70-test Windows run found one further test-only navigation race:
+the tour counter can be temporarily absent between route pages, and the visual
+test dereferenced it instead of waiting. Optional chaining preserves the
+existing12-step/viewport/storage/error assertions and still times out for a
+permanently missing counter. The visual owner passed that targeted test twice
+at the equivalent clone depth. No runtime change or silently successful fallback
+was introduced. The final source containing this correction must pass its own
+complete suite before publication.
+
+The parent's corrected-source full-app assertions passed all188 cards/pins,
+19 marks and memory-only storage behavior, but retained one favicon
+`ERR_ABORTED` request. A narrow follow-up fetched that exact SVG asHTTP200,
+matched committed-build bytes and decoded150x150 with no observed failures.
+The helper now waits for network idle before returning from the physical
+focused-roadmap navigation; the original abort is not erased or called a public
+deployment failure. Current README captures show actual reviewed-source library,
+50-slot Azure demonstration and genuinely empty AWS case, not synthetic awards.
+
+## Authentic artwork correction - safe partial milestone
+
+The correction is published at https://zanark.github.io/certzDesk/.
+It removes 147 invented credential emblems and the modified old AZ-900
+derivative. Twelve credential images have documented display scope, including
+the supplied AZ-900/AZ-400 references; 18 provider marks include the exact
+supplied AWS cloud image. All 160 manifest IDs have source dispositions and
+112 original candidate files were inspected. Those are not 160 cleared
+identities or licences: **142 reviewed credentials still have artwork gaps,
+and eight cases retain plain company names.** Issue #8 remains OPEN/In Progress.
+
+Separate critic and short-memory newcomer roles reviewed immutable
+`af6d04cc484c53a34101354dd23f9a2c49b83de3`, then cleared corrected
+`f73c342d2c2d67559c4ad3b6da5988acebefd5f7`. The parent found obsolete
+inline recess styles triggering the strict policy; removing the unused
+attribute fixed the errors without weakening CSP. The critic caught the
+AZ-400 supplied-image link pointing at a rejected generic-tier template.
+It now identifies the credential on Microsoft Learn, with **Credential
+information** labels rather than a false image-download provenance claim.
+Focused regressions cover both repairs.
+
+The final fresh Windows checkout passed 61 Python tests, including the Node
+suites, artwork validation and all 158 flow freshness checks. The newcomer
+completed all twelve tutorial steps at 390x430 and confirmed finish, Escape
+and reload save no achievements. Parent Edge 159 checked all 154 cards at
+1440/390/320, Google57/Azure16/FREE46, first physical focused-AZ400 navigation,
+all 26 cases and 18 logos, twelve aligned art/silhouette bounds, mobile overflow
+and no-JavaScript reading. Non-Azure enamel geometry was exposed only in a
+disposable DOM; the real memory-only demo remains Azure-only.
+
+Exact reviewed tree `14d03bf6d1d264cc0129cb4872283cb0959d59e4` became
+normally pushed `6626d5c20df80142f033086cdd7fe9cb1dc841f8`.
+[Its exact Pages run](https://github.com/Zanark/certzDesk/actions/runs/49137472895)
+succeeded. All **618 public files / 12,803,721 bytes** match the exact committed
+build. The first audit returned two HTTP503s; a follow-up checked only those
+paths, matched both and retained the original failures. A first public-browser
+run recorded one AZ-400 image request failure during navigation; its cause was
+not captured. The helper now records failure details and decodes images before
+leaving each initial view. The subsequent exact-public run had no observed
+request, HTTP, page, console or external-request errors.
+
+The two current README case captures come from that actual public run.
+This is a qualified partial correction, not full-art completion, independent
+issuer authentication of supplied references, broader redistribution permission,
+human design acceptance or evidence that any credential was earned.
+
 ## Complete browsing correction - December 13, 2026
 
 The owner rejected the previous release's invented credential markers,

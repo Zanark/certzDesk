@@ -14,9 +14,8 @@ because a URL returned HTTP 200. No signed-in access, enrollment or assessment o
 
 [Open the issuer's learning route](https://skills.yourlearning.ibm.com/activity/PLAN-BC0FAEE8E439). Where a learning plan requires
 sign-in, the link is a destination published by the issuer, not a claim that its
-private contents were read. Neo4j's stage-specific course/manual links are drawn
-from its readable category/manual indexes; individual lesson bodies were not
-silently treated as verified exam objectives.
+private contents were read. The Data Fundamentals badge requirements above
+control earning conditions, not a local analysis exercise or another provider's exam.
 
 ## Claims and fee scope
 

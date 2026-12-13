@@ -19,9 +19,9 @@ because a URL returned HTTP 200. No signed-in access, enrollment or assessment o
 
 [Open the issuer's learning route](https://huggingface.co/learn/mcp-course/unit0/introduction). Where a learning plan requires
 sign-in, the link is a destination published by the issuer, not a claim that its
-private contents were read. Neo4j's stage-specific course/manual links are drawn
-from its readable category/manual indexes; individual lesson bodies were not
-silently treated as verified exam objectives.
+private contents were read. The MCP Course instructions and stated access
+limitations above control this completion route; local integration practice
+does not establish that a certificate has been issued.
 
 ## Claims and fee scope
 
