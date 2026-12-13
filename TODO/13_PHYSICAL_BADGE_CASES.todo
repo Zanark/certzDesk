@@ -17,7 +17,8 @@ Tasks:
 - [x] Distinguish catalogue preview from recorded achievements without writing preview state.
 - [x] Preserve earned-only viewing, exact IDs, shared/fallback labels and local save protections.
 - [x] Qualify actual projected pin clicks and fit the entire open case on narrow screens.
-- [ ] Complete combined regression and exact publication.
+- [x] Complete combined regression and verify the actual public 3D interactions.
+- [ ] Clear the final canonical-file delivery exception before closing publication.
 
 Acceptance criteria:
 - The default presentation is an interactive physical 3D case, not the old flat tray.
@@ -36,8 +37,20 @@ Completion evidence:
   planes noninteractive while retaining real pin-button targets repaired it.
 - Initial open-lid orientation and mobile clipping were corrected against real
   screenshots and strict stage-bound assertions, not hidden by weaker checks.
-- Full combined qualification and public source identity remain pending.
+- Feature 45d97666b195cfe0f2237b11a4c5624341da632a passed all 74 tests,
+  strict validation of 168 assets and the 194-flow freshness check.
+- Exact Pages 49171862490 succeeded. Actual public Edge verified all 26 velvet
+  linings, open/closed lids, projected pin clicks and full case bounds at
+  1440/390/320, plus 188 cards, 19 marks, no-JS and unchanged preview storage.
+- The exact uploaded artifact contains 868 nonempty matching files. Initial
+  public delivery returned 285 HTTP 200 empty bodies. Redeployment recovered
+  all but one unselected archival source reference:
+  assets/badges/source-parent-github-administration.svg. The public UI and all
+  188 displayed credential images pass, but the complete canonical-file audit
+  remains 867/868; no successful full-byte qualification is claimed yet.
 
 Completion log:
 - 2026-12-14: Owner rejected the flat case view and supplied a physical glass-top
   metal case reference, explicitly requesting distinct jewellery-box velvet.
+- 2026-12-14: Qualified physical cases and six real README screenshots published;
+  final archival-file serving exception remains separate from source correctness.

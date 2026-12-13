@@ -17,6 +17,12 @@ Completion evidence:
 - Existing publication/review story: docs/JOURNAL.md and docs/REVIEW.md.
 
 Completion log:
+- 2026-12-14: Physical-case feature45d97666 passed74tests,168assets and194flows;
+  exact Pages49171862490 deployed original six-sided metal cases, moving glass,
+  26velvet linings and read-only previews with six real README screenshots.
+  Public Edge passed lid/pin/tray/recorded-only interactions at1440/390/320.
+  Exact868-file artifact matched; one archival unselected source SVG remains
+  empty after delivery recovery, so workstream13 is not yet closed.
 - 2026-12-14: Issuer refresh7dfc826 published via exact Pages49167851673.
   All73tests passed,194flows were fresh and168selected assets validated.
   All868public files/17,230,551bytes matched; actual public Edge checked188

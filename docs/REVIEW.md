@@ -1,5 +1,22 @@
 # Roadmap review record
 
+## December 14 physical collector's cases
+
+Feature `45d97666b195cfe0f2237b11a4c5624341da632a` passed all 74 tests,
+strict 168-asset validation and 194 fresh roadmap flows. Exact Pages
+49171862490 succeeded. Actual public Edge exercised the hinged glass,
+projected pin clicks, tray paging, recorded-only safety and 26 distinct velvet
+linings at desktop and 390/320 mobile widths. All 188 visible cards and their
+images, nineteen marks, roadmap navigation and no-JavaScript reading passed.
+Six actual open/closed desktop/mobile screenshots document the new case.
+
+The uploaded artifact has 868 matching nonempty files. Its first deployment
+served 285 canonical objects as empty HTTP 200 responses. Redeployment restored
+284; one unused archival source SVG still serves empty despite correct artifact
+bytes. The complete-file publication gate remains open in workstream 13.
+This is not a source-build defect established by evidence, not a fully clean
+canonical-byte audit, and not human acceptance or an independent review cycle.
+
 ## December 14 source refresh and changed review policy
 
 Final UI/artwork implementation`7dfc826abe5da766dafe83555733ae7a3a7842da`

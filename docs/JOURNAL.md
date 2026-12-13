@@ -27,6 +27,20 @@ the ordinary collection records remain alternatives to dragging a 3D scene.
 Source qualification is separate from the final public deployment recorded
 in the workstream; no new critic/newcomer cycle was introduced.
 
+All 74 tests passed, followed by the strict artwork and roadmap checks. The
+published case then passed real desktop and narrow-mobile interaction checks:
+the glass moved, projected pins opened their own details, and browsing did not
+silently award a credential. Six real screenshots now show the open and closed
+case rather than asking the reader to imagine the materials.
+
+Delivery still had a separate problem. The exact uploaded artifact contained
+every nonempty file, but GitHub Pages initially returned empty success responses
+for 285 public paths. Redeployment restored all but one unused archival source
+image. The visible application and every displayed credential image worked;
+that did not justify calling the complete-file audit clean. The remaining
+serving exception stays explicit in the workstream instead of prompting an
+unsupported rewrite of the case or the site builder.
+
 ## 2026-12-14 - The badge directory was not the finish line
 
 The last correction was not another review loop. All nineteen provider marks
