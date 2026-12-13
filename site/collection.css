@@ -85,25 +85,25 @@
 .case-comptia{--case-metal:#dda798;--case-dark:#4e363b;--case-velvet:#342831;--case-radius:10px}.case-comptia .case-lid{border-left:10px solid #aa776b;border-right:10px solid #aa776b}.case-comptia .case-plaque{border-radius:3px;border:5px groove #dda798}.case-comptia .case-cushion{border-radius:2px;border-bottom:9px ridge #946b64}
 .case-isaca{--case-metal:#a1bbd9;--case-dark:#293f5d;--case-velvet:#1d2c44;--case-radius:3px 3px 20px 3px}.case-isaca .case-lid{border-top:12px solid #728fb4;border-right:7px double #a1bbd9}.case-isaca .case-plaque{border-radius:0 12px 0 0;border-right-width:6px}.case-isaca .case-cushion{border-radius:0;border-left:12px ridge #647d9f;border-bottom:3px dashed #647d9f}
 .case-microsoft{--case-metal:#a8cbe6;--case-dark:#293e57;--case-velvet:#1c2c40;--case-radius:5px 5px 22px 22px}.case-microsoft .case-plaque{border-radius:0;border:4px double #a8cbe6;box-shadow:inset 0 0 0 3px #29415e,4px 4px #071a2c88}.case-microsoft .case-cushion{border-top:8px ridge #82a2c2;border-radius:0 0 16px 16px}
-.case-shell .case-plaque-logo{width:88px;height:68px;flex-basis:88px;border-radius:7px;clip-path:none;transform:none;writing-mode:horizontal-tb;border:0;padding:14px;background:var(--provider-logo-surface,transparent);box-shadow:none}
+.case-shell .case-plaque-logo{--logo-width:88px;--logo-height:68px;--logo-padding:14px;display:flex;align-items:center;justify-content:center;width:var(--logo-width);height:var(--logo-height);min-height:var(--logo-height);flex:0 0 var(--logo-width);border-radius:7px;clip-path:none;transform:none;writing-mode:horizontal-tb;border:0;padding:var(--logo-padding);background:var(--provider-logo-surface,transparent);box-shadow:none}
 /* These unchanged dark/blue marks need a light surface against the dark case lids. */
 :is(.case-azure,.case-aws,.case-anthropic,.case-cisco,.case-comptia,.case-databricks,.case-hashicorp,.case-isc2,.case-neo4j,.case-nvidia,.case-redhat,.case-snowflake,.case-github,.case-huggingface,.case-linux,.case-mongodb,.case-openai){--provider-logo-surface:var(--case-metal)}
 /* Google's provenance requires white and the existing clear-space padding. */
 .case-google{--provider-logo-surface:#fff}
 .case-redis{--provider-logo-surface:transparent}
-.case-plaque-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.case-plaque-logo img{display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
 .case-azure .case-plaque-logo{display:flex;align-items:center;justify-content:center}
 .case-custom{--case-metal:#a9c5e1;--case-dark:#31475e}.case-custom .case-plaque{border-radius:3px 20px}
 @media(min-width:1200px){.collection-demo-active .collection-cases{padding-right:440px}.collection-demo-active .case-shell:not([data-case-provider="Azure"]){display:none}}
 /* Solid, legible defaults above remain when glass or transparency is unavailable. */
 @supports(backdrop-filter:blur(12px)){
- .collection-tools,.collection-help{background:linear-gradient(125deg,#ffffff24,transparent 65%),color-mix(in srgb,var(--panel,#fff) 72%,transparent);backdrop-filter:blur(20px) saturate(1.2);border-color:#7ba9cf80;box-shadow:inset 0 1px var(--rim,#ffffff99),inset 0 -1px #72a8e52b,0 12px 30px #143b6518}
+ .collection-tools,.collection-help{background:linear-gradient(125deg,#ffffff24,transparent 65%),color-mix(in srgb,var(--panel,#fff) 72%,transparent);backdrop-filter:blur(var(--frost-blur,20px)) saturate(var(--frost-saturation,1.2));border-color:#7ba9cf80;box-shadow:inset 0 1px var(--rim,#ffffff99),inset 0 -1px #72a8e52b,0 12px 30px #143b6518}
  .collection-cases{background:linear-gradient(135deg,#83bded18,transparent 55%,#a1c9f014);border-radius:1rem;box-shadow:0 0 0 8px #83bded0a}
  .case-lid{background-image:linear-gradient(125deg,#d5efff24,transparent 35%,#9bc7eb12 80%,#fff2);backdrop-filter:blur(8px);box-shadow:inset 0 1px #ffffff44,inset 0 -1px #ffffff22}
  .case-plaque{background-image:linear-gradient(135deg,#ffffffaa,#ffffff22 40%,#ffffff66 50%,#ffffff22);box-shadow:0 3px 0 #0006,inset 0 1px 2px #fff9}
 }
 @media(prefers-reduced-transparency:reduce){.collection-tools,.collection-help{background:var(--panel,#fff);backdrop-filter:none}.case-lid{backdrop-filter:none;background-color:var(--case-dark)}.case-plaque{background:var(--case-metal)}}
 @media(max-width:1000px){.collection-cases{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.case-cushion{grid-template-columns:repeat(2,minmax(0,1fr));padding:.7rem}.case-lid{padding:1.4rem .8rem}.case-plaque{flex-basis:42px;min-height:46px;font-size:.95rem}.case-plaque-original{font-size:.5rem}.case-shell .case-plaque-logo{width:66px;flex-basis:66px;height:56px;padding:12px}.case-provider{font-size:1.08rem}.case-count{font-size:.7rem}.case-design{font-size:.6rem}.collection-tools>label,.collection-tools>button{flex-basis:100%}}
+@media(max-width:480px){.case-cushion{grid-template-columns:repeat(2,minmax(0,1fr));padding:.7rem}.case-lid{padding:1.4rem .8rem}.case-plaque{flex-basis:42px;min-height:46px;font-size:.95rem}.case-plaque-original{font-size:.5rem}.case-shell .case-plaque-logo{--logo-width:66px;--logo-height:56px;--logo-padding:12px}.case-provider{font-size:1.08rem}.case-count{font-size:.7rem}.case-design{font-size:.6rem}.collection-tools>label,.collection-tools>button{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){.case-shell *,.case-shell::before,.case-shell::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{.collection-tools,.pin-award,.collection-demo{display:none}.collection-cases{display:block}.case-shell{break-inside:avoid;margin-bottom:1rem;box-shadow:none}}

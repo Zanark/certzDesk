@@ -90,7 +90,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/8",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoDBzyw",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRE8IQ",
-      "last_verified_body_sha256": "e864d1eb38ea706df7b293f9bd529cfdd080b152727db73be942a0c353a0f326"
+      "last_verified_body_sha256": "37f05f37f1ea81b7fffdd29b4b926c71fb5112ab25848d491351a77f77f78f82"
     },
     {
       "id": "certz-10-azure-library",
@@ -99,7 +99,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/9",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoEicAQ",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRGW-w",
-      "last_verified_body_sha256": "da1b158707625b263cfae097ba1b10ccc515a363cdda89c5c56917b5977cf2b7"
+      "last_verified_body_sha256": "bf8952a50eb1dc69f3521ca7774830a9260d99345047005723fdd0d01007a8e8"
     },
     {
       "id": "certz-11-individual-roadmaps",
@@ -108,7 +108,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/10",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoEilMQ",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRGXGo",
-      "last_verified_body_sha256": "d802aa72de8f858609cfafb9366b40db20dbf1193bde530b43981a5adcc2a279"
+      "last_verified_body_sha256": "47609d88132b5240d279a17c4d47ceeb8ee2fcf2ad3f90397058bb8810bad690"
     },
     {
       "id": "certz-12-visual-polish",
@@ -120,5 +120,5 @@
       "last_verified_body_sha256": "0ea01472c6d8deadd3ee7a925e1ecc6eccc582fb8d1511c725f131834ea9f507"
     }
   ],
-  "last_verified_on": "2026-12-13"
+  "last_verified_on": "2026-12-14"
 }

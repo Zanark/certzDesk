@@ -32,6 +32,10 @@ this site's suggested learning order, not an issuer requirement or readiness
 guarantee. Stronger blue/aqua frosting, translucent panels and highlighted rims
 carry through navigation, filters, cards and case controls without blurring
 text or logos. Reduced-transparency and high-contrast fallbacks remain.
+Shared field alignment, card spacing, award labels and action order keep the
+desktop/mobile views consistent. Provider marks are centered by visible
+content inside uniformly sized, padded boxes, without cropping or recolouring;
+their intentional case personalities and Google's required white backing remain.
 Continuous centred roadmap arrows and help bubbles stay above the search/filter
 panels. All matching cards remain visible without a "See more" step.
 The [individual-roadmap workstream](TODO/11_INDIVIDUAL_ROADMAPS.todo)

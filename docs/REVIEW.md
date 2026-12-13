@@ -8,7 +8,7 @@ already supersedes the pending-publication statements in the historical section
 below: exact Pages49151059823 succeeded and all868public files matched its build.
 Earlier findings were repaired; no subsequent independent clearance is inferred.
 
-The next artwork refresh adds16exact independently sourced references while
+This artwork refresh adds16exact independently sourced references while
 preserving explicit shared tiers, original fallbacks and excluded research IDs.
 [The artwork coverage record](../site/badges/README.md#december-14-issuer-refresh)
 states actual page totals, the69unfinished child collections and the newly

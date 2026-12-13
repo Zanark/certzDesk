@@ -1,12 +1,13 @@
 ID: certz-12-visual-polish
-Title: Repair roadmap arrows, tooltip layering, branding and typography
+Title: Unify frosted studio UI, provider logos, roadmap navigation and typography
 Issue: https://github.com/Zanark/certzDesk/issues/11
 
 Status: In Progress
-Milestone: Clear flowing routes and a lighter, correctly layered certification studio
+Milestone: Consistent frosted studio with clear credential types, navigation and centered company marks
 Dependencies: Existing studio/runtime; final combined source/browser qualification.
-Purpose: Correct the owner's actual arrow and tooltip screenshots, replace the
-website logo completely, and use lighter legible typography throughout.
+Purpose: Correct the owner's actual screenshots, preserve lighter legible
+typography, distinguish credential types and make exploration/roadmaps obvious.
+Use stronger readable frosting and uniformly centered provider-logo boxes.
 
 Tasks:
 - [x] Replace broken/misaligned dashed roadmap connectors with coherent vertical arrows.
@@ -15,7 +16,11 @@ Tasks:
 - [x] Create an original replacement brand logo and favicon.
 - [x] Apply lighter typography across the complete website without losing legibility.
 - [x] Preserve all-visible cards, source disclosures, tutorial and achievement storage.
-- [ ] Verify actual short-screen/mobile/theme behavior and independent reviews.
+- [x] Add explicit credential-type filtering and separate overview/recommended-roadmap actions.
+- [x] Strengthen frosted-glass surfaces with reduced-transparency fallbacks.
+- [x] Remove universal white company-logo backings while preserving documented brand exceptions.
+- [ ] Center actual visible logo artwork and unify box, control and card spacing.
+- [ ] Verify final short-screen/mobile/theme behavior and exact publication.
 
 Acceptance criteria:
 - Arrows join the intended nodes without clipping, gaps or lateral misalignment.
@@ -25,6 +30,15 @@ Acceptance criteria:
 - Exact frozen/public browser evidence accompanies the final release.
 
 Completion evidence:
+- The December14source pass preserves188entries, shows111professional
+  certifications separately from77other credential types and supplies distinct
+  Explore credential / View recommended roadmap links. Actual source-build
+  screenshots cover desktop/mobile and both themes; README embeds current views.
+- The first immutable integration6687d0e passed72of73tests and the full188-pin
+  artwork checks. A tooltip at x=0 failed its11px viewport-margin requirement;
+  that real regression is being repaired, not weakened or called a pass.
+- The owner explicitly stopped critic/newcomer review cycles. This iteration
+  uses direct source and browser qualification, not another independent review loop.
 - The visual owner supplied an original blue logo/favicon and local lighter
   typography, centred continuous arrows and top-layer viewport-clamped help.
 - Isolated actual Edge passed320/390/1280 widths, both themes, a16-node stress
@@ -37,6 +51,8 @@ Completion evidence:
   these technical checks do not assert human aesthetic acceptance.
 
 Completion log:
+- 2026-12-14: Owner rejected white logo backings, requested stronger frosting,
+  updated published README screenshots, centered provider marks and UI uniformity.
 - 2026-12-13: Owner rejected arrow appearance and hidden tooltip, and requested new branding/font.
 - 2026-12-13: Independent visual implementation handed off; all four source
   ownership streams finished without staging, committing or publishing.

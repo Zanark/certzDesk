@@ -228,6 +228,14 @@
         Math.min(anchor.right - bounds.width, left + width - bounds.width - padding)) + "px";
       panel.style.top = Math.max(top + padding,
         Math.min(preferAbove ? above : below, top + height - bounds.height - padding)) + "px";
+      // Clamp the painted box as well as the requested fixed coordinates.
+      const placed = panel.getBoundingClientRect();
+      const dx = Math.max(left + padding,
+        Math.min(placed.left, left + width - placed.width - padding)) - placed.left;
+      const dy = Math.max(top + padding,
+        Math.min(placed.top, top + height - placed.height - padding)) - placed.top;
+      if (dx) panel.style.left = (parseFloat(panel.style.left) + dx) + "px";
+      if (dy) panel.style.top = (parseFloat(panel.style.top) + dy) + "px";
     }
     help.addEventListener("toggle", () => {
       summary.setAttribute("aria-expanded", String(help.open));
@@ -236,6 +244,7 @@
         helpDisclosures.forEach(other => { if (other !== help) other.open = false; });
         if (!panel.matches(":popover-open")) panel.showPopover();
         positionPanel();
+        schedulePosition();
       } else if (panel.matches(":popover-open")) panel.hidePopover();
     });
     let scheduled = false;

@@ -111,6 +111,14 @@ Known dark/blue marks use a light surface tinted to their case metal instead of
 a universal white plaque; the red Redis mark needs no backing. Google retains
 its provenance-required white background and clear-space padding. These CSS
 surfaces are contrast treatments, not recoloured or substituted brand artwork.
+All provider marks use the same fixed-size, symmetrically padded flex box at
+each breakpoint. Images retain their aspect ratio and are contained, not
+cropped. Browser regression measures their painted alpha bounds, not only
+the image element: all 19 marks must be centered within one CSS pixel in
+both axes, fit their backgrounds and retain matching box dimensions.
+Search/type captions and field bottoms align consistently; mobile fields
+stack at full width above the shared Filters/Reset row. Card padding, type
+labels, overview-before-roadmap action order and glass blur tokens are shared.
 
 Help remains a native keyboard/touch disclosure. Supporting browsers show its
 content in the popover top layer, clamped to the visible viewport and repositioned

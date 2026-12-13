@@ -76,6 +76,36 @@ def capture_provider_headers(page, output, width, theme):
     }
 
 
+def provider_content_bounds(page):
+    """Measure painted alpha bounds, including whitespace inside each source."""
+    return page.locator(".case-plaque-logo img").evaluate_all("""images=>images.map(img=>{
+      const ratio=img.naturalWidth/img.naturalHeight, canvas=document.createElement('canvas');
+      canvas.width=1024;canvas.height=Math.round(1024/ratio);
+      const ctx=canvas.getContext('2d',{willReadFrequently:true});
+      ctx.drawImage(img,0,0,canvas.width,canvas.height);
+      const data=ctx.getImageData(0,0,canvas.width,canvas.height).data;
+      let left=canvas.width,top=canvas.height,right=-1,bottom=-1;
+      for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){
+        if(data[(y*canvas.width+x)*4+3]>16){
+          left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y);
+        }
+      }
+      const box=img.parentElement.getBoundingClientRect(),b=img.getBoundingClientRect();
+      const fit=Math.min(b.width/img.naturalWidth,b.height/img.naturalHeight);
+      const w=fit*img.naturalWidth,h=fit*img.naturalHeight;
+      const actual={left:b.left+(b.width-w)/2+w*left/canvas.width,
+        right:b.left+(b.width-w)/2+w*(right+1)/canvas.width,
+        top:b.top+(b.height-h)/2+h*top/canvas.height,
+        bottom:b.top+(b.height-h)/2+h*(bottom+1)/canvas.height};
+      return {provider:img.closest('[data-case-provider]').dataset.caseProvider,
+        sourceBox:[left/canvas.width,top/canvas.height,(right+1)/canvas.width,(bottom+1)/canvas.height],
+        imageBox:{width:b.width,height:b.height},box:{width:box.width,height:box.height},
+        errorX:(actual.left+actual.right-box.left-box.right)/2,
+        errorY:(actual.top+actual.bottom-box.top-box.bottom)/2,
+        inside:actual.left>=box.left&&actual.right<=box.right&&actual.top>=box.top&&actual.bottom<=box.bottom};
+    })""")
+
+
 def capture_readme_views(browser, base, output):
     output.mkdir(parents=True, exist_ok=True)
     evidence = []
@@ -134,6 +164,28 @@ def capture_readme_views(browser, base, output):
     return evidence
 
 
+def build_ui_preview(testcase):
+    spec = importlib.util.spec_from_file_location("credential_ui_site", ROOT / "tools" / "build_site.py")
+    site = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(site)
+    fixture = ROOT / (".u-" + uuid.uuid4().hex[:8])
+    fixture.mkdir()
+    testcase.addCleanup(shutil.rmtree, fixture)
+    snapshot = site.Snapshot(ROOT, "HEAD")
+    # Explicit preview: committed catalogue, current generator/UI/artwork inputs.
+    registry = json.loads((ROOT / "data" / "badge-artwork.json").read_text("utf-8"))
+    preview_paths = {"site/" + name for name in site.SITE_ASSETS}
+    preview_paths.update(("data/badge-artwork.json", "site/badges/provenance.json"))
+    preview_paths.update(record["asset"] for group in ("badges", "providers")
+                         for record in registry[group].values() if record.get("asset"))
+    for path in preview_paths:
+        snapshot.files[path] = "explicit-working-preview"
+        snapshot.cache[path] = (ROOT / path).read_bytes()
+    with patch.object(site, "Snapshot", return_value=snapshot):
+        report = site.build(fixture)
+    return fixture, snapshot, report, preview_paths
+
+
 @unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
 class CredentialExplorationBrowserTests(unittest.TestCase):
     def test_exact_types_links_history_nojs_and_protected_storage(self):
@@ -141,24 +193,7 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
             from playwright.sync_api import sync_playwright
         except ImportError:
             self.skipTest("Optional local Playwright unavailable")
-        spec = importlib.util.spec_from_file_location("credential_ui_site", ROOT / "tools" / "build_site.py")
-        site = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(site)
-        fixture = ROOT / (".u-" + uuid.uuid4().hex[:8])
-        fixture.mkdir()
-        self.addCleanup(shutil.rmtree, fixture)
-        snapshot = site.Snapshot(ROOT, "HEAD")
-        # Explicit preview: committed catalogue, current generator/UI/artwork inputs.
-        registry = json.loads((ROOT / "data" / "badge-artwork.json").read_text("utf-8"))
-        preview_paths = {"site/" + name for name in site.SITE_ASSETS}
-        preview_paths.update(("data/badge-artwork.json", "site/badges/provenance.json"))
-        preview_paths.update(record["asset"] for group in ("badges", "providers")
-                             for record in registry[group].values() if record.get("asset"))
-        for path in preview_paths:
-            snapshot.files[path] = "explicit-working-preview"
-            snapshot.cache[path] = (ROOT / path).read_bytes()
-        with patch.object(site, "Snapshot", return_value=snapshot):
-            report = site.build(fixture)
+        fixture, snapshot, report, preview_paths = build_ui_preview(self)
         self.assertEqual(report["reviewed_entries"], 188)
         output = ROOT / os.environ["UI_LOGO_SCREENSHOTS"] if os.environ.get("UI_LOGO_SCREENSHOTS") else None
         evidence = {"preview": "Actual built fixture: committed catalogue with current generator, UI and artwork overrides",
@@ -195,6 +230,26 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                     self.assertTrue(page.locator('select[name="kind"]').is_visible())
                     self.assertFalse(page.locator(".filter-disclosure").evaluate("n=>n.open"))
                     self.assertEqual(page.locator(".credential-kind:visible").count(), 188)
+                    uniform = page.locator(".filters").evaluate("""form=>{
+                      const fields=['input[name=q]','select[name=kind]','.filter-disclosure>summary','button[type=reset]']
+                        .map(s=>{const b=form.querySelector(s).getBoundingClientRect();return {width:b.width,height:b.height,bottom:b.bottom}});
+                      const cards=[...document.querySelectorAll('[data-card]')];
+                      return {fields,paddings:[...new Set(cards.map(n=>getComputedStyle(n).padding))],
+                        types:[...new Set(cards.map(n=>getComputedStyle(n.querySelector('.credential-kind')).fontSize))],
+                        actions:cards.every(n=>n.querySelector('.credential-actions').children[0].matches('.explore-credential')
+                          &&n.querySelector('.credential-actions').children[1].matches('.open-route'))};
+                    }""")
+                    self.assertEqual(len(uniform["paddings"]), 1)
+                    self.assertEqual(len(uniform["types"]), 1)
+                    self.assertTrue(uniform["actions"])
+                    for field in uniform["fields"]:
+                        self.assertAlmostEqual(field["height"], 48, delta=1)
+                    if width > 500:
+                        bottoms = [field["bottom"] for field in uniform["fields"]]
+                        self.assertLessEqual(max(bottoms) - min(bottoms), 1)
+                    else:
+                        self.assertAlmostEqual(uniform["fields"][0]["width"], uniform["fields"][1]["width"], delta=1)
+                        self.assertAlmostEqual(uniform["fields"][2]["bottom"], uniform["fields"][3]["bottom"], delta=1)
                     counts = page.locator("[data-card]").evaluate_all("""cards=>cards.reduce((out,c)=>{
                       out[c.dataset.kind]=(out[c.dataset.kind]||0)+1; return out;
                     },{})""")
@@ -242,12 +297,21 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                     self.assertEqual(page.locator('[data-card]:not([data-cost="always_free"])').count(), 0)
                     page.goto(url + "/collection.html")
                     self.assertEqual(page.locator(".case-plaque-logo img").count(), 19)
+                    page.locator(".case-plaque-logo img").evaluate_all(
+                        "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+                    centering = provider_content_bounds(page)
+                    self.assertFalse([item for item in centering if abs(item["errorX"]) > 1
+                                      or abs(item["errorY"]) > 1 or not item["inside"]], centering)
+                    expected_size = (66, 56) if width < 500 else (88, 68)
+                    for item in centering:
+                        self.assertEqual((item["box"]["width"], item["box"]["height"]), expected_size)
                     if output:
                         if page.locator("html").get_attribute("data-theme") != theme:
                             page.locator(".theme-toggle").click()
                         page.locator(".case-plaque-logo img").evaluate_all(
                             "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
                         capture = capture_provider_headers(page, output, width, theme)
+                        capture["content_centering"] = centering
                         self.assertEqual(capture["theme"], theme)
                         self.assertEqual(len(capture["headers"]), 19)
                         self.assertGreater(capture["nvidia_black_pixels"], 10)
@@ -308,37 +372,21 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
             (output / "provider-logo-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
 
 
-@unittest.skipUnless(EDGE.is_file() and (ROOT / "_site" / "index.html").is_file(),
-                     "Optional Edge and generated snapshot required")
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
 class SiteUIBrowserTests(unittest.TestCase):
     def test_continuous_connectors_and_disclosure_collisions(self):
         try:
             from playwright.sync_api import sync_playwright
         except ImportError:
             self.skipTest("Optional local Playwright unavailable")
-        fixture = ROOT / "tests" / (".site-ui-" + uuid.uuid4().hex)
-        shutil.copytree(ROOT / "_site", fixture)
-        self.addCleanup(shutil.rmtree, fixture)
-        for name in ("site.css", "studio.css", "site.js", "typography.css", "brand.svg", "favicon.svg"):
-            shutil.copyfile(ROOT / "site" / name, fixture / "assets" / name)
-        # This is an explicitly overridden preview, not the final frozen build.
-        for path in fixture.rglob("*.html"):
-            text = path.read_text("utf-8")
-            if 'class="site-header"' not in text:
-                continue
-            text = re.sub(r'(<link rel="stylesheet" href="([^"]*)assets/collection.css">)',
-                          r'\1<link rel="stylesheet" href="\2assets/typography.css">', text)
-            prefix = re.search(r'<link rel="icon"[^>]*href="([^"]*)assets/favicon.svg"', text).group(1)
-            text = text.replace('<span class="brand-mark" aria-hidden="true">cD</span>',
-                                f'<img class="brand-mark" src="{prefix}assets/brand.svg" alt="" width="38" height="38">')
-            path.write_text(text, encoding="utf-8")
-        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture)))
+        fixture, _snapshot, _report, _paths = build_ui_preview(self)
+        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "_site")))
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         self.addCleanup(server.server_close)
         self.addCleanup(server.shutdown)
         url = f"http://127.0.0.1:{server.server_port}"
-        evidence = {"preview": "Generated _site snapshot with local CSS/JS and header/asset overrides; not final integration",
+        evidence = {"preview": "Actual built fixture: committed catalogue with current generator, UI and artwork overrides",
                     "checks": [], "screenshots": []}
         output = ROOT / os.environ["UI_SCREENSHOTS"] if os.environ.get("UI_SCREENSHOTS") else None
         if output:
@@ -366,6 +414,17 @@ class SiteUIBrowserTests(unittest.TestCase):
                     client.detach()
                     count = page.locator("[data-card]").count()
                     self.assertEqual(count, page.locator("[data-card]:visible").count())
+                    # Check the first promoted frame before the native toggle event positions it.
+                    initial = page.locator(".context-help").first.locator(":scope > [popover]").evaluate("""panel=>{
+                      const help=panel.closest('details');help.open=true;panel.showPopover();
+                      const b=panel.getBoundingClientRect();
+                      panel.hidePopover();help.open=false;
+                      return {x:b.x,y:b.y,right:b.right,bottom:b.bottom};
+                    }""")
+                    self.assertGreaterEqual(initial["x"], 11)
+                    self.assertLessEqual(initial["right"], width - 11)
+                    self.assertGreaterEqual(initial["y"], 11)
+                    self.assertLessEqual(initial["bottom"], 889)
                     for index in (0, 1):
                         help_item = page.locator(".context-help").nth(index)
                         summary = help_item.locator("summary")
