@@ -1,0 +1,32 @@
+ID: certz-12-visual-polish
+Title: Repair roadmap arrows, tooltip layering, branding and typography
+Issue: https://github.com/Zanark/certzDesk/issues/11
+
+Status: In Progress
+Milestone: Clear flowing routes and a lighter, correctly layered certification studio
+Dependencies: Existing studio/runtime; final combined source/browser qualification.
+Purpose: Correct the owner's actual arrow and tooltip screenshots, replace the
+website logo completely, and use lighter legible typography throughout.
+
+Tasks:
+- [ ] Replace broken/misaligned dashed roadmap connectors with coherent vertical arrows.
+- [ ] Keep animation restrained and support reduced motion.
+- [ ] Fix tooltip stacking, collision and keyboard/touch access above filters.
+- [ ] Create an original replacement brand logo and favicon.
+- [ ] Apply lighter typography across the complete website without losing legibility.
+- [ ] Preserve all-visible cards, source disclosures, tutorial and achievement storage.
+- [ ] Verify actual short-screen/mobile/theme behavior and independent reviews.
+
+Acceptance criteria:
+- Arrows join the intended nodes without clipping, gaps or lateral misalignment.
+- Tooltips stay readable and are not obscured by filters/cards/sticky surfaces.
+- The new logo is original; font assets, if used, have explicit public provenance.
+- Strict CSP, local assets, accessibility and protected storage remain intact.
+- Exact frozen/public browser evidence accompanies the final release.
+
+Completion evidence:
+- An independent visual owner is active; no screenshot repair is claimed complete yet.
+- Parent retains the actual owner screenshots as the acceptance reference.
+
+Completion log:
+- 2026-12-13: Owner rejected arrow appearance and hidden tooltip, and requested new branding/font.

@@ -1,0 +1,32 @@
+ID: certz-10-azure-library
+Title: Expand the Azure library from the complete current official inventory
+Issue: https://github.com/Zanark/certzDesk/issues/9
+
+Status: In Progress
+Milestone: Source-backed Azure certifications and Applied Skills with unique guides
+Dependencies: Existing catalogue contract; final artwork reconciliation and release review.
+Purpose: Include the official Azure-product credential inventory without silently
+mixing in unrelated Microsoft products or claiming every historical award exists.
+
+Tasks:
+- [ ] Enumerate official current/announced Azure certifications and Applied Skills.
+- [ ] Record exact source, award type, status, prerequisites and objective/assessment scope.
+- [ ] Preserve existing retired credentials as explicitly historical routes.
+- [ ] Create a unique source-backed roadmap for every admitted Azure credential.
+- [ ] Separate AI200/AI103 from the retired AZ204/AI102 guide identities.
+- [ ] Reconcile new IDs with artwork, catalogue, provider navigation and pricing deferral.
+- [ ] Complete independent critique/newcomer review and exact publication.
+
+Acceptance criteria:
+- Official inventory filters, date, result coverage and source gaps are explicit.
+- Applied Skills and certifications remain distinct award types.
+- Each admitted ID has its own substantive roadmap, practical checks and revision.
+- No guessed exam fees, purchases, Azure operations or new books.
+- Unreviewed/incomplete candidates stay outside reviewed counts.
+
+Completion evidence:
+- An independent Azure inventory/docs owner is active; no expanded count is claimed yet.
+- The existing public catalogue contains sixteen Azure records in fourteen guide folders.
+
+Completion log:
+- 2026-12-13: Owner requested all Azure credentials and certification-specific roadmaps.

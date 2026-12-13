@@ -15,6 +15,9 @@ Tasks:
 - 07_VISUAL_ROADMAPS.todo: linked top-to-bottom learning flows and revision loops.
 - 08_BADGE_STUDIO.todo: blue glass browser, animated routes, guided tour and badge cases.
 - 09_AUTHENTIC_BADGE_ARTWORK.todo: issuer-specific badges, fitted recesses, real logos and all-visible cards.
+- 10_AZURE_COMPLETE_LIBRARY.todo: official Azure inventory and unique credential guides.
+- 11_INDIVIDUAL_ROADMAPS.todo: source-specific learning paths and unmerged lesson boxes.
+- 12_VISUAL_POLISH.todo: arrow geometry, tooltip layering, replacement brand and lighter typography.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

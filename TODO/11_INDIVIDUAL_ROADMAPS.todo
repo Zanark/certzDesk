@@ -1,0 +1,32 @@
+ID: certz-11-individual-roadmaps
+Title: Make every credential roadmap distinct, specific and understandable
+Issue: https://github.com/Zanark/certzDesk/issues/10
+
+Status: In Progress
+Milestone: Unique credential guides and unmerged competency/lesson flow nodes
+Dependencies: Existing source registers; Azure expansion owns Azure-specific guide changes.
+Purpose: Make each credential's own learning sequence obvious, preserving deep
+existing content rather than replacing it with generic roadmap templates.
+
+Tasks:
+- [ ] Audit the existing non-Azure guides for unique identities and specific stages.
+- [ ] Repair incorrect cross-provider claims and missing credential-specific material.
+- [ ] Retain prerequisite recovery, real examples, self-checks and targeted revision.
+- [x] Stop collapsing distinct lesson headings into shared flowchart boxes.
+- [ ] Regenerate managed diagrams from the final source snapshot.
+- [ ] Verify every admitted credential ID has a unique roadmap and source-backed route.
+- [ ] Complete independent critique and short-memory newcomer review.
+
+Acceptance criteria:
+- Every admitted credential links to its own substantive roadmap.
+- Distinct lessons/competencies do not merge merely to satisfy a ten-box limit.
+- Boxes link to real sections; no invented issuer prerequisite graph or readiness claim.
+- Existing good teaching is preserved; all necessary corrections are source-backed.
+- Review, human understanding and publication remain separate evidence.
+
+Completion evidence:
+- The parent removed the ten-box grouping rule and added a nineteen-skill regression.
+- Full final source regeneration, tests and independent review remain pending.
+
+Completion log:
+- 2026-12-13: Owner reported confusing roadmap flows and requested unique deep guides.
