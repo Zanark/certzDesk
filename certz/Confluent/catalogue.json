@@ -1,0 +1,81 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Two active Kafka credentials with PARTIAL SKILLS GUIDES quarantined from full exam-blueprint release; no exam-readiness clearance",
+  "limitations": [
+    "Repair re-read the first-party overview and guides 1072/1071; guides remain Loading shells. Bounded public search found no retrievable current first-party static replacement. Critic alternate attempts left registration 1102/1032 loading-only.",
+    "PARTIAL SKILLS GUIDES ONLY: quarantine both routes from full exam-blueprint release. Roadmaps map role outcomes; current percentages/full subskills remain unverified and exam readiness is not claimed.",
+    "Numeric attempt fees unverified; official agreement says USD and taxes excluded. No India-local quote.",
+    "Free Fundamentals accreditations are distinct digital badges, not these certifications.",
+    "No accounts, installations, trials, paid labs or live clusters used."
+  ],
+  "credentials": [
+    {
+      "id": "confluent-certified-developer-kafka",
+      "name": "Confluent Certified Developer for Apache Kafka",
+      "provider": "Confluent",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Data/AI-enabling specialist: event-driven applications, ordering, schema and processing/retry semantics",
+      "roadmap": "certz/Confluent/Developer/README.md",
+      "official_url": "https://www.confluent.io/certification/",
+      "price": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "one CCDAK proctored exam attempt; official numeric course/registration price unreadable",
+        "source_url": "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+        "verified_on": "2026-12-12",
+        "tax_note": "Official agreement: USD fees exclusive of applicable taxes; India quote and taxes not verified"
+      },
+      "free_status": "unverified",
+      "additional_costs": "No mandatory course or membership identified. Required compatible computer, webcam, microphone/speaker, Chrome/Honorlock, internet/private exam conditions and government ID; replacement equipment/connectivity costs unquoted. Failed retake requires seven-day wait and another purchase. Optional training/labs separate.",
+      "waiver_summary": "No current public universal initial-exam waiver verified. Free training, Fundamentals accreditation badges and cloud credits do not waive this certification's fee.",
+      "waiver_url": null,
+      "renewal_summary": "Expires after two years; recertification required with later applicable exam cost separate and numeric amount unverified.",
+      "prerequisites_summary": "Training class explicitly not required; no prerequisite certification stated in public overview. Programming/Kafka experience is preparation, not verified formal eligibility.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.confluent.io/certification/",
+        "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+        "https://training.confluent.io/learn/courses/1072/confluent-certified-developer-exam-preparation-guide",
+        "https://www.confluent.io/confluent-certification-program-agreement/",
+        "https://developer.confluent.io/courses/apache-kafka/events/",
+        "https://docs.confluent.io/platform/current/clients/producer.html",
+        "https://docs.confluent.io/platform/current/installation/configuration/consumer-configs.html"
+      ]
+    },
+    {
+      "id": "confluent-certified-administrator-kafka",
+      "name": "Confluent Certified Administrator for Apache Kafka",
+      "provider": "Confluent",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Data/AI platform specialist: Kafka topology, replication, operations and reliability boundaries",
+      "roadmap": "certz/Confluent/Administrator/README.md",
+      "official_url": "https://www.confluent.io/certification/",
+      "price": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "one CCAAK proctored exam attempt; official numeric registration price unavailable",
+        "source_url": "https://training.confluent.io/learn/courses/1032/confluent-certified-administrator-for-apache-kafka-r",
+        "verified_on": "2026-12-12",
+        "tax_note": "Official agreement: USD fees exclusive of applicable taxes; India quote and taxes not verified"
+      },
+      "free_status": "unverified",
+      "additional_costs": "No mandatory course/membership identified. Required compatible computer, webcam, microphone/speaker, Chrome/Honorlock, internet/private exam conditions and government ID; replacement equipment/connectivity costs unquoted. Seven-day wait and another purchase for failed retake. Optional practice/training separate.",
+      "waiver_summary": "No current public universal initial-exam waiver verified. Free accreditation, training and cloud credits are not this certification.",
+      "waiver_url": null,
+      "renewal_summary": "Two-year expiry; recertification required, with future applicable exam cost separate and numeric amount unverified.",
+      "prerequisites_summary": "Training explicitly optional and no prerequisite certification stated in public overview. Linux/networking/Kafka operations are recommended preparation here, not claimed formal requirements.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.confluent.io/certification/",
+        "https://training.confluent.io/learn/courses/1071/confluent-certified-administrator-exam-preparation-guide",
+        "https://www.confluent.io/confluent-certification-program-agreement/",
+        "https://developer.confluent.io/courses/apache-kafka/events/",
+        "https://docs.confluent.io/index.html",
+        "https://training.confluent.io/learn/courses/1032/confluent-certified-administrator-for-apache-kafka-r",
+        "https://docs.confluent.io/platform/current/kafka-metadata/kraft.html"
+      ]
+    }
+  ]
+}

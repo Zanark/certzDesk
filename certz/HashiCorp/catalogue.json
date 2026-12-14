@@ -1,0 +1,67 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "HashiCorp: architect/AI-enabling credential roadmaps; learning first, no enrollment/publication.",
+  "limitations": [
+    "Dated source-currency prices, not India checkout quotes; no INR math.",
+    "No always-free issued credential verified; conditional benefits do not erase compulsory maintenance.",
+    "Authored and mechanically checked, not independently reviewed or lab-executed."
+  ],
+  "credentials": [
+    {
+      "id": "hashicorp-terraformassociate",
+      "name": "HashiCorp Certified: Terraform Associate (004)",
+      "provider": "HashiCorp",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core repeatable infrastructure lifecycle for cloud/AI platforms; not an architect or professional-level credential.",
+      "roadmap": "certz/HashiCorp/TerraformAssociate/README.md",
+      "official_url": "https://developer.hashicorp.com/certifications/terraform-associate",
+      "price": {
+        "amount": 70.5,
+        "currency": "USD",
+        "basis": "one exam attempt; no free retake",
+        "source_url": "https://developer.hashicorp.com/certifications/terraform-associate",
+        "verified_on": "2026-12-12",
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "paid",
+      "additional_costs": "Basic terminal skills and on-premises/cloud architecture understanding; professional experience recommended, not a required previous certification. Two-year credential expiration. For the same current associate version, re-examination opens six months before expiry; applicable higher-level product exams can also extend an unexpired credential. Expired or older-version credentials can result in a new credential rather than updating the old one. Budget a paid exam; no free retake is included.",
+      "waiver_summary": "No current public fee waiver verified in the official pages reviewed. Employer reimbursement is not a public entitlement; request written coverage of the exam and maintenance separately.",
+      "waiver_url": null,
+      "renewal_summary": "Two-year credential expiration. For the same current associate version, re-examination opens six months before expiry; applicable higher-level product exams can also extend an unexpired credential. Expired or older-version credentials can result in a new credential rather than updating the old one. Budget a paid exam; no free retake is included.",
+      "prerequisites_summary": "Basic terminal skills and on-premises/cloud architecture understanding; professional experience recommended, not a required previous certification.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://developer.hashicorp.com/certifications/terraform-associate"
+      ]
+    },
+    {
+      "id": "hashicorp-vaultassociate",
+      "name": "HashiCorp Certified: Vault Associate (003)",
+      "provider": "HashiCorp",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Specialist secrets, workload identity and encryption lifecycle for cloud/AI systems.",
+      "roadmap": "certz/HashiCorp/VaultAssociate/README.md",
+      "official_url": "https://developer.hashicorp.com/certifications/vault-associate",
+      "price": {
+        "amount": 70.5,
+        "currency": "USD",
+        "basis": "one exam attempt; no free retake",
+        "source_url": "https://developer.hashicorp.com/certifications/vault-associate",
+        "verified_on": "2026-12-12",
+        "tax_note": "Locally applicable taxes/fees and India checkout not verified; no INR conversion."
+      },
+      "free_status": "paid",
+      "additional_costs": "Basic terminal skills, on-premises/cloud architecture and security concepts. Professional experience recommended, not mandatory. Two-year credential expiration. For the same current associate version, re-examination opens six months before expiry; applicable higher-level product exams can also extend an unexpired credential. Expired or older-version credentials can result in a new credential rather than updating the old one. Budget a paid exam; no free retake is included.",
+      "waiver_summary": "No current public fee waiver verified in the official pages reviewed. Employer reimbursement is not a public entitlement; request written coverage of the exam and maintenance separately.",
+      "waiver_url": null,
+      "renewal_summary": "Two-year credential expiration. For the same current associate version, re-examination opens six months before expiry; applicable higher-level product exams can also extend an unexpired credential. Expired or older-version credentials can result in a new credential rather than updating the old one. Budget a paid exam; no free retake is included.",
+      "prerequisites_summary": "Basic terminal skills, on-premises/cloud architecture and security concepts. Professional experience recommended, not mandatory.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://developer.hashicorp.com/certifications/vault-associate"
+      ]
+    }
+  ]
+}

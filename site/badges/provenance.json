@@ -5815,7 +5815,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-ai-apps-and-agents-developer-associate",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -5829,7 +5829,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-ai-fundamentals",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "active"
       },
@@ -5843,7 +5843,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-administrator",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "active"
       },
@@ -5867,7 +5867,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-ai-cloud-developer-associate",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -5881,7 +5881,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-solutions-architect",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "active"
       },
@@ -5895,7 +5895,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.devops-engineer",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "retiring"
       },
@@ -5909,7 +5909,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-network-engineer-associate",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "active"
       },
@@ -5923,7 +5923,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-fundamentals",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "active"
       },
@@ -5967,7 +5967,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-data-fundamentals",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "active"
       },
@@ -5981,7 +5981,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.operationalizing-machine-learning-and-generative-ai-solutions",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Existing route; retain its separately dated review limits",
         "observed_local_status": "active"
       },
@@ -6005,7 +6005,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.ai-agent-builder-associate",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6019,7 +6019,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.copilot-and-agent-administration-fundamentals",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6033,7 +6033,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.multi-agent-ai-solutions-expert",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6047,7 +6047,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-for-sap-workloads-specialty",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6061,7 +6061,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-virtual-desktop-specialty",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6075,7 +6075,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.agentic-devops-engineer-expert",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "beta"
       },
@@ -6089,7 +6089,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.windows-server-hybrid-administrator",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6103,7 +6103,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.build-a-generative-ai-chat-app",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active",
         "related_source_conflict": "The chat-app issuer page links Create an AI agent, which the local inventory retains as retired; not a current prerequisite, successor equivalence or source repair."
@@ -6118,7 +6118,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6132,7 +6132,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.configure-and-migrate-to-azure-database-for-postgresql",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6146,7 +6146,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.configure-secure-workloads-use-azure-virtual-networking",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6160,7 +6160,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.create-an-ai-agent",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "retired"
       },
@@ -6174,7 +6174,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.deploy-and-configure-azure-monitor",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active",
         "objective_source_conflict": {
@@ -6193,7 +6193,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.deploy-cloud-native-apps-using-azure-container-apps",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6207,7 +6207,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.develop-an-agent-with-integrated-tools",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6221,7 +6221,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.develop-data-driven-applications-by-using-microsoft-azure-sql-database",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6235,7 +6235,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.get-started-developing-agents-in-microsoft-foundry",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6249,7 +6249,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.get-started-with-azure-management-tasks",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6263,7 +6263,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.get-started-with-cloud-security-and-monitoring-tasks",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6277,7 +6277,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.implement-knowledge-mining-with-azure-ai-search",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "retired"
       },
@@ -6291,7 +6291,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.implement-security-through-pipeline-using-devops",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6305,7 +6305,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6319,7 +6319,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.migrate-sql-workloads-azure-sql-database",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active",
         "objective_source_conflict": {
@@ -6338,7 +6338,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.secure-ai-solutions-in-the-cloud",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6352,7 +6352,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active",
         "objective_source_conflict": {
@@ -6371,7 +6371,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "applied-skill.secure-storage-azure-files-azure-blob-storage",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6385,7 +6385,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-database-administrator-associate",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6399,7 +6399,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.azure-cosmos-db-developer-specialty",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6413,7 +6413,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.implementing-data-engineering-solutions-using-azure-databricks",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6427,7 +6427,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.developing-ai-enabled-database-solutions",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6441,7 +6441,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.security-operations-analyst",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6455,7 +6455,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.identity-and-access-administrator",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6469,7 +6469,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.cloud-and-ai-security-engineer-associate",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       },
@@ -6483,7 +6483,7 @@
         "identity": "Exact named page publishes this shared tier image; not unique credential artwork.",
         "display_scope": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
         "browse_uid": "certification.security-compliance-and-identity-fundamentals",
-        "inventory_path": "Azure/official-inventory.json",
+        "inventory_path": "certz/Azure/official-inventory.json",
         "source_conflict_note": "Authored candidate; not independently learner/exam-course reviewed",
         "observed_local_status": "active"
       }

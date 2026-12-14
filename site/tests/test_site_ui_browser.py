@@ -1,0 +1,796 @@
+"""Optional Edge checks on a generated snapshot with explicit local UI overrides."""
+
+from functools import partial
+from collections import Counter
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import hashlib
+import importlib.util
+from io import BytesIO
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import threading
+import unittest
+from unittest.mock import patch
+import uuid
+
+ROOT = Path(__file__).resolve().parents[2]
+EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
+
+
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *_args):
+        pass
+
+
+def capture_provider_headers(page, output, width, theme):
+    """Keep actual browser pixels; compose a labelled sheet without recolouring."""
+    from PIL import Image, ImageDraw
+    captures = []
+    for logo in page.locator(".case-plaque-logo").all():
+        header = logo.locator("..")
+        provider = logo.evaluate("n=>n.closest('[data-case-provider]').dataset.caseProvider")
+        name = f"header-{width}-{theme}-{re.sub('[^a-z0-9]+', '-', provider.lower()).strip('-')}.png"
+        image = Image.open(BytesIO(header.screenshot(animations="disabled"))).convert("RGB")
+        image.save(output / name)
+        captures.append((provider, name, image))
+    tile_width = max(image.width for _, _, image in captures) + 16
+    tile_height = max(image.height for _, _, image in captures) + 38
+    sheet = Image.new("RGB", (tile_width * 3, tile_height * ((len(captures) + 2) // 3) + 36),
+                      "#142235" if theme == "dark" else "#eaf2ff")
+    draw = ImageDraw.Draw(sheet)
+    ink = "#f3f8ff" if theme == "dark" else "#14294d"
+    draw.text((8, 10), f"Actual built collection headers | {width}px | {theme} | {len(captures)} marks", fill=ink)
+    for index, (provider, _, image) in enumerate(captures):
+        x, y = (index % 3) * tile_width + 8, (index // 3) * tile_height + 36
+        draw.text((x, y + 4), provider, fill=ink)
+        sheet.paste(image, (x, y + 24))
+    sheet_name = f"provider-headers-{width}-{theme}.png"
+    sheet.save(output / sheet_name)
+    nvidia = page.locator('[data-case-provider="NVIDIA"] .case-plaque-logo')
+    plaque = Image.open(BytesIO(nvidia.screenshot(animations="disabled"))).convert("RGB")
+    plaque_name = f"nvidia-plaque-{width}-{theme}.png"
+    plaque.save(output / plaque_name)
+    access = plaque.load()
+    pixels = [access[x, y] for y in range(plaque.height) for x in range(plaque.width)]
+    surface = Counter(pixels).most_common(1)[0][0]
+    linear = [value / 255 / 12.92 if value / 255 <= .04045 else
+              ((value / 255 + .055) / 1.055) ** 2.4 for value in surface]
+    contrast = (sum(value * weight for value, weight in zip(linear, (.2126, .7152, .0722))) + .05) / .05
+    return {
+        "width": width, "theme": page.locator("html").get_attribute("data-theme"),
+        "contact_sheet": sheet_name, "headers": [name for _, name, _ in captures],
+        "nvidia_plaque": plaque_name,
+        "nvidia_black_pixels": sum(max(pixel) < 20 for pixel in pixels),
+        "nvidia_white_pixels": sum(min(pixel) > 245 for pixel in pixels),
+        "nvidia_dominant_surface_rgb": surface,
+        "nvidia_surface_contrast_to_black": round(contrast, 2),
+        "surfaces": page.locator(".case-plaque-logo").evaluate_all("""logos=>Object.fromEntries(logos.map(n=>[
+          n.closest('[data-case-provider]').dataset.caseProvider,{
+            background:getComputedStyle(n).backgroundColor,
+            source:n.querySelector('img').getAttribute('src'),
+            filter:getComputedStyle(n.querySelector('img')).filter
+          }]))"""),
+    }
+
+
+def provider_content_bounds(page):
+    """Measure painted alpha bounds, including whitespace inside each source."""
+    return page.locator(".case-plaque-logo img").evaluate_all("""images=>images.map(img=>{
+      const ratio=img.naturalWidth/img.naturalHeight, canvas=document.createElement('canvas');
+      canvas.width=1024;canvas.height=Math.round(1024/ratio);
+      const ctx=canvas.getContext('2d',{willReadFrequently:true});
+      ctx.drawImage(img,0,0,canvas.width,canvas.height);
+      const data=ctx.getImageData(0,0,canvas.width,canvas.height).data;
+      let left=canvas.width,top=canvas.height,right=-1,bottom=-1;
+      for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){
+        if(data[(y*canvas.width+x)*4+3]>16){
+          left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y);
+        }
+      }
+      const box=img.parentElement.getBoundingClientRect(),b=img.getBoundingClientRect();
+      const fit=Math.min(b.width/img.naturalWidth,b.height/img.naturalHeight);
+      const w=fit*img.naturalWidth,h=fit*img.naturalHeight;
+      const actual={left:b.left+(b.width-w)/2+w*left/canvas.width,
+        right:b.left+(b.width-w)/2+w*(right+1)/canvas.width,
+        top:b.top+(b.height-h)/2+h*top/canvas.height,
+        bottom:b.top+(b.height-h)/2+h*(bottom+1)/canvas.height};
+      return {provider:img.closest('[data-case-provider]').dataset.caseProvider,
+        sourceBox:[left/canvas.width,top/canvas.height,(right+1)/canvas.width,(bottom+1)/canvas.height],
+        imageBox:{width:b.width,height:b.height},box:{width:box.width,height:box.height},
+        errorX:(actual.left+actual.right-box.left-box.right)/2,
+        errorY:(actual.top+actual.bottom-box.top-box.bottom)/2,
+        inside:actual.left>=box.left&&actual.right<=box.right&&actual.top>=box.top&&actual.bottom<=box.bottom};
+    })""")
+
+
+def capture_readme_views(browser, base, output):
+    output.mkdir(parents=True, exist_ok=True)
+    evidence = []
+    for width, label in ((390, "mobile"), (1440, "desktop")):
+        for theme in ("light", "dark"):
+            context = browser.new_context(viewport={"width": width, "height": 1100}, color_scheme=theme)
+            page = context.new_page()
+            query = "?provider=Azure&kind=professional_certification&q=" + (
+                "AZ900" if label == "mobile" else "fundamentals")
+            page.goto(base + "/index.html" + query)
+            page.locator("[data-card]:visible img").evaluate_all(
+                "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+            if label == "desktop":
+                region = page.locator(".library").evaluate("""n=>{
+                  const first=n.querySelector('[data-card]:not([hidden])');
+                  const top=n.querySelector('.section-heading').getBoundingClientRect().top+scrollY-20;
+                  return {top,height:Math.ceil(first.getBoundingClientRect().bottom+scrollY-top+8)};
+                }""")
+                page.set_viewport_size({"width": width, "height": region["height"]})
+                page.evaluate("y=>window.scrollTo(0,y)", region["top"])
+            else:
+                page.set_viewport_size({"width": width, "height": page.evaluate("document.documentElement.scrollHeight")})
+                page.evaluate("window.scrollTo(0,0)")
+            name = f"issuer-refresh-library-{label}-{theme}.png"
+            page.screenshot(path=str(output / name), animations="disabled")
+            evidence.append({"file": name, "page": "index.html" + query, "width": width,
+                             "theme": page.locator("html").get_attribute("data-theme"),
+                             "visible_cards": page.locator("[data-card]:visible").count()})
+            page.goto(base + "/collection.html")
+            page.set_viewport_size({"width": width, "height": 1100})
+            page.locator(".case-plaque-logo img").evaluate_all(
+                "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+            page.locator(".collection-cases").scroll_into_view_if_needed()
+            page.evaluate("window.scrollBy(0,-90)")
+            name = f"issuer-refresh-cases-{label}-{theme}.png"
+            page.screenshot(path=str(output / name), animations="disabled")
+            evidence.append({"file": name, "page": "collection.html", "width": width,
+                             "theme": page.locator("html").get_attribute("data-theme"),
+                             "earned": page.locator(".pin-earned").count(), "scroll_y": page.evaluate("scrollY")})
+            if label == "desktop" and theme == "dark":
+                page.goto(base + "/index.html?provider=GitHub")
+                page.locator("[data-card]:visible img").evaluate_all(
+                    "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+                region = page.locator(".library").evaluate("""n=>{
+                  const first=n.querySelector('[data-card]:not([hidden])');
+                  const top=n.querySelector('.section-heading').getBoundingClientRect().top+scrollY-20;
+                  return {top,height:Math.ceil(first.getBoundingClientRect().bottom+scrollY-top+8)};
+                }""")
+                page.set_viewport_size({"width": width, "height": region["height"]})
+                page.evaluate("y=>window.scrollTo(0,y)", region["top"])
+                name = "issuer-refresh-github-desktop-dark.png"
+                page.screenshot(path=str(output / name), animations="disabled")
+                evidence.append({"file": name, "page": "index.html?provider=GitHub", "width": width,
+                                 "theme": theme, "visible_cards": page.locator("[data-card]:visible").count()})
+            context.close()
+    return evidence
+
+
+def build_ui_preview(testcase):
+    spec = importlib.util.spec_from_file_location("credential_ui_site", ROOT / "site" / "tools" / "build_site.py")
+    site = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(site)
+    fixture = ROOT / (".u-" + uuid.uuid4().hex[:8])
+    fixture.mkdir()
+    testcase.addCleanup(shutil.rmtree, fixture)
+    snapshot = site.Snapshot(ROOT, "HEAD")
+    # Explicit preview: committed catalogue, current generator/UI/artwork inputs.
+    registry = json.loads((ROOT / "site" / "data" / "badge-artwork.json").read_text("utf-8"))
+    preview_paths = {"site/" + name for name in site.SITE_ASSETS}
+    preview_paths.update(("site/data/badge-artwork.json", "site/badges/provenance.json"))
+    preview_paths.update(record["asset"] for group in ("badges", "providers")
+                         for record in registry[group].values() if record.get("asset"))
+    for path in preview_paths:
+        snapshot.files[path] = "explicit-working-preview"
+        snapshot.cache[path] = (ROOT / path).read_bytes()
+    with patch.object(site, "Snapshot", return_value=snapshot):
+        report = site.build(fixture)
+    return fixture, snapshot, report, preview_paths
+
+
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class CredentialExplorationBrowserTests(unittest.TestCase):
+    def test_exact_types_links_history_nojs_and_protected_storage(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, snapshot, report, preview_paths = build_ui_preview(self)
+        self.assertEqual(report["reviewed_entries"], 188)
+        output = ROOT / os.environ["UI_LOGO_SCREENSHOTS"] if os.environ.get("UI_LOGO_SCREENSHOTS") else None
+        evidence = {"preview": "Actual built fixture: committed catalogue with current generator, UI and artwork overrides",
+                    "catalogue_commit": snapshot.commit,
+                    "generator_sha256": {path: hashlib.sha256((ROOT / path).read_bytes()).hexdigest()
+                                         for path in ("site/tools/build_site.py", "site/tools/site_experience.py")},
+                    "input_sha256": {path: hashlib.sha256(snapshot.cache[path]).hexdigest()
+                                     for path in sorted(preview_paths)},
+                    "brand_required_white_exceptions": {
+                        "Google": "Provenance requires full colour, white background and one G-width clear space."},
+                    "checks": []}
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        url = f"http://127.0.0.1:{server.server_port}"
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, theme in ((320, "light"), (320, "dark"), (1280, "light"), (1280, "dark")):
+                with self.subTest(width=width, theme=theme):
+                    context = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=theme)
+                    page = context.new_page()
+                    errors = []
+                    page.on("pageerror", lambda error: errors.append(str(error)))
+                    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                    page.goto(url)
+                    # Preserve a protected malformed collection while filtering/navigating.
+                    page.evaluate("localStorage.setItem('certzdesk.collection.v2','protected-invalid-record')")
+                    page.reload()
+                    self.assertEqual(page.locator("[data-card]:visible").count(), 188)
+                    self.assertTrue(page.locator('select[name="kind"]').is_visible())
+                    self.assertFalse(page.locator(".filter-disclosure").evaluate("n=>n.open"))
+                    self.assertEqual(page.locator(".credential-kind:visible").count(), 188)
+                    uniform = page.locator(".filters").evaluate("""form=>{
+                      const fields=['input[name=q]','select[name=kind]','.filter-disclosure>summary','button[type=reset]']
+                        .map(s=>{const b=form.querySelector(s).getBoundingClientRect();return {width:b.width,height:b.height,bottom:b.bottom}});
+                      const cards=[...document.querySelectorAll('[data-card]')];
+                      return {fields,paddings:[...new Set(cards.map(n=>getComputedStyle(n).padding))],
+                        types:[...new Set(cards.map(n=>getComputedStyle(n.querySelector('.credential-kind')).fontSize))],
+                        actions:cards.every(n=>n.querySelector('.credential-actions').children[0].matches('.explore-credential')
+                          &&n.querySelector('.credential-actions').children[1].matches('.open-route'))};
+                    }""")
+                    self.assertEqual(len(uniform["paddings"]), 1)
+                    self.assertEqual(len(uniform["types"]), 1)
+                    self.assertTrue(uniform["actions"])
+                    for field in uniform["fields"]:
+                        self.assertAlmostEqual(field["height"], 48, delta=1)
+                    if width > 500:
+                        bottoms = [field["bottom"] for field in uniform["fields"]]
+                        self.assertLessEqual(max(bottoms) - min(bottoms), 1)
+                    else:
+                        self.assertAlmostEqual(uniform["fields"][0]["width"], uniform["fields"][1]["width"], delta=1)
+                        self.assertAlmostEqual(uniform["fields"][2]["bottom"], uniform["fields"][3]["bottom"], delta=1)
+                    counts = page.locator("[data-card]").evaluate_all("""cards=>cards.reduce((out,c)=>{
+                      out[c.dataset.kind]=(out[c.dataset.kind]||0)+1; return out;
+                    },{})""")
+                    for kind, count in counts.items():
+                        page.select_option('select[name="kind"]', kind)
+                        self.assertEqual(page.locator("[data-card]:visible").count(), count)
+                        self.assertEqual(page.locator(f'[data-card][data-kind="{kind}"]:visible').count(), count)
+                        self.assertIn("kind=" + kind, page.url)
+                    page.select_option('select[name="kind"]', "applied_skills")
+                    page.locator(".filter-disclosure>summary").click()
+                    page.select_option('select[name="provider"]', "Azure")
+                    skills_count = page.locator("[data-card]:visible").count()
+                    self.assertGreater(skills_count, 0)
+                    self.assertEqual(page.locator('[data-card]:visible:not([data-kind="applied_skills"])').count(), 0)
+                    card = page.locator("[data-card]:visible").first
+                    overview = card.locator(".explore-credential").get_attribute("href")
+                    roadmap = card.locator(".open-route").get_attribute("href")
+                    self.assertTrue(overview.endswith("/README.html"))
+                    self.assertTrue(roadmap.endswith("/ROADMAP.html#visual-roadmap"))
+                    self.assertEqual(card.locator(".sticker-stage").get_attribute("href"), overview)
+                    card.locator(".explore-credential").focus()
+                    page.keyboard.press("Enter")
+                    page.wait_for_url(url + "/" + overview)
+                    self.assertIn("Applied Skills", page.locator(".credential-context").inner_text())
+                    page.locator(".reading-tabs a", has_text="View recommended roadmap").click()
+                    self.assertIn("/ROADMAP.html", page.url)
+                    self.assertTrue(page.locator("#visual-roadmap").is_visible())
+                    page.go_back()
+                    page.go_back()
+                    self.assertEqual(page.locator("[data-card]:visible").count(), skills_count)
+                    self.assertEqual(page.input_value('select[name="kind"]'), "applied_skills")
+                    page.reload()
+                    self.assertEqual(page.locator("[data-card]:visible").count(), skills_count)
+                    page.locator('button[type="reset"]').click()
+                    page.wait_for_function("()=>document.querySelectorAll('[data-card]:not([hidden])').length===188")
+                    self.assertNotIn("kind=", page.url)
+                    self.assertNotIn("provider=", page.url)
+                    before = page.locator("html").get_attribute("data-theme")
+                    page.locator(".theme-toggle").click()
+                    self.assertNotEqual(page.locator("html").get_attribute("data-theme"), before)
+                    self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), "protected-invalid-record")
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+                    page.goto(url + "/free.html")
+                    self.assertEqual(page.locator("[data-card]:visible").count(), report["free_entries"])
+                    self.assertEqual(page.locator('[data-card]:not([data-cost="always_free"])').count(), 0)
+                    page.goto(url + "/collection.html")
+                    self.assertEqual(page.locator(".case-plaque-logo img").count(), 19)
+                    page.locator(".case-plaque-logo img").evaluate_all(
+                        "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+                    centering = provider_content_bounds(page)
+                    self.assertFalse([item for item in centering if abs(item["errorX"]) > 1
+                                      or abs(item["errorY"]) > 1 or not item["inside"]], centering)
+                    expected_size = (66, 56) if width < 500 else (88, 68)
+                    for item in centering:
+                        self.assertEqual((item["box"]["width"], item["box"]["height"]), expected_size)
+                    if output:
+                        if page.locator("html").get_attribute("data-theme") != theme:
+                            page.locator(".theme-toggle").click()
+                        page.locator(".case-plaque-logo img").evaluate_all(
+                            "images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode()}))")
+                        capture = capture_provider_headers(page, output, width, theme)
+                        capture["content_centering"] = centering
+                        self.assertEqual(capture["theme"], theme)
+                        self.assertEqual(len(capture["headers"]), 19)
+                        self.assertGreater(capture["nvidia_black_pixels"], 10)
+                        self.assertEqual(capture["nvidia_white_pixels"], 0)
+                        self.assertGreater(capture["nvidia_surface_contrast_to_black"], 7)
+                        evidence["checks"].append(capture)
+                    for reduced_transparency in (False, True):
+                        if reduced_transparency:
+                            context.new_cdp_session(page).send("Emulation.setEmulatedMedia", {
+                                "features": [{"name": "prefers-reduced-transparency", "value": "reduce"}]})
+                        backdrop = page.locator(".collection-tools").evaluate("n=>getComputedStyle(n).backdropFilter")
+                        self.assertEqual(backdrop == "none", reduced_transparency)
+                        self.assertEqual(page.locator(".site-header").evaluate(
+                            "n=>getComputedStyle(n).backdropFilter") == "none", reduced_transparency)
+                        surfaces = page.locator(".case-plaque-logo").evaluate_all("""logos=>Object.fromEntries(logos.map(logo=>{
+                          const s=getComputedStyle(logo),img=getComputedStyle(logo.querySelector('img'));
+                          return [logo.closest('[data-case-provider]').dataset.caseProvider,{
+                            background:s.backgroundColor,image:s.backgroundImage,shadow:s.boxShadow,
+                            padding:parseFloat(s.paddingLeft),filter:img.filter,fit:img.objectFit
+                          }];
+                        }))""")
+                        self.assertEqual(surfaces["NVIDIA"]["background"], "rgb(187, 217, 121)")
+                        self.assertEqual(surfaces["NVIDIA"]["image"], "none")
+                        self.assertEqual(surfaces["NVIDIA"]["shadow"], "none")
+                        self.assertEqual(surfaces["Google"]["background"], "rgb(255, 255, 255)")
+                        self.assertGreaterEqual(surfaces["Google"]["padding"], 12)
+                        self.assertEqual(surfaces["Redis"]["background"], "rgba(0, 0, 0, 0)")
+                        self.assertTrue(all(s["filter"] == "none" and s["fit"] == "contain"
+                                            for s in surfaces.values()))
+                    self.assertFalse(errors, errors)
+                    context.close()
+            context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
+            page = context.new_page()
+            page.goto(url)
+            self.assertEqual(page.locator("[data-card]:visible").count(), 188)
+            self.assertEqual(page.locator(".credential-kind:visible").count(), 188)
+            self.assertTrue(page.locator("#credential-types").is_visible())
+            card = page.locator("[data-card]").first
+            overview = card.locator(".explore-credential").get_attribute("href")
+            roadmap = card.locator(".open-route").get_attribute("href")
+            card.locator(".explore-credential").click()
+            self.assertTrue(page.url.endswith(overview))
+            self.assertTrue(page.locator(".credential-context").is_visible())
+            page.go_back()
+            page.locator("[data-card] .open-route").first.click()
+            self.assertTrue(page.url.endswith(roadmap))
+            self.assertTrue(page.locator("#visual-roadmap").is_visible())
+            context.close()
+            if os.environ.get("UI_README_SCREENSHOTS"):
+                captures = capture_readme_views(browser, url, ROOT / os.environ["UI_README_SCREENSHOTS"])
+                if output:
+                    for capture in captures:
+                        capture["sha256"] = hashlib.sha256(
+                            (ROOT / os.environ["UI_README_SCREENSHOTS"] / capture["file"]).read_bytes()).hexdigest()
+                    evidence["readme_screenshots"] = captures
+            browser.close()
+        if output:
+            (output / "provider-logo-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
+
+
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class SiteUIBrowserTests(unittest.TestCase):
+    def test_continuous_connectors_and_disclosure_collisions(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, _snapshot, _report, _paths = build_ui_preview(self)
+        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        url = f"http://127.0.0.1:{server.server_port}"
+        evidence = {"preview": "Actual built fixture: committed catalogue with current generator, UI and artwork overrides",
+                    "checks": [], "screenshots": []}
+        output = ROOT / os.environ["UI_SCREENSHOTS"] if os.environ.get("UI_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            try:
+                for width, theme in ((320, "light"), (320, "dark"), (390, "light"),
+                                     (390, "dark"), (1280, "light"), (1280, "dark")):
+                    context = browser.new_context(viewport={"width": width, "height": 900},
+                                                  color_scheme=theme, has_touch=width < 500)
+                    errors, external = [], []
+                    page = context.new_page()
+                    page.on("pageerror", lambda error: errors.append(str(error)))
+                    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                    page.on("request", lambda request: external.append(request.url)
+                            if not request.url.startswith(url) else None)
+                    page.goto(url)
+                    client = context.new_cdp_session(page)
+                    client.send("DOM.enable")
+                    client.send("CSS.enable")
+                    document = client.send("DOM.getDocument")
+                    title_node = client.send("DOM.querySelector", {"nodeId": document["root"]["nodeId"], "selector": "h1"})
+                    fonts = client.send("CSS.getPlatformFontsForNode", {"nodeId": title_node["nodeId"]})["fonts"]
+                    client.detach()
+                    count = page.locator("[data-card]").count()
+                    self.assertEqual(count, page.locator("[data-card]:visible").count())
+                    # Check the first promoted frame before the native toggle event positions it.
+                    initial = page.locator(".context-help").first.locator(":scope > [popover]").evaluate("""panel=>{
+                      const help=panel.closest('details');help.open=true;panel.showPopover();
+                      const b=panel.getBoundingClientRect();
+                      panel.hidePopover();help.open=false;
+                      return {x:b.x,y:b.y,right:b.right,bottom:b.bottom};
+                    }""")
+                    self.assertGreaterEqual(initial["x"], 11)
+                    self.assertLessEqual(initial["right"], width - 11)
+                    self.assertGreaterEqual(initial["y"], 11)
+                    self.assertLessEqual(initial["bottom"], 889)
+                    for index in (0, 1):
+                        help_item = page.locator(".context-help").nth(index)
+                        summary = help_item.locator("summary")
+                        if width < 500:
+                            summary.tap()
+                        else:
+                            summary.focus()
+                            page.keyboard.press("Enter")
+                        page.wait_for_function("()=>document.querySelectorAll('.context-help')[%d].open" % index)
+                        panel = help_item.locator(":scope > [popover]")
+                        panel.wait_for(state="visible")
+                        bounds = panel.bounding_box()
+                        self.assertGreaterEqual(bounds["x"], 11)
+                        self.assertLessEqual(bounds["x"] + bounds["width"], width - 11)
+                        self.assertGreaterEqual(bounds["y"], 11)
+                        self.assertLessEqual(bounds["y"] + bounds["height"], 889)
+                        self.assertTrue(panel.evaluate("""n => {
+                          const b=n.getBoundingClientRect();
+                          return n.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2));
+                        }"""))
+                        if output and index == 0:
+                            name = f"help-{width}-{theme}.png"
+                            page.screenshot(path=str(output / name))
+                            evidence["screenshots"].append(name)
+                        summary.focus()
+                        if index == 1:
+                            page.keyboard.press("Tab")
+                            self.assertTrue(panel.evaluate("n=>n.contains(document.activeElement)"))
+                            page.keyboard.press("Escape")
+                            self.assertTrue(summary.evaluate("n=>n===document.activeElement"))
+                            summary.click()
+                            panel.wait_for(state="visible")
+                        page.keyboard.press("Escape")
+                        self.assertFalse(help_item.evaluate("n=>n.open"))
+                        self.assertTrue(summary.evaluate("n=>n===document.activeElement"))
+                    # Reposition an open panel while the viewport and scroll change.
+                    page.locator(".context-help summary").first.click()
+                    page.wait_for_selector("[popover]:popover-open")
+                    page.set_viewport_size({"width": width, "height": 480})
+                    page.evaluate("window.scrollBy(0,150)")
+                    page.wait_for_timeout(100)
+                    bounds = page.locator("[popover]:popover-open").bounding_box()
+                    self.assertGreaterEqual(bounds["y"], 11)
+                    self.assertLessEqual(bounds["y"] + bounds["height"], 469)
+                    page.locator("h1").click()
+                    page.wait_for_function("()=>document.querySelectorAll('[popover]:popover-open').length===0")
+                    self.assertEqual(page.locator("[popover]:popover-open").count(), 0)
+                    page.set_viewport_size({"width": width, "height": 900})
+                    page.evaluate("window.scrollTo(0,0)")
+                    if output:
+                        name = f"home-{width}-{theme}.png"
+                        page.screenshot(path=str(output / name))
+                        evidence["screenshots"].append(name)
+                    page.goto(url + "/read/Azure/AZ900/ROADMAP.html")
+                    # Temporary 16-stage stress case; parent owns actual heading ungrouping.
+                    page.locator(".flow-sequence").first.evaluate("""n=>{
+                      while(n.children.length<16)n.append(n.children[n.children.length-1].cloneNode(true));
+                    }""")
+                    page.locator(".flow-topics").evaluate_all("nodes=>nodes.forEach(n=>n.open=true)")
+                    geometry = page.locator(".roadmap-flow").first.evaluate("""flow=>{
+                      const nodes=[flow.querySelector('.flow-start'),...flow.querySelectorAll('.flow-node'),
+                        flow.querySelector('.flow-decision')].filter(Boolean);
+                      return nodes.slice(1).map((node,i)=>{
+                        const prior=nodes[i].getBoundingClientRect(), b=node.getBoundingClientRect();
+                        const line=getComputedStyle(node,'::before'), head=getComputedStyle(node,'::after');
+                        return {gap:b.top-prior.bottom,centerError:Math.abs((prior.left+prior.width/2)-(b.left+b.width/2)),
+                          lineTop:b.top+parseFloat(getComputedStyle(node).borderTopWidth)+parseFloat(line.top),
+                          priorBottom:prior.bottom,lineHeight:parseFloat(line.height),
+                          dashed:line.borderLeftStyle==='dashed',headTransform:head.transform};
+                      });
+                    }""")
+                    self.assertEqual(len(geometry), 17)
+                    for connector in geometry:
+                        self.assertLess(connector["centerError"], 1)
+                        self.assertAlmostEqual(connector["lineTop"], connector["priorBottom"], delta=1)
+                        self.assertGreaterEqual(connector["lineHeight"], connector["gap"])
+                        self.assertFalse(connector["dashed"])
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+                    page.locator(".flow-node").nth(2).scroll_into_view_if_needed()
+                    page.wait_for_timeout(150)
+                    transforms = []
+                    for _ in range(3):
+                        transforms.append(page.locator(".flow-node").nth(2).evaluate(
+                            "n=>({node:getComputedStyle(n).transform,head:getComputedStyle(n,'::after').transform})"))
+                        page.wait_for_timeout(130)
+                    self.assertEqual(transforms[0], transforms[1])
+                    self.assertEqual(transforms[1], transforms[2])
+                    if output:
+                        name = f"flow-{width}-{theme}.png"
+                        page.screenshot(path=str(output / name))
+                        evidence["screenshots"].append(name)
+                    page.emulate_media(reduced_motion="reduce")
+                    self.assertEqual(page.locator(".flow-node").nth(2).evaluate(
+                        "n=>getComputedStyle(n,'::after').animationName"), "none")
+                    page.emulate_media(reduced_motion="no-preference")
+                    page.locator(".motion-toggle").click()
+                    self.assertEqual(page.locator(".flow-node").nth(2).evaluate(
+                        "n=>getComputedStyle(n,'::after').animationName"), "none")
+                    self.assertFalse(errors, errors)
+                    self.assertFalse(external, external)
+                    evidence["checks"].append({"width": width, "theme": theme, "visibleCards": count,
+                                               "connectedEdges": len(geometry), "errors": errors,
+                                               "externalRequests": external, "headingFonts": fonts})
+                    context.close()
+                context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
+                page = context.new_page()
+                page.goto(url)
+                page.locator(".context-help summary").first.click()
+                panel = page.locator(".context-help").first.locator(":scope > p")
+                self.assertTrue(panel.is_visible())
+                self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
+                self.assertEqual(page.locator("[data-card]").count(), page.locator("[data-card]:visible").count())
+                evidence["checks"].append({"width": 320, "javascript": False, "help": "in-flow", "allCards": True})
+                context.close()
+                context = browser.new_context(viewport={"width": 320, "height": 900})
+                context.add_init_script("HTMLElement.prototype.showPopover=undefined")
+                page = context.new_page()
+                page.goto(url)
+                page.locator(".context-help summary").first.click()
+                self.assertTrue(page.locator(".context-help").first.locator(":scope > p").is_visible())
+                self.assertEqual(page.locator(".help-enhanced").count(), 0)
+                self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
+                evidence["checks"].append({"width": 320, "popoverSupport": False, "help": "in-flow"})
+                context.close()
+                for width in (320, 390):
+                    context = browser.new_context(viewport={"width": width, "height": 900}, has_touch=True)
+                    page = context.new_page()
+                    tour_errors = []
+                    page.on("pageerror", lambda error: tour_errors.append(str(error)))
+                    page.on("console", lambda message: tour_errors.append(message.text)
+                            if message.type == "error" else None)
+                    page.goto(url)
+                    baseline = page.evaluate("JSON.stringify({...localStorage})")
+                    page.locator("[data-tour-open]").first.click()
+                    for number in range(12):
+                        page.wait_for_function("()=>document.querySelector('#tour-position')?.textContent.startsWith('%02d')" %
+                                               (number + 1))
+                        panel = page.locator(".tour-panel")
+                        bounds = panel.bounding_box()
+                        self.assertGreaterEqual(bounds["x"], 11)
+                        self.assertGreaterEqual(bounds["y"], 11)
+                        self.assertLessEqual(bounds["x"] + bounds["width"], width - 11)
+                        self.assertLessEqual(bounds["y"] + bounds["height"], 889)
+                        page.locator("[data-tour-next]").click()
+                    self.assertFalse(page.locator(".guided-tour").evaluate("n=>n.open"))
+                    self.assertEqual(page.evaluate("JSON.stringify({...localStorage})"), baseline)
+                    self.assertFalse(tour_errors, tour_errors)
+                    evidence["checks"].append({"width": width, "tutorialSteps": 12,
+                                               "savedStateUnchanged": True, "errors": tour_errors})
+                    context.close()
+            finally:
+                browser.close()
+        if output:
+            (output / "checks.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
+
+
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class PhysicalCabinetBrowserTests(unittest.TestCase):
+    def test_physical_case_materials_camera_lid_and_safe_preview(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, _, report, _ = build_ui_preview(self)
+        self.assertEqual(report["reviewed_entries"], 188)
+        server = ThreadingHTTPServer(("127.0.0.1", 0),
+                                     partial(QuietHandler, directory=str(fixture / "site" / "_site")),
+                                     bind_and_activate=False)
+        server.request_queue_size = 64
+        server.server_bind()
+        server.server_activate()
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        output = ROOT / os.environ["CABINET_SCREENSHOTS"] if os.environ.get("CABINET_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        evidence = []
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, theme in ((1280, "dark"), (390, "light"), (320, "dark")):
+                context = browser.new_context(viewport={"width": width, "height": 1000}, color_scheme=theme,
+                                              reduced_motion="reduce")
+                page = context.new_page()
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                page.on("requestfailed", lambda request: errors.append(f"{request.url}: {request.failure}"))
+                page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
+                showroom = page.locator("[data-cabinet-showroom]")
+                showroom.wait_for(state="visible")
+                self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "Azure")
+                self.assertTrue(page.locator("[data-cabinet-earned]").is_checked())
+                self.assertEqual(page.locator(".cabinet-pin").count(), 0)
+                self.assertIn("No recorded badges", page.locator(".cabinet-empty").inner_text())
+                self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                self.assertTrue(page.locator("[data-cabinet-lid]").is_hidden())
+                if output:
+                    showroom.screenshot(path=str(output / f"provider-cases-{width}-{theme}-recorded.png"))
+                page.locator("[data-cabinet-earned]").uncheck()
+                self.assertEqual(page.locator(".cabinet-pin").count(), 10)
+                self.assertIn("not earned", page.locator("[data-cabinet-preview-note]").inner_text())
+                page.locator("[data-cabinet-next]").click()
+                self.assertEqual(page.locator(".cabinet-pin").count(), 10)
+                self.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "2 / 5")
+                page.locator(".cabinet-pin").first.click()
+                roadmap_link = page.get_by_role("link", name="View recommended roadmap", exact=True)
+                self.assertTrue(roadmap_link.is_visible())
+                roadmap = roadmap_link.get_attribute("href")
+                self.assertEqual(page.request.get(f"http://127.0.0.1:{server.server_port}/{roadmap}").status, 200)
+                page.locator("[data-cabinet-provider]").select_option("GitHub")
+                self.assertEqual(page.locator(".cabinet-pin").count(), 5)
+                page.locator(".cabinet-badge-art").evaluate_all("ns=>Promise.all(ns.map(n=>n.decode()))")
+                physical = page.locator("[data-cabinet-case]").evaluate("""n=>({
+                    transform:getComputedStyle(n).transform,
+                    preserve:getComputedStyle(n).transformStyle,
+                    walls:[...n.querySelectorAll('.cabinet-wall')].map(w=>getComputedStyle(w).transform),
+                    velvet:getComputedStyle(n).getPropertyValue('--cabinet-velvet').trim(),
+                    lid:getComputedStyle(n.querySelector('.cabinet-glass-lid')).transform
+                })""")
+                self.assertTrue(physical["transform"].startswith("matrix3d("))
+                self.assertEqual(physical["preserve"], "preserve-3d")
+                self.assertEqual(len(physical["walls"]), 4)
+                self.assertTrue(all(value.startswith("matrix3d(") for value in physical["walls"]))
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
+                frame = page.locator("[data-cabinet-stage]").bounding_box()
+                for selector in (".cabinet-glass-lid", ".cabinet-wall-front"):
+                    bounds = page.locator(selector).first.bounding_box()
+                    self.assertGreaterEqual(bounds["x"], frame["x"] - 1, (width, selector, bounds))
+                    self.assertGreaterEqual(bounds["y"], frame["y"] - 1, (width, selector, bounds))
+                    self.assertLessEqual(bounds["x"] + bounds["width"], frame["x"] + frame["width"] + 1,
+                                         (width, selector, bounds))
+                    self.assertLessEqual(bounds["y"] + bounds["height"], frame["y"] + frame["height"] + 1,
+                                         (width, selector, bounds))
+                if output:
+                    showroom.screenshot(path=str(output / f"provider-cases-{width}-{theme}-closed.png"))
+                page.locator("[data-cabinet-lid]").click()
+                self.assertEqual(page.locator("[data-cabinet-lid]").get_attribute("aria-pressed"), "false")
+                self.assertNotEqual(physical["lid"], page.locator(".cabinet-glass-lid").first.evaluate(
+                    "n=>getComputedStyle(n).transform"))
+                self.assertTrue(page.locator(".cabinet-badge-art").first.is_visible())
+                if output:
+                    showroom.screenshot(path=str(output / f"provider-cases-{width}-{theme}-open.png"))
+                page.locator(".cabinet-view-controls > summary").click()
+                page.locator("[data-cabinet-turn]").focus()
+                page.locator("[data-cabinet-turn]").press("End")
+                self.assertNotEqual(physical["transform"], page.locator("[data-cabinet-case]").evaluate(
+                    "n=>getComputedStyle(n).transform"))
+                page.locator("[data-cabinet-reset]").click()
+                self.assertEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
+                page.locator("[data-cabinet-stage]").scroll_into_view_if_needed()
+                stage = page.locator("[data-cabinet-stage]").bounding_box()
+                drag_y = stage["y"] + stage["height"] * .7
+                page.mouse.move(stage["x"] + 4, drag_y)
+                page.mouse.down()
+                page.mouse.move(stage["x"] + 48, drag_y, steps=4)
+                page.mouse.up()
+                self.assertNotEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
+                page.locator("[data-cabinet-reset]").click()
+                page.locator(".cabinet-view-controls > summary").click()
+                page.locator("[data-cabinet-earned]").check()
+                self.assertEqual(page.locator(".cabinet-pin").count(), 0)
+                self.assertIn("No recorded badges", page.locator(".cabinet-empty").inner_text())
+                page.locator("[data-cabinet-earned]").uncheck()
+                page.locator("[data-cabinet-provider]").select_option("Azure")
+                self.assertEqual(page.locator(".cabinet-pin").count(), 10)
+                first = page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin")
+                page.locator("[data-cabinet-next]").click()
+                self.assertNotEqual(first, page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin"))
+                self.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "2 / 5")
+                page.locator(".cabinet-pin").first.click()
+                self.assertEqual(errors, [])
+                self.assertTrue(page.locator("[data-cabinet-inspector] .pin-title").is_visible(),
+                                page.locator("[data-cabinet-inspector]").evaluate("n=>n.outerHTML"))
+                self.assertTrue(page.get_by_role("link", name="View recommended roadmap", exact=True).is_visible())
+                roadmap = page.get_by_role("link", name="View recommended roadmap", exact=True).get_attribute("href")
+                self.assertEqual(page.request.get(f"http://127.0.0.1:{server.server_port}/{roadmap}").status, 200)
+                colors, forms, shapes, openings = [], [], [], set()
+                for provider in page.locator("[data-cabinet-provider] option").evaluate_all("ns=>ns.map(n=>n.value)"):
+                    page.locator("[data-cabinet-provider]").select_option(provider)
+                    form = showroom.get_attribute("data-cabinet-form")
+                    forms.append(form)
+                    shapes.append(page.locator("[data-cabinet-case]").evaluate("""n=>[
+                        getComputedStyle(n.parentElement).aspectRatio,
+                        getComputedStyle(n).getPropertyValue('--cabinet-depth'),
+                        getComputedStyle(n).getPropertyValue('--cabinet-radius'),
+                        getComputedStyle(n).getPropertyValue('--cabinet-contour'),
+                        [...n.querySelectorAll('.cabinet-architecture i')].filter(e=>getComputedStyle(e).display!=='none')
+                            .map(e=>e.className).join(',')
+                    ].join('|')"""))
+                    colors.append(page.locator("[data-cabinet-case]").evaluate(
+                        "n=>getComputedStyle(n).getPropertyValue('--cabinet-velvet').trim()"))
+                    stage_bounds = page.locator("[data-cabinet-stage]").bounding_box()
+                    bounds = page.locator("[data-cabinet-case]").bounding_box()
+                    with self.subTest(width=width, provider=provider, state="closed"):
+                        self.assertGreaterEqual(bounds["x"], stage_bounds["x"] - 1, bounds)
+                        self.assertGreaterEqual(bounds["y"], stage_bounds["y"] - 1, bounds)
+                        self.assertLessEqual(bounds["x"] + bounds["width"],
+                                             stage_bounds["x"] + stage_bounds["width"] + 1, bounds)
+                        self.assertLessEqual(bounds["y"] + bounds["height"],
+                                             stage_bounds["y"] + stage_bounds["height"] + 1, bounds)
+                    if output and width == 1280:
+                        page.locator(".cabinet-badge-art").evaluate_all("ns=>Promise.all(ns.map(n=>n.decode()))")
+                        showroom.screenshot(path=str(output / f"provider-{form}.png"))
+                    mark = page.locator("[data-cabinet-glass-mark]")
+                    self.assertLess(float(mark.evaluate("n=>getComputedStyle(n).opacity")), .1)
+                    self.assertIn("blur(", page.locator(".cabinet-glass-pane").first.evaluate(
+                        "n=>getComputedStyle(n).backdropFilter"))
+                    logo = page.locator(f'[data-case-provider="{provider}"] .case-plaque-logo img')
+                    if logo.count():
+                        self.assertEqual(mark.locator("img").get_attribute("src"), logo.get_attribute("src"))
+                    opening = showroom.get_attribute("data-cabinet-opening")
+                    openings.add(opening)
+                    if opening != "fixed":
+                        closed_transform = page.locator(".cabinet-glass-lid").first.evaluate(
+                            "n=>getComputedStyle(n).transform")
+                        page.locator("[data-cabinet-lid]").click()
+                        self.assertNotEqual(closed_transform, page.locator(".cabinet-glass-lid").first.evaluate(
+                            "n=>getComputedStyle(n).transform"))
+                        open_frame = page.locator("[data-cabinet-stage]").bounding_box()
+                        for leaf in page.locator(".cabinet-glass-lid:visible,.cabinet-wall-front:visible").all():
+                            glass = leaf.bounding_box()
+                            with self.subTest(width=width, provider=provider, state="open"):
+                                self.assertGreaterEqual(glass["x"], open_frame["x"] - 1, glass)
+                                self.assertGreaterEqual(glass["y"], open_frame["y"] - 1, glass)
+                                self.assertLessEqual(glass["x"] + glass["width"],
+                                                     open_frame["x"] + open_frame["width"] + 1, glass)
+                                self.assertLessEqual(glass["y"] + glass["height"],
+                                                     open_frame["y"] + open_frame["height"] + 1, glass)
+                        if output and width == 1280:
+                            showroom.screenshot(path=str(output / f"opened-{form}.png"))
+                        page.locator("[data-cabinet-lid]").click()
+                self.assertEqual(len(colors), 26)
+                self.assertEqual(len(set(colors)), 26)
+                self.assertEqual(len(set(forms)), 26)
+                self.assertEqual(len(set(shapes)), 26)
+                self.assertGreaterEqual(len(openings), 7)
+                self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                self.assertEqual(errors, [])
+                page.locator("[data-cabinet-provider]").select_option("GitHub")
+                recorded = page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin")
+                raw = json.dumps({"schema_version": 2, "earned": [recorded]})
+                page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+                page.reload()
+                page.locator("[data-cabinet-showroom]").wait_for(state="visible")
+                self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "GitHub")
+                self.assertTrue(page.locator("[data-cabinet-earned]").is_checked())
+                self.assertEqual(page.locator(".cabinet-pin").count(), 1)
+                self.assertEqual(page.locator(".cabinet-pin-record").inner_text(), "Recorded")
+                self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                page.evaluate("CertzCollection.setDemo('Azure')")
+                page.locator("[data-cabinet-provider]").select_option("Azure")
+                self.assertEqual(page.locator(".cabinet-pin").count(), 0)
+                self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                evidence.append({"width": width, "theme": theme, "materials": physical,
+                                 "unique_velvets": len(set(colors)), "unchanged_achievements": True})
+                context.close()
+            context = browser.new_context(java_script_enabled=False)
+            page = context.new_page()
+            page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
+            self.assertFalse(page.locator("[data-cabinet-showroom]").is_visible())
+            self.assertEqual(page.locator("[data-pin-id]").count(), 188)
+            browser.close()
+        if output:
+            (output / "cabinet-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    unittest.main()

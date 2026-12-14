@@ -1,0 +1,129 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "HuggingFace — public, genuinely issued credentials relevant to cloud/AI architecture; free-first",
+  "limitations": "Four course awards: two fundamentals certificates and two fuller completion certificates, all with standing-free assessment/issuance. MCP completion has an explicit Unit 3 certificate exam and an issuer-linked redirected replacement quiz whose unsigned landing rendered; the old embed returned 404. Tutorial integration runtime costs remain separate and unverified, not an established paid issuance gate. Hidden signed-in eligibility, scoring and actual issuance were not tested. The LLM Course expressly has no certification. Public-source research only; no learner account, assessment, exam, paid lab or issuance transaction was executed. No-fee amounts are currency-neutral zero, encoded as USD for shared-catalogue compatibility only; not a sourced foreign-currency price or India checkout quote. This author performed no INR calculations.",
+  "credentials": [
+    {
+      "id": "huggingface-agentsfundamentals",
+      "name": "AI Agents Course - Fundamentals certificate",
+      "provider": "Hugging Face",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational: understand model/tool loops before selecting an agent framework.",
+      "roadmap": "certz/HuggingFace/AgentsFundamentals/README.md",
+      "official_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The certification process and account are explicitly free. Optional hosted inference, GPU Spaces and external tools can incur charges; the fundamentals quiz does not establish a need for paid inference.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "The course recommends basic Python and LLM understanding. A variable names a value; a function maps inputs to a result; an LLM predicts text from context rather than independently executing Python.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+        "https://huggingface.co/learn/agents-course/en/unit1/final-quiz"
+      ]
+    },
+    {
+      "id": "huggingface-agentscompletion",
+      "name": "AI Agents Course - Certificate of completion",
+      "provider": "Hugging Face",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Core application skill: select an agent framework, build a use case and evaluate a complete agent.",
+      "roadmap": "certz/HuggingFace/AgentsCompletion/README.md",
+      "official_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The provider explicitly says certification is completely free. Model inference and compute are separate: no mandatory paid API or GPU was established on the inspected earning instructions. Free quotas and challenge service availability are not guaranteed.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "Refresh the model -> validated tool -> observation loop. Basic Python and LLM knowledge are recommended. A benchmark is a fixed collection of tasks used to compare results; it is not a complete simulation of production.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+        "https://huggingface.co/learn/agents-course/en/unit4/hands-on"
+      ]
+    },
+    {
+      "id": "huggingface-mcpfundamentals",
+      "name": "MCP Course - Fundamentals certificate",
+      "provider": "Hugging Face",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational integration skill: explain MCP's architecture and capabilities before deploying a server.",
+      "roadmap": "certz/HuggingFace/MCPFundamentals/README.md",
+      "official_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The certification process and account are explicitly free. Unit 1 theory/quiz does not establish a mandatory paid runtime. Hosted-model use and later integration units have separate conditions.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "Recommended: basic AI/LLM concepts, software-development/API familiarity and a programming language. An API is an agreed request/response interface; JSON is a text representation for structured values.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://huggingface.co/learn/mcp-course/unit0/introduction",
+        "https://huggingface.co/learn/mcp-course/en/unit1/certificate",
+        "https://huggingface.co/learn/mcp-course/unit1/key-concepts"
+      ]
+    },
+    {
+      "id": "huggingface-mcpcompletion",
+      "name": "MCP Course - Certificate of completion",
+      "provider": "Hugging Face",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Core/specialist: build, connect, deploy and test MCP workflows across development systems.",
+      "roadmap": "certz/HuggingFace/MCPCompletion/README.md",
+      "official_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "Assessment/issuance explicitly free. The Unit 3 certificate page supplies an exam/quiz and its issuer-linked Hub fallback redirects to a running MCP quiz with a public login-required certificate notice. Tutorial integrations require Claude Code/repository/Slack/tunnel access; all-lab zero-spend execution was not verified. No paid integration or deployment artifact was established as an enforced issuance gate; hidden signed-in checks and actual issuance were not tested.",
+      "waiver_summary": "No waiver is needed for the stated free assessment/issuance. No free entitlement for every practical integration is claimed.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "Unit 2 expects MCP basics, Python 3.10+, Node.js 18+, APIs and a Hugging Face account. Unit 3 additionally expects Units 1/2, GitHub Actions/webhooks, repository access, Slack webhook capability and Claude Code.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://huggingface.co/learn/mcp-course/unit0/introduction",
+        "https://huggingface.co/learn/mcp-course/en/unit2/introduction",
+        "https://huggingface.co/learn/mcp-course/en/unit3/introduction",
+        "https://huggingface.co/learn/mcp-course/unit3/certificate",
+        "https://huggingface.co/spaces/mcp-course/unit_3_quiz",
+        "https://huggingface.co/api/spaces/context-course/unit_3_quiz",
+        "https://context-course-unit-3-quiz.hf.space"
+      ]
+    }
+  ]
+}

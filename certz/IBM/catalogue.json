@@ -1,0 +1,94 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "IBM — public, genuinely issued credentials relevant to cloud/AI architecture; free-first",
+  "limitations": "Three issuer-verified, free SkillsBuild digital badges with adult learner routes. These are not IBM professional exam certifications, and student-only eligibility is not assumed for an adult. Public-source research only; no learner account, assessment, exam, paid lab or issuance transaction was executed. No-fee amounts are currency-neutral zero, encoded as USD for shared-catalogue compatibility only; not a sourced foreign-currency price or India checkout quote. This author performed no INR calculations.",
+  "credentials": [
+    {
+      "id": "ibm-aifundamentals",
+      "name": "Artificial Intelligence Fundamentals",
+      "provider": "IBM SkillsBuild",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Foundational: recognize appropriate AI workloads, model limitations and ethical decisions before designing services.",
+      "roadmap": "certz/IBM/AIFundamentals/README.md",
+      "official_url": "https://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "Credly's IBM SkillsBuild issuer page explicitly lists Cost Free. The adult route is for registered learners age 18+; a separate student/educator route exists. No paid course, membership or prerequisite credential is stated. Optional independent cloud deployments are outside this badge.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "Use the adult SkillsBuild route if age 18+. No formal prerequisite credential is stated. A data example is one recorded case; a label is a known desired category; a model learns patterns from examples rather than understanding a business goal by itself.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals",
+        "https://skills.yourlearning.ibm.com/activity/PLAN-7913EE1DB030"
+      ]
+    },
+    {
+      "id": "ibm-datafundamentals",
+      "name": "Data Fundamentals",
+      "provider": "IBM SkillsBuild",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Foundational/core: data quality, analysis and visual communication underlying trustworthy AI systems.",
+      "roadmap": "certz/IBM/DataFundamentals/README.md",
+      "official_url": "https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "Credly's IBM SkillsBuild issuer page explicitly lists Cost Free. The adult route is for registered learners age 18+; a separate student/educator route exists. No paid course, membership or prerequisite credential is stated. Optional independent cloud deployments are outside this badge.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "The adult route is for registered learners age 18+; no formal prerequisite badge is stated. A row is one observation; a column is one attribute; a database stores related records under a defined structure.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals",
+        "https://skills.yourlearning.ibm.com/activity/PLAN-BC0FAEE8E439"
+      ]
+    },
+    {
+      "id": "ibm-cybersecurityfundamentals",
+      "name": "Cybersecurity Fundamentals",
+      "provider": "IBM SkillsBuild",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Foundational: identify threats and choose layered prevention, detection and response for cloud/AI services.",
+      "roadmap": "certz/IBM/CybersecurityFundamentals/README.md",
+      "official_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "Credly's IBM SkillsBuild issuer page explicitly lists Cost Free. The adult route is for registered learners age 18+; a separate student/educator route exists. No paid course, membership or prerequisite credential is stated. Optional independent cloud deployments are outside this badge.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "Registered adult learners age 18+ have a named route; a separate school/educator route exists. An asset is something valuable; a threat can cause harm; a vulnerability is a weakness; risk considers likelihood and consequence.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals",
+        "https://skills.yourlearning.ibm.com/activity/ILB-DNRPWDGQGMMY7GGD"
+      ]
+    }
+  ]
+}

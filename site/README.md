@@ -1,21 +1,39 @@
 # certzDesk static website
 
+## Source layout and stable URLs
+
+All credential source content is in `certz\`, including provider catalogues,
+the architect path and the frozen 2027 edition. Website support is in
+`site\data\`, `site\tools\`, `site\tests\` and `site\docs\`; CSS, JavaScript
+and selected badge assets keep their existing locations in this directory.
+
+Source paths are not public URLs. For example,
+`certz\Azure\AZ900\ROADMAP.md` still publishes as
+`read/Azure/AZ900/ROADMAP.html`, and `site\docs\PRICING.md` still publishes
+as `read/docs/PRICING.html`. Downloads and frozen-report URLs likewise remain
+unchanged. The builder resolves frozen HTML links in their original public
+namespace, including links to the repository-root README. Neither frozen bytes
+nor historical hash manifests are rewritten. Exact credential IDs, collection
+storage schema and storage keys are independent of these folder names.
+
+## Build from the repository root
+
 The site publishes a **committed snapshot**, not the current working tree.
 Run from the repository root:
 
 ```powershell
-python tools\build_site.py --ref HEAD
-python -m http.server 8000 --bind 127.0.0.1 --directory _site
+python site\tools\build_site.py --ref HEAD
+python -m http.server 8000 --bind 127.0.0.1 --directory site\_site
 ```
 
 Open `http://127.0.0.1:8000/`. An exact commit SHA or tag can replace `HEAD`.
-The selected ref must already contain `data/learning-flow.json`, the website assets and the existing
-`tools/build_catalog.py` contract. Uncommitted website changes are exercised
+The selected ref must already contain `site/data/learning-flow.json`, the website assets and the existing
+`site/tools/build_catalog.py` contract. Uncommitted website changes are exercised
 by the isolated fixture tests, not silently substituted into a release build.
 
-Python dependencies are pinned in `tools\requirements-site.txt`.
+Python dependencies are pinned in `site\tools\requirements-site.txt`.
 If Python reports a missing Markdown module, install with
-`python -m pip install -r tools\requirements-site.txt`.
+`python -m pip install -r site\tools\requirements-site.txt`.
 Markdown renders the site; Pillow prepares/checks local artwork and runs its
 image tests. There is no JavaScript package manager or runtime external asset
 dependency.
@@ -23,13 +41,13 @@ dependency.
 ## Validation
 
 ```powershell
-python -m unittest discover -s tests -v
-python tools\prepare_badges.py --check
-python tools\build_roadmap_flows.py --check
+python -m unittest discover -s site\tests -v
+python site\tools\prepare_badges.py --check
+python site\tools\build_roadmap_flows.py --check
 ```
 
 Tests create and remove a synthetic Git fixture and an allowlisted real
-committed-corpus rehearsal under `tests\`.
+committed-corpus rehearsal under `site\tests\`.
 Their fixture-only commits never touch this checkout's index, branches or refs.
 The same command executes actual Node search, ranking, tutorial and collection
 state contracts.
@@ -41,7 +59,7 @@ proved by generator tests.
 
 - Read only regular Git blobs at the resolved commit. Symlinks, submodules,
   ignored files, dirty edits and untracked drafts cannot become inputs.
-- Admit manifests only through `data/catalogue-release.json`; reuse the
+- Admit manifests only through `site/data/catalogue-release.json`; reuse the
   selected ref's validator, release deferrals, enums and Decimal INR rules.
 - Render only those credentials' README/ROADMAP/SOURCES trios, provider-level
   navigation trios, and the explicit `PUBLIC_DOCS` list in the generator.
@@ -55,7 +73,7 @@ proved by generator tests.
 - Convert Markdown to sanitized readable HTML, with guide tabs, heading anchors
   and a TOC. Rewrite only allowlisted local destinations. Unsupported/private
   destinations and unavailable anchors lose their `href`, rather than exposing
-  arbitrary repository paths. `_site\.site-build.json` lists omissions for review.
+  arbitrary repository paths. `site\_site\.site-build.json` lists omissions for review.
 - Raw HTML scripts, remote images, event handlers, embeds and styles are removed
   from Markdown. The site has no tracking, account flow, fetch requests, remote
   assets, enrolment or purchasing. Official source links remain outbound links.
@@ -64,7 +82,7 @@ proved by generator tests.
   attribution remain reachable in its disclosure. FREE describes dated
   standing assessment/issuance, not guaranteed free total learning/runtime.
 
-Generated output is `_site\`, with its own all-files ignore rule. The parent
+Generated output is `site\_site\`, with its own all-files ignore rule. The parent
 also owns the repository-level ignore policy. Rebuilds remove only obsolete
 paths recorded in the previous generation manifest; unrelated output files
 are not recursively deleted.
@@ -162,7 +180,7 @@ demonstrated learner understanding.
 
 ## Badge artwork and local collection
 
-`data/badge-artwork.json` references exact local assets and
+`site/data/badge-artwork.json` references exact local assets and
 `site/badges/provenance.json` records sources, permissions, processing and hashes.
 The builder validates complete stable-credential-ID coverage and the safe
 asset namespace; a shared guide never merges distinct award artwork.
@@ -206,7 +224,7 @@ page lifecycle must not erase a newly started demonstration.
 
 ## Visual roadmap maintenance
 
-The architect diagram uses committed `data/learning-flow.json`; every link and
+The architect diagram uses committed `site/data/learning-flow.json`; every link and
 anchor must be in the publication allowlist or the build fails. It shows
 optional cloud alternatives, their rejoining sequence and a revision loop.
 The native HTML/CSS boxes and arrows work without JavaScript, in both themes;
@@ -217,8 +235,8 @@ There is no ten-node styling limit. Decorative animation changes only arrow
 opacity for two calm cycles, never node or connector position; system reduced
 motion and the site's pause control stop it.
 
-Optional isolated Edge verification after generating `_site`:
-`python -m unittest discover -s tests -p test_site_ui_browser.py -v`.
+Optional isolated Edge verification after generating `site\_site`:
+`python -m unittest discover -s site\tests -p test_site_ui_browser.py -v`.
 This test explicitly copies the generated snapshot and substitutes local UI
 assets plus the proposed header/style integration, not the final frozen build.
 It covers 320/390/1280 widths, both themes, keyboard/touch help, viewport
@@ -245,8 +263,8 @@ reading route, not a resolved prerequisite graph or exam-readiness assessment.
 After changing headings or adding released guides, regenerate and check:
 
 ```powershell
-python tools\build_roadmap_flows.py
-python tools\build_roadmap_flows.py --check
+python site\tools\build_roadmap_flows.py
+python site\tools\build_roadmap_flows.py --check
 ```
 
 Only the paired `certzdesk:roadmap-flow` block is generated. Teaching prose,

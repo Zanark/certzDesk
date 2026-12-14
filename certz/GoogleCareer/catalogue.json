@@ -1,0 +1,417 @@
+{
+  "research_date": "2026-12-13",
+  "scope": "Nine Google-authored non-AI-specific Career Certificates named in inspected Grow with Google and issuer-linked Coursera directories; six foundational and three advanced.",
+  "limitations": [
+    "Course-completion credentials, not proctored Google Cloud certifications.",
+    "Current public course-level lists and outcomes mapped; exhaustive gated lesson/assessment maps are partial and enrolled-cohort requirements unverified.",
+    "Public prices are documentary references, not authenticated India checkout; native INR copy is undated. No INR conversions or native totals calculated.",
+    "All nine standard routes are paid; conditional financial aid or partner scholarships do not establish free issuance for a reader.",
+    "No account, enrolment, payment, paid lab, installation, commit, deployment or publication performed.",
+    "Critical and newcomer agent-documentary reviews of all nine credential trios completed after teaching repairs; see [review evidence](../docs/REVIEW.md). This bounded completed review does not establish exhaustive gated-content coverage, learner comprehension, mastery, actual credential issuance or publication."
+  ],
+  "directory_urls": [
+    "https://grow.google/certificates",
+    "https://grow.google/intl/en_in/certificates/",
+    "https://www.coursera.org/google-career-certificates"
+  ],
+  "excluded_programmes": [
+    {
+      "name": "Google AI Professional Certificate",
+      "reason": "GoogleSkills author owns AI-specific programmes."
+    },
+    {
+      "name": "Google AI Essentials",
+      "reason": "GoogleSkills author owns AI-specific programmes."
+    },
+    {
+      "name": "Google Prompting Essentials",
+      "reason": "GoogleSkills author owns AI-specific programmes."
+    },
+    {
+      "name": "Google AI for Healthcare Professionals",
+      "reason": "Explicit ownership clarification assigns healthcare AI to GoogleSkills."
+    },
+    {
+      "name": "Accelerate Your Job Search with AI",
+      "reason": "Standalone AI programme excluded; optional embedded course mapped inside the nine Career Certificates, not counted as another credential."
+    },
+    {
+      "name": "Google Cloud course certificates",
+      "reason": "GoogleSkills author owns cloud course credentials."
+    }
+  ],
+  "partner_specializations": [
+    {
+      "name": "Financial Analysis - Skills for Success",
+      "provider": "University of Illinois",
+      "disposition": "Partner-built specialization, not an additional Google-authored Career Certificate."
+    },
+    {
+      "name": "Data Analytics in the Public Sector with R",
+      "provider": "University of Michigan",
+      "disposition": "Partner-built specialization, not an additional Google-authored Career Certificate."
+    },
+    {
+      "name": "Healthcare IT Support",
+      "provider": "Johns Hopkins University",
+      "disposition": "Partner-built specialization; directory healthcare card and FAQ links differ, unresolved."
+    },
+    {
+      "name": "Construction Management",
+      "provider": "Columbia University",
+      "disposition": "Partner-built specialization, not an additional Google-authored Career Certificate."
+    },
+    {
+      "name": "Sustainability Analyst Fundamentals",
+      "provider": "Arizona State University",
+      "disposition": "Partner-built specialization, not an additional Google-authored Career Certificate."
+    }
+  ],
+  "credentials": [
+    {
+      "id": "google-career-it-support",
+      "name": "Google IT Support Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational: hardware, networking, operating systems, administration and troubleshooting when these are missing prerequisites.",
+      "roadmap": "certz/GoogleCareer/ITSupport/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-it-support",
+      "price": {
+        "amount": 1889,
+        "currency": "INR",
+        "basis": "one recurring monthly subscription period; not full award",
+        "source_url": "https://www.coursera.org/professional-certificates/google-it-support",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native public description says INR 1889/month; undated copy, taxes and live India checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further monthly periods until completion/cancellation; tax/payment charges and computer/internet access. No separate compulsory exam, membership or prerequisite credential fee listed. See GoogleCareer/PRICING.md.",
+      "waiver_summary": "Financial aid advertised; percentage, approval, per-course scope and duration unverified. India partner scholarships advertised, but current applications, remaining places and learner entitlement unverified. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification/expiry/maintenance fee stated in inspected programme pages; not a lifetime-access or permanent-validity guarantee. Subscription renewal during study is separate.",
+      "prerequisites_summary": "No prior experience required; no purchased prerequisite credential listed.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 6,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/ITSupport/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-it-support",
+        "https://grow.google/certificates",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-it-automation-python",
+      "name": "Google IT Automation with Python Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational engineering extension: scripts, version control, debugging and safe configuration automation.",
+      "roadmap": "certz/GoogleCareer/ITAutomationPython/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-it-automation",
+      "price": {
+        "amount": 1889,
+        "currency": "INR",
+        "basis": "one recurring monthly subscription period; not full award",
+        "source_url": "https://www.coursera.org/professional-certificates/google-it-automation",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native public description says INR 1889/month; undated copy, taxes and live India checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges, computer/internet; issuer recommends Python and some Git installation for actual study. No separate compulsory prerequisite credential/exam/membership listed; local paper exercises require no install.",
+      "waiver_summary": "Aid advertised, not approved/full-series coverage; India partner scholarships advertised without verified current applications or entitlement. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated in inspected programme pages; no guarantee of lifetime platform access or permanent validity.",
+      "prerequisites_summary": "IT foundations recommended; Python programming starts from basics. Advanced UI and beginner narrative differ; no paid predecessor credential required.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 7,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/ITAutomationPython/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-it-automation",
+        "https://grow.google/certificates/it-automation-python/",
+        "https://grow.google/certificates",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-cybersecurity",
+      "name": "Google Cybersecurity Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational security: risk, access boundaries, networks, logs, detection and response.",
+      "roadmap": "certz/GoogleCareer/Cybersecurity/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "basis": "one recurring monthly subscription period; India family reference, not full award",
+        "source_url": "https://grow.google/intl/en_in/certificates/",
+        "verified_on": "2026-12-13",
+        "tax_note": "Programme-specific native INR not verified; Google India-family USD reference, taxes/live checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges, computer/internet. External certifications such as Security+ are separate, not included awards. No compulsory external exam/membership listed.",
+      "waiver_summary": "Aid advertised, no approved/full-series entitlement verified. Partner scholarship statement does not prove current applications. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated in inspected programme pages; not a lifetime-access or permanent-validity guarantee.",
+      "prerequisites_summary": "No degree or experience required in programme description.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 9,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/Cybersecurity/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-cybersecurity",
+        "https://grow.google/certificates",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-data-analytics",
+      "name": "Google Data Analytics Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Foundational AI/data: questions, cleaning, SQL/Python, denominators, visualization and evidence limits.",
+      "roadmap": "certz/GoogleCareer/DataAnalytics/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "price": {
+        "amount": 1889,
+        "currency": "INR",
+        "basis": "one recurring monthly subscription period; not full award",
+        "source_url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native public description says INR 1889/month; undated copy, taxes and live India checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges and computer/internet. Optional tools/cloud usage outside listed tuition; no compulsory predecessor certification/exam/membership listed.",
+      "waiver_summary": "Aid and partner scholarships conditional; full award coverage, current scholarship applications and learner entitlement unverified. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated in inspected programme pages; not a permanent-access or lifetime-validity guarantee.",
+      "prerequisites_summary": "No degree/experience required in programme description; local arithmetic and table capsule supplied.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 9,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/DataAnalytics/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-data-analytics",
+        "https://grow.google/certificates",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-advanced-data-analytics",
+      "name": "Google Advanced Data Analytics Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "AI/data specialist foundation: statistics, regression, model evaluation and subgroup decision gates.",
+      "roadmap": "certz/GoogleCareer/AdvancedDataAnalytics/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "basis": "one recurring monthly subscription period; India family reference, not full award",
+        "source_url": "https://grow.google/intl/en_in/certificates/",
+        "verified_on": "2026-12-13",
+        "tax_note": "Programme-specific native INR not verified; Google India-family USD reference, taxes/live checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges and computer/internet; no purchased predecessor credential or separate compulsory exam/membership listed. Optional tools outside local no-spend practice.",
+      "waiver_summary": "Aid advertised, no approved/full-series waiver verified; scholarship applications/eligibility not established by undated partner claim. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated in inspected programme pages; no permanent platform access or lifetime-validity guarantee.",
+      "prerequisites_summary": "Data Analytics or equivalent experience recommended; arithmetic, clean data and basic Python should be refreshed first.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 7,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/AdvancedDataAnalytics/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
+        "https://grow.google/certificates/advanced-data-analytics/",
+        "https://www.coursera.org/learn/foundations-of-data-science",
+        "https://www.coursera.org/learn/the-nuts-and-bolts-of-machine-learning",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-business-intelligence",
+      "name": "Google Business Intelligence Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Data-platform extension: governed metrics, data models, ETL, pipelines and dashboards.",
+      "roadmap": "certz/GoogleCareer/BusinessIntelligence/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-business-intelligence",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "basis": "one recurring monthly subscription period; India family reference, not full award",
+        "source_url": "https://grow.google/intl/en_in/certificates/",
+        "verified_on": "2026-12-13",
+        "tax_note": "Programme-specific native INR not verified; Google India-family USD reference, taxes/live checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges, computer/internet; optional tools/cloud usage outside tuition. No paid predecessor credential or compulsory exam/membership listed.",
+      "waiver_summary": "Aid/partner scholarships conditional; no current open scholarship application or approved full award entitlement verified. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated in inspected programme pages; no guarantee of permanent access or lifetime validity.",
+      "prerequisites_summary": "Data Analytics or equivalent experience recommended; local key/grain/join/aggregation refresher supplied.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 4,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/BusinessIntelligence/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-business-intelligence",
+        "https://grow.google/certificates/business-intelligence/",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-project-management",
+      "name": "Google Project Management Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Optional delivery route: scope, stakeholders, dependency planning and controlled change.",
+      "roadmap": "certz/GoogleCareer/ProjectManagement/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-project-management",
+      "price": {
+        "amount": 1889,
+        "currency": "INR",
+        "basis": "one recurring monthly subscription period; not full award",
+        "source_url": "https://www.coursera.org/professional-certificates/google-project-management",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native public description says INR 1889/month; undated copy, taxes and live India checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges and computer/internet. PMP/CAPM eligibility and exams are separate, not included awards. No compulsory external membership/exam listed.",
+      "waiver_summary": "Aid and partner scholarships conditional; current scholarship applications and learner-specific full coverage unverified. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated for this completion credential; external PMI credential maintenance is separate. No lifetime-access guarantee.",
+      "prerequisites_summary": "No prior experience required in programme description.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 7,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/ProjectManagement/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-project-management",
+        "https://grow.google/certificates",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-ux-design",
+      "name": "Google UX Design Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Optional product route: research, accessibility, prototypes and evidence-led iteration.",
+      "roadmap": "certz/GoogleCareer/UXDesign/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-ux-design",
+      "price": {
+        "amount": 1889,
+        "currency": "INR",
+        "basis": "one recurring monthly subscription period; not full award",
+        "source_url": "https://www.coursera.org/professional-certificates/google-ux-design",
+        "verified_on": "2026-12-13",
+        "tax_note": "Native public description says INR 1889/month; undated copy, taxes and live India checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges and computer/internet; actual course tool requirements need verification. No paid Adobe requirement inferred from legacy URL slug. No compulsory external exam/membership listed.",
+      "waiver_summary": "Aid/scholarships conditional; no approved full-series entitlement/current open scholarship application verified. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated in inspected programme pages; not a lifetime-validity/access guarantee.",
+      "prerequisites_summary": "No prior experience required in programme description.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 8,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/UXDesign/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-ux-design",
+        "https://grow.google/certificates",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    },
+    {
+      "id": "google-career-digital-marketing-ecommerce",
+      "name": "Google Digital Marketing & E-commerce Professional Certificate",
+      "provider": "Google",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Optional commercial route: acquisition, consent, measurement, stores and retention.",
+      "roadmap": "certz/GoogleCareer/DigitalMarketingEcommerce/README.md",
+      "official_url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "basis": "one recurring monthly subscription period; India family reference, not full award",
+        "source_url": "https://grow.google/intl/en_in/certificates/",
+        "verified_on": "2026-12-13",
+        "tax_note": "Programme-specific native INR not verified; Google India-family USD reference, taxes/live checkout unverified."
+      },
+      "free_status": "paid",
+      "additional_costs": "Further chargeable periods, taxes/payment charges and computer/internet; live ads/store tools optional and not authorized by local exercises. No compulsory external exam/membership listed.",
+      "waiver_summary": "Aid/partner scholarships conditional; no approved full-series entitlement/current open scholarship application verified. Trial cannot issue certificates.",
+      "waiver_url": "https://grow.google/intl/en_in/certificates/",
+      "renewal_summary": "No periodic recertification or maintenance fee stated in inspected programme pages; not a lifetime-validity or permanent-access guarantee.",
+      "prerequisites_summary": "No prior experience or degree required in programme description.",
+      "verified_on": "2026-12-13",
+      "course_map": {
+        "level": "course_outcomes",
+        "displayed_course_count": 8,
+        "optional_job_search_course_count": 1,
+        "lesson_level_complete": false,
+        "local_path": "certz/GoogleCareer/DigitalMarketingEcommerce/ROADMAP.md"
+      },
+      "source_urls": [
+        "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
+        "https://grow.google/certificates",
+        "https://grow.google/intl/en_in/certificates/",
+        "https://www.coursera.org/about/terms"
+      ]
+    }
+  ]
+}

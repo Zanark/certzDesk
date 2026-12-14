@@ -1,0 +1,213 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Selective Oracle cloud/AI architect credentials with beginner-first local teaching routes; owned provider only",
+  "limitations": "Static MyLearn fetches initially returned shells; rendering public pages in an isolated existing Edge resolved the three Professional exam overviews AND detailed objective panels, plus three beginner learning paths. All three beginner paths explicitly label their current certification exam Free and say passing is required for the credential. The beginner Exam Topics content links require sign-in, so their detailed blueprint subobjectives remain unverified; their maps cover the fully read public learning-path outcomes, not an asserted exhaustive exam inventory. The 2026 blog remains HTTP 403, but it is no longer needed to establish Architect Associate's zero fee. Professional exam USD 245 was read from the public Oracle shop; no account or checkout was used. No INR conversion, checkout, account creation, paid labs or independent review performed.",
+  "credentials": [
+    {
+      "id": "oracle-oci-foundations",
+      "name": "Oracle Cloud Infrastructure Foundations Associate",
+      "provider": "Oracle",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Foundational cloud vocabulary and cost/security boundaries before cloud architecture.",
+      "roadmap": "certz/Oracle/OCI-Foundations/README.md",
+      "official_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-foundations-associate-1z0-1085-26/163541/271368",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "assessment and issued credential",
+        "source_url": "https://learn.oracle.com/ols/learning-path/become-an-oci-foundations-associate/163512/163541",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory assessment or issuance payment was stated for this published free credential route. Optional equipment, internet, paid courses and deployed cloud/model resources are separate; an account may be needed for issuance.",
+      "waiver_summary": "No voucher, student status or limited campaign is required for the current publicly labeled free exam route. The learning path labels the certification exam Free and says passing earns the official credential. A free Oracle account is needed to take it; no account was created here.",
+      "waiver_url": null,
+      "renewal_summary": "OCI certifications are valid for 24 months from earning the credential (Oracle program guidelines). Confirm the then-current qualifying recertification route in MyLearn; a free renewal or automatic extension was not verified. Budget a new current exam attempt where required.",
+      "prerequisites_summary": "The public learning path recommends basic cloud-computing knowledge; its essential concepts are rebuilt in local section 0. No prerequisite paid credential was shown.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-foundations-associate-1z0-1085-26/163541/271368",
+        "https://www.oracle.com/education/certification/",
+        "https://www.oracle.com/education/training/",
+        "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "https://www.oracle.com/education/certification/guidelines/",
+        "https://docs.oracle.com/en-us/iaas/Content/home.htm",
+        "https://learn.oracle.com/ols/learning-path/become-an-oci-foundations-associate/163512/163541"
+      ]
+    },
+    {
+      "id": "oracle-oci-ai-foundations",
+      "name": "Oracle Cloud Infrastructure AI Foundations Associate",
+      "provider": "Oracle",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Foundational AI service selection and model-risk literacy for an AI architect.",
+      "roadmap": "certz/Oracle/OCI-AI-Foundations/README.md",
+      "official_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-ai-foundations-associate-1z0-1122-26/163544/271370",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "assessment and issued credential",
+        "source_url": "https://learn.oracle.com/ols/learning-path/become-an-oci-ai-foundations-associate/163512/163544",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory assessment or issuance payment was stated for this published free credential route. Optional equipment, internet, paid courses and deployed cloud/model resources are separate; an account may be needed for issuance.",
+      "waiver_summary": "No voucher, student status or limited campaign is required for the current publicly labeled free exam route. The learning path labels the certification exam Free and says passing earns the official credential. A free Oracle account is needed to take it; no account was created here.",
+      "waiver_url": null,
+      "renewal_summary": "OCI certifications are valid for 24 months from earning the credential (Oracle program guidelines). Confirm the then-current qualifying recertification route in MyLearn; a free renewal or automatic extension was not verified. Budget a new current exam attempt where required.",
+      "prerequisites_summary": "The fully rendered official learning path explicitly states no prerequisites, no prior AI/ML familiarity and no coding experience required.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-ai-foundations-associate-1z0-1122-26/163544/271370",
+        "https://www.oracle.com/education/certification/",
+        "https://www.oracle.com/education/training/",
+        "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "https://www.oracle.com/education/certification/guidelines/",
+        "https://docs.oracle.com/en-us/iaas/Content/home.htm",
+        "https://learn.oracle.com/ols/learning-path/become-an-oci-ai-foundations-associate/163512/163544"
+      ]
+    },
+    {
+      "id": "oracle-oci-architect-associate",
+      "name": "Oracle Cloud Infrastructure Architect Associate",
+      "provider": "Oracle",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core cloud design: secure network, compute, storage, availability and cost trade-offs.",
+      "roadmap": "certz/Oracle/OCI-Architect-Associate/README.md",
+      "official_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-architect-associate-1z0-1072-26/162234/274067",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "assessment and issued credential",
+        "source_url": "https://learn.oracle.com/ols/learning-path/become-an-oci-architect-associate/163512/162234",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory assessment or issuance payment was stated for this published free credential route. Optional equipment, internet, paid courses and deployed cloud/model resources are separate; an account may be needed for issuance.",
+      "waiver_summary": "No voucher, student status or limited campaign is required for the current publicly labeled free exam route. The learning path labels the certification exam Free and says passing earns the official credential. A free Oracle account is needed to take it; no account was created here.",
+      "waiver_url": null,
+      "renewal_summary": "OCI certifications are valid for 24 months from earning the credential (Oracle program guidelines). Confirm the then-current qualifying recertification route in MyLearn; a free renewal or automatic extension was not verified. Budget a new current exam attempt where required.",
+      "prerequisites_summary": "Study Foundations-level concepts first; no paid prerequisite credential or mandatory course was verified. Do not treat this as a verified statement of the inaccessible exam requirements.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-architect-associate-1z0-1072-26/162234/274067",
+        "https://www.oracle.com/education/certification/",
+        "https://www.oracle.com/education/training/",
+        "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "https://www.oracle.com/education/certification/guidelines/",
+        "https://docs.oracle.com/en-us/iaas/Content/home.htm",
+        "https://learn.oracle.com/ols/learning-path/become-an-oci-architect-associate/163512/162234"
+      ]
+    },
+    {
+      "id": "oracle-oci-architect-professional",
+      "name": "Oracle Cloud Infrastructure Architect Professional",
+      "provider": "Oracle",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Advanced cloud architecture across failure domains, hybrid boundaries and operational constraints.",
+      "roadmap": "certz/Oracle/OCI-Architect-Professional/README.md",
+      "official_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-architect-professional-1z0-997-26/163295/161770/271322",
+      "price": {
+        "amount": 245,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory course, membership or separate badge-issuance fee was stated in the rendered Professional exam page. Professional preparation may be included in a paid learning subscription; the shop also sells an individual USD 245 technology exam attempt with a six-month term. Do not assume Professional training/labs remain universally free after the 2026 changes. Retakes and optional practice are separate.",
+      "waiver_summary": "No current public Professional-exam fee-waiver conditions were verified. Do not reuse expired Race to Certification campaigns. A learning subscription includes exam attempts but is paid, not a waiver.",
+      "waiver_url": null,
+      "renewal_summary": "OCI certifications are valid for 24 months from earning the credential (Oracle program guidelines). Confirm the then-current qualifying recertification route in MyLearn; a free renewal or automatic extension was not verified. Budget a new current exam attempt where required.",
+      "prerequisites_summary": "The rendered official exam recommends advanced knowledge and hands-on enterprise OCI architecture/operations experience; no mandatory prior certification or paid training was stated. Rebuild Associate-level foundations locally.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-architect-professional-1z0-997-26/163295/161770/271322",
+        "https://www.oracle.com/education/certification/",
+        "https://www.oracle.com/education/training/",
+        "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "https://www.oracle.com/education/certification/guidelines/",
+        "https://docs.oracle.com/en-us/iaas/Content/home.htm"
+      ]
+    },
+    {
+      "id": "oracle-oci-enterprise-ai-professional",
+      "name": "Oracle Cloud Infrastructure Enterprise AI Professional",
+      "provider": "Oracle",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Specialist enterprise GenAI and agent architecture on OCI; current catalogue selection instead of assuming old Generative AI Professional remains current.",
+      "roadmap": "certz/Oracle/OCI-Enterprise-AI-Professional/README.md",
+      "official_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-enterprise-ai-professional-1z0-1158-26/163295/161772/271326",
+      "price": {
+        "amount": 245,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory course, membership or separate badge-issuance fee was stated in the rendered Professional exam page. Professional preparation may be included in a paid learning subscription; the shop also sells an individual USD 245 technology exam attempt with a six-month term. Do not assume Professional training/labs remain universally free after the 2026 changes. Retakes and optional practice are separate.",
+      "waiver_summary": "No current public Professional-exam fee-waiver conditions were verified. Do not reuse expired Race to Certification campaigns. A learning subscription includes exam attempts but is paid, not a waiver.",
+      "waiver_url": null,
+      "renewal_summary": "OCI certifications are valid for 24 months from earning the credential (Oracle program guidelines). Confirm the then-current qualifying recertification route in MyLearn; a free renewal or automatic extension was not verified. Budget a new current exam attempt where required.",
+      "prerequisites_summary": "The public exam describes enterprise AI lifecycle competency; no mandatory prior credential/training was stated. Rebuild AI Foundations, Python functions, HTTP, IAM, networking and evaluation before this advanced route.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-enterprise-ai-professional-1z0-1158-26/163295/161772/271326",
+        "https://www.oracle.com/education/certification/",
+        "https://www.oracle.com/education/training/",
+        "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "https://www.oracle.com/education/certification/guidelines/",
+        "https://docs.oracle.com/en-us/iaas/Content/home.htm",
+        "https://docs.oracle.com/en-us/iaas/Content/generative-ai/overview.htm"
+      ]
+    },
+    {
+      "id": "oracle-oci-data-science-professional",
+      "name": "Oracle Cloud Infrastructure Data Science Professional",
+      "provider": "Oracle",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Specialist predictive-model lifecycle, explainability and managed MLOps architecture. GUIDE PARTIAL: release/exam-readiness clearance deferred for this entry only. Active credential status is not guide clearance; verified Oracle Open Data repository content does not establish equivalence to the exact exam label OCI Open Data Service.",
+      "roadmap": "certz/Oracle/OCI-Data-Science-Professional/README.md",
+      "official_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-data-science-professional-1z0-1110-26/163295/161787/271323",
+      "price": {
+        "amount": 245,
+        "currency": "USD",
+        "basis": "one exam attempt",
+        "source_url": "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory course, membership or separate badge-issuance fee was stated in the rendered Professional exam page. Professional preparation may be included in a paid learning subscription; the shop also sells an individual USD 245 technology exam attempt with a six-month term. Do not assume Professional training/labs remain universally free after the 2026 changes. Retakes and optional practice are separate.",
+      "waiver_summary": "No current public Professional-exam fee-waiver conditions were verified. Do not reuse expired Race to Certification campaigns. A learning subscription includes exam attempts but is paid, not a waiver.",
+      "waiver_url": null,
+      "renewal_summary": "OCI certifications are valid for 24 months from earning the credential (Oracle program guidelines). Confirm the then-current qualifying recertification route in MyLearn; a free renewal or automatic extension was not verified. Budget a new current exam attempt where required.",
+      "prerequisites_summary": "The public exam targets data scientists and ML lifecycle practitioners; no mandatory prior credential/training was stated. Local Python functions/collections/transformation, statistics and ML evaluation refreshers are supplied, not a full programming course. Stage 5 teaches the verified Oracle Open Data repository: free curated scientific datasets/metadata, no login/payment for access, not Hadoop compute. Authenticated topic metadata tying it to the exact OCI Open Data Service exam label remains unavailable; guide partial and not exam-readiness-cleared.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-data-science-professional-1z0-1110-26/163295/161787/271323",
+        "https://www.oracle.com/education/certification/",
+        "https://www.oracle.com/education/training/",
+        "https://shop.oracle.com/apex/product?p1=oracleuniversity&p2=examsubscriptions&p3=oracletechnologyexamsubscription&p4=&p5=",
+        "https://www.oracle.com/education/certification/guidelines/",
+        "https://docs.oracle.com/en-us/iaas/Content/home.htm",
+        "https://docs.oracle.com/en-us/iaas/Content/data-science/using/overview.htm",
+        "https://docs.oracle.com/en/programs/research/oracle-open-data/index.html",
+        "https://docs.oracle.com/en-us/iaas/Content/bigdata/overview.htm",
+        "https://www.oracle.com/big-data/big-data-service/"
+      ]
+    }
+  ]
+}

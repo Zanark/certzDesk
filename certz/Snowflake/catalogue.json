@@ -1,0 +1,137 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Selective Snowflake cloud/AI architect credentials with beginner-first local teaching routes; owned provider only",
+  "limitations": "As of 2026-12-12, Architect certification is active via ARA-C01, but its mapped ARA-C02 English route is UPCOMING December 15, not currently available. C01 English retires February 28, 2027; Japanese transition is expected mid-March. GES-C02 is current and retires February 28; GES-C03 launches January 20, with its guide scheduled December 16, after this cutoff. The official transition FAQs were fully read; no unpublished C03 guide is substituted. Public overview/detail-tab data verifies mapped C02 domains and India USD 140/180/300 fees, active Core prerequisite for Advanced only. Complete detailed study guides were not obtained through their lead forms. Maps are domain/overview teaching routes, not exhaustive detailed-subobjective closure. No checkout, Snowflake execution, INR conversion, account creation or paid labs performed. This revision awaits both reviewers' recheck.",
+  "credentials": [
+    {
+      "id": "snowflake-snowpro-core",
+      "name": "SnowPro Core Certification",
+      "provider": "Snowflake",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core Snowflake architecture, SQL data lifecycle, performance and access governance.",
+      "roadmap": "certz/Snowflake/SnowPro-Core/README.md",
+      "official_url": "https://learn.snowflake.com/en/certifications/snowpro-core-c03/",
+      "price": {
+        "amount": 140,
+        "currency": "USD",
+        "basis": "one exam attempt for candidates taking the exam in India",
+        "source_url": "https://learn.snowflake.com/en/page-data/certifications/snowpro-core-c03/page-data.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No compulsory training/membership/prior-certification fee is stated on the accessible exam pages; optional courses, equipment/internet, cloud/GPU compute and retakes are separate. A failed attempt can require another fee.",
+      "waiver_summary": "Official India-region exam prices are lower (Core USD 140; Specialty USD 180; Advanced USD 300), not free waivers. The FAQ also offers bulk discounts for orders of 50+ vouchers. No currently applicable public full fee waiver was verified. Retakes require the full applicable fee; four attempts maximum in 12 months and seven days between attempts.",
+      "waiver_url": "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+      "renewal_summary": "Two-year renewal cycle. The same/equivalent/higher certification or an eligible instructor-led course can renew it. A qualifying higher certification renews active lower certifications. Standard exam prices: Core USD 175, Specialty USD 225, Advanced USD 375; current published India exam-attempt prices are USD 140/180/300 respectively. Confirm renewal-event eligibility and regional price at registration. Eligible ILT: USD 1000–3000, regional pricing may apply. Renewal starts from its event date.",
+      "prerequisites_summary": "No formal prerequisites. The official candidate profile recommends at least six months using Snowflake; begin with local SQL/data foundations.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.snowflake.com/en/certifications/snowpro-core-c03/",
+        "https://learn.snowflake.com/en/page-data/certifications/snowpro-core-c03/page-data.json",
+        "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+        "https://learn.snowflake.com/en/snowpro-continuing-education/",
+        "https://docs.snowflake.com/en/"
+      ]
+    },
+    {
+      "id": "snowflake-snowpro-architect",
+      "name": "SnowPro Advanced: Architect",
+      "provider": "Snowflake",
+      "credential_kind": "professional_certification",
+      "status": "unverified",
+      "architect_role": "Advanced enterprise data/AI architecture. Credential active via current ARA-C01; this roadmap maps UPCOMING ARA-C02 English (December 15, 2026), not a current C01 blueprint. The fixed schema has no upcoming status: unverified conservatively excludes this future-version route from active/bookable-now listings; the announced release date IS verified. C01 English retires February 28, 2027; Japanese transition expected mid-March.",
+      "roadmap": "certz/Snowflake/SnowPro-Architect/README.md",
+      "official_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-architect-c02/",
+      "price": {
+        "amount": 300,
+        "currency": "USD",
+        "basis": "one exam attempt for candidates taking the exam in India",
+        "source_url": "https://learn.snowflake.com/en/page-data/certifications/snowpro-advanced-architect-c02/page-data.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "Active SnowPro Core is mandatory. If starting without it, add one Core attempt at the published India USD 140 fee: initial exam-only floor USD 440 at current India rates, excluding taxes/retakes. Do not double-count an already active Core. No mandatory paid training/membership fee was stated; practice compute and optional courses are separate.",
+      "waiver_summary": "Official India-region exam prices are lower (Core USD 140; Specialty USD 180; Advanced USD 300), not free waivers. The FAQ also offers bulk discounts for orders of 50+ vouchers. No currently applicable public full fee waiver was verified. Retakes require the full applicable fee; four attempts maximum in 12 months and seven days between attempts.",
+      "waiver_url": "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+      "renewal_summary": "Two-year renewal cycle. The same/equivalent/higher certification or an eligible instructor-led course can renew it. A qualifying higher certification renews active lower certifications. Standard exam prices: Core USD 175, Specialty USD 225, Advanced USD 375; current published India exam-attempt prices are USD 140/180/300 respectively. Confirm renewal-event eligibility and regional price at registration. Eligible ILT: USD 1000–3000, regional pricing may apply. Renewal starts from its event date.",
+      "prerequisites_summary": "An active SnowPro Core certification is mandatory for Advanced exams. Official profile recommends 2+ years production Snowflake architecture experience; coding and DevOps/DataOps help.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.snowflake.com/en/certifications/snowpro-advanced-architect-c02/",
+        "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/ArchitectARA-C02FAQS.pdf",
+        "https://learn.snowflake.com/en/page-data/certifications/snowpro-advanced-architect-c02/page-data.json",
+        "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+        "https://learn.snowflake.com/en/snowpro-continuing-education/",
+        "https://docs.snowflake.com/en/"
+      ]
+    },
+    {
+      "id": "snowflake-snowpro-data-engineer",
+      "name": "SnowPro Advanced: Data Engineer",
+      "provider": "Snowflake",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Advanced near-real-time ingestion, transformations and scalable analytical data pipelines.",
+      "roadmap": "certz/Snowflake/SnowPro-Data-Engineer/README.md",
+      "official_url": "https://learn.snowflake.com/en/certifications/snowpro-advanced-dataengineer-C02/",
+      "price": {
+        "amount": 300,
+        "currency": "USD",
+        "basis": "one exam attempt for candidates taking the exam in India",
+        "source_url": "https://learn.snowflake.com/en/page-data/certifications/snowpro-advanced-dataengineer-C02/page-data.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "Active SnowPro Core is mandatory. If starting without it, add one Core attempt at the published India USD 140 fee: initial exam-only floor USD 440 at current India rates, excluding taxes/retakes. Do not double-count an already active Core. No mandatory paid training/membership fee was stated; practice compute and optional courses are separate.",
+      "waiver_summary": "Official India-region exam prices are lower (Core USD 140; Specialty USD 180; Advanced USD 300), not free waivers. The FAQ also offers bulk discounts for orders of 50+ vouchers. No currently applicable public full fee waiver was verified. Retakes require the full applicable fee; four attempts maximum in 12 months and seven days between attempts.",
+      "waiver_url": "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+      "renewal_summary": "Two-year renewal cycle. The same/equivalent/higher certification or an eligible instructor-led course can renew it. A qualifying higher certification renews active lower certifications. Standard exam prices: Core USD 175, Specialty USD 225, Advanced USD 375; current published India exam-attempt prices are USD 140/180/300 respectively. Confirm renewal-event eligibility and regional price at registration. Eligible ILT: USD 1000–3000, regional pricing may apply. Renewal starts from its event date.",
+      "prerequisites_summary": "An active SnowPro Core certification is mandatory for Advanced exams. Official profile recommends 2+ years production data engineering. Rebuild SQL, event time, row grain and incremental processing locally.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.snowflake.com/en/certifications/snowpro-advanced-dataengineer-C02/",
+        "https://learn.snowflake.com/en/page-data/certifications/snowpro-advanced-dataengineer-C02/page-data.json",
+        "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+        "https://learn.snowflake.com/en/snowpro-continuing-education/",
+        "https://docs.snowflake.com/en/"
+      ]
+    },
+    {
+      "id": "snowflake-snowpro-gen-ai",
+      "name": "SnowPro Specialty: Gen AI",
+      "provider": "Snowflake",
+      "credential_kind": "professional_certification",
+      "status": "retiring",
+      "architect_role": "Specialist governed AI applications and model lifecycle; current GES-C02 route, retiring February 28, 2027. GES-C03 is upcoming January 20; guide due December 16, 2026, after cutoff. Announced C03 agentic additions/removal of third-party SPCS hosting are not a substituted C03 blueprint.",
+      "roadmap": "certz/Snowflake/SnowPro-Gen-AI/README.md",
+      "official_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
+      "price": {
+        "amount": 180,
+        "currency": "USD",
+        "basis": "one exam attempt for candidates taking the exam in India",
+        "source_url": "https://learn.snowflake.com/en/page-data/certifications/snowpro-GenAI-C02/page-data.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "Tax treatment and India-local checkout not verified; public USD price is not a tax-inclusive India quote."
+      },
+      "free_status": "paid",
+      "additional_costs": "No prerequisite certification: Core is NOT mandatory for Specialty under the current official FAQ. No required paid course/membership is stated. Practice compute/model calls, optional training and retakes are separate costs.",
+      "waiver_summary": "Official India-region exam prices are lower (Core USD 140; Specialty USD 180; Advanced USD 300), not free waivers. The FAQ also offers bulk discounts for orders of 50+ vouchers. No currently applicable public full fee waiver was verified. Retakes require the full applicable fee; four attempts maximum in 12 months and seven days between attempts.",
+      "waiver_url": "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+      "renewal_summary": "Two-year renewal cycle. The same/equivalent/higher certification or an eligible instructor-led course can renew it. A qualifying higher certification renews active lower certifications. Standard exam prices: Core USD 175, Specialty USD 225, Advanced USD 375; current published India exam-attempt prices are USD 140/180/300 respectively. Confirm renewal-event eligibility and regional price at registration. Eligible ILT: USD 1000–3000, regional pricing may apply. Renewal starts from its event date.",
+      "prerequisites_summary": "No formal prerequisites: the current GES-C02 detail tab says this explicitly, and the FAQ confirms Core is not required for Specialty. Recommended: 1+ years enterprise Snowflake GenAI experience, Python, SQL and data engineering.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
+        "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf",
+        "https://learn.snowflake.com/en/page-data/certifications/snowpro-GenAI-C02/page-data.json",
+        "https://learn.snowflake.com/en/page-data/faqs/certification-faqs/page-data.json",
+        "https://learn.snowflake.com/en/snowpro-continuing-education/",
+        "https://docs.snowflake.com/en/"
+      ]
+    }
+  ]
+}

@@ -54,7 +54,7 @@ ranges, response hashes, identity findings and holds are retained in
 
 ## Offline interface
 
-`data/badge-artwork.json` uses `schema_version: 2`. Its `badges` mapping is keyed
+`site/data/badge-artwork.json` uses `schema_version: 2`. Its `badges` mapping is keyed
 by **stable catalogue credential ID**, never by guide directory. Credentials
 sharing a guide remain independent records and may have different artwork.
 
@@ -260,7 +260,7 @@ Original candidates and contact sheets are local-only in Git-ignored
 not runtime assets, publishable licence evidence or private recipient awards.
 
 ```powershell
-python tools\prepare_badges.py --check
+python site\tools\prepare_badges.py --check
 python -m unittest discover -s tests -p test_badges.py
 ```
 

@@ -1,0 +1,65 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "OpenAI — public, genuinely issued credentials relevant to cloud/AI architecture; free-first",
+  "limitations": "Two public Academy awards: a course badge and a five-course pathway completion certificate. OpenAI explicitly says these are NOT certifications. The separate OpenAI Certified app remains invite-only Enterprise/Edu in the read Help Center article. Public-source research only; no learner account, assessment, exam, paid lab or issuance transaction was executed. No-fee amounts are currency-neutral zero, encoded as USD for shared-catalogue compatibility only; not a sourced foreign-currency price or India checkout quote. This author performed no INR calculations.",
+  "credentials": [
+    {
+      "id": "openai-aifoundations",
+      "name": "AI Foundations - OpenAI Academy badge",
+      "provider": "OpenAI",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Foundational: frame useful requests, review output and use AI responsibly at work.",
+      "roadmap": "certz/OpenAI/AIFoundations/README.md",
+      "official_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "Academy courses, assessments and issued course badges are presented as the free public Academy route; no workspace membership is required. A ChatGPT account is needed. Optional product subscriptions and API usage are separate; no paid model call is a published award condition.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "OpenAI says courses are globally available with a ChatGPT account and no workspace membership. No prior credential is stated. A model response is generated text; evidence is independently checkable support for a claim.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "https://help.openai.com/en/articles/20001151-openai-certified-app"
+      ]
+    },
+    {
+      "id": "openai-apipathway",
+      "name": "API pathway - OpenAI Academy certificate of completion",
+      "provider": "OpenAI",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Core AI-architecture learning: scope a solution, evaluate it, design agents/RAG and optimize from production evidence.",
+      "roadmap": "certz/OpenAI/APIPathway/README.md",
+      "official_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The public Academy programme is free and open globally with a ChatGPT account. No workspace membership or mandatory API-spend condition is stated for pathway issuance. Model/API practice, organizational reporting and invite-only Certified app access are separate.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "The public Academy route needs a ChatGPT account, not Enterprise membership. Technical comfort helps, but no prerequisite credential is stated. An API is a request/response interface; a test case specifies input and expected acceptable behavior.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "https://help.openai.com/en/articles/20001151-openai-certified-app"
+      ]
+    }
+  ]
+}

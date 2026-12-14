@@ -1,0 +1,34 @@
+certzDesk repository layout
+
+ID: certz-14-repository-layout
+Issue: https://github.com/Zanark/certzDesk/issues/13
+Status: In progress
+Milestone: Credential sources under certz; website support under site; no broken paths.
+Dependencies: Existing committed website and credential/publication contracts.
+Purpose: Make the root understandable without changing credential identity,
+  recorded achievements, published reader URLs or frozen report bytes.
+
+Tasks:
+- Move provider libraries, the architect path and 2027 credential research into certz.
+- Move website data, tools, tests, documentation and generated output into site.
+- Repair relative source links, manifest paths, imports, provider grouping,
+  route generation, test fixtures, CI commands and Pages artifact paths.
+- Keep essential repository metadata, README and workstream tracking at root.
+- Verify all moved files, credential IDs, source destinations, published routes,
+  frozen editions, complete tests, desktop/mobile/no-JS browsing and deployment.
+
+Acceptance criteria:
+- All released credential manifests and source guides live under certz.
+- Website support uses site paths from a clean checkout and CI.
+- No migration-induced broken source link or removed public route.
+- Achievement keys/IDs and artwork permission/provenance semantics are unchanged.
+- Frozen edition files retain their exact prior bytes and historical manifests.
+- Authorized release is verified at the exact deployed commit.
+
+Completion evidence:
+- Pending implementation and actual checks; no publication claim yet.
+
+Completion log:
+- 2026-12-15: Owner requested repository reorganization and comprehensive path checks.
+  Inventoried committed/dirty work, public-route derivation and historical provenance.
+  Original root checkpoint ancestry remains private; release uses the approved lane.

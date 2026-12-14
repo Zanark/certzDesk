@@ -1,0 +1,167 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Anthropic — public, genuinely issued credentials relevant to cloud/AI architecture; free-first",
+  "limitations": "Five currently advertised completion badges. The live catalogue does not label these professional certifications or promise the historical certificate format. Paid Claude features and API/Claude Code use remain separate from free learning/award access. Public-source research only; no learner account, assessment, exam, paid lab or issuance transaction was executed. No-fee amounts are currency-neutral zero, encoded as USD for shared-catalogue compatibility only; not a sourced foreign-currency price or India checkout quote. This author performed no INR calculations.",
+  "credentials": [
+    {
+      "id": "anthropic-claude101",
+      "name": "Claude 101",
+      "provider": "Anthropic",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Foundational: choosing appropriate Claude interactions and reusable context before designing a workplace assistant.",
+      "roadmap": "certz/Anthropic/Claude101/README.md",
+      "official_url": "https://academy.claude.com/courses/claude-101",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://academy.claude.com/help",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The current Academy FAQ explicitly says completion badges are free and a free personal Claude account is sufficient; no paid plan or work account is required for these public courses. No mandatory course, final-assessment or completion-badge fee is advertised for these free academy courses. Academy sign-in is needed to retain progress. Product subscriptions, API inference and enterprise features are separate from the learning award; no paid practice was run. Cowork and Research require specified paid plans; Enterprise Search requires Team/Enterprise. Those feature trials are not represented here as mandatory badge purchases.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "The Academy FAQ explicitly says completion badges do not expire and require no recertification when Claude versions change. They retain the original issue date. Public verification links depend on the badge/account remaining present; deletion stops the link.",
+      "prerequisites_summary": "No AI experience is required. The course specifies a Claude account on any plan, including Free; this guide's first exercise needs only paper or a text editor.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://academy.claude.com/courses/claude-101",
+        "https://academy.claude.com/",
+        "https://academy.claude.com/courses",
+        "https://academy.claude.com/help",
+        "https://academy.claude.com/assets/v1/faq-content-bqyieier.js"
+      ]
+    },
+    {
+      "id": "anthropic-aifluency",
+      "name": "AI Fluency: Framework and foundations",
+      "provider": "Anthropic",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Foundational: making responsible delegation, evaluation and deployment decisions across AI products.",
+      "roadmap": "certz/Anthropic/AIFluency/README.md",
+      "official_url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://academy.claude.com/help",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The current Academy FAQ explicitly says completion badges are free and a free personal Claude account is sufficient; no paid plan or work account is required for these public courses. No mandatory course, final-assessment or completion-badge fee is advertised for these free academy courses. Academy sign-in is needed to retain progress. Product subscriptions, API inference and enterprise features are separate from the learning award; no paid practice was run.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "The Academy FAQ explicitly says completion badges do not expire and require no recertification when Claude versions change. They retain the original issue date. Public verification links depend on the badge/account remaining present; deletion stops the link.",
+      "prerequisites_summary": "No coding or AI prerequisite is stated. Begin by separating a fact from an interpretation: 'the response arrived at 10:03' is an observation; 'the service was overloaded' needs additional evidence.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+        "https://academy.claude.com/",
+        "https://academy.claude.com/courses",
+        "https://academy.claude.com/help",
+        "https://academy.claude.com/assets/v1/faq-content-bqyieier.js"
+      ]
+    },
+    {
+      "id": "anthropic-mcpintroduction",
+      "name": "Introduction to Model Context Protocol",
+      "provider": "Anthropic",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Core integration skill: distinguish host orchestration from protocol exchange and safely expose external capabilities.",
+      "roadmap": "certz/Anthropic/MCPIntroduction/README.md",
+      "official_url": "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://academy.claude.com/help",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The current Academy FAQ explicitly says completion badges are free and a free personal Claude account is sufficient; no paid plan or work account is required for these public courses. No mandatory course, final-assessment or completion-badge fee is advertised for these free academy courses. Academy sign-in is needed to retain progress. Product subscriptions, API inference and enterprise features are separate from the learning award; no paid practice was run. The later chat application explicitly requires an API key; inference is not assumed free. This guide's mock protocol exercises require no key.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "The Academy FAQ explicitly says completion badges do not expire and require no recertification when Claude versions change. They retain the original issue date. Public verification links depend on the badge/account remaining present; deletion stops the link.",
+      "prerequisites_summary": "The official prerequisites are basic Python, async/await and API familiarity; an Anthropic API key is needed for the later chat application. Here a function means named input-to-output behavior; async/await lets a program wait without occupying its whole execution flow.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+        "https://academy.claude.com/",
+        "https://academy.claude.com/courses",
+        "https://academy.claude.com/help",
+        "https://academy.claude.com/assets/v1/faq-content-bqyieier.js"
+      ]
+    },
+    {
+      "id": "anthropic-mcpadvanced",
+      "name": "Model Context Protocol: Advanced topics",
+      "provider": "Anthropic",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Specialist: reason about bidirectional messages, progress, filesystem scope and scaling trade-offs in MCP deployments.",
+      "roadmap": "certz/Anthropic/MCPAdvanced/README.md",
+      "official_url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://academy.claude.com/help",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The current Academy FAQ explicitly says completion badges are free and a free personal Claude account is sufficient; no paid plan or work account is required for these public courses. No mandatory course, final-assessment or completion-badge fee is advertised for these free academy courses. Academy sign-in is needed to retain progress. Product subscriptions, API inference and enterprise features are separate from the learning award; no paid practice was run.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "The Academy FAQ explicitly says completion badges do not expire and require no recertification when Claude versions change. They retain the original issue date. Public verification links depend on the badge/account remaining present; deletion stops the link.",
+      "prerequisites_summary": "Refresh the host/client/server and tool/resource/prompt distinctions in the local vocabulary below. Official prerequisites include basic MCP and async programming. A request has an ID and a response; a notification reports an event without a corresponding result.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+        "https://academy.claude.com/",
+        "https://academy.claude.com/courses",
+        "https://academy.claude.com/help",
+        "https://academy.claude.com/assets/v1/faq-content-bqyieier.js"
+      ]
+    },
+    {
+      "id": "anthropic-claudecodeinaction",
+      "name": "Claude Code in action",
+      "provider": "Anthropic",
+      "credential_kind": "digital_badge",
+      "status": "active",
+      "architect_role": "Core engineering workflow: bounded coding delegation, permissions, tests and review evidence.",
+      "roadmap": "certz/Anthropic/ClaudeCodeInAction/README.md",
+      "official_url": "https://academy.claude.com/courses/claude-code-in-action",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://academy.claude.com/help",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "The current Academy FAQ explicitly says completion badges are free and a free personal Claude account is sufficient; no paid plan or work account is required for these public courses. No mandatory course, final-assessment or completion-badge fee is advertised for these free academy courses. Academy sign-in is needed to retain progress. Product subscriptions, API inference and enterprise features are separate from the learning award; no paid practice was run. Existing Claude Code access is assumed by the course; subscription or metered use is not included in the free badge. No guaranteed free hands-on Claude Code entitlement was verified.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "The Academy FAQ explicitly says completion badges do not expire and require no recertification when Claude versions change. They retain the original issue date. Public verification links depend on the badge/account remaining present; deletion stops the link.",
+      "prerequisites_summary": "The course assumes existing single-prompt Claude Code use, Git and command-line familiarity. A repository stores versioned files; a diff shows changes; a test checks a stated behavior. Do the paper review below before using a coding agent.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://academy.claude.com/courses/claude-code-in-action",
+        "https://academy.claude.com/",
+        "https://academy.claude.com/courses",
+        "https://academy.claude.com/help",
+        "https://academy.claude.com/assets/v1/faq-content-bqyieier.js"
+      ]
+    }
+  ]
+}

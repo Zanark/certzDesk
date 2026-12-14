@@ -1,0 +1,608 @@
+{
+  "research_date": "2026-12-13",
+  "review_record": "../docs/REVIEW.md",
+  "scope": "Current publicly discoverable individual Google Skillshop Ads, Analytics and Google Marketing Platform product certifications, with cross-family directory dispositions. Optional marketing specialization, not a cloud/AI architecture recommendation.",
+  "limitations": [
+    "Fourteen verified-current public certification routes, not eighteen displayed cards: two older Ads versions and two restricted Professional cards are excluded. The eighteen-card observation was author-rendered; a separate reviewer received a loader and did not independently re-render the count. A separate Advanced Omnichannel course-certificate candidate is retained as a fifteenth, unverified record.",
+    "No accounts, sign-ins, enrollments, exam attempts, credential claims, purchases or campaigns. Public course overview metadata is not a complete weighted exam blueprint.",
+    "Zero price was read from current public course/catalogue metadata; issuance and no-badge-fee policies were read separately. USD zero is a machine-readable no-fee representation, not a quoted retail currency.",
+    "No compulsory paid training, membership or prerequisite certification identified. Commercial products, enterprise access, optional training and media spending are separate from credential fees.",
+    "All default one-year validity/renewal statements yield to the issued certificate. Future renewal fees and availability are not guaranteed.",
+    "Pass percentage and failed-attempt waiting period unverified for Analytics/GMP. Ads-specific rules are not generalized to those programmes.",
+    "Conversion Optimization is retiring: 2026-12-13T01:03:31.797422+05:30 public metadata recheck still showed published, zero price, self-enrollment availability and exam activity. This is advertised availability, not a successful live exam launch. Title says available through December 2026; exact cutoff, successor and later renewal unverified.",
+    "Ad Manager/AdMob/Authorized Buyers public award details are unverified, not asserted nonexistent; denials were not bypassed. Restricted/legacy/other-topic dispositions are in INVENTORY.md.",
+    "Separate critical and topic-naive agent roles completed documentary review after repairs for fourteen verified award routes: thirteen active and one retiring. Advanced Omnichannel is excluded from clearance. See ../docs/REVIEW.md. This bounded agent review does not verify unseen lesson content or weighted blueprints, human usability, learner mastery, live assessment delivery, issuance, future renewal or shared-release admission."
+  ],
+  "inventory": {
+    "public_distinct_credentials": 14,
+    "unverified_course_certificate_candidates": 1,
+    "active": 13,
+    "retiring": 1,
+    "always_free": 14,
+    "paid": 0,
+    "conditional": 0,
+    "unverified_price_in_included_credentials": 1,
+    "restricted_ads_professional_variants_excluded": 3,
+    "boundaries": "certz/GoogleSkillshop/INVENTORY.md",
+    "policy": "certz/GoogleSkillshop/POLICY.md"
+  },
+  "credentials": [
+    {
+      "id": "google-skillshop-advanced-omnichannel-candidate",
+      "name": "Advanced Omnichannel Certificate",
+      "provider": "Google Skillshop",
+      "credential_kind": "course_certificate",
+      "status": "unverified",
+      "architect_role": "Optional fulfillment/measurement learning candidate; 2022 source currentness uncertain, not an architecture recommendation.",
+      "roadmap": "certz/GoogleSkillshop/AdvancedOmnichannel/README.md",
+      "official_url": "https://skillshop.exceedlms.com/student/path/547898-advanced-omnichannel-certificate",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "basis": "Current assessment plus issuance fee unverified; free course access alone insufficient.",
+        "source_url": "https://support.google.com/skillshop/answer/7043087?hl=en",
+        "verified_on": "2026-12-13",
+        "tax_note": "No numeric fee or tax claim; current completion and issuance conditions unverified."
+      },
+      "free_status": "unverified",
+      "additional_costs": "Required modules/assessment publicly listed; training access is free. Separate current assessment/issuance charges and any partner conditions unverified; no mandatory paid membership/prior award identified.",
+      "waiver_summary": "No current public waiver verified. Do not apply Ads/GMP/GA-only free-badge policy to this Other Topics programme.",
+      "waiver_url": null,
+      "renewal_summary": "Validity, recertification, renewal fees and current completion availability unverified; Ads/GMP/GA one-year rule not assumed.",
+      "prerequisites_summary": "Account needed to launch/assess; public path does not settle partner/personal eligibility. Required introduction and five modules plus O2O Assessment.",
+      "assessment_summary": "O2O Assessment requires authentication; pass score, retake rules and current delivery unverified, no login attempted.",
+      "aliases_not_additional_awards": [
+        "Advanced Omnichannel (O2O) certificate"
+      ],
+      "objective_map_status": "Complete public seven-activity map retained; published 2022, Local Campaigns language flagged as not verified current operational guidance.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.exceedlms.com/student/path/547898-advanced-omnichannel-certificate",
+        "https://skillshop.exceedlms.com/student/path/547898/activity/941027",
+        "https://support.google.com/skillshop/answer/7043087?hl=en",
+        "https://support.google.com/skillshop/answer/6373437?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-ads-search",
+      "name": "Google Ads Search Certification (2026)",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional advertising specialization; transferable objective/signal judgment, not AI or cloud architecture certification.",
+      "roadmap": "certz/GoogleSkillshop/AdsSearch/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/18616/google-ads-search-certification-2026",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/18616?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory paid training, membership or prerequisite award identified. Optional campaign/product access can cost money and is not required here.",
+      "waiver_summary": "Standing-free foundational assessment/credential; no voucher or waiver needed. No separate current public waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; recertification eligibility starts 30 days before expiry. Pass assessment again; no separate current renewal charge identified, future terms may change.",
+      "prerequisites_summary": "Google Account/Skillshop for assessment; Ads experience recommended; no mandatory prior credential publicly stated.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes; failed/interrupted retry after one day, no pause; actual displayed rules prevail.",
+      "canonical_course_id": 18616,
+      "aliases_not_additional_awards": [
+        "Google Ads Search Certification",
+        "Older course 8692"
+      ],
+      "objective_map_status": "All public section/module titles mapped; internal lesson content and weighted blueprint not accessed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/18616/google-ads-search-certification-2026",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-ads-video",
+      "name": "Google Ads Video Certification (2026)",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional video advertising specialization; not restricted YouTube Certified or an AI engineering qualification.",
+      "roadmap": "certz/GoogleSkillshop/AdsVideo/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/18615/google-ads-video-certification-2026",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/18615?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory paid training, membership or prerequisite award identified. Optional production/media/product costs are separate and excluded.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no voucher or waiver needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; renewal eligibility starts 30 days before expiry. Pass again; no separate current renewal fee found, future policy may change.",
+      "prerequisites_summary": "Google Account/Skillshop for assessment; Ads experience recommended, no prior credential publicly mandatory.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes; one-day failed/interrupted retry wait, no pause.",
+      "canonical_course_id": 18615,
+      "aliases_not_additional_awards": [
+        "Google Ads Video Certification",
+        "Older course 7633"
+      ],
+      "objective_map_status": "All public section/module titles mapped; internal lesson content and weighted blueprint not accessed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/18615/google-ads-video-certification-2026",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-ads-display",
+      "name": "Google Ads Display Certification",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional marketing audience/measurement specialization, not an architecture credential.",
+      "roadmap": "certz/GoogleSkillshop/AdsDisplay/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/8696/google-ads-display-certification",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/8696?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training/membership/prior award identified; optional media and commercial product access excluded.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no voucher or waiver needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; renew by passing within allowed window starting 30 days before expiry; no separate current renewal charge found, future terms may change.",
+      "prerequisites_summary": "Google Account/Skillshop for assessment; Ads experience recommended; no formal prior credential publicly stated.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes; retry after one day if failed/interrupted, no pause.",
+      "canonical_course_id": 8696,
+      "aliases_not_additional_awards": [],
+      "objective_map_status": "All public titles mapped; stale-looking Performance Planner soon note flagged, present feature access not inferred.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/8696/google-ads-display-certification",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-ads-apps",
+      "name": "Google Ads Apps Certification",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional mobile advertising specialization; event/cohort concepts transferable, not app architecture or AdMob certification.",
+      "roadmap": "certz/GoogleSkillshop/AdsApps/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/17287/google-ads-apps-certification",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/17287?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training, membership or prior award identified. App development, optional tools and campaign spend are not credential fees and not required here.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no waiver/voucher needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; renewal window starts 30 days before expiration. Pass again, no separate current renewal fee found; future terms may change.",
+      "prerequisites_summary": "Google Account/Skillshop for assessment; Ads experience recommended, no mandatory prior credential publicly stated.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes; one-day failed/interrupted retry wait, no pause.",
+      "canonical_course_id": 17287,
+      "aliases_not_additional_awards": [],
+      "objective_map_status": "All public section/module titles mapped; SDK/integration demos not executed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/17287/google-ads-apps-certification",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-ads-measurement",
+      "name": "Google Ads Measurement Certification",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional advertising measurement specialization; transferable signal quality and causal reasoning, not AI engineering certification.",
+      "roadmap": "certz/GoogleSkillshop/AdsMeasurement/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/18539/google-ads-measurement-certification",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/18539?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory paid training/membership/prior award identified; optional commercial analytics and advertising spending excluded.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no voucher/waiver needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; permitted recertification begins 30 days before expiry. No separate current renewal charge found; future terms may change.",
+      "prerequisites_summary": "Account for assessment; Ads/Analytics familiarity recommended. Pre-survey unlocks optional training, not a prior certification.",
+      "assessment_summary": "Only passing assessment awards credential; optional lessons/surveys do not. Ads policy: 80%, 75 minutes, one-day failed/interrupted wait.",
+      "canonical_course_id": 18539,
+      "aliases_not_additional_awards": [
+        "Google Ads - Measurement",
+        "Google Ads – Measurement"
+      ],
+      "objective_map_status": "All public module titles mapped; pre/post-survey unlock rules recorded; lesson bodies unaccessed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/18539/google-ads-measurement-certification",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-shopping-ads",
+      "name": "AI-Powered Shopping ads Certification",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional retail advertising specialization, not AI-system design certification.",
+      "roadmap": "certz/GoogleSkillshop/ShoppingAds/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/9348/ai-powered-shopping-ads-certification",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/9348?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training/membership/prior award found. Inventory operations and advertising access/spend are separate and not required here.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no voucher/waiver needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; recertification window starts 30 days before expiry, pass again; no separate current renewal fee found, future terms may change.",
+      "prerequisites_summary": "Account for assessment; Ads experience recommended; no prior credential publicly mandatory. Merchant eligibility is separate from exam access.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes, failed/interrupted retry after one day, no pause.",
+      "canonical_course_id": 9348,
+      "aliases_not_additional_awards": [
+        "Shopping ads",
+        "Shopping Ads Certification"
+      ],
+      "objective_map_status": "All public section/module titles mapped; local feed checks not a complete Google policy or approval claim.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/9348/ai-powered-shopping-ads-certification",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-ads-creative",
+      "name": "Google Ads Creative Certification",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional cross-format advertising creative specialization, not AI engineering certification.",
+      "roadmap": "certz/GoogleSkillshop/AdsCreative/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/8992/google-ads-creative-certification",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/8992?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training/membership/prior award found. Optional media licensing, production and campaign spending excluded.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no voucher/waiver needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; renewal eligibility starts 30 days before expiry, pass again; no separate current renewal fee found, future policy may change.",
+      "prerequisites_summary": "Account for assessment; Ads experience recommended; no mandatory prior credential publicly stated.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes, one-day failed/interrupted wait, no pause.",
+      "canonical_course_id": 8992,
+      "aliases_not_additional_awards": [],
+      "objective_map_status": "All public titles mapped; no separately titled App module. Primary Google help supplements App goal/asset/lifecycle teaching with a distinct fictional worked brief, diagnostics and retry; internal lesson/weighted-blueprint detail remains partial/unaccessed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/8992/google-ads-creative-certification",
+        "https://support.google.com/google-ads/answer/6167158?hl=en",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-offline-sales",
+      "name": "Grow Offline Sales Certification",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional omnichannel advertising specialization; useful reconciliation concepts, not architecture qualification.",
+      "roadmap": "certz/GoogleSkillshop/OfflineSales/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/8542/grow-offline-sales-certification",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/8542?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory paid training/membership/prior award identified. Optional store/inventory integration and ad spending are separate; product eligibility not granted by free assessment.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no voucher/waiver needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; window begins 30 days before expiry, pass again; no separate current renewal charge found, future terms may change.",
+      "prerequisites_summary": "Account to assess; Ads experience recommended, no prior credential mandatory in public overview. Store measurement has separate product eligibility.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes, failed/interrupted retry after one day, no pause.",
+      "canonical_course_id": 8542,
+      "aliases_not_additional_awards": [],
+      "objective_map_status": "All public section/module titles mapped; no store campaign or eligibility test performed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/8542/grow-offline-sales-certification",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-ai-performance-ads",
+      "name": "AI-Powered Performance Ads Certification",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional advertising automation specialization, explicitly not model development or cloud/AI architecture certification.",
+      "roadmap": "certz/GoogleSkillshop/AIPerformanceAds/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/8510/ai-powered-performance-ads-certification",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public foundational assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/8510?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training/membership/prior award found. Optional campaign/media and enterprise access costs excluded.",
+      "waiver_summary": "Standing-free foundational assessment and issuance; no voucher/waiver needed. No separate current waiver verified or necessary.",
+      "waiver_url": null,
+      "renewal_summary": "Normally one year; permitted recertification starts 30 days before expiry. No separate current renewal charge found, future policy may change.",
+      "prerequisites_summary": "Account for assessment; Ads experience recommended; no mandatory prior credential publicly stated.",
+      "assessment_summary": "Ads policy: 80%, 75 minutes, one-day failed/interrupted wait, no pause.",
+      "canonical_course_id": 8510,
+      "aliases_not_additional_awards": [],
+      "objective_map_status": "All public section/module titles mapped; no campaign, paid lab or AI-system implementation.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/8510/ai-powered-performance-ads-certification",
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/14746215?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-analytics",
+      "name": "Google Analytics Certification (2026)",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional measurement specialization; event modeling, permissions and data-quality reasoning transferable, not architecture certification.",
+      "roadmap": "certz/GoogleSkillshop/GoogleAnalytics/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/18609/google-analytics-certification-2026",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public certification assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/18609?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory paid training, membership or prior award identified. Optional Analytics 360, warehouse usage and commercial integrations may cost money; not required here.",
+      "waiver_summary": "Current public zero assessment plus issuance/no-badge-fee policies, not free-training inference. No voucher/waiver needed; no separate current waiver verified.",
+      "waiver_url": null,
+      "renewal_summary": "Default one year unless certificate differs; recertification eligibility starts 30 days before expiry. No separate current renewal fee identified; future policy may change.",
+      "prerequisites_summary": "Google Account/Skillshop for assessment; no mandatory prior award publicly stated. No paid property or warehouse prerequisite identified.",
+      "assessment_summary": "Pass score, exact timed-exam duration/question count and failed-attempt waiting period unverified; Ads rules not assumed.",
+      "canonical_course_id": 18609,
+      "aliases_not_additional_awards": [
+        "Google Analytics Certification",
+        "GA4 certification",
+        "Older official-help link 14810"
+      ],
+      "objective_map_status": "All public module titles across four recommended sections and assessment mapped; lesson bodies/weighted exam blueprint unaccessed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/18609/google-analytics-certification-2026",
+        "https://support.google.com/analytics/answer/11080067?hl=en",
+        "https://support.google.com/analytics/answer/15440208?hl=en",
+        "https://support.google.com/analytics/answer/15068052?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-display-video-360",
+      "name": "Display & Video 360 Certification (2026)",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional enterprise media-buying specialization, not AI/cloud architecture qualification; real product experience recommended.",
+      "roadmap": "certz/GoogleSkillshop/DisplayVideo360/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/18611/display-video-360-certification-2026",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public certification assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/18611?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training/membership/prior award found. Commercial DV360/inventory/media access separate and not acquired; paper work does not replace experience.",
+      "waiver_summary": "Public zero assessment plus certification-issuance/no-badge-fee policies; no voucher/waiver needed. No separate current waiver verified.",
+      "waiver_url": null,
+      "renewal_summary": "Default one year unless certificate differs; window starts 30 days before expiry. No separate current renewal charge identified; future terms may change.",
+      "prerequisites_summary": "Account to assess; Google strongly recommends real-world direct product experience and does not recommend exam without it. No mandatory prior award publicly stated.",
+      "assessment_summary": "50 multiple-choice questions, 75 minutes stated publicly. Pass percentage and failed-attempt wait unverified.",
+      "canonical_course_id": 18611,
+      "aliases_not_additional_awards": [
+        "Display & Video 360 Certification",
+        "DV360 certification"
+      ],
+      "objective_map_status": "All public section/module titles mapped; operational product/lesson/exam access not performed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/18611/display-video-360-certification-2026",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-search-ads-360",
+      "name": "Search Ads 360 Certification (2026)",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional enterprise cross-engine advertising specialization, not architecture qualification; no recommendation to acquire product access.",
+      "roadmap": "certz/GoogleSkillshop/SearchAds360/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/18610/search-ads-360-certification-2026",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public certification assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/18610?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training/membership/prior award found. SA360/engine commercial access, media spend and integrations separate and excluded.",
+      "waiver_summary": "Public zero assessment plus certification-issuance/no-badge-fee policies; no voucher/waiver needed. No separate current waiver verified.",
+      "waiver_url": null,
+      "renewal_summary": "Default one year unless certificate differs; recertification window starts 30 days before expiry. No separate current renewal fee identified, future terms may change.",
+      "prerequisites_summary": "Account to assess; real-world direct product experience strongly recommended, exam not recommended without it. No mandatory prior award publicly stated.",
+      "assessment_summary": "50 multiple-choice questions, 75 minutes stated publicly. Pass percentage and failed-attempt wait unverified; Ads rules not generalized.",
+      "canonical_course_id": 18610,
+      "aliases_not_additional_awards": [
+        "Search Ads 360 Certification",
+        "SA360 certification"
+      ],
+      "objective_map_status": "All public section/module titles mapped; live engine work and lesson/exam access not performed.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/18610/search-ads-360-certification-2026",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-campaign-manager-360",
+      "name": "Campaign manager 360 Certification (2026)",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "active",
+      "architect_role": "Optional enterprise ad-operations/measurement specialization, not cloud or AI architecture certification.",
+      "roadmap": "certz/GoogleSkillshop/CampaignManager360/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/18608/campaign-manager-360-certification-2026",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Current public certification assessment and issued certificate/badge; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/18608?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No compulsory paid training/membership/prior award found. Commercial platform/ad-serving/media costs separate and excluded; no paid access acquired.",
+      "waiver_summary": "Public zero assessment plus certification-issuance/no-badge-fee policies; no voucher/waiver needed. No separate current waiver verified.",
+      "waiver_url": null,
+      "renewal_summary": "Default one year unless certificate differs; recertification eligibility starts 30 days before expiry. No separate current renewal fee found; future terms may change.",
+      "prerequisites_summary": "Account to assess; Google strongly recommends real-world direct product experience, not supplied by paper exercises. No mandatory prior award publicly stated.",
+      "assessment_summary": "50 multiple-choice questions, 75 minutes stated publicly. Pass percentage and failed-attempt wait unverified.",
+      "canonical_course_id": 18608,
+      "aliases_not_additional_awards": [
+        "Campaign Manager 360 Certification",
+        "CM360 certification"
+      ],
+      "objective_map_status": "All public titles mapped; separately titled Data Manager/VAST/VPAID modules not exposed. Primary Google help supplements field/permission/single-import-path and video compatibility/testing instruction with fictional worked fixtures/retries. Internal lesson/weighted-blueprint detail remains partial/unaccessed; no live integration.",
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/18608/campaign-manager-360-certification-2026",
+        "https://support.google.com/campaignmanager/answer/16665033?hl=en",
+        "https://support.google.com/campaignmanager/answer/16413123?hl=en",
+        "https://support.google.com/campaignmanager/answer/3311603?hl=en",
+        "https://support.google.com/campaignmanager/answer/4348135?hl=en",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en"
+      ]
+    },
+    {
+      "id": "google-skillshop-conversion-optimization",
+      "name": "Conversion Optimization Certification Exam (Available through December 2026)",
+      "provider": "Google Skillshop",
+      "credential_kind": "knowledge_certificate",
+      "status": "retiring",
+      "architect_role": "Optional mobile UX/CRO knowledge; time-limited availability, not a recommendation to rush or collect an advertising credential.",
+      "roadmap": "certz/GoogleSkillshop/ConversionOptimization/README.md",
+      "official_url": "https://skillshop.docebosaas.com/learn/courses/8855/conversion-optimization-certification-exam-available-through-december-2026",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "Currently listed public assessment and issued certificate/badge through stated December 2026 availability; zero is currency-neutral no-fee representation.",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/8855?get_all_sessions=1",
+        "verified_on": "2026-12-13",
+        "tax_note": "No mandatory fee identified; India paid checkout/tax treatment not tested."
+      },
+      "free_status": "always_free",
+      "additional_costs": "No mandatory paid training/membership/prior award identified. Optional experimentation/commercial tooling excluded; Optimize/Optimize 360 are retired products, not prerequisites.",
+      "waiver_summary": "Current public zero assessment plus issuance/no-badge-fee policy; not a temporary voucher. Availability is time-limited, no successor or extension verified.",
+      "waiver_url": null,
+      "renewal_summary": "Default one year unless issued certificate differs; usual 30-day pre-expiry eligibility. Post-December 2026 exam/renewal availability and fees unverified; no promise of renewal.",
+      "prerequisites_summary": "Account to assess; mobile acquisition/UX and hands-on familiarity recommended in overview; no mandatory prior credential publicly stated.",
+      "assessment_summary": "Pass percentage, actual timed-exam duration/question count and failure-retake delay unverified. Catalogue 1h15m label not treated as timed-exam policy.",
+      "canonical_course_id": 8855,
+      "aliases_not_additional_awards": [
+        "Google Ads Drive Growth with Mobile Certification",
+        "Conversion Optimization Certification Exam"
+      ],
+      "objective_map_status": "All public module titles and six outcome bullets mapped; internal lesson/exam content not accessed.",
+      "availability_limit": "Official title: available through December 2026; exact cutoff/time zone and successor unverified.",
+      "availability_check": {
+        "checked_at": "2026-12-13T01:03:31.797422+05:30",
+        "source_url": "https://skillshop.docebosaas.com/learn/v1/courses/8855?get_all_sessions=1",
+        "is_published": true,
+        "is_self_enrollment_available": true,
+        "exam_activity_listed": true,
+        "live_exam_delivery_tested": false,
+        "scope": "Unauthenticated public metadata only; overview HTML returned Loading shell. Null end-date fields do not extend the title's December 2026 limit."
+      },
+      "verified_on": "2026-12-13",
+      "source_urls": [
+        "https://skillshop.docebosaas.com/learn/courses/8855/conversion-optimization-certification-exam-available-through-december-2026",
+        "https://support.google.com/skillshop/answer/14744470?hl=en",
+        "https://support.google.com/skillshop/answer/14739507?hl=en",
+        "https://support.google.com/analytics/answer/12979939?hl=en"
+      ]
+    }
+  ]
+}

@@ -24,14 +24,15 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
-      - run: python -m pip install -r tools/requirements-site.txt
-      - run: python -m unittest discover -s tests -v
-      - run: python tools/prepare_badges.py --check
-      - run: python tools/build_roadmap_flows.py --check
-      - run: python tools/build_site.py --ref "${{ github.sha }}"
+      - run: python -m pip install -r site/tools/requirements-site.txt
+      - run: python -m unittest discover -s site/tests -v
+      - run: python site/tools/build_catalog.py --check
+      - run: python site/tools/prepare_badges.py --check
+      - run: python site/tools/build_roadmap_flows.py --check
+      - run: python site/tools/build_site.py --ref "${{ github.sha }}"
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
-          path: _site
+          path: site/_site
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: build

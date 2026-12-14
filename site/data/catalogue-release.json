@@ -1,0 +1,63 @@
+{
+  "research_date": "2026-12-13",
+  "manifests": [
+    "certz/Azure/catalogue.json",
+    "certz/Anthropic/catalogue.json",
+    "certz/HuggingFace/catalogue.json",
+    "certz/IBM/catalogue.json",
+    "certz/Neo4j/catalogue.json",
+    "certz/Redis/catalogue.json",
+    "certz/Cisco/catalogue.json",
+    "certz/OpenAI/catalogue.json",
+    "certz/FreeLearning/catalogue.json",
+    "certz/LinuxFoundation/catalogue.json",
+    "certz/HashiCorp/catalogue.json",
+    "certz/Architecture/catalogue.json",
+    "certz/Security/catalogue.json",
+    "certz/FinOps/catalogue.json",
+    "certz/AWS/catalogue.json",
+    "certz/GoogleCloud/catalogue.json",
+    "certz/Oracle/catalogue.json",
+    "certz/Databricks/catalogue.json",
+    "certz/Snowflake/catalogue.json",
+    "certz/MongoDB/catalogue.json",
+    "certz/NVIDIA/catalogue.json",
+    "certz/GitHub/catalogue.json",
+    "certz/RedHat/catalogue.json",
+    "certz/CompTIA/catalogue.json",
+    "certz/Confluent/catalogue.json",
+    "certz/2027/catalogue.json",
+    "certz/GoogleCareer/catalogue.json",
+    "certz/GoogleEducation/catalogue.json",
+    "certz/GoogleDevelopers/catalogue.json",
+    "certz/GoogleSkills/catalogue.json",
+    "certz/GoogleSkillshop/catalogue.json"
+  ],
+  "deferred_credentials": [
+    {
+      "id": "oracle-oci-data-science-professional",
+      "reason": "Partial teaching guide: current exam-label linkage for OCI Open Data Service remains unverified; repository and cluster examples do not close this objective."
+    },
+    {
+      "id": "confluent-certified-developer-kafka",
+      "reason": "Partial Kafka skills guide: current detailed official exam blueprint was unreadable; no complete exam-domain/subskill mapping clearance."
+    },
+    {
+      "id": "confluent-certified-administrator-kafka",
+      "reason": "Partial Kafka skills guide: current detailed official exam blueprint was unreadable; no complete exam-domain/subskill mapping clearance."
+    },
+    {
+      "id": "google-cloud-associate-google-workspace-administrator",
+      "reason": "Partial public objective map: source-truncated section6.3 prevents complete subordinate-objective verification; not evidence that the credential is retired."
+    },
+    {
+      "id": "google-cloud-engineering-certificate",
+      "reason": "Partial institutional programme guide: current-cohort module and assessment mapping remains unverified; generic activities do not establish that cohort's award requirements."
+    },
+    {
+      "id": "google-skillshop-advanced-omnichannel-candidate",
+      "reason": "Unverified award candidate: current individual credential, fees and eligibility are not established; excluded from reviewed-current and FREE counts."
+    }
+  ],
+  "note": "Only independently reviewed provider batches are released here. The Azure manifest preserves the original five folders and explicitly identifies their historical/current transitions. In-flight author drafts are not catalogue releases."
+}

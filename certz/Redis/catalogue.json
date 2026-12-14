@@ -1,0 +1,37 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Redis — public, genuinely issued credentials relevant to cloud/AI architecture; free-first",
+  "limitations": "One currently supported free University course certificate. Redis Developer Certification is deprecated; it is not an active free professional-certification recommendation. Public-source research only; no learner account, assessment, exam, paid lab or issuance transaction was executed. No-fee amounts are currency-neutral zero, encoded as USD for shared-catalogue compatibility only; not a sourced foreign-currency price or India checkout quote. This author performed no INR calculations.",
+  "credentials": [
+    {
+      "id": "redis-getstarted",
+      "name": "Get Started with Redis",
+      "provider": "Redis",
+      "credential_kind": "course_certificate",
+      "status": "active",
+      "architect_role": "Core data-platform foundation: choose data structures and cache behavior for low-latency AI/cloud services.",
+      "roadmap": "certz/Redis/GetStarted/README.md",
+      "official_url": "https://redis.io/tutorials/university/",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "No-fee assessment and issued award; zero normalized to USD for catalogue compatibility, not a geographic price quote; excludes runtime/product spend",
+        "source_url": "https://redis.io/tutorials/university/",
+        "verified_on": "2026-12-12",
+        "tax_note": "Zero is currency-neutral and encoded as USD only for shared-catalogue compatibility; no foreign-price quote, India checkout, tax treatment or conversion is asserted"
+      },
+      "free_status": "always_free",
+      "additional_costs": "Redis explicitly says all University courses and learning paths are completely free, with certificates for required assessments. Account signup is required. Redis Cloud/Software products, hosting and optional lab resources are separate; no paid deployment is required by the read certificate rule.",
+      "waiver_summary": "Standing free award, not a voucher. No temporary waiver is needed for assessment/issuance.",
+      "waiver_url": null,
+      "renewal_summary": "No expiry or compulsory renewal fee was stated on the inspected public award page. This is not a promise of lifetime validity.",
+      "prerequisites_summary": "No formal prerequisite credential is stated on the public University page. A key names a stored value; a data structure defines how values are organized and operated on; a cache is a faster reusable copy, not automatically the authoritative record.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://redis.io/tutorials/university/",
+        "https://university.redis.io/learningpath/14q8m6gilfwltm",
+        "https://redis.io/docs/latest/develop/data-types/"
+      ]
+    }
+  ]
+}

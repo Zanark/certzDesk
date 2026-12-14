@@ -1,0 +1,163 @@
+{
+  "research_date": "2026-12-12",
+  "scope": "Five active GitHub professional credentials, current Microsoft Learn blueprints and policy transition",
+  "limitations": [
+    "All five official page HTML bodies use pricing type GH. The public Learn JSON publishes INR 3691 per attempt proctored in India, not based on candidate nationality; US-proctored comparator USD 99. Final checkout/tax inclusion remain unverified.",
+    "Student Foundations voucher supply, personal eligibility and code expiry were not tested.",
+    "Product links are further reading; the credential pages and complete visible study-guide bodies were inspected.",
+    "No accounts, paid features, installations or labs were used."
+  ],
+  "credentials": [
+    {
+      "id": "github-foundations",
+      "name": "GitHub Foundations",
+      "provider": "GitHub",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Foundational: traceable collaborative change and platform vocabulary for cloud/AI delivery",
+      "roadmap": "certz/GitHub/Foundations/README.md",
+      "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/",
+      "price": {
+        "amount": 3691,
+        "currency": "INR",
+        "basis": "one GH-900 exam attempt proctored in India, irrespective of nationality; official GH/IN tariff, not a currency conversion",
+        "source_url": "https://learn.microsoft.com/en-us/credentials/exam-pricing.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "Official country/region pricing; India checkout and tax treatment not verified"
+      },
+      "free_status": "conditional",
+      "additional_costs": "No mandatory training, membership or prerequisite credential stated. Retakes and optional practice compute are separate.",
+      "waiver_summary": "Verified GitHub Education students may request a Foundations exam voucher via the Pack while supplies last. No universal expiry is stated publicly; personal availability/code expiry must be checked. Not always free.",
+      "waiver_url": "https://education.github.com/experiences/foundations_certificate",
+      "renewal_summary": "Current credential page explicitly states Foundations does not require renewal.",
+      "prerequisites_summary": "No prerequisite credential listed; basic GitHub experience recommended.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+        "https://education.github.com/experiences/foundations_certificate",
+        "https://learn.microsoft.com/en-us/credentials/exam-pricing.json"
+      ]
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "provider": "GitHub",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Core delivery: workflow trust, repeatable builds, provenance and release gates",
+      "roadmap": "certz/GitHub/Actions/README.md",
+      "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/",
+      "price": {
+        "amount": 3691,
+        "currency": "INR",
+        "basis": "one GH-200 exam attempt proctored in India, irrespective of nationality; official GH/IN tariff, not a currency conversion",
+        "source_url": "https://learn.microsoft.com/en-us/credentials/exam-pricing.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "India checkout and taxes not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory training, membership or earlier credential stated. Retakes and optional Actions/runner/artifact usage are separate.",
+      "waiver_summary": "No current public initial-exam waiver verified. Free learning and renewal do not waive the initial exam.",
+      "waiver_url": null,
+      "renewal_summary": "Current page provides free Microsoft Learn renewal in six months before expiry; study guide describes annual role/specialty renewal. Check actual profile for transition-specific expiry.",
+      "prerequisites_summary": "No prerequisite certification listed; intermediate Actions, repositories and CI/CD experience recommended.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/github-actions/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200",
+        "https://learn.microsoft.com/en-us/credentials/exam-pricing.json"
+      ]
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "provider": "GitHub",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "AI-enabling specialist: responsible AI-assisted engineering, validation and privacy",
+      "roadmap": "certz/GitHub/Copilot/README.md",
+      "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+      "price": {
+        "amount": 3691,
+        "currency": "INR",
+        "basis": "one GH-300 exam attempt proctored in India, irrespective of nationality; official GH/IN tariff, not a currency conversion",
+        "source_url": "https://learn.microsoft.com/en-us/credentials/exam-pricing.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "India checkout and taxes not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory training, membership or paid Copilot plan stated for the exam. Retakes and optional subscription/usage are separate.",
+      "waiver_summary": "No current public initial-exam waiver verified; software free-tier/student benefits are not exam vouchers.",
+      "waiver_url": null,
+      "renewal_summary": "Free Microsoft Learn renewal during six months before expiry; guide describes annual role/specialty policy. Actual profile governs migrated expiry.",
+      "prerequisites_summary": "No prerequisite credential listed; GitHub fundamentals and experience in a programming language recommended.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300",
+        "https://learn.microsoft.com/en-us/credentials/exam-pricing.json"
+      ]
+    },
+    {
+      "id": "github-administration",
+      "name": "GitHub Administration",
+      "provider": "GitHub",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Specialist: enterprise identity, governance, runner and consumption boundaries",
+      "roadmap": "certz/GitHub/Administration/README.md",
+      "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/",
+      "price": {
+        "amount": 3691,
+        "currency": "INR",
+        "basis": "one GH-100 exam attempt proctored in India, irrespective of nationality; official GH/IN tariff, not a currency conversion",
+        "source_url": "https://learn.microsoft.com/en-us/credentials/exam-pricing.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "India checkout and taxes not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory course, membership or Enterprise subscription stated for exam eligibility. Retakes and optional enterprise labs/licenses are separate.",
+      "waiver_summary": "No current public initial-exam waiver verified.",
+      "waiver_url": null,
+      "renewal_summary": "Free Microsoft Learn renewal in six months before expiry; study guide describes annual role/specialty policy. Consult actual profile during migration.",
+      "prerequisites_summary": "No prerequisite certification listed; Enterprise Cloud/Server, identity, Actions and secure-development experience recommended.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/github-administration/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100",
+        "https://learn.microsoft.com/en-us/credentials/exam-pricing.json"
+      ]
+    },
+    {
+      "id": "github-advanced-security",
+      "name": "GitHub Advanced Security",
+      "provider": "GitHub",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Specialist: software supply-chain prevention, alert remediation and security-suite governance",
+      "roadmap": "certz/GitHub/AdvancedSecurity/README.md",
+      "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/",
+      "price": {
+        "amount": 3691,
+        "currency": "INR",
+        "basis": "one GH-500 exam attempt proctored in India, irrespective of nationality; official GH/IN tariff, not a currency conversion",
+        "source_url": "https://learn.microsoft.com/en-us/credentials/exam-pricing.json",
+        "verified_on": "2026-12-12",
+        "tax_note": "India checkout and taxes not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "No mandatory course, membership or commercial suite subscription stated for exam eligibility. Retakes and optional licensed private-repository practice are separate.",
+      "waiver_summary": "No current public initial-exam waiver verified. Free public-repository features and training do not waive certification fees.",
+      "waiver_url": null,
+      "renewal_summary": "Free Microsoft Learn renewal during six months before expiry; guide describes annual role/specialty policy. Check actual credential profile for transition-specific expiry.",
+      "prerequisites_summary": "No prerequisite certification listed; practical GitHub, CI/CD and secure-development knowledge recommended.",
+      "verified_on": "2026-12-12",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500",
+        "https://learn.microsoft.com/en-us/credentials/exam-pricing.json"
+      ]
+    }
+  ]
+}
