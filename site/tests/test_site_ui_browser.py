@@ -562,6 +562,8 @@ class SiteUIBrowserTests(unittest.TestCase):
                     for number in range(12):
                         page.wait_for_function("()=>document.querySelector('#tour-position')?.textContent.startsWith('%02d')" %
                                                (number + 1))
+                        # The counter updates before the queued positioning frame is painted.
+                        page.evaluate("()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
                         panel = page.locator(".tour-panel")
                         bounds = panel.bounding_box()
                         self.assertGreaterEqual(bounds["x"], 11)

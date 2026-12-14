@@ -29,8 +29,8 @@ Completion evidence:
 - All 968 prior release files accounted for; 194 complete credential records
   and all four frozen edition blobs preserved. Initial whole-source audit:
   645 Markdown files, 3,360 relative links and no missing destination.
-- All 79 full-suite tests passed, including real isolated Edge interactions.
-  Three additional PDF source-link relocation tests passed.
+- All 82 full-suite tests passed, including real isolated Edge interactions
+  and three additional PDF source-link relocation regressions.
 - All 868 previous public paths and 9,185 old anchors retained; immutable
   assets unchanged. Current PDF copy repairs 20 repository URLs with all
   14 pages pixel-identical, leaving the original edition untouched.

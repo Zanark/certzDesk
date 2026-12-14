@@ -27,8 +27,13 @@ edition HTML/PDF/manifests remain unchanged. The new copy adds one public route;
 historical repository-main URLs embedded in the preserved archival PDF retain
 their original path spelling rather than being represented as updated links.
 
-Final committed qualification and publication are pending at this checkpoint.
+The final complete 82-test suite passed. Publication is pending at this checkpoint.
 These checks do not establish human acceptance or exhaustive issuer research.
+One subsequent 82-test run passed 81 but read a tutorial panel before its
+queued positioning frame (x=0). An unchanged focused replay passed. The
+browser check now explicitly awaits the painted frame; all original
+11px viewport-bound assertions remain, with no runtime/UI changes.
+The complete 82-test rerun passed with that synchronization.
 
 ## December 15 provider-specific case correction
 

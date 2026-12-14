@@ -39,6 +39,15 @@ only link annotations, with every one of its 14 pages compared pixel-for-pixel
 against the original. It is not a fresh research edition or a resumed book
 production project.
 
+A later full run exposed a browser-check race: the tutorial counter updates
+before its queued positioning frame. Reading the panel immediately could
+measure an unpainted position at zero; an unchanged focused replay passed.
+The check now awaits the painted frame before measuring, retaining every
+viewport-bound assertion. No tutorial behavior or tolerance was changed.
+The final complete 82-test rerun passed, including the actual whole application
+in isolated Edge. Publishing remains a separate step, not an inference from
+the green local run.
+
 ## 2026-12-15 - Different cases, not different carpet
 
 The next correction was specific: the lining still looked like carpet, an
