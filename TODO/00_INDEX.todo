@@ -26,6 +26,9 @@ Acceptance criteria:
 - Each finite workstream links its repository issue and one actual Project item.
 - The Project uses its real existing Status options, not guessed field values.
 - Books and journal-PDF production stay deferred until the owner requests them.
+- Historical paths in completed workstream logs reflect their source cutoff.
+  Current provider/research sources are under certz; old tools/tests/data/docs
+  paths are now under site. Use site/README.md for current build commands.
 
 Completion evidence:
 - Actual implementation/review/publication evidence belongs in each workstream.

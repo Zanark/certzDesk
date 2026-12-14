@@ -26,7 +26,15 @@ Acceptance criteria:
 - Authorized release is verified at the exact deployed commit.
 
 Completion evidence:
-- Pending implementation and actual checks; no publication claim yet.
+- All 968 prior release files accounted for; 194 complete credential records
+  and all four frozen edition blobs preserved. Initial whole-source audit:
+  645 Markdown files, 3,360 relative links and no missing destination.
+- All 79 full-suite tests passed, including real isolated Edge interactions.
+  Three additional PDF source-link relocation tests passed.
+- All 868 previous public paths and 9,185 old anchors retained; immutable
+  assets unchanged. Current PDF copy repairs 20 repository URLs with all
+  14 pages pixel-identical, leaving the original edition untouched.
+- Final committed build, publication, public browsing and byte checks pending.
 
 Completion log:
 - 2026-12-15: Owner requested repository reorganization and comprehensive path checks.

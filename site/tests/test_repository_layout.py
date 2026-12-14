@@ -97,7 +97,10 @@ class RepositoryLayoutTests(unittest.TestCase):
     def test_frozen_editions_and_their_historical_receipts_are_unchanged(self):
         for name in ("report.html", "report.pdf", "manifest.json", "review.json"):
             old_path = f"2027/editions/2026-12-12/{name}"
-            self.assertEqual((ROOT / "certz" / old_path).read_bytes(), original(old_path), name)
+            # Publication reads Git blobs, not Windows checkout line endings.
+            committed = subprocess.check_output(
+                ["git", "-C", str(ROOT), "show", f"HEAD:certz/{old_path}"])
+            self.assertEqual(committed, original(old_path), name)
 
 
 if __name__ == "__main__":

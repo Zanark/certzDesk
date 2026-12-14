@@ -24,6 +24,21 @@ unchanged; publication resolves their destinations through the original
 route map instead of editing the frozen document. Validation and release
 qualification for this migration are recorded separately in the review log.
 
+The first full Windows run exposed three incorrect test expectations, not
+three application defects: two still confused physical and public frozen
+paths, and one compared checkout CRLF with committed LF bytes. Those were
+corrected at the appropriate boundary. All 79 tests then passed, and a
+reconstruction of the actual previous release retained all 868 public paths
+and 9,185 fragment anchors.
+
+The PDF was a different trap. Its visible pages had not changed, but printing
+had turned 20 relative links into absolute GitHub-main URLs. A source folder
+move would strand those links even though the website's aliases worked.
+The original edition stays frozen. A separately named maintenance copy changes
+only link annotations, with every one of its 14 pages compared pixel-for-pixel
+against the original. It is not a fresh research edition or a resumed book
+production project.
+
 ## 2026-12-15 - Different cases, not different carpet
 
 The next correction was specific: the lining still looked like carpet, an

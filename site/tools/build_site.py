@@ -46,6 +46,7 @@ FROZEN_ASSETS = (
     "certz/2027/editions/2026-12-12/report.html",
     "certz/2027/editions/2026-12-12/report.pdf",
 )
+MAINTAINED_REFERENCES = ("certz/2027/report.pdf",)
 SITE_ASSETS = ("site.css", "studio.css", "collection.css", "typography.css", "brand.svg",
                "site.js", "collection.js", "tour.js", "favicon.svg")
 SOURCE_FILES = ("README.md", "ROADMAP.md", "SOURCES.md")
@@ -173,7 +174,7 @@ def publication_paths(snapshot, required, entries, partial):
             path = provider + "/" + name
             if path in snapshot.files:
                 documents.add(path)
-    frozen = {p for p in FROZEN_ASSETS if p in snapshot.files}
+    frozen = {p for p in FROZEN_ASSETS + MAINTAINED_REFERENCES if p in snapshot.files}
     downloads = {p for p in required if p.endswith(".json")}
     if "certz/Azure/INVENTORY.md" in snapshot.files:
         documents.add("certz/Azure/INVENTORY.md")

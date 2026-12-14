@@ -14,9 +14,16 @@ Acceptance criteria:
 - Private continuity, source dumps, tokens and personal learner data stay excluded.
 
 Completion evidence:
-- Existing publication/review story: docs/JOURNAL.md and docs/REVIEW.md.
+- Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-15: Repository migration moves credential/research sources to certz
+  and website tooling/data/tests/docs/output to site. Source/public namespaces
+  are separated, preserving achievement IDs, all 868 prior public paths and
+  9,185 HTML anchors. All79 tests and three focused PDF-link tests passed.
+  Original frozen artifacts are unchanged; a separate current PDF copy repairs
+  20 embedded GitHub-main destinations with14pixel-identical pages.
+  Final committed release and public verification are pending.
 - 2026-12-15: Provider-case correction adds recorded-only defaults, actual
   earned-set projection, eight glass mechanisms and individually constructed
   bodies. Azure is a ten-position fixed placard; glass is lightly frosted

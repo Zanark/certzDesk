@@ -334,7 +334,7 @@ class WebsiteTests(unittest.TestCase):
         for path in site.FROZEN_ASSETS:
             self.assertEqual((self.fixture / "site" / "_site" / site.published_source_path(path)).read_bytes(),
                              (self.fixture / Path(path)).read_bytes())
-        alias = self.text("certz/Example/free/README.md/index.html")
+        alias = self.text("Example/free/README.md/index.html")
         self.assertIn("Continue to the readable guide", alias)
         self.assertIn("read/Example/free/README.html", alias)
         self.assertIn("read/README.html", self.text("README.md/index.html"))
@@ -551,7 +551,7 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
                 if url.fragment and target in indexes:
                     self.assertIn(unquote(url.fragment), indexes[target].ids, (path, href))
         for path in frozen:
-            self.assertEqual((output / Path(path)).read_bytes(), snapshot.read(path))
+            self.assertEqual((output / site.published_source_path(path)).read_bytes(), snapshot.read(path))
         browser_spec = importlib.util.spec_from_file_location(
             "badge_full_app_browser", ROOT / "site" / "tests" / "test_badge_browser.py")
         browser = importlib.util.module_from_spec(browser_spec)

@@ -16,6 +16,14 @@ namespace, including links to the repository-root README. Neither frozen bytes
 nor historical hash manifests are rewritten. Exact credential IDs, collection
 storage schema and storage keys are independent of these folder names.
 
+The current 2027 PDF download is a separate link-maintenance copy at
+`certz\2027\report.pdf` (public `2027/report.pdf`). Its 14 pages are
+pixel-identical to the frozen edition; only 20 repository-link annotations
+changed. This is not a new research edition. With the existing report
+dependencies installed, `python site\tools\repair_report_links.py --check`
+verifies its text, page pixels, outline, link geometry and current destinations.
+Omit `--check` to regenerate the copy without touching the original.
+
 ## Build from the repository root
 
 The site publishes a **committed snapshot**, not the current working tree.
@@ -65,8 +73,9 @@ proved by generator tests.
   navigation trios, and the explicit `PUBLIC_DOCS` list in the generator.
 - Show deferred guides on a separate **partial / not reviewed** shelf, excluded
   from reviewed and FREE counts and enhanced filters.
-- Expose only selected public JSON reference files, local site CSS/JS and the
-  explicitly listed frozen 2027 HTML/PDF. Frozen files are copied byte-for-byte,
+- Expose only selected public JSON reference files, local site CSS/JS, the
+  explicitly listed frozen 2027 HTML/PDF and the link-maintained PDF copy.
+  Frozen files are copied byte-for-byte,
   never rendered again. Their original edition styling remains intact. Its
   original relative Markdown links use directory aliases with native HTML
   redirects and ordinary fallback links to the readable site pages.

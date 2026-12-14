@@ -1,5 +1,35 @@
 # Roadmap review record
 
+## December 15 repository-layout qualification
+
+Credential and research sources now live under `certz`; website implementation,
+metadata, tests, documentation and ignored output live under `site`. Source
+location is explicitly independent of public URLs, provider identity and saved
+achievement IDs. CI uses the relocated tools/tests and `site/_site` artifact.
+
+The source audit preserves all 968 prior-release files, all 194 complete
+credential records and all four original frozen-edition blobs. It resolves
+3,360 source Markdown links across 645 files without missing destinations.
+All 79 existing/migration tests passed, including actual isolated Edge,
+desktop/mobile layouts, no-JavaScript reading and protected achievement storage.
+Three focused PDF-relocation regressions subsequently passed.
+
+A private reconstruction reproduced the exact bytes of all 868 previously
+verified public files. The migrated build retains every old route and all
+9,185 existing anchors across 653 HTML pages; immutable artwork/assets and
+original frozen outputs are unchanged.
+
+A deeper PDF inspection found 20 absolute repository-main links that relative
+HTML alias checks cannot cover. The current download therefore uses a separate
+link-maintained copy at `2027/report.pdf`; all 14 pages are pixel-identical,
+with unchanged text, outline, link count/geometry and research cutoff. Original
+edition HTML/PDF/manifests remain unchanged. The new copy adds one public route;
+historical repository-main URLs embedded in the preserved archival PDF retain
+their original path spelling rather than being represented as updated links.
+
+Final committed qualification and publication are pending at this checkpoint.
+These checks do not establish human acceptance or exhaustive issuer research.
+
 ## December 15 provider-specific case correction
 
 The actual isolated Edge scene passed at 1280 dark, 390 light and 320 dark:

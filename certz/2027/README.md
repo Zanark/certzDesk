@@ -21,8 +21,13 @@ add another credential only when a project or target role needs it.
 
 The report explains the conditional priorities and cost boundaries. For a
 designed edition, open the [offline HTML reader](editions/2026-12-12/report.html)
-or [PDF report](editions/2026-12-12/report.pdf). Source and exact edition review
-state are recorded in the [production contract](PRODUCTION.md).
+or [PDF report with current source links](report.pdf). The PDF is a link-maintenance
+copy: all 14 pages remain pixel-identical, with the original December 12 research
+cutoff. Its 20 repository links now reach the reorganized source folders.
+The [original frozen PDF](editions/2026-12-12/report.pdf) remains unchanged;
+its embedded repository-main links retain the historical folder names.
+Source and exact edition review state are recorded in the
+[production contract](PRODUCTION.md).
 
 ## What this edition does differently
 
