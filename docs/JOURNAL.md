@@ -37,6 +37,14 @@ cases extending below their stage. Their geometry was corrected rather than
 relaxing the frame assertions. Qualification and public delivery are recorded
 separately in workstream 13.
 
+The final source passed all 75 tests, then the exact Pages run published it.
+The public browser confirmed the recorded-first view, the fixed Azure placard,
+all twenty-six forms and eight mechanics, and the unchanged storage boundary.
+All 868 public files matched the committed build, including the unused archival
+image that had previously arrived empty. That recovery closes the delivery
+exception, but it does not explain the hosting fault or mean the owner has
+approved the new aesthetics.
+
 ## 2026-12-14 - A tray was not a case
 
 The owner looked at the published badge page and said the flat view was boring.

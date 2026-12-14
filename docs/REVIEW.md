@@ -18,9 +18,19 @@ the frame assertions. One local run recorded a refused asset request; no
 application root cause is asserted. The isolated preview listener now has a
 bounded 64-request queue and retains strict request-error reporting.
 
-This records focused source qualification, not human aesthetic acceptance.
-The frozen full-suite gate and exact publication readback follow separately.
-The earlier unused archival-file hosting exception remains tracked below.
+Frozen feature `d4924a65134febeb64f06223c1dd9f0faf095221`, tree
+`570a37a96cf5c120c619eaa1b1818a0142247eae`, passed all 75 tests, strict
+168-asset validation and 194 fresh flows. Exact Pages 49390343783 succeeded.
+Actual public Edge 159 passed 1440/390/320, all 26 case forms/eight mechanisms,
+fixed Azure glazing, frosted glass/faint marks, physical pin navigation,
+188 displayed images/cards, 19 marks, safe demo storage and 188 no-JS records.
+No page, console, request, HTTP or external-request errors were observed.
+
+All 868 canonical public files match the committed build: 17,298,639 bytes.
+That includes the formerly empty unused archival SVG. Its delivery recovered;
+no hosting root cause or source-builder fix has been established. This closes
+the earlier publication exception below. It does not establish human aesthetic
+acceptance or an independent reviewer cycle.
 
 ## December 14 physical collector's cases
 

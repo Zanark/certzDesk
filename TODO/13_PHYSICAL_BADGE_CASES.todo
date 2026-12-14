@@ -2,8 +2,8 @@ ID: certz-13-physical-cases
 Title: Build physical 3D metal, glass and velvet badge cases
 Issue: https://github.com/Zanark/certzDesk/issues/12
 
-Status: In Progress
-Milestone: Interactive physical collector's cases replace the flat-first presentation
+Status: Completed
+Milestone: Distinct case mechanisms, padded velvet and recorded-first viewing are published
 Dependencies: Existing credential artwork registry and protected browser-local collection.
 Purpose: Implement the owner's physical-case reference as original CSS 3D geometry:
 brushed metallic walls, hinged transparent glazing and a unique velvet lining
@@ -18,8 +18,8 @@ Tasks:
 - [x] Preserve earned-only viewing, exact IDs, shared/fallback labels and local save protections.
 - [x] Qualify actual projected pin clicks and fit the entire open case on narrow screens.
 - [x] Complete combined regression and verify the actual public 3D interactions.
-- [ ] Clear the final canonical-file delivery exception before closing publication.
-- [ ] Publish the December 15 recorded-default, cushioned, mechanism-specific correction.
+- [x] Clear the final canonical-file delivery exception before closing publication.
+- [x] Publish the December 15 recorded-default, cushioned, mechanism-specific correction.
 
 Acceptance criteria:
 - The default presentation is an interactive physical 3D case, not the old flat tray.
@@ -41,7 +41,19 @@ Completion evidence:
 - Azure uses fixed 5-by-2 glazing, Google 4-by-3; softened piped cushions and
   optional explanations replace granular texture and visible instruction rows.
 - Four new README figures include all 26 actual fixed/opened provider scenes.
-  Final combined qualification and new exact public source remain pending.
+  Final combined and public qualification are recorded immediately below.
+- Feature d4924a65134febeb64f06223c1dd9f0faf095221, tree
+  570a37a96cf5c120c619eaa1b1818a0142247eae, passed all 75 tests, 168 selected
+  assets and 194 fresh flows. Exact Pages 49390343783 succeeded.
+- Actual public Edge 159 passed 1440/390/320: recorded-first empty state,
+  Azure ten-position fixed glazing, all 26 forms/eight mechanics and linings,
+  frosted panes/faint marks, physical pin and roadmap clicks, 188 displayed
+  images/cards, 19 provider marks, protected demo storage and 188 no-JS records.
+  No page, console, request, HTTP or external-request errors were observed.
+- All 868 canonical public files match the committed build: 17,298,639 bytes.
+  The previously empty unused archival SVG is included in this successful
+  readback. Recovery is observed; no hosting root cause or builder fix is claimed.
+  This supersedes the older publication exception below, not human acceptance.
 - Actual isolated Edge passed 1280 dark / 390 light / 320 dark open/closed geometry,
   26 unique velvet values, keyboard camera input, tray paging, real pin clicks,
   exact inspection links, empty and populated recorded-only views, preserved
@@ -63,6 +75,9 @@ Completion evidence:
   remains 867/868; no successful full-byte qualification is claimed yet.
 
 Completion log:
+- 2026-12-15: Published d4924a6 through exact Pages49390343783; public browser
+  and complete 868-file byte readback passed, including the former archival
+  exception. The physical-case workstream now meets its publication criteria.
 - 2026-12-15: Owner clarified that size changes alone are not case variety:
   fixed boards, upward/side openings and unusual mechanisms are required,
   with very dim provider printing on frosted glass. Focused source gate passed;

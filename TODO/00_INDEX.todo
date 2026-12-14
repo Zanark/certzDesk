@@ -18,7 +18,7 @@ Tasks:
 - 10_AZURE_COMPLETE_LIBRARY.todo: official Azure inventory and unique credential guides.
 - 11_INDIVIDUAL_ROADMAPS.todo: source-specific learning paths and unmerged lesson boxes.
 - 12_VISUAL_POLISH.todo: centered logos, uniform frosted controls, credential navigation and repaired tooltips.
-- 13_PHYSICAL_BADGE_CASES.todo: physical 3D metal cases, hinged glass, unique velvet and safe catalogue previews.
+- 13_PHYSICAL_BADGE_CASES.todo: completed provider-specific 3D constructions, eight glass mechanisms, cushions and recorded-only defaults.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
@@ -31,6 +31,10 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-15: Physical workstream13 published asd4924a6 with75passing tests,
+  exact Pages49390343783 and868matching public files. Distinct mechanisms,
+  fixed Azure ten-position glazing, dim marks/frost and safe recorded defaults
+  passed public Edge. The historical unused archival-file exception recovered.
 - 2026-12-14: Visual workstream12 published as7dfc826 with73passing tests,
   exact Pages49167851673 and868matching public files. Artwork workstream09
   remains open:69child collections and new acquisition permissions unresolved.
