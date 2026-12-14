@@ -18,7 +18,11 @@ illustrative. Those concise distinctions remain. Twelve focused tests pass
 with actual desktop/mobile keyboard help and unchanged case/inspection behavior.
 An initial test locator assumed a native disclosure was a generic button; the
 test now operates its actual labelled summary. Real screenshots show the
-quieter page. Wider tour and public release checks still follow.
+quieter page. The additional exact-candidate tooltip/full-tour regression
+then passed. Feature21e9b34 passed Pages49416646797 and actual public
+desktop/mobile checks, including native help without JavaScript. All869
+canonical files matched. The page now gives the object priority without
+silently converting an illustration or catalogue preview into an award.
 
 ## 2026-12-15 - A badge should be something you can pick up
 

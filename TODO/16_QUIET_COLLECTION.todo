@@ -2,7 +2,7 @@ certzDesk visual-first collection page
 
 ID: certz-16-quiet-collection
 Issue: https://github.com/Zanark/certzDesk/issues/15
-Status: In progress
+Status: Complete
 Milestone: Let the badge cases speak without decorative headings or explanatory copy.
 Dependencies: Existing case controls, source disclosures and protected local achievements.
 Purpose: Apply the owner's correction that obvious page descriptions should be optional help, not foreground text.
@@ -21,7 +21,17 @@ Acceptance criteria:
 - Essential source/preview truthfulness stays available and is not misrepresented.
 
 Completion evidence:
-- Pending focused browser checks and exact public deployment.
+- Twelve focused unit/actual Edge checks and the separate tooltip/full-tour
+  regression pass, including keyboard help and unchanged case/inspection state.
+- Feature21e9b34e84ab922836a5d0e3ff8cccc1f00a12b3 passes exact Pages49416646797.
+- Actual public Edge1440/390/320 confirms quiet defaults, bounded keyboard help,
+  unchanged badge navigation/inspection and protected achievements.
+- Native collection help also works with JavaScript disabled.
+- All869canonical public files match:17,689,245bytes.
+- README includes actual reviewed desktop/mobile captures. Technical checks
+  establish delivery, not the owner's future aesthetic approval.
 
 Completion log:
+- 2026-12-15: Implemented, qualified, published and publicly verified the
+  visual-first page with optional help, settings and provenance.
 - 2026-12-15: Owner requested less visible text and optional tooltip-style guidance.

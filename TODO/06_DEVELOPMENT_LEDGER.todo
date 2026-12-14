@@ -17,6 +17,14 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-15: Owner requested less foreground text on the collection page.
+  Removed decorative visible headings/subtitles and moved guidance, settings/
+  material notes and selected provenance behind optional disclosures.
+  Twelve focused tests plus exact-candidate tooltip/full-tour regression pass.
+  Feature21e9b34 passes exact Pages49416646797, actual public Edge1440/390/320,
+  native help without JavaScript and all869canonical files/17,689,245bytes.
+  Essential preview/source distinctions and achievement state remain intact.
+  README uses actual reviewed desktop/mobile captures, not mockups.
 - 2026-12-15: Clicking a pin lifts its exact source artwork on an alpha-matched
   metal model with an explicitly illustrative reverse. Slow front/back motion,
   pause, drag, keyboard and reduced-motion opt-in preserve award state.

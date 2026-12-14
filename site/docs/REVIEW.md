@@ -14,8 +14,13 @@ help with bounded panel geometry, collapsed material/source details, every
 provider construction and the existing metallic inspection/storage checks.
 The first attempt used an incorrect generic button locator for native summary;
 the corrected test activates the actual labelled summary by keyboard.
-Actual desktop/mobile screenshots were reviewed. Wider tooltip/tour and exact
-public qualification remain separate release gates.
+Actual desktop/mobile screenshots were reviewed. The additional exact-candidate
+tooltip/full-tour regression passes. Feature21e9b34e84ab922836a5d0e3ff8cccc1f00a12b3
+passes exact Pages49416646797. Actual public Edge1440/390/320 confirms quiet
+defaults, bounded keyboard help, unchanged badge inspection and achievement
+state. Collection help works without JavaScript. All869canonical public files
+match:17,689,245bytes, with no observed browser/network errors.
+This is technical/public qualification, not human aesthetic approval.
 
 ## December 15 metallic badge inspection
 
