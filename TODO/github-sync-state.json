@@ -136,6 +136,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoet0Ig",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRe6lM",
       "last_verified_body_sha256": "7d4dc36c7a89e036915c90cfbfc0ea9c4ac70ae0e3509cb12711b43164af42f7"
+    },
+    {
+      "id": "certz-15-metallic-inspection",
+      "path": "TODO/15_METALLIC_BADGE_INSPECTION.todo",
+      "issue_number": 14,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/14",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABogH1og",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRgP7A",
+      "last_verified_body_sha256": "344edcf8ce5072686fecde22ee592e47df1ef7ec251c3a26a6e33d6846a047b5"
     }
   ],
   "last_verified_on": "2026-12-15"

@@ -260,7 +260,17 @@ def render_collection(entries, artworks):
 <div class="cabinet-glass-lid cabinet-glass-secondary" aria-hidden="true"><div class="cabinet-glass-pane"></div><div class="cabinet-glass-rim"></div></div>
 <div class="cabinet-corner cabinet-corner-left" aria-hidden="true"></div><div class="cabinet-corner cabinet-corner-right" aria-hidden="true"></div>
 <div class="cabinet-architecture" aria-hidden="true"><i class="cabinet-spine"></i><i class="cabinet-handle"></i><i class="cabinet-rail cabinet-rail-left"></i><i class="cabinet-rail cabinet-rail-right"></i><i class="cabinet-pedestal"></i><i class="cabinet-tier cabinet-tier-one"></i><i class="cabinet-tier cabinet-tier-two"></i></div>
-</div></div></div>
+</div></div>
+<section class="badge-inspection" data-cabinet-inspection aria-label="Three-dimensional badge inspection" hidden>
+<header class="badge-inspection-header"><span data-cabinet-inspection-name></span><button type="button" data-cabinet-return>Back to case</button></header>
+<div class="badge-presentation" data-cabinet-presentation aria-label="Drag horizontally to rotate the badge">
+<div class="badge-lift" data-cabinet-lift><div class="badge-hover"><div class="badge-spin" data-cabinet-spin></div></div></div>
+<div class="badge-display-shadow" aria-hidden="true"></div></div>
+<div class="badge-inspection-controls">
+<div class="badge-turn-buttons"><button type="button" data-cabinet-front>Front</button><button type="button" data-cabinet-back>Back</button><button type="button" data-cabinet-auto aria-pressed="false">Pause turn</button></div>
+<label class="badge-rotation-label"><span class="cabinet-sr">Badge rotation</span><input type="range" min="-180" max="180" value="-18" data-cabinet-rotation aria-label="Badge rotation"></label>
+<p>Metal study model · reverse is illustrative.</p></div>
+</section></div>
 <div class="cabinet-console">
 <div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><strong data-cabinet-material></strong></div>
 <details class="cabinet-view-controls"><summary>View angle</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-28" max="28" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="0" max="64" value="48"></label><button type="button" data-cabinet-reset>Reset</button></fieldset></details>
@@ -274,7 +284,10 @@ def render_collection(entries, artworks):
 <p class="collection-readonly" data-collection-lock role="status" hidden>Tutorial is read-only. Your real collection will not be changed by tour controls.</p>
 <details class="collection-help" data-collection-help><summary>How this collection works</summary>
 <p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
-<p>Drag the 3D view to turn it; select a badge for its overview and roadmap.
+<p>Drag the 3D view to turn it; select a badge to lift it into a slowly turning
+metal study model. Drag the badge or use Front, Back and Pause turn to inspect
+it. The reverse is an illustrative mounting, not issuer artwork.
+Its overview and recommended roadmap remain below the view.
 Uncheck “Recorded only” to preview the catalogue without recording achievements.
 Use the static cases below to manage your collection.</p>
 <p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.

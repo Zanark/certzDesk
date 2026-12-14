@@ -794,5 +794,103 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
             (output / "cabinet-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
 
 
+    def test_lifted_badge_front_back_motion_drag_and_unchanged_records(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, _, _, _ = build_ui_preview(self)
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        output = ROOT / os.environ["BADGE_SCREENSHOTS"] if os.environ.get("BADGE_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, motion in ((1280, "no-preference"), (390, "reduce"), (320, "reduce")):
+                context = browser.new_context(viewport={"width": width, "height": 1000}, reduced_motion=motion)
+                page = context.new_page()
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
+                page.locator("[data-cabinet-earned]").uncheck()
+                pin = page.locator(".cabinet-pin").first
+                identity = pin.get_attribute("data-cabinet-pin")
+                source = pin.locator("img").get_attribute("src")
+                pin.click()
+                viewer, spin = page.locator("[data-cabinet-inspection]"), page.locator("[data-cabinet-spin]")
+                self.assertTrue(viewer.is_visible())
+                page.locator("[data-cabinet-lift]").evaluate("n=>Promise.all(n.getAnimations().map(a=>a.finished))")
+                page.locator(".badge-face-art").evaluate("n=>n.decode()")
+                self.assertEqual(page.locator(".badge-face-art").get_attribute("src"), source)
+                self.assertEqual(page.locator(".badge-edge").count(), 9)
+                self.assertIn("reverse is illustrative", viewer.inner_text())
+                self.assertEqual(page.locator("[data-cabinet-return]").evaluate("n=>n===document.activeElement"), True)
+                style = spin.evaluate("""n=>({preserve:getComputedStyle(n).transformStyle,
+                    mask:getComputedStyle(n.querySelector('.badge-back')).maskImage,
+                    faces:[...n.querySelectorAll('.badge-face')].map(e=>getComputedStyle(e).backfaceVisibility),
+                    duration:getComputedStyle(n).animationDuration,
+                    state:getComputedStyle(n).animationPlayState})""")
+                self.assertEqual(style["preserve"], "preserve-3d")
+                self.assertIn(source, style["mask"])
+                self.assertEqual(style["faces"], ["hidden", "hidden"])
+                self.assertEqual(style["duration"], "28s")
+                self.assertEqual(style["state"], "paused" if motion == "reduce" else "running")
+                if motion == "no-preference":
+                    spin.evaluate("n=>{n.getAnimations()[0].currentTime=14000}")
+                    page.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))")
+                    self.assertLess(spin.evaluate("n=>new DOMMatrixReadOnly(getComputedStyle(n).transform).m33"), 0)
+                if motion == "reduce":
+                    page.locator("[data-cabinet-auto]").click()
+                    self.assertEqual(spin.evaluate("n=>getComputedStyle(n).animationPlayState"), "running")
+                page.locator("[data-cabinet-auto]").click()
+                self.assertEqual(spin.evaluate("n=>getComputedStyle(n).animationPlayState"), "paused")
+                page.locator("[data-cabinet-back]").click()
+                self.assertEqual(page.locator("[data-cabinet-rotation]").input_value(), "180")
+                self.assertLess(spin.evaluate("n=>new DOMMatrixReadOnly(getComputedStyle(n).transform).m33"), 0)
+                if output:
+                    viewer.screenshot(path=str(output / f"badge-{width}-back.png"))
+                page.locator("[data-cabinet-front]").click()
+                self.assertGreater(spin.evaluate("n=>new DOMMatrixReadOnly(getComputedStyle(n).transform).m33"), 0)
+                if output:
+                    viewer.screenshot(path=str(output / f"badge-{width}-front.png"))
+                presentation = page.locator("[data-cabinet-presentation]").bounding_box()
+                x, y = presentation["x"] + presentation["width"] / 2, presentation["y"] + presentation["height"] / 2
+                page.mouse.move(x, y)
+                page.mouse.down()
+                page.mouse.move(x + 55, y, steps=4)
+                page.mouse.up()
+                self.assertGreater(float(page.locator("[data-cabinet-rotation]").input_value()), 20)
+                self.assertEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
+                page.locator("[data-cabinet-rotation]").focus()
+                page.locator("[data-cabinet-rotation]").press("Home")
+                self.assertEqual(page.locator("[data-cabinet-rotation]").input_value(), "-180")
+                self.assertTrue(page.get_by_role("link", name="View recommended roadmap", exact=True).is_visible())
+                self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                page.keyboard.press("Escape")
+                self.assertTrue(viewer.is_hidden())
+                self.assertEqual(page.evaluate("document.activeElement.dataset.cabinetPin"), identity)
+                pin.click()
+                page.locator("[data-cabinet-next]").click()
+                self.assertTrue(viewer.is_hidden())
+                page.locator(".cabinet-pin").first.click()
+                page.locator("[data-cabinet-provider]").select_option("GitHub")
+                self.assertTrue(viewer.is_hidden())
+                recorded = page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin")
+                raw = json.dumps({"schema_version": 2, "earned": [recorded]})
+                page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+                page.reload()
+                page.locator(".cabinet-pin").click()
+                page.locator("[data-cabinet-back]").click()
+                self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
+                self.assertEqual(errors, [])
+                context.close()
+            browser.close()
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -108,7 +108,12 @@ glass, floating canopies or an orbiting round cover. The lightly frosted glass
 carries a very faint genuine provider mark where display clearance exists;
 uncleared marks remain plain provider names.
 Drag to rotate, expand **View angle** for keyboard
-controls, or select a badge for its credential and recommended roadmap.
+controls, or click a badge to lift it into an enlarged metallic inspection view.
+It slowly turns between front and back; drag it, use **Front / Back**, or pause
+the turn. Reduced-motion mode starts paused. The silhouette-matched rim and
+brushed-metal reverse are an original study model, not an issuer's physical pin;
+the original front artwork and its provenance remain unchanged.
+Its credential and recommended roadmap stay directly below the view.
 The static provider cases remain below, with supporting text in disclosures.
 This is original local CSS 3D geometry, not a copied game asset or a remote 3D service.
 
@@ -138,6 +143,18 @@ that every credential's artwork is ready for public display. See the
 
 These are real isolated Edge captures, not mockups. All populated cases below
 are explicitly opted-in catalogue previews, **not earned credentials**.
+
+![Actual selected badge lifted above its case with a silhouette-matched metallic rim](site/docs/images/metal-badge-front.png)
+
+Clicking a pin lifts its exact front artwork above the case. The slow turn,
+manual drag, rotation slider and front/back controls are inspection only;
+they never record an achievement.
+
+![Illustrative brushed-metal badge reverse and accessible controls on a narrow phone layout](site/docs/images/metal-badge-reverse-mobile.png)
+
+The reverse follows the same artwork silhouette, with an original brushed-metal
+finish and illustrative pin clasps. It is not claimed to be official reverse
+artwork. **Back to case** or Escape returns to the selected pin.
 
 ![Azure's ten-position metal placard behind fixed glass](site/docs/images/issuer-refresh-provider-azure.png)
 

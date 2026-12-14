@@ -4,6 +4,30 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - A badge should be something you can pick up
+
+The next request moved from the box to the object inside it. Selecting a
+credential should not merely reveal another paragraph: lift the badge out,
+let it hover and turn slowly enough to study its front and back.
+
+The exact artwork remains the front. Its transparency now shapes a thin stack
+of metal planes, so a shield stays a shield rather than becoming a generic
+coin. A separate brushed-metal reverse carries original clasps and engraving.
+Because no official reverse was supplied, that side is explicitly illustrative.
+The model is a study presentation, not a claim that the issuer sells this pin.
+
+The automatic turn pauses at the front and back instead of spinning quickly.
+Dragging and keyboard rotation let the reader choose an angle; front/back,
+pause and return controls keep it deliberate. Reduced-motion mode starts
+still, with motion only after explicit opt-in. Closing returns focus to the
+selected pin, while provider/tray changes dismiss the inspection. None of
+these actions records an achievement.
+
+Actual Edge interaction checks pass on desktop and narrow phones, alongside
+the existing provider-case checks. The README shows actual preview pixels,
+not a generated mockup. Full committed and public qualification follow as
+separate gates rather than being inferred from the attractive local view.
+
 ## 2026-12-15 - A smaller root without losing the trail
 
 After the cases came the filing cabinet: put every certification inside

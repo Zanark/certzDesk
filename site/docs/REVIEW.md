@@ -1,5 +1,22 @@
 # Roadmap review record
 
+## December 15 metallic badge inspection
+
+Selecting a 3D pin lifts the same source artwork into a dimensional, masked
+metal study model above the current case. Nine depth planes follow its source
+alpha; front and reverse are separate backface-hidden surfaces. The original
+front remains unchanged. The brushed-metal reverse and clasps are explicitly
+illustrative, not issuer artwork or evidence of an earned award.
+
+An actual isolated Edge check passes at 1280, 390 and 320: physical pin click,
+source-bound image/mask, slow 28-second front/back motion, pause and explicit
+reduced-motion opt-in, front/back buttons, real pointer dragging, keyboard
+rotation, Escape/focus return, tray/provider dismissal and unchanged saved
+records. The existing all-provider construction/opening/camera checks also
+pass. Desktop front and narrow-screen reverse pixels were inspected; README
+figures are actual local preview captures. Full committed-suite and exact
+public qualification remain separate release gates.
+
 ## December 15 repository-layout qualification
 
 Credential and research sources now live under `certz`; website implementation,

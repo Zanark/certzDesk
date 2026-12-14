@@ -299,6 +299,8 @@
     const find = name => showroom.querySelector("[data-cabinet-" + name + "]");
     const provider = find("provider"), model = find("case"), pins = find("pins");
     const inspector = find("inspector"), stage = find("stage"), turn = find("turn"), tilt = find("tilt");
+    const inspection = find("inspection"), spin = find("spin"), rotation = find("rotation");
+    const motion = root.matchMedia("(prefers-reduced-motion: reduce)");
     const boxes = all("[data-case-provider]");
     if (!boxes.length) return;
     const openingLabels = {slide: ["Slide glass", "Close glass"], lift: ["Lift canopy", "Lower canopy"],
@@ -307,7 +309,112 @@
       const labels = openingLabels[currentBox().dataset.caseOpening] || ["Open lid", "Close lid"];
       find("lid").textContent = labels[showroom.classList.contains("cabinet-closed") ? 0 : 1];
     }
-    let page = 0, selectedId = null, dragging = null;
+    let page = 0, selectedId = null, dragging = null, badgeDragging = null;
+    function stopInspection(restoreFocus = false) {
+      inspection.hidden = true;
+      showroom.classList.remove("cabinet-inspecting");
+      badgeDragging = null;
+      if (restoreFocus) {
+        const button = Array.from(pins.querySelectorAll("button")).find(n => n.dataset.cabinetPin === selectedId);
+        if (button) button.focus({preventScroll: true});
+      }
+    }
+    function manualRotation(value) {
+      inspection.dataset.manual = "true";
+      rotation.value = String(Math.max(-180, Math.min(180, value)));
+      spin.style.setProperty("--badge-y", rotation.value + "deg");
+      find("auto").textContent = "Auto turn";
+      find("auto").setAttribute("aria-pressed", "true");
+    }
+    function liftBadge(slot) {
+      const art = slot.querySelector(".pin-art");
+      spin.replaceChildren();
+      spin.style.setProperty("--badge-mask", art ? "url(" + JSON.stringify(art.src) + ")" : "none");
+      for (let depth = -4; depth <= 4; depth++) {
+        const edge = doc.createElement("span");
+        edge.className = "badge-edge";
+        edge.style.transform = "translateZ(" + depth + "px)";
+        edge.setAttribute("aria-hidden", "true");
+        spin.append(edge);
+      }
+      const front = doc.createElement("div"), back = doc.createElement("div");
+      front.className = "badge-face badge-front";
+      back.className = "badge-face badge-back";
+      back.setAttribute("role", "img");
+      back.setAttribute("aria-label", "Illustrative brushed-metal reverse, not issuer artwork");
+      if (art) {
+        const image = art.cloneNode();
+        image.className = "badge-face-art";
+        image.loading = "eager";
+        front.append(image);
+      } else front.textContent = "Artwork unavailable";
+      const engraving = doc.createElement("span");
+      engraving.className = "badge-engraving";
+      engraving.textContent = "CERTZDESK";
+      const code = doc.createElement("span");
+      code.className = "badge-back-code";
+      code.textContent = slot.dataset.pinDirectory.split("/").pop();
+      for (let index = 0; index < 2; index++) {
+        const clasp = doc.createElement("i");
+        clasp.className = "badge-clasp";
+        clasp.setAttribute("aria-hidden", "true");
+        back.append(clasp);
+      }
+      back.append(engraving, code);
+      spin.append(front, back);
+      find("inspection-name").textContent = slot.querySelector(".pin-code").textContent;
+      delete inspection.dataset.manual;
+      inspection.dataset.paused = String(motion.matches);
+      find("auto").textContent = motion.matches ? "Start turn" : "Pause turn";
+      find("auto").setAttribute("aria-pressed", String(motion.matches));
+      rotation.value = "-18";
+      spin.style.setProperty("--badge-y", "-18deg");
+      inspection.hidden = false;
+      showroom.classList.add("cabinet-inspecting");
+      const button = Array.from(pins.querySelectorAll("button")).find(n => n.dataset.cabinetPin === selectedId);
+      const origin = button && button.getBoundingClientRect(), target = presentation.getBoundingClientRect();
+      const lift = find("lift");
+      lift.style.setProperty("--badge-from-x", origin ? origin.x + origin.width / 2 - target.x - target.width / 2 + "px" : "0px");
+      lift.style.setProperty("--badge-from-y", origin ? origin.y + origin.height / 2 - target.y - target.height / 2 + "px" : "0px");
+      lift.style.setProperty("--badge-from-scale", origin ? String(Math.min(1, origin.width / lift.offsetWidth)) : ".2");
+      find("return").focus({preventScroll: true});
+    }
+    find("return").addEventListener("click", () => stopInspection(true));
+    find("front").addEventListener("click", () => manualRotation(0));
+    find("back").addEventListener("click", () => manualRotation(180));
+    rotation.addEventListener("input", () => manualRotation(Number(rotation.value)));
+    find("auto").addEventListener("click", () => {
+      const paused = inspection.dataset.manual !== "true" && inspection.dataset.paused !== "true";
+      delete inspection.dataset.manual;
+      inspection.dataset.paused = String(paused);
+      find("auto").textContent = paused ? "Resume turn" : "Pause turn";
+      find("auto").setAttribute("aria-pressed", String(paused));
+    });
+    motion.addEventListener("change", () => {
+      if (!inspection.hidden && motion.matches) {
+        inspection.dataset.paused = "true";
+        find("auto").textContent = "Start turn";
+        find("auto").setAttribute("aria-pressed", "true");
+      }
+    });
+    doc.addEventListener("keydown", event => {
+      if (event.key === "Escape" && !inspection.hidden) stopInspection(true);
+    });
+    const presentation = find("presentation");
+    presentation.addEventListener("pointerdown", event => {
+      if (event.button !== 0) return;
+      const matrix = new root.DOMMatrixReadOnly(getComputedStyle(spin).transform);
+      const angle = Math.atan2(matrix.m31, matrix.m11) * 180 / Math.PI;
+      badgeDragging = {id: event.pointerId, x: event.clientX, angle};
+      manualRotation(angle);
+      presentation.setPointerCapture(event.pointerId);
+    });
+    presentation.addEventListener("pointermove", event => {
+      if (badgeDragging && event.pointerId === badgeDragging.id)
+        manualRotation(badgeDragging.angle + (event.clientX - badgeDragging.x) * .7);
+    });
+    for (const event of ["pointerup", "pointercancel", "lostpointercapture"])
+      presentation.addEventListener(event, () => { badgeDragging = null; });
     function currentBox() {
       return boxes.find(box => box.dataset.caseProvider === provider.value);
     }
@@ -315,7 +422,7 @@
       model.style.setProperty("--cabinet-turn", turn.value + "deg");
       model.style.setProperty("--cabinet-tilt", tilt.value + "deg");
     }
-    function inspect(id) {
+    function inspect(id, lift = false) {
       const box = currentBox();
       const slot = box && Array.from(box.querySelectorAll("[data-pin-id]")).find(n => n.dataset.pinId === id);
       if (!slot) return;
@@ -337,6 +444,7 @@
       manage.type = "button";
       manage.textContent = "Manage this achievement";
       manage.addEventListener("click", () => {
+        stopInspection();
         box.open = true;
         slot.querySelector(".pin-inspector").open = true;
         slot.scrollIntoView({block: "center", behavior: "auto"});
@@ -345,6 +453,7 @@
       actions.append(roadmap, manage);
       inspector.append(heading, state, source, actions);
       inspector.hidden = false;
+      if (lift) liftBadge(slot);
       pins.querySelectorAll("button").forEach(button => button.setAttribute("aria-pressed",
         String(button.dataset.cabinetPin === id)));
     }
@@ -408,7 +517,7 @@
           button.append(note);
         }
         button.append(code, record);
-        button.addEventListener("click", () => inspect(slot.dataset.pinId));
+        button.addEventListener("click", () => inspect(slot.dataset.pinId, true));
         pins.append(button);
       }
       if (!tray.length) {
@@ -427,7 +536,7 @@
         "Recorded on this browser · not issuer-verified." :
         "Catalogue preview · not earned.";
       if (selectedId && tray.some(slot => slot.dataset.pinId === selectedId)) inspect(selectedId);
-      else { inspector.hidden = true; selectedId = null; }
+      else { stopInspection(); inspector.hidden = true; selectedId = null; }
     }
     const recordedBox = boxes.find(box => Array.from(box.querySelectorAll("[data-pin-id]"))
       .some(slot => earned.has(slot.dataset.pinId)));
@@ -455,7 +564,7 @@
     for (const input of [turn, tilt]) input.addEventListener("input", camera);
     find("reset").addEventListener("click", resetCamera);
     stage.addEventListener("pointerdown", event => {
-      if (event.button !== 0 || event.target.closest("button,a")) return;
+      if (event.button !== 0 || event.target.closest("button,a,[data-cabinet-inspection]")) return;
       dragging = {id: event.pointerId, x: event.clientX, y: event.clientY,
         turn: Number(turn.value), tilt: Number(tilt.value)};
       stage.setPointerCapture(event.pointerId);
