@@ -22,7 +22,7 @@ Tasks:
 - 14_REPOSITORY_LAYOUT.todo: certz/site separation, source-link repair and unchanged public routes.
 - 15_METALLIC_BADGE_INSPECTION.todo: completed lifted, slowly turning metallic front/back inspection.
 - 16_QUIET_COLLECTION.todo: completed visual-first collection with optional help and collapsed details.
-- 17_FREE_CASE_CAMERA.todo: unrestricted full-axis orbit, centered framing, pan/zoom and reset.
+- 17_FREE_CASE_CAMERA.todo: completed unrestricted orbit, centered framing, pan/zoom and reset.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
@@ -38,6 +38,9 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-15: Free-camera workstream17 completed as867188b, with84passing
+  tests, exact Pages49423034769, actual public desktop/mobile camera gestures
+  and all869canonical files/17,701,158bytes matching.
 - 2026-12-15: Quiet collection workstream16 completed as21e9b34, with13focused/
   tooltip-tour tests, exact Pages49416646797 and actual public desktop/mobile/
   no-JavaScript help checks; all869canonical files/17,689,245bytes match.

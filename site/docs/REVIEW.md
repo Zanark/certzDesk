@@ -18,7 +18,14 @@ book lids outside the narrow viewport; their two-panel envelope now gets
 appropriate room without moving the body off-center. An old test assumed an
 edge drag must change yaw; it now verifies the actual transform because that
 gesture legitimately rolls instead. Desktop/mobile screenshots were reviewed.
-Exact committed-candidate and public delivery checks are still pending here.
+All84tests pass at committed867188b3f2bdab76652d18db1023311a4ebab728
+in294.278s, including mouse Shift/right-drag, wheel and keyboard zoom.
+Selected-asset and194flow freshness checks pass. Exact Pages49423034769
+deployed that source. Actual public Edge1440/390/320 confirms full-axis orbit,
+physical mouse/vertical touch/two-finger pan-pinch/reset, all provider pivots,
+metallic inspection and unchanged achievement records. Native help still works
+without JavaScript. All869canonical public files match:17,701,158bytes,
+without observed browser/network errors.
 Technical qualification is not the owner's aesthetic acceptance.
 
 ## December 15 visual-first collection correction

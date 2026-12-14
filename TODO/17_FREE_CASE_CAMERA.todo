@@ -2,7 +2,7 @@ certzDesk centered, unrestricted case camera
 
 ID: certz-17-free-case-camera
 Issue: https://github.com/Zanark/certzDesk/issues/16
-Status: In Progress
+Status: Complete
 Milestone: Inspect every side without rotation stops or an offset resting view.
 Dependencies: Existing provider constructions, lid mechanisms and badge inspection.
 Purpose: Apply the owner's request for complete 360-degree case freedom and a centered view.
@@ -26,9 +26,16 @@ Completion evidence:
 - All13focused tests pass:26provider constructions, closed/open centering,
   eight opening types, unchanged metallic inspection and protected records.
 - Real desktop/mobile centered-view captures were reviewed for README.
-- No publication or owner aesthetic approval is claimed at this milestone.
+- All84committed tests pass in294.278s; selected assets and194flow checks pass.
+- Feature867188b3f2bdab76652d18db1023311a4ebab728 passes exact Pages49423034769.
+- Actual public Edge1440/390/320 confirms full-axis orbit, real mouse/touch,
+  pan/pinch/reset, all provider pivots and unchanged badge/achievement behavior.
+- All869canonical public files match:17,701,158bytes, with no browser/network errors.
+- Technical/public qualification is not the owner's future aesthetic approval.
 
 Completion log:
+- 2026-12-15: Implemented, fully qualified, pushed and publicly verified the
+  centered free camera, including complete revolutions on all three axes.
 - 2026-12-15: Owner requested absolute rotation freedom and corrected centering.
 - 2026-12-15: Replaced camera; expanded real-browser regression coverage.
 - 2026-12-15: Old drag test incorrectly used yaw as a proxy for edge-driven roll;

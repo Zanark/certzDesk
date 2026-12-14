@@ -22,8 +22,11 @@ quietly shoving the case's pivot sideways again.
 
 Thirteen focused tests passed with actual desktop/mobile full revolutions,
 touch movement, pan/pinch, all provider pivots and existing badge inspection.
-Real centered-view captures are in the README. Committed-candidate and live
-delivery checks remain the next gate, not something inferred from local pixels.
+Real centered-view captures are in the README. The full committed suite then
+passed84tests, including real mouse pan/wheel and keyboard zoom. Feature867188b
+passed exact Pages49423034769 and actual public desktop/mobile camera checks.
+All869canonical files matched17,701,158bytes. Neither this delivery nor the
+reviewed screenshots are a claim of the owner's aesthetic approval.
 
 ## 2026-12-15 - Stop explaining what the reader can already see
 
