@@ -35,6 +35,10 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-15: Layout workstream14 completed. Featureaa711c02 passes82tests,
+  exact Pages49404817326, actual public desktop/mobile/no-JS checks and
+  all869canonical files/17,665,667bytes. Every old route/anchor survives;
+  root's documented committed-snapshot build also works after the moves.
 - 2026-12-15: Physical workstream13 published asd4924a6 with75passing tests,
   exact Pages49390343783 and868matching public files. Distinct mechanisms,
   fixed Azure ten-position glazing, dim marks/frost and safe recorded defaults

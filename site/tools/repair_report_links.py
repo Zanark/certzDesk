@@ -36,9 +36,9 @@ def repair(root=ROOT, check=False):
     source, output = root / SOURCE, root / OUTPUT
     source_bytes = source.read_bytes()
     changed = []
-    with fitz.open(source) as original:
+    with fitz.open(stream=source_bytes, filetype="pdf") as original:
         if not check:
-            with fitz.open(source) as copy:
+            with fitz.open(stream=source_bytes, filetype="pdf") as copy:
                 for number, page in enumerate(copy):
                     for link in page.get_links():
                         if not link.get("uri"):

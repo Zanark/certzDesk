@@ -2,7 +2,7 @@ certzDesk repository layout
 
 ID: certz-14-repository-layout
 Issue: https://github.com/Zanark/certzDesk/issues/13
-Status: In progress
+Status: Complete
 Milestone: Credential sources under certz; website support under site; no broken paths.
 Dependencies: Existing committed website and credential/publication contracts.
 Purpose: Make the root understandable without changing credential identity,
@@ -34,9 +34,21 @@ Completion evidence:
 - All 868 previous public paths and 9,185 old anchors retained; immutable
   assets unchanged. Current PDF copy repairs 20 repository URLs with all
   14 pages pixel-identical, leaving the original edition untouched.
-- Final committed build, publication, public browsing and byte checks pending.
+- Feature aa711c02c5267c2d347f4c3ce075b207f0a5a948 built 872 paths and
+  passed exact Pages run 49404817326. All 869 canonical public files match:
+  17,665,667 bytes, with no byte-audit errors.
+- Actual public Edge passed desktop 1440 and mobile 390/320, all 188 cards,
+  50 Azure / 57 Google / 46 standing-free entries, 26 case constructions,
+  19 logos, no-JavaScript reading and protected achievement/demo storage.
+- Documented root --ref HEAD build passes in the actual reorganized checkout,
+  with seven additional migration/PDF contracts passing there. Private root
+  history, held artwork and unrelated work were preserved, never pushed.
 
 Completion log:
 - 2026-12-15: Owner requested repository reorganization and comprehensive path checks.
   Inventoried committed/dirty work, public-route derivation and historical provenance.
   Original root checkpoint ancestry remains private; release uses the approved lane.
+- 2026-12-15: All source/link/identity, route/anchor, full-suite, native-PDF,
+  actual-root build, exact CI, public-browser and complete served-byte gates
+  passed. The original frozen edition is preserved; current PDF annotations
+  are maintained in a separately named, clearly labelled copy.

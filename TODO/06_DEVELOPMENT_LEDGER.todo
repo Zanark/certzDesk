@@ -23,7 +23,11 @@ Completion log:
   9,185 HTML anchors. All79 tests and three focused PDF-link tests passed.
   Original frozen artifacts are unchanged; a separate current PDF copy repairs
   20 embedded GitHub-main destinations with14pixel-identical pages.
-  Final committed release and public verification are pending.
+  Final82-suite passes after paint-synchronized tutorial checks; no UI
+  behavior or viewport assertion was weakened. Featureaa711c02 passes exact
+  Pages49404817326, actual public Edge1440/390/320 and all869canonical
+  files/17,665,667bytes. Actual root HEAD build and seven layout/PDF contracts
+  also pass, with private checkpoint ancestry and held work preserved locally.
 - 2026-12-15: Provider-case correction adds recorded-only defaults, actual
   earned-set projection, eight glass mechanisms and individually constructed
   bodies. Azure is a ten-position fixed placard; glass is lightly frosted

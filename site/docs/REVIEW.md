@@ -27,13 +27,33 @@ edition HTML/PDF/manifests remain unchanged. The new copy adds one public route;
 historical repository-main URLs embedded in the preserved archival PDF retain
 their original path spelling rather than being represented as updated links.
 
-The final complete 82-test suite passed. Publication is pending at this checkpoint.
+The final complete 82-test suite passed. Publication is verified below.
 These checks do not establish human acceptance or exhaustive issuer research.
 One subsequent 82-test run passed 81 but read a tutorial panel before its
 queued positioning frame (x=0). An unchanged focused replay passed. The
 browser check now explicitly awaits the painted frame; all original
 11px viewport-bound assertions remain, with no runtime/UI changes.
 The complete 82-test rerun passed with that synchronization.
+
+Feature `aa711c02c5267c2d347f4c3ce075b207f0a5a948` built 872 paths and
+passed exact Pages run `49404817326`. Actual public Edge 159 verified desktop
+1440 and mobile 390/320, 188 cards, 50 Azure / 57 Google / 46 standing-free
+entries, 26 distinct case constructions/eight opening mechanisms, nineteen
+logos, preserved preview/demo storage and 188 no-JavaScript records. No
+page, console, request, HTTP or external-request errors were observed.
+All **869 canonical public files / 17,665,667 bytes** match the exact build.
+The additional route is the clearly labelled link-maintained PDF; all 868
+previous routes and 9,185 existing anchors remain.
+
+The documented `site\tools\build_site.py --ref HEAD` command also passes in
+the actual reorganized checkout, followed by seven migration/PDF contracts.
+Its private checkpoint ancestry and unrelated held work were preserved,
+not reset or published. This verifies usable local paths as well as CI.
+
+The maintenance helper also opens both PDF documents from the same captured
+source bytes rather than reopening a mutable path. Regeneration reproduces
+the exact published maintenance PDF, with the same 14-page comparison and
+20 repaired links; its three focused relocation regressions pass.
 
 ## December 15 provider-specific case correction
 

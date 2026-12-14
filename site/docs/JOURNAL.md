@@ -1,7 +1,7 @@
 # The certzDesk documentation notebook
 
 Newest entries first. This story covers the December 12-14, 2026 library and website
-work and subsequent case corrections only, not the owner's earlier study history or certification results.
+work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
 ## 2026-12-15 - A smaller root without losing the trail
@@ -47,6 +47,15 @@ viewport-bound assertion. No tutorial behavior or tolerance was changed.
 The final complete 82-test rerun passed, including the actual whole application
 in isolated Edge. Publishing remains a separate step, not an inference from
 the green local run.
+
+The publication boundary passed too: exact feature `aa711c02` deployed through
+Pages `49404817326`, actual public Edge exercised desktop and both narrow
+widths, and all 869 canonical files matched the built bytes. Every old route
+and anchor survived; the only additional route is the maintained PDF. The
+same documented HEAD build then worked from the owner's actual reorganized
+checkout, without resetting or publishing its private checkpoint history.
+The root is smaller, and its visible neatness is backed by source, navigation,
+artifact and runtime checks rather than a successful move command alone.
 
 ## 2026-12-15 - Different cases, not different carpet
 
