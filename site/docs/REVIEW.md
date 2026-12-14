@@ -1,5 +1,22 @@
 # Roadmap review record
 
+## December 15 visual-first collection correction
+
+The owner rejected redundant vault/material descriptions, not the underlying
+case interactions. Visible decorative headings and per-case design subtitles
+are removed. Collection guidance is behind a compact native disclosure;
+camera/material notes and selected artwork provenance are collapsed separately.
+Semantic headings, preview/award distinctions, fallback labels, warnings and
+roadmap actions remain. No achievement or artwork identity was changed.
+
+Twelve focused tests pass, including actual Edge1280/390/320 keyboard-operated
+help with bounded panel geometry, collapsed material/source details, every
+provider construction and the existing metallic inspection/storage checks.
+The first attempt used an incorrect generic button locator for native summary;
+the corrected test activates the actual labelled summary by keyboard.
+Actual desktop/mobile screenshots were reviewed. Wider tooltip/tour and exact
+public qualification remain separate release gates.
+
 ## December 15 metallic badge inspection
 
 Selecting a 3D pin lifts the same source artwork into a dimensional, masked

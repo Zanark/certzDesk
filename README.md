@@ -107,7 +107,10 @@ upward, some swing sideways like a book, and others have twin doors, sliding
 glass, floating canopies or an orbiting round cover. The lightly frosted glass
 carries a very faint genuine provider mark where display clearance exists;
 uncleared marks remain plain provider names.
-Drag to rotate, expand **View angle** for keyboard
+The page keeps descriptions out of the way: **?** opens optional guidance,
+**Case controls** contains the view settings and material notes, and selected
+badge provenance stays under **Artwork source**.
+Drag to rotate, expand **Case controls** for keyboard
 controls, or click a badge to lift it into an enlarged metallic inspection view.
 It slowly turns between front and back; drag it, use **Front / Back**, or pause
 the turn. Reduced-motion mode starts paused. The silhouette-matched rim and
@@ -139,10 +142,20 @@ recess share the same silhouette. This is not a claim
 that every credential's artwork is ready for public display. See the
 [artwork source and permission ledger](site/badges/README.md).
 
-### Inside the collector's vault
+### Badge collection
 
 These are real isolated Edge captures, not mockups. All populated cases below
 are explicitly opted-in catalogue previews, **not earned credentials**.
+
+![Visual-first badge collection with guidance tucked behind its help control](site/docs/images/quiet-collection-desktop.png)
+
+The case is the focus: no decorative vault heading or material-description
+strip. Help, camera settings and source details appear only when requested.
+
+![The same simplified badge collection on a narrow phone layout](site/docs/images/quiet-collection-mobile.png)
+
+The compact controls and optional help remain accessible at 320 pixels;
+recorded-only defaults and the explicit preview warning are unchanged.
 
 ![Actual selected badge lifted above its case with a silhouette-matched metallic rim](site/docs/images/metal-badge-front.png)
 

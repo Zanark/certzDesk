@@ -435,6 +435,9 @@
       state.textContent = earned.has(id) ? "Recorded · self-reported" : "Catalogue preview · not earned";
       const source = slot.querySelector(".pin-provenance").cloneNode(true);
       source.removeAttribute("class");
+      const provenance = doc.createElement("details"), sourceSummary = doc.createElement("summary");
+      sourceSummary.textContent = "Artwork source";
+      provenance.append(sourceSummary, source);
       const actions = doc.createElement("div");
       actions.className = "cabinet-inspector-actions";
       const roadmap = doc.createElement("a");
@@ -451,7 +454,7 @@
         slot.querySelector(".pin-trigger").focus({preventScroll: true});
       });
       actions.append(roadmap, manage);
-      inspector.append(heading, state, source, actions);
+      inspector.append(heading, state, actions, provenance);
       inspector.hidden = false;
       if (lift) liftBadge(slot);
       pins.querySelectorAll("button").forEach(button => button.setAttribute("aria-pressed",

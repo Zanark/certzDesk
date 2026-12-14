@@ -4,6 +4,22 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - Stop explaining what the reader can already see
+
+The owner did not need another name for the vault or a description of its
+metal, glass and velvet. The case already communicated that. Decorative
+headings and case subtitles are gone from view; a small question-mark control
+holds the optional explanation. Camera/material notes and artwork provenance
+are available on demand, while the actual navigation and roadmap actions stay
+visible when needed.
+
+This is not a request to hide which badges are earned or which pictures are
+illustrative. Those concise distinctions remain. Twelve focused tests pass
+with actual desktop/mobile keyboard help and unchanged case/inspection behavior.
+An initial test locator assumed a native disclosure was a generic button; the
+test now operates its actual labelled summary. Real screenshots show the
+quieter page. Wider tour and public release checks still follow.
+
 ## 2026-12-15 - A badge should be something you can pick up
 
 The next request moved from the box to the object inside it. Selecting a

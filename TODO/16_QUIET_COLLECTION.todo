@@ -1,0 +1,27 @@
+certzDesk visual-first collection page
+
+ID: certz-16-quiet-collection
+Issue: https://github.com/Zanark/certzDesk/issues/15
+Status: In progress
+Milestone: Let the badge cases speak without decorative headings or explanatory copy.
+Dependencies: Existing case controls, source disclosures and protected local achievements.
+Purpose: Apply the owner's correction that obvious page descriptions should be optional help, not foreground text.
+
+Tasks:
+- Remove visible vault headings and decorative case/material descriptions.
+- Put instructions behind a small accessible help control.
+- Keep case settings and artwork provenance collapsed until requested.
+- Preserve essential controls, preview warnings, artwork labels and roadmap access.
+- Verify desktop/mobile, keyboard help, inspection and publication.
+
+Acceptance criteria:
+- Initial page emphasizes the 3D case and provider cases, not explanatory prose.
+- Help works by keyboard and touch/click without overflow on narrow screens.
+- Case navigation, front/back inspection and achievement state remain unchanged.
+- Essential source/preview truthfulness stays available and is not misrepresented.
+
+Completion evidence:
+- Pending focused browser checks and exact public deployment.
+
+Completion log:
+- 2026-12-15: Owner requested less visible text and optional tooltip-style guidance.

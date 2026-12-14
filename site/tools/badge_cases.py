@@ -229,16 +229,32 @@ def render_collection(entries, artworks):
 <label class="pin-award"><input type="checkbox" data-award-toggle="{escape(entry["id"])}" disabled> I earned this credential</label>
 <p class="pin-provenance">{description}{attribution}</p></div></details></li>''')
         cases.append(f'''<details class="case-shell case-{style}" data-case-provider="{escape(name)}" data-case-form="{form}" data-case-opening="{CASE_OPENINGS.get(form, 'top')}" data-case-columns="{columns}" data-case-rows="{rows}" data-case-tilt="{tilt}" data-case-design="{escape(design)}" id="case-{index}">
-<summary class="case-lid">{plaque}
-<span class="case-heading"><span class="case-provider">{escape(name)}</span><span class="case-design">{escape(design)}</span></span>
+<summary class="case-lid" title="{escape(design)}">{plaque}
+<span class="case-heading"><span class="case-provider">{escape(name)}</span></span>
 <span class="case-count" data-case-count>0 / {len(slots)}</span><span class="case-latch" aria-hidden="true">Open / close</span></summary>
 <div class="case-interior"><details class="case-identity-source"><summary>About this case identity</summary><p>{identity_note}</p></details>
 <p class="case-completion" role="status"></p><ul class="case-cushion">{''.join(slots)}</ul></div></details>''')
     options = "".join(f'<option value="{escape(n)}">{escape(n)}</option>' for n in groups)
     return f'''<main id="main" class="collection-main">
 <header class="collection-intro">
-<h1>Your badge vault.</h1>
-<p class="collection-total" data-collection-total>0 / {len(seen)} pins recorded</p></header>
+<h1 class="cabinet-sr">Your badge cases</h1>
+<p class="collection-total" data-collection-total>0 / {len(seen)} pins recorded</p>
+<details class="collection-help" data-collection-help><summary aria-label="Collection help" title="Collection help"><span aria-hidden="true">?</span></summary>
+<div class="collection-help-content">
+<p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
+<p>Drag the 3D view to turn it; select a badge to lift it into a slowly turning
+metal study model. Drag the badge or use Front, Back and Pause turn to inspect
+it. The reverse is an illustrative mounting, not issuer artwork.
+Its overview and recommended roadmap remain below the view.
+Uncheck “Recorded only” to preview the catalogue without recording achievements.
+Use the static cases below to manage your collection.</p>
+<p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
+Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
+This is your personal checklist, not an issuer record. Real/supplied artwork discloses its source and reuse scope.
+Where issuer artwork is unresolved, user-requested original STUDY fallback illustrations are visibly labelled, not issuer badges.
+Fallback permission does not resolve issuer identity or rights. Shared-guide illustrations may retain an earlier edition's face alias.</p>
+<p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p>
+</div></details></header>
 <section class="cabinet-showroom cabinet-closed" data-cabinet-showroom aria-label="Interactive three-dimensional badge case" hidden>
 <header class="cabinet-toolbar">
 <label class="cabinet-provider-label"><span class="cabinet-sr">Provider case</span><select data-cabinet-provider>{options}</select></label>
@@ -272,30 +288,16 @@ def render_collection(entries, artworks):
 <p>Metal study model · reverse is illustrative.</p></div>
 </section></div>
 <div class="cabinet-console">
-<div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><strong data-cabinet-material></strong></div>
-<details class="cabinet-view-controls"><summary>View angle</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-28" max="28" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="0" max="64" value="48"></label><button type="button" data-cabinet-reset>Reset</button></fieldset></details>
+<details class="cabinet-view-controls"><summary>Case controls</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-28" max="28" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="0" max="64" value="48"></label><button type="button" data-cabinet-reset>Reset</button></fieldset>
+<div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><strong data-cabinet-material></strong></div></details>
 <div class="cabinet-pages"><button type="button" data-cabinet-previous aria-label="Previous tray">←</button><span data-cabinet-page role="status"></span><button type="button" data-cabinet-next aria-label="Next tray">→</button></div>
 </div>
 <section class="cabinet-inspector" data-cabinet-inspector aria-label="Selected badge" hidden></section>
 </section>
-<h2 class="collection-records-heading">All provider cases</h2>
+<h2 class="collection-records-heading cabinet-sr">All provider cases</h2>
 <p class="collection-warning" data-collection-warning role="alert" hidden></p>
 <p class="collection-demo" data-collection-demo role="status" hidden>Tutorial demo — not earned <button type="button" data-collection-action="exit-demo">Exit demo</button></p>
 <p class="collection-readonly" data-collection-lock role="status" hidden>Tutorial is read-only. Your real collection will not be changed by tour controls.</p>
-<details class="collection-help" data-collection-help><summary>How this collection works</summary>
-<p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
-<p>Drag the 3D view to turn it; select a badge to lift it into a slowly turning
-metal study model. Drag the badge or use Front, Back and Pause turn to inspect
-it. The reverse is an illustrative mounting, not issuer artwork.
-Its overview and recommended roadmap remain below the view.
-Uncheck “Recorded only” to preview the catalogue without recording achievements.
-Use the static cases below to manage your collection.</p>
-<p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
-Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
-This is your personal checklist, not an issuer record. Real/supplied artwork discloses its source and reuse scope.
-Where issuer artwork is unresolved, user-requested original STUDY fallback illustrations are visibly labelled, not issuer badges.
-Fallback permission does not resolve issuer identity or rights. Shared-guide illustrations may retain an earlier edition's face alias.</p>
-<p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p></details>
 <section class="collection-tools" aria-label="Find your pins">
 <label>Find a pin <input type="search" data-collection-search maxlength="160" placeholder="Credential or provider"></label>
 <label>Provider <select data-collection-filter><option value="">All providers</option>{options}</select></label>

@@ -21,6 +21,7 @@ Tasks:
 - 13_PHYSICAL_BADGE_CASES.todo: completed provider-specific 3D constructions, eight glass mechanisms, cushions and recorded-only defaults.
 - 14_REPOSITORY_LAYOUT.todo: certz/site separation, source-link repair and unchanged public routes.
 - 15_METALLIC_BADGE_INSPECTION.todo: completed lifted, slowly turning metallic front/back inspection.
+- 16_QUIET_COLLECTION.todo: visual-first collection with optional help and collapsed details.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
