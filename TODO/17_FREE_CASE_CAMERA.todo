@@ -1,0 +1,35 @@
+certzDesk centered, unrestricted case camera
+
+ID: certz-17-free-case-camera
+Issue: https://github.com/Zanark/certzDesk/issues/16
+Status: In Progress
+Milestone: Inspect every side without rotation stops or an offset resting view.
+Dependencies: Existing provider constructions, lid mechanisms and badge inspection.
+Purpose: Apply the owner's request for complete 360-degree case freedom and a centered view.
+
+Tasks:
+- Replace clamped mouse-only angles with continuous quaternion trackball rotation.
+- Center the case's physical pivot across provider constructions and viewport sizes.
+- Add full-axis keyboard/range controls, pan, wheel/pinch zoom and a reliable reset.
+- Preserve independent badge inspection, optional help and recorded achievements.
+- Verify actual desktop/mobile interaction, open-lid framing and public publication.
+
+Acceptance criteria:
+- Turn, tilt and roll complete a full revolution without a hard stop.
+- Mouse and vertical touch rotation work; two-touch pan/pinch and reset work.
+- Every provider's default pivot is centered; closed/open default geometry fits.
+- Viewing does not mutate achievement records or interfere with badge inspection.
+- README shows real reviewed screenshots; published source is independently verified.
+
+Completion evidence:
+- Actual Edge full-axis, mouse, touch and pinch tests pass at1280/390/320.
+- All13focused tests pass:26provider constructions, closed/open centering,
+  eight opening types, unchanged metallic inspection and protected records.
+- Real desktop/mobile centered-view captures were reviewed for README.
+- No publication or owner aesthetic approval is claimed at this milestone.
+
+Completion log:
+- 2026-12-15: Owner requested absolute rotation freedom and corrected centering.
+- 2026-12-15: Replaced camera; expanded real-browser regression coverage.
+- 2026-12-15: Old drag test incorrectly used yaw as a proxy for edge-driven roll;
+  corrected it to assert the actual 3D transform, retaining the interaction.

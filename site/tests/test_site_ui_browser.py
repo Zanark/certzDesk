@@ -705,11 +705,13 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 page.locator("[data-cabinet-stage]").scroll_into_view_if_needed()
                 stage = page.locator("[data-cabinet-stage]").bounding_box()
                 drag_y = stage["y"] + stage["height"] * .7
+                before_drag = page.locator("[data-cabinet-case]").evaluate("n=>getComputedStyle(n).transform")
                 page.mouse.move(stage["x"] + 4, drag_y)
                 page.mouse.down()
                 page.mouse.move(stage["x"] + 48, drag_y, steps=4)
                 page.mouse.up()
-                self.assertNotEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
+                self.assertNotEqual(page.locator("[data-cabinet-case]").evaluate(
+                    "n=>getComputedStyle(n).transform"), before_drag)
                 page.locator("[data-cabinet-reset]").click()
                 page.locator(".cabinet-view-controls > summary").click()
                 page.locator("[data-cabinet-earned]").check()
@@ -746,6 +748,11 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                         "n=>getComputedStyle(n).getPropertyValue('--cabinet-velvet').trim()"))
                     stage_bounds = page.locator("[data-cabinet-stage]").bounding_box()
                     bounds = page.locator("[data-cabinet-case]").bounding_box()
+                    pivot = page.locator(".cabinet-orbit").bounding_box()
+                    self.assertAlmostEqual(pivot["x"] + pivot["width"] / 2,
+                                           stage_bounds["x"] + stage_bounds["width"] / 2, delta=1)
+                    self.assertAlmostEqual(pivot["y"] + pivot["height"] / 2,
+                                           stage_bounds["y"] + stage_bounds["height"] / 2, delta=1)
                     with self.subTest(width=width, provider=provider, state="closed"):
                         self.assertGreaterEqual(bounds["x"], stage_bounds["x"] - 1, bounds)
                         self.assertGreaterEqual(bounds["y"], stage_bounds["y"] - 1, bounds)
@@ -772,6 +779,11 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                         self.assertNotEqual(closed_transform, page.locator(".cabinet-glass-lid").first.evaluate(
                             "n=>getComputedStyle(n).transform"))
                         open_frame = page.locator("[data-cabinet-stage]").bounding_box()
+                        pivot = page.locator(".cabinet-orbit").bounding_box()
+                        self.assertAlmostEqual(pivot["x"] + pivot["width"] / 2,
+                                               open_frame["x"] + open_frame["width"] / 2, delta=1)
+                        self.assertAlmostEqual(pivot["y"] + pivot["height"] / 2,
+                                               open_frame["y"] + open_frame["height"] / 2, delta=1)
                         for leaf in page.locator(".cabinet-glass-lid:visible,.cabinet-wall-front:visible").all():
                             glass = leaf.bounding_box()
                             with self.subTest(width=width, provider=provider, state="open"):
@@ -818,6 +830,103 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
         if output:
             (output / "cabinet-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
 
+
+    def test_free_case_orbit_full_turns_touch_pan_zoom_and_centering(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, _, _, _ = build_ui_preview(self)
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width in (1280, 390, 320):
+                context = browser.new_context(viewport={"width": width, "height": 1000},
+                                              reduced_motion="reduce", has_touch=True)
+                page = context.new_page()
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
+                page.locator("[data-cabinet-earned]").uncheck()
+                page.locator("[data-cabinet-provider]").select_option("OpenAI")
+                stage, model = page.locator("[data-cabinet-stage]"), page.locator("[data-cabinet-case]")
+                matrix = lambda: model.evaluate("n=>Array.from(new DOMMatrixReadOnly(getComputedStyle(n).transform).toFloat64Array())")
+                stage.focus()
+                initial = matrix()
+                for key, component in (("ArrowRight", 10), ("ArrowDown", 10), ("Shift+ArrowRight", 0)):
+                    stage.press("Home")
+                    samples = []
+                    for _ in range(24):
+                        stage.press(key)
+                        samples.append(matrix()[component])
+                    self.assertLess(min(samples), -.8, (width, key))
+                    for actual, expected in zip(matrix(), initial):
+                        self.assertAlmostEqual(actual, expected, places=4)
+                stage.press("Home")
+                stage.scroll_into_view_if_needed()
+                bounds = stage.bounding_box()
+                body = model.bounding_box()
+                self.assertLess(abs(body["x"] + body["width"] / 2 - bounds["x"] - bounds["width"] / 2),
+                                bounds["width"] * .05)
+                self.assertLess(abs(body["y"] + body["height"] / 2 - bounds["y"] - bounds["height"] / 2),
+                                bounds["height"] * .05)
+                if os.environ.get("FREE_CAMERA_SCREENSHOTS"):
+                    destination = Path(os.environ["FREE_CAMERA_SCREENSHOTS"])
+                    destination.mkdir(parents=True, exist_ok=True)
+                    page.locator("[data-cabinet-showroom]").screenshot(path=str(destination / f"free-camera-{width}.png"))
+                x, y = bounds["x"] + bounds["width"] * .16, bounds["y"] + bounds["height"] * .82
+                page.mouse.move(x, y)
+                page.mouse.down()
+                page.mouse.move(x + 75, y - 100, steps=12)
+                page.mouse.up()
+                self.assertNotEqual(matrix(), initial)
+                stage.press("Home")
+                for right_button in (False, True):
+                    page.mouse.move(x, y)
+                    if not right_button:
+                        page.keyboard.down("Shift")
+                    page.mouse.down(button="right" if right_button else "left")
+                    page.mouse.move(x + 25, y - 20, steps=6)
+                    page.mouse.up(button="right" if right_button else "left")
+                    if not right_button:
+                        page.keyboard.up("Shift")
+                    self.assertGreater(page.locator(".cabinet-orbit").evaluate(
+                        "n=>new DOMMatrixReadOnly(getComputedStyle(n).transform).m41"), 20)
+                    stage.press("Home")
+                page.mouse.wheel(0, -180)
+                page.wait_for_function("document.querySelector('[data-cabinet-zoom]').value > 100")
+                stage.press("Home")
+                stage.press("+")
+                self.assertEqual(page.locator("[data-cabinet-zoom]").input_value(), "110")
+                stage.press("Home")
+                cdp = context.new_cdp_session(page)
+                def touch(kind, points):
+                    cdp.send("Input.dispatchTouchEvent", {"type": kind, "touchPoints": [
+                        {"id": index, "x": px, "y": py} for index, (px, py) in enumerate(points)]})
+                touch("touchStart", [(x, y)])
+                touch("touchMove", [(x, y - 85)])
+                touch("touchEnd", [])
+                self.assertNotEqual(matrix(), initial)
+                stage.press("Home")
+                touch("touchStart", [(x, y), (x + 65, y)])
+                touch("touchMove", [(x + 5, y - 15), (x + 100, y - 15)])
+                touch("touchEnd", [])
+                self.assertGreater(float(page.locator("[data-cabinet-zoom]").input_value()), 100)
+                pan = page.locator(".cabinet-orbit").evaluate(
+                    "n=>({x:new DOMMatrixReadOnly(getComputedStyle(n).transform).m41,y:new DOMMatrixReadOnly(getComputedStyle(n).transform).m42})")
+                self.assertGreater(pan["x"], 10)
+                self.assertLess(pan["y"], -10)
+                stage.press("Home")
+                self.assertEqual(matrix(), initial)
+                self.assertEqual(page.locator("[data-cabinet-zoom]").input_value(), "100")
+                self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                self.assertEqual(errors, [])
+                context.close()
+            browser.close()
 
     def test_lifted_badge_front_back_motion_drag_and_unchanged_records(self):
         try:

@@ -1,5 +1,26 @@
 # Roadmap review record
 
+## December 15 centered, unrestricted case camera
+
+The owner's screenshot and feedback called for genuine360 freedom and correct
+centering. The old yaw/tilt clamps, mouse-only vertical drag, forced diagonal
+roll and accumulated provider/mobile percentage offsets were the relevant
+constraints. A normalized quaternion trackball now preserves continuous
+orientation; the physical-depth pivot and perspective share the viewer center.
+Full-axis sliders, keyboard orbit/roll/pan, mouse pan/wheel, vertical touch and
+two-finger pan/pinch remain local and independent of metallic badge inspection.
+
+Thirteen focused tests pass in actual Edge1280/390/320: complete revolutions
+on all three axes, return to the same matrix, real pointer/touch/pinch, every
+provider's centered closed/open pivot, all eight opening mechanisms and
+unchanged achievement/inspection behavior. Initial fitting exposed opened
+book lids outside the narrow viewport; their two-panel envelope now gets
+appropriate room without moving the body off-center. An old test assumed an
+edge drag must change yaw; it now verifies the actual transform because that
+gesture legitimately rolls instead. Desktop/mobile screenshots were reviewed.
+Exact committed-candidate and public delivery checks are still pending here.
+Technical qualification is not the owner's aesthetic acceptance.
+
 ## December 15 visual-first collection correction
 
 The owner rejected redundant vault/material descriptions, not the underlying

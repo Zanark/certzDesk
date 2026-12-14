@@ -242,7 +242,12 @@ def render_collection(entries, artworks):
 <details class="collection-help" data-collection-help><summary aria-label="Collection help" title="Collection help"><span aria-hidden="true">?</span></summary>
 <div class="collection-help-content">
 <p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
-<p>Drag the 3D view to turn it; select a badge to lift it into a slowly turning
+<p>Drag the case to orbit freely, including over the top and underneath.
+Drag around its edge to roll; Shift-drag or right-drag to pan. Scroll to zoom.
+On touchscreens use one finger to orbit and two fingers to pan or pinch.
+Case controls provides full-axis sliders, zoom and Reset.
+With the view focused, arrow keys orbit, Shift-arrows roll, Alt-arrows pan,
+plus/minus zoom and Home resets. Select a badge to lift it into a slowly turning
 metal study model. Drag the badge or use Front, Back and Pause turn to inspect
 it. The reverse is an illustrative mounting, not issuer artwork.
 Its overview and recommended roadmap remain below the view.
@@ -261,7 +266,7 @@ Fallback permission does not resolve issuer identity or rights. Shared-guide ill
 <label class="cabinet-recorded-control"><input type="checkbox" data-cabinet-earned checked> Recorded only</label>
 <button type="button" class="cabinet-lid-control" data-cabinet-lid aria-pressed="true">Open lid</button></header>
 <p class="cabinet-preview-note" data-cabinet-preview-note>Recorded on this browser · not issuer-verified.</p>
-<div class="cabinet-stage" data-cabinet-stage>
+<div class="cabinet-stage" data-cabinet-stage tabindex="0" role="group" aria-label="3D case view. Drag to orbit; arrow keys rotate; Home resets.">
 <div class="cabinet-spotlight" aria-hidden="true"></div>
 <div class="cabinet-orbit" data-cabinet-orbit>
 <div class="cabinet-case" data-cabinet-case>
@@ -288,7 +293,7 @@ Fallback permission does not resolve issuer identity or rights. Shared-guide ill
 <p>Metal study model · reverse is illustrative.</p></div>
 </section></div>
 <div class="cabinet-console">
-<details class="cabinet-view-controls"><summary>Case controls</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-28" max="28" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="0" max="64" value="48"></label><button type="button" data-cabinet-reset>Reset</button></fieldset>
+<details class="cabinet-view-controls"><summary>Case controls</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-180" max="180" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="-180" max="180" value="24"></label><label>Roll <input data-cabinet-roll type="range" min="-180" max="180" value="0"></label><label>Zoom <input data-cabinet-zoom type="range" min="25" max="200" value="100" aria-label="Case zoom percent"></label><button type="button" data-cabinet-reset>Reset</button></fieldset>
 <div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><strong data-cabinet-material></strong></div></details>
 <div class="cabinet-pages"><button type="button" data-cabinet-previous aria-label="Previous tray">←</button><span data-cabinet-page role="status"></span><button type="button" data-cabinet-next aria-label="Next tray">→</button></div>
 </div>

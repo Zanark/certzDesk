@@ -22,6 +22,7 @@ Tasks:
 - 14_REPOSITORY_LAYOUT.todo: certz/site separation, source-link repair and unchanged public routes.
 - 15_METALLIC_BADGE_INSPECTION.todo: completed lifted, slowly turning metallic front/back inspection.
 - 16_QUIET_COLLECTION.todo: completed visual-first collection with optional help and collapsed details.
+- 17_FREE_CASE_CAMERA.todo: unrestricted full-axis orbit, centered framing, pan/zoom and reset.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

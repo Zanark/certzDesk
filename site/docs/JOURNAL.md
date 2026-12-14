@@ -4,6 +4,27 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - Let me turn the whole case around
+
+The case looked dimensional but still behaved like a constrained photograph:
+turning and tilting stopped early, vertical touch dragging did nothing, and a
+fixed diagonal angle combined with old positioning rules made the resting view
+feel off-center. The owner asked for absolute freedom, not another small angle
+adjustment.
+
+Rotation now follows a virtual trackball with a continuous quaternion rather
+than clamped Euler angles. The object's physical center stays at the viewer's
+center. Pan, wheel/pinch zoom, full-axis sliders and keyboard controls provide
+other ways to inspect it, and Home/reset returns to a predictable view.
+The first containment checks caught an important detail: a book-shaped case
+needs room for two panels when open. Shrinking that envelope is preferable to
+quietly shoving the case's pivot sideways again.
+
+Thirteen focused tests passed with actual desktop/mobile full revolutions,
+touch movement, pan/pinch, all provider pivots and existing badge inspection.
+Real centered-view captures are in the README. Committed-candidate and live
+delivery checks remain the next gate, not something inferred from local pixels.
+
 ## 2026-12-15 - Stop explaining what the reader can already see
 
 The owner did not need another name for the vault or a description of its

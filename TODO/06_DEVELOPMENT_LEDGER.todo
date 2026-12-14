@@ -17,6 +17,11 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-15: Replaced clamped case angles with continuous quaternion orbit;
+  center-anchored physical pivot, full-axis controls, mouse/touch pan/zoom and
+  reset. Thirteen focused checks pass, including26centered provider designs
+  and their open-lid envelopes. Real desktop/mobile captures reviewed.
+  Public qualification remains separate from local checks and owner approval.
 - 2026-12-15: Owner requested less foreground text on the collection page.
   Removed decorative visible headings/subtitles and moved guidance, settings/
   material notes and selected provenance behind optional disclosures.

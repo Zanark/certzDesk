@@ -154,6 +154,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABogkRfw",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRgrVM",
       "last_verified_body_sha256": "ce585f76cac9657b628680010942b02656d608a9893f7588d551b56f567d1d74"
+    },
+    {
+      "id": "certz-17-free-case-camera",
+      "path": "TODO/17_FREE_CASE_CAMERA.todo",
+      "issue_number": 16,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/16",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABohCYYw",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRhIkE",
+      "last_verified_body_sha256": "e735a70b25e528d9bfa60c3d92ac4aea557bf970d61b6c0de10ccd720954844e"
     }
   ],
   "last_verified_on": "2026-12-15"

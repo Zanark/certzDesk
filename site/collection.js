@@ -299,6 +299,7 @@
     const find = name => showroom.querySelector("[data-cabinet-" + name + "]");
     const provider = find("provider"), model = find("case"), pins = find("pins");
     const inspector = find("inspector"), stage = find("stage"), turn = find("turn"), tilt = find("tilt");
+    const orbit = showroom.querySelector(".cabinet-orbit"), roll = find("roll"), zoom = find("zoom");
     const inspection = find("inspection"), spin = find("spin"), rotation = find("rotation");
     const motion = root.matchMedia("(prefers-reduced-motion: reduce)");
     const boxes = all("[data-case-provider]");
@@ -310,6 +311,59 @@
       find("lid").textContent = labels[showroom.classList.contains("cabinet-closed") ? 0 : 1];
     }
     let page = 0, selectedId = null, dragging = null, badgeDragging = null;
+    let orientation = [0, 0, 0, 1], pan = [0, 0];
+    const pointers = new Map();
+    const unit = vector => {
+      const length = Math.hypot(...vector);
+      return vector.map(value => value / length);
+    };
+    const multiply = (a, b) => unit([
+      a[3] * b[0] + a[0] * b[3] + a[1] * b[2] - a[2] * b[1],
+      a[3] * b[1] - a[0] * b[2] + a[1] * b[3] + a[2] * b[0],
+      a[3] * b[2] + a[0] * b[1] - a[1] * b[0] + a[2] * b[3],
+      a[3] * b[3] - a[0] * b[0] - a[1] * b[1] - a[2] * b[2]
+    ]);
+    function axisAngle(axis, degrees) {
+      const half = degrees * Math.PI / 360, result = [0, 0, 0, Math.cos(half)];
+      result[axis] = Math.sin(half);
+      return result;
+    }
+    function paintCamera(sync = false) {
+      const [x, y, z, w] = orientation, sine = Math.hypot(x, y, z);
+      model.style.setProperty("--cabinet-rotation", sine < 1e-8 ? "rotateX(0deg)" :
+        `rotate3d(${x / sine},${y / sine},${z / sine},${2 * Math.atan2(sine, w)}rad)`);
+      const open = !showroom.classList.contains("cabinet-closed");
+      if (!stage.clientWidth || !orbit.offsetHeight) return;
+      const book = ["book", "book-right"].includes(currentBox().dataset.caseOpening);
+      const fit = Math.min(1, stage.clientHeight * (open ? .30 : .78) / orbit.offsetHeight,
+        stage.clientWidth * (open ? (book ? .40 : .60) : .90) / orbit.offsetWidth);
+      orbit.style.transform = `translate3d(${pan[0]}px,${pan[1]}px,0) scale(${fit * Number(zoom.value) / 100})`;
+      if (sync) {
+        const m13 = 2 * (x * z + y * w);
+        const pitch = Math.abs(m13) < .9999999 ?
+          Math.atan2(2 * (x * w - y * z), 1 - 2 * (x * x + y * y)) :
+          Math.atan2(2 * (y * z + x * w), 1 - 2 * (x * x + z * z));
+        tilt.value = String(pitch * 180 / Math.PI);
+        turn.value = String(Math.asin(Math.max(-1, Math.min(1, m13))) * 180 / Math.PI);
+        roll.value = String(Math.abs(m13) < .9999999 ?
+          Math.atan2(2 * (z * w - x * y), 1 - 2 * (y * y + z * z)) * 180 / Math.PI : 0);
+      }
+    }
+    function ballPoint(point) {
+      const bounds = stage.getBoundingClientRect(), radius = Math.min(bounds.width, bounds.height) * .44;
+      const x = (point.x - bounds.x - bounds.width / 2 - pan[0]) / radius;
+      const y = (point.y - bounds.y - bounds.height / 2 - pan[1]) / radius;
+      return unit([x, y, Math.sqrt(Math.max(0, 1 - x * x - y * y))]);
+    }
+    function rotateBetween(a, b) {
+      const dot = a.reduce((sum, value, index) => sum + value * b[index], 0);
+      const cross = (u, v) => [u[1] * v[2] - u[2] * v[1],
+        u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
+      const delta = dot < -.999999 ? [...unit(cross(a, Math.abs(a[0]) < .9 ? [1, 0, 0] : [0, 1, 0])), 0] :
+        unit([...cross(a, b), 1 + dot]);
+      orientation = multiply(delta, orientation);
+      paintCamera(true);
+    }
     function stopInspection(restoreFocus = false) {
       inspection.hidden = true;
       showroom.classList.remove("cabinet-inspecting");
@@ -419,8 +473,9 @@
       return boxes.find(box => box.dataset.caseProvider === provider.value);
     }
     function camera() {
-      model.style.setProperty("--cabinet-turn", turn.value + "deg");
-      model.style.setProperty("--cabinet-tilt", tilt.value + "deg");
+      orientation = multiply(multiply(axisAngle(0, Number(tilt.value)), axisAngle(1, Number(turn.value))),
+        axisAngle(2, Number(roll.value)));
+      paintCamera();
     }
     function inspect(id, lift = false) {
       const box = currentBox();
@@ -546,7 +601,10 @@
     provider.value = (recordedBox || boxes[0]).dataset.caseProvider;
     function resetCamera() {
       turn.value = "-12";
-      tilt.value = currentBox().dataset.caseTilt;
+      tilt.value = "24";
+      roll.value = "0";
+      zoom.value = "100";
+      pan = [0, 0];
       camera();
     }
     provider.addEventListener("change", () => {
@@ -555,6 +613,7 @@
       find("lid").setAttribute("aria-pressed", "true");
       resetCamera();
       draw();
+      paintCamera();
     });
     find("earned").addEventListener("change", () => { page = 0; draw(); });
     find("previous").addEventListener("click", () => { page--; draw(); });
@@ -563,33 +622,83 @@
       const closed = showroom.classList.toggle("cabinet-closed");
       find("lid").setAttribute("aria-pressed", String(closed));
       lidLabel();
+      paintCamera();
     });
-    for (const input of [turn, tilt]) input.addEventListener("input", camera);
+    for (const input of [turn, tilt, roll]) input.addEventListener("input", camera);
+    zoom.addEventListener("input", () => paintCamera());
     find("reset").addEventListener("click", resetCamera);
+    function startGesture() {
+      const points = Array.from(pointers.values());
+      dragging = points.length > 1 ? {points, pan: [...pan], zoom: Number(zoom.value)} :
+        {point: points[0], pan: [...pan]};
+    }
     stage.addEventListener("pointerdown", event => {
-      if (event.button !== 0 || event.target.closest("button,a,[data-cabinet-inspection]")) return;
-      dragging = {id: event.pointerId, x: event.clientX, y: event.clientY,
-        turn: Number(turn.value), tilt: Number(tilt.value)};
+      if (![0, 2].includes(event.button) || event.target.closest("button,a,[data-cabinet-inspection]")) return;
+      pointers.set(event.pointerId, {x: event.clientX, y: event.clientY, pan: event.button === 2 || event.shiftKey});
+      startGesture();
       stage.setPointerCapture(event.pointerId);
       stage.classList.add("cabinet-dragging");
     });
     stage.addEventListener("pointermove", event => {
-      if (!dragging || event.pointerId !== dragging.id) return;
-      turn.value = String(Math.max(-28, Math.min(28, dragging.turn + (event.clientX - dragging.x) * .16)));
-      if (event.pointerType === "mouse") tilt.value = String(Math.max(0, Math.min(64,
-        dragging.tilt - (event.clientY - dragging.y) * .12)));
-      camera();
+      if (!dragging || !pointers.has(event.pointerId)) return;
+      pointers.set(event.pointerId, {...pointers.get(event.pointerId), x: event.clientX, y: event.clientY});
+      const points = Array.from(pointers.values());
+      if (points.length > 1 && dragging.points) {
+        const [a, b] = points, [first, second] = dragging.points;
+        const distance = Math.hypot(second.x - first.x, second.y - first.y);
+        zoom.value = String(dragging.zoom * Math.hypot(b.x - a.x, b.y - a.y) / Math.max(1, distance));
+        pan = [dragging.pan[0] + (a.x + b.x - first.x - second.x) / 2,
+          dragging.pan[1] + (a.y + b.y - first.y - second.y) / 2];
+        paintCamera();
+      } else if (points[0].pan) {
+        pan = [dragging.pan[0] + points[0].x - dragging.point.x,
+          dragging.pan[1] + points[0].y - dragging.point.y];
+        paintCamera();
+      } else {
+        rotateBetween(ballPoint(dragging.point), ballPoint(points[0]));
+        dragging.point = points[0];
+      }
     });
-    function release() { dragging = null; stage.classList.remove("cabinet-dragging"); }
+    function release(event) {
+      pointers.delete(event.pointerId);
+      if (pointers.size) startGesture();
+      else { dragging = null; stage.classList.remove("cabinet-dragging"); }
+    }
     stage.addEventListener("pointerup", release);
     stage.addEventListener("pointercancel", release);
     stage.addEventListener("lostpointercapture", release);
+    stage.addEventListener("contextmenu", event => {
+      if (!event.target.closest("button,a,[data-cabinet-inspection]")) event.preventDefault();
+    });
+    stage.addEventListener("wheel", event => {
+      if (event.target.closest("[data-cabinet-inspection]")) return;
+      event.preventDefault();
+      zoom.value = String(Number(zoom.value) * Math.exp(-event.deltaY * .001));
+      paintCamera();
+    }, {passive: false});
+    stage.addEventListener("keydown", event => {
+      if (event.target !== stage) return;
+      const direction = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -1, ArrowDown: 1}[event.key];
+      if (direction) {
+        const horizontal = event.key === "ArrowLeft" || event.key === "ArrowRight";
+        if (event.altKey) pan[horizontal ? 0 : 1] += direction * 16;
+        else orientation = multiply(axisAngle(event.shiftKey ? 2 : horizontal ? 1 : 0, direction * 15), orientation);
+        paintCamera(true);
+      } else if (event.key === "Home") resetCamera();
+      else if (["+", "=", "-"].includes(event.key)) {
+        zoom.value = String(Number(zoom.value) + (event.key === "-" ? -10 : 10));
+        paintCamera();
+      } else return;
+      event.preventDefault();
+    });
+    new root.ResizeObserver(() => paintCamera()).observe(stage);
     const observer = new root.MutationObserver(draw);
     boxes.forEach(box => box.querySelectorAll("[data-pin-id]").forEach(slot =>
       observer.observe(slot, {attributes: true, attributeFilter: ["class"]})));
     showroom.hidden = false;
     resetCamera();
     draw();
+    paintCamera();
   }
   function init() {
     if (hydrateCatalogue()) load();

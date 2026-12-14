@@ -110,8 +110,13 @@ uncleared marks remain plain provider names.
 The page keeps descriptions out of the way: **?** opens optional guidance,
 **Case controls** contains the view settings and material notes, and selected
 badge provenance stays under **Artwork source**.
-Drag to rotate, expand **Case controls** for keyboard
-controls, or click a badge to lift it into an enlarged metallic inspection view.
+Drag for unrestricted **360-degree turn, tilt and roll**, including the back
+and underside. The case pivots around its center, with no forced diagonal roll.
+Shift/right-drag pans; the wheel zooms. On touchscreens, one finger rotates
+and two fingers pan/pinch. Focus the viewer for arrow-key orbit,
+Shift-arrows for roll, Alt-arrows for pan, +/- for zoom and **Home** to reset.
+**Case controls** also provides full-axis sliders, zoom and **Reset view**.
+Click a badge to lift it into an enlarged metallic inspection view.
 It slowly turns between front and back; drag it, use **Front / Back**, or pause
 the turn. Reduced-motion mode starts paused. The silhouette-matched rim and
 brushed-metal reverse are an original study model, not an issuer's physical pin;
@@ -146,6 +151,18 @@ that every credential's artwork is ready for public display. See the
 
 These are real isolated Edge captures, not mockups. All populated cases below
 are explicitly opted-in catalogue previews, **not earned credentials**.
+
+![Centered OpenAI case in the unrestricted three-dimensional viewer](site/docs/images/free-camera-desktop.png)
+
+The case rests at the center of the viewer, not on provider-specific offsets.
+Orbit freely to inspect every side; reset restores this framed resting view.
+
+![The centered case on a narrow phone layout](site/docs/images/free-camera-mobile.png)
+
+The same physical pivot is centered on mobile. Vertical touch rotation and
+two-finger pan/pinch work without changing achievement records.
+
+Earlier visual-first collection release:
 
 ![Visual-first badge collection with guidance tucked behind its help control](site/docs/images/quiet-collection-desktop.png)
 
