@@ -14,9 +14,9 @@ from urllib.parse import quote, urlsplit
 
 
 PROFILES = {
-    "Azure": ("AZ", "Prismatic flight case", "azure"),
+    "Azure": ("AZ", "Fixed-glass gallery placard", "azure"),
     "AWS": ("aws", "Expedition equipment chest", "aws"),
-    "Google": ("G", "Four-colour studio cabinet", "google"),
+    "Google": ("G", "Panoramic studio gallery", "google"),
     "Anthropic": ("A", "Archival folio", "anthropic"),
     "Hugging Face": ("HF", "Sunburst keepsake tin", "huggingface"),
     "IBM SkillsBuild": ("IBM", "Striped mainframe drawer", "ibm"),
@@ -42,6 +42,46 @@ PROFILES = {
     "CompTIA": ("CT", "Technical tool chest", "comptia"),
     "ISACA": ("IS", "Audit index cabinet", "isaca"),
     "Microsoft": ("MS", "Four-pane engineering portfolio", "microsoft"),
+}
+
+
+CASE_LAYOUTS = {
+    "azure": ("placard", 5, 2, 14),
+    "aws": ("trunk", 5, 2, 48),
+    "google": ("gallery", 4, 3, 18),
+    "anthropic": ("folio", 3, 2, 44),
+    "huggingface": ("capsule", 3, 2, 46),
+    "ibm": ("drawer", 3, 2, 40),
+    "neo4j": ("constellation", 3, 2, 42),
+    "redis": ("module", 3, 2, 40),
+    "cisco": ("instrument", 3, 2, 44),
+    "openai": ("hexagon", 2, 2, 40),
+    "linux": ("crate", 4, 2, 48),
+    "hashicorp": ("vault", 3, 2, 42),
+    "opengroup": ("portfolio", 2, 2, 18),
+    "csa": ("shield", 2, 2, 20),
+    "isc2": ("seal", 2, 2, 42),
+    "iapp": ("ledger", 2, 2, 46),
+    "finops": ("coin", 2, 2, 44),
+    "oracle": ("ceramic", 4, 2, 38),
+    "databricks": ("stepped", 3, 2, 40),
+    "snowflake": ("crystal", 2, 2, 42),
+    "mongodb": ("specimen", 2, 2, 44),
+    "nvidia": ("deck", 4, 2, 20),
+    "redhat": ("satchel", 2, 2, 46),
+    "confluent": ("transit", 3, 2, 44),
+    "github": ("repository", 3, 2, 48),
+    "comptia": ("toolbox", 3, 2, 46),
+    "isaca": ("index", 2, 2, 24),
+    "microsoft": ("window", 2, 2, 18),
+}
+
+CASE_OPENINGS = {
+    **dict.fromkeys(("placard", "gallery", "portfolio", "shield", "deck", "index", "window"), "fixed"),
+    "trunk": "split", "toolbox": "split",
+    "folio": "book", "ledger": "book", "vault": "book-right",
+    "capsule": "lift", "hexagon": "lift", "crystal": "lift",
+    "coin": "pivot", "drawer": "slide", "module": "slide", "transit": "slide",
 }
 
 
@@ -120,6 +160,7 @@ def render_collection(entries, artworks):
     for index, name in enumerate(sorted(groups, key=lambda n: (n != "Azure", n != "Google", n))):
         _, design, style = PROFILES.get(name, (
             "".join(word[0] for word in name.split())[:3], "Collector's engraved cabinet", "custom"))
+        form, columns, rows, tilt = CASE_LAYOUTS.get(style, ("trunk", 4, 2, 48))
         logo = _artwork(artworks, name, "providers")
         if logo and _source_link(str(logo.get("source_url", ""))):
             plaque = (f'<a class="case-plaque case-plaque-logo" href="{escape(logo["source_url"])}" '
@@ -187,7 +228,7 @@ def render_collection(entries, artworks):
 <span class="pin-credential-status">Reviewed credential status: {escape(str(entry.get("status", "unverified")))}</span>
 <label class="pin-award"><input type="checkbox" data-award-toggle="{escape(entry["id"])}" disabled> I earned this credential</label>
 <p class="pin-provenance">{description}{attribution}</p></div></details></li>''')
-        cases.append(f'''<details class="case-shell case-{style}" data-case-provider="{escape(name)}" id="case-{index}">
+        cases.append(f'''<details class="case-shell case-{style}" data-case-provider="{escape(name)}" data-case-form="{form}" data-case-opening="{CASE_OPENINGS.get(form, 'top')}" data-case-columns="{columns}" data-case-rows="{rows}" data-case-tilt="{tilt}" data-case-design="{escape(design)}" id="case-{index}">
 <summary class="case-lid">{plaque}
 <span class="case-heading"><span class="case-provider">{escape(name)}</span><span class="case-design">{escape(design)}</span></span>
 <span class="case-count" data-case-count>0 / {len(slots)}</span><span class="case-latch" aria-hidden="true">Open / close</span></summary>
@@ -195,15 +236,15 @@ def render_collection(entries, artworks):
 <p class="case-completion" role="status"></p><ul class="case-cushion">{''.join(slots)}</ul></div></details>''')
     options = "".join(f'<option value="{escape(n)}">{escape(n)}</option>' for n in groups)
     return f'''<main id="main" class="collection-main">
-<header class="collection-intro"><p class="collection-eyebrow">The personal pin cabinet</p>
-<h1>A home for<br>your milestones.</h1><p>Metal outside. Velvet inside. A little room for everything you have worked for.</p>
-<p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
+<header class="collection-intro">
+<h1>Your badge vault.</h1>
 <p class="collection-total" data-collection-total>0 / {len(seen)} pins recorded</p></header>
-<section class="cabinet-showroom" data-cabinet-showroom aria-label="Interactive three-dimensional badge case" hidden>
-<header class="cabinet-toolbar"><div><p class="cabinet-eyebrow">The collector's vault / Metal. Glass. Velvet.</p>
-<label class="cabinet-provider-label">Open a provider's case<select data-cabinet-provider>{options}</select></label></div>
-<button type="button" class="cabinet-lid-control" data-cabinet-lid aria-pressed="false">Close glass lid</button></header>
-<p class="cabinet-preview-note" data-cabinet-preview-note>Catalogue preview — displayed badges are not recorded achievements.</p>
+<section class="cabinet-showroom cabinet-closed" data-cabinet-showroom aria-label="Interactive three-dimensional badge case" hidden>
+<header class="cabinet-toolbar">
+<label class="cabinet-provider-label"><span class="cabinet-sr">Provider case</span><select data-cabinet-provider>{options}</select></label>
+<label class="cabinet-recorded-control"><input type="checkbox" data-cabinet-earned checked> Recorded only</label>
+<button type="button" class="cabinet-lid-control" data-cabinet-lid aria-pressed="true">Open lid</button></header>
+<p class="cabinet-preview-note" data-cabinet-preview-note>Recorded on this browser · not issuer-verified.</p>
 <div class="cabinet-stage" data-cabinet-stage>
 <div class="cabinet-spotlight" aria-hidden="true"></div>
 <div class="cabinet-orbit" data-cabinet-orbit>
@@ -215,23 +256,27 @@ def render_collection(entries, artworks):
 <div class="cabinet-wall cabinet-wall-front" aria-hidden="true"><span class="cabinet-engraving" data-cabinet-engraving></span><i class="cabinet-lock"></i></div>
 <div class="cabinet-bed"><div class="cabinet-velvet" aria-hidden="true"></div><div class="cabinet-pins" data-cabinet-pins></div></div>
 <div class="cabinet-hinge cabinet-hinge-left" aria-hidden="true"></div><div class="cabinet-hinge cabinet-hinge-right" aria-hidden="true"></div>
-<div class="cabinet-glass-lid" aria-hidden="true"><div class="cabinet-glass-pane"></div><div class="cabinet-glass-rim"></div><span class="cabinet-lid-etching">CERTZDESK · PERSONAL COLLECTION</span></div>
+<div class="cabinet-glass-lid" aria-hidden="true"><div class="cabinet-glass-pane"><span class="cabinet-glass-mark" data-cabinet-glass-mark></span></div><div class="cabinet-glass-rim"></div></div>
+<div class="cabinet-glass-lid cabinet-glass-secondary" aria-hidden="true"><div class="cabinet-glass-pane"></div><div class="cabinet-glass-rim"></div></div>
 <div class="cabinet-corner cabinet-corner-left" aria-hidden="true"></div><div class="cabinet-corner cabinet-corner-right" aria-hidden="true"></div>
+<div class="cabinet-architecture" aria-hidden="true"><i class="cabinet-spine"></i><i class="cabinet-handle"></i><i class="cabinet-rail cabinet-rail-left"></i><i class="cabinet-rail cabinet-rail-right"></i><i class="cabinet-pedestal"></i><i class="cabinet-tier cabinet-tier-one"></i><i class="cabinet-tier cabinet-tier-two"></i></div>
 </div></div></div>
 <div class="cabinet-console">
-<div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><span><strong data-cabinet-material>Velvet-lined collector's case</strong><small>Brushed metal / transparent glass / soft pile</small></span></div>
-<fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-28" max="28" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="38" max="64" value="52"></label><button type="button" data-cabinet-reset>Reset view</button></fieldset>
+<div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><strong data-cabinet-material></strong></div>
+<details class="cabinet-view-controls"><summary>View angle</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-28" max="28" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="0" max="64" value="48"></label><button type="button" data-cabinet-reset>Reset</button></fieldset></details>
 <div class="cabinet-pages"><button type="button" data-cabinet-previous aria-label="Previous tray">←</button><span data-cabinet-page role="status"></span><button type="button" data-cabinet-next aria-label="Next tray">→</button></div>
 </div>
-<div class="cabinet-display-options"><label><input type="checkbox" data-cabinet-earned> Show only my recorded achievements</label><span>Drag the empty stage to turn the case. Select a badge to explore it.</span></div>
 <section class="cabinet-inspector" data-cabinet-inspector aria-label="Selected badge" hidden></section>
 </section>
-<h2 class="collection-records-heading">Your collection records</h2>
-<p class="collection-storage-note">The untransformed records below are where you manage achievements. Browsing the 3D catalogue never changes them.</p>
+<h2 class="collection-records-heading">All provider cases</h2>
 <p class="collection-warning" data-collection-warning role="alert" hidden></p>
 <p class="collection-demo" data-collection-demo role="status" hidden>Tutorial demo — not earned <button type="button" data-collection-action="exit-demo">Exit demo</button></p>
 <p class="collection-readonly" data-collection-lock role="status" hidden>Tutorial is read-only. Your real collection will not be changed by tour controls.</p>
 <details class="collection-help" data-collection-help><summary>How this collection works</summary>
+<p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
+<p>Drag the 3D view to turn it; select a badge for its overview and roadmap.
+Uncheck “Recorded only” to preview the catalogue without recording achievements.
+Use the static cases below to manage your collection.</p>
 <p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
 Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
 This is your personal checklist, not an issuer record. Real/supplied artwork discloses its source and reuse scope.
@@ -246,8 +291,8 @@ Fallback permission does not resolve issuer identity or rights. Shared-guide ill
 <label class="collection-import">Import JSON <input type="file" accept=".json,application/json" data-collection-import></label>
 <button type="button" data-collection-action="clear">Clear local achievements</button></div>
 <p>Recording requires browser Web Locks to serialize edits across current-version tabs. Reload older editing tabs after an update.
-If protection is unavailable or blocked, mutations remain disabled; valid records can still be read and exported.</p></details></section>
-<p class="collection-storage-note">Export saves a portable JSON file to your device. Import replaces your collection after confirmation. Stored only in this browser; export before clearing browser data.</p>
+If protection is unavailable or blocked, mutations remain disabled; valid records can still be read and exported.</p>
+<p>Export saves a portable JSON file to your device. Import replaces your collection after confirmation. Stored only in this browser; export before clearing browser data.</p></details></section>
 <p class="collection-status" data-collection-status role="status"></p>
 <noscript><p class="collection-warning">JavaScript is required to record achievements. All cases remain browsable; nothing has been recorded.</p></noscript>
 <section class="collection-cases" aria-label="Provider enamel-pin cases">{''.join(cases)}</section>

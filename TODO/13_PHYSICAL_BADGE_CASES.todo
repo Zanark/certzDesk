@@ -19,6 +19,7 @@ Tasks:
 - [x] Qualify actual projected pin clicks and fit the entire open case on narrow screens.
 - [x] Complete combined regression and verify the actual public 3D interactions.
 - [ ] Clear the final canonical-file delivery exception before closing publication.
+- [ ] Publish the December 15 recorded-default, cushioned, mechanism-specific correction.
 
 Acceptance criteria:
 - The default presentation is an interactive physical 3D case, not the old flat tray.
@@ -27,8 +28,20 @@ Acceptance criteria:
 - No preview action invents an achievement or modifies saved records.
 - Reduced motion, unsupported 3D, no-JS and accessible collection records remain usable.
 - README uses real current desktop/mobile open/closed screenshots, not mockups.
+- Recorded achievements alone appear by default, including after reload; demo styling never supplies records.
+- Azure has ten positions under fixed glass, without a lid-opening control.
+- Provider cases differ in construction and actual glass mechanics, not merely colour or scale.
+- Glass has a frosted treatment and very faint cleared provider artwork or plain provider text.
 
 Completion evidence:
+- December 15 focused source browser passed 1280/390/320: all 26 body designs,
+  eight actual opening modes, every open glass leaf/front-wall frame bound,
+  lightly frosted glazing with faint source-bound provider marks, exact
+  inspection links, recorded-only defaults, preview reset and demo exclusion.
+- Azure uses fixed 5-by-2 glazing, Google 4-by-3; softened piped cushions and
+  optional explanations replace granular texture and visible instruction rows.
+- Four new README figures include all 26 actual fixed/opened provider scenes.
+  Final combined qualification and new exact public source remain pending.
 - Actual isolated Edge passed 1280 dark / 390 light / 320 dark open/closed geometry,
   26 unique velvet values, keyboard camera input, tray paging, real pin clicks,
   exact inspection links, empty and populated recorded-only views, preserved
@@ -50,6 +63,10 @@ Completion evidence:
   remains 867/868; no successful full-byte qualification is claimed yet.
 
 Completion log:
+- 2026-12-15: Owner clarified that size changes alone are not case variety:
+  fixed boards, upward/side openings and unusual mechanisms are required,
+  with very dim provider printing on frosted glass. Focused source gate passed;
+  final publication is not inferred from that result.
 - 2026-12-14: Owner rejected the flat case view and supplied a physical glass-top
   metal case reference, explicitly requesting distinct jewellery-box velvet.
 - 2026-12-14: Qualified physical cases and six real README screenshots published;

@@ -77,7 +77,8 @@ class CollectionTests(unittest.TestCase):
         self.assertNotIn("Retired predecessor", html)
         self.assertIn("Azure &lt;Fundamentals&gt;", html)
         self.assertIn('href="read/Azure/AZ900/README.html"', html)
-        self.assertFalse(any("checked" in attrs for tag, attrs in tags if tag == "input"))
+        self.assertFalse(any("checked" in attrs for tag, attrs in tags if "data-award-toggle" in attrs))
+        self.assertTrue(any("checked" in attrs for _, attrs in tags if "data-cabinet-earned" in attrs))
         self.assertIn('data-collection-help', html)
         self.assertIn('data-collection-backup', html)
 
@@ -123,6 +124,16 @@ class CollectionTests(unittest.TestCase):
             self.assertIn(".case-" + style + " ", css)
         self.assertIn("prefers-reduced-motion", css)
         self.assertIn("prefers-reduced-transparency", css)
+
+    def test_provider_case_geometry_and_azure_fixed_glass_capacity(self):
+        rendered = cases.render_collection([entry()], {})
+        tags = Elements(rendered).tags
+        azure = next(attrs for _, attrs in tags if attrs.get("data-case-provider") == "Azure")
+        self.assertEqual(azure["data-case-form"], "placard")
+        self.assertEqual(int(azure["data-case-columns"]) * int(azure["data-case-rows"]), 10)
+        forms = [layout[0] for layout in cases.CASE_LAYOUTS.values()]
+        self.assertEqual(len(forms), len(set(forms)))
+        self.assertEqual(set(cases.CASE_LAYOUTS), {profile[2] for profile in cases.PROFILES.values()})
 
     def test_shared_guide_successors_have_separate_slots_controls_and_short_codes(self):
         rows = [entry("Azure/AZ204", id="az204-retired", exam="AZ-204", status="retired"),

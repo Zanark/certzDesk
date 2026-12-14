@@ -591,7 +591,11 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
         fixture, _, report, _ = build_ui_preview(self)
         self.assertEqual(report["reviewed_entries"], 188)
         server = ThreadingHTTPServer(("127.0.0.1", 0),
-                                     partial(QuietHandler, directory=str(fixture / "_site")))
+                                     partial(QuietHandler, directory=str(fixture / "_site")),
+                                     bind_and_activate=False)
+        server.request_queue_size = 64
+        server.server_bind()
+        server.server_activate()
         threading.Thread(target=server.serve_forever, daemon=True).start()
         self.addCleanup(server.server_close)
         self.addCleanup(server.shutdown)
@@ -608,13 +612,31 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                page.on("requestfailed", lambda request: errors.append(f"{request.url}: {request.failure}"))
                 page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
                 showroom = page.locator("[data-cabinet-showroom]")
                 showroom.wait_for(state="visible")
-                self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "GitHub")
-                self.assertEqual(page.locator(".cabinet-pin").count(), 5)
+                self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "Azure")
+                self.assertTrue(page.locator("[data-cabinet-earned]").is_checked())
+                self.assertEqual(page.locator(".cabinet-pin").count(), 0)
+                self.assertIn("No recorded badges", page.locator(".cabinet-empty").inner_text())
                 self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
-                self.assertIn("not recorded achievements", page.locator("[data-cabinet-preview-note]").inner_text())
+                self.assertTrue(page.locator("[data-cabinet-lid]").is_hidden())
+                if output:
+                    showroom.screenshot(path=str(output / f"provider-cases-{width}-{theme}-recorded.png"))
+                page.locator("[data-cabinet-earned]").uncheck()
+                self.assertEqual(page.locator(".cabinet-pin").count(), 10)
+                self.assertIn("not earned", page.locator("[data-cabinet-preview-note]").inner_text())
+                page.locator("[data-cabinet-next]").click()
+                self.assertEqual(page.locator(".cabinet-pin").count(), 10)
+                self.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "2 / 5")
+                page.locator(".cabinet-pin").first.click()
+                roadmap_link = page.get_by_role("link", name="View recommended roadmap", exact=True)
+                self.assertTrue(roadmap_link.is_visible())
+                roadmap = roadmap_link.get_attribute("href")
+                self.assertEqual(page.request.get(f"http://127.0.0.1:{server.server_port}/{roadmap}").status, 200)
+                page.locator("[data-cabinet-provider]").select_option("GitHub")
+                self.assertEqual(page.locator(".cabinet-pin").count(), 5)
                 page.locator(".cabinet-badge-art").evaluate_all("ns=>Promise.all(ns.map(n=>n.decode()))")
                 physical = page.locator("[data-cabinet-case]").evaluate("""n=>({
                     transform:getComputedStyle(n).transform,
@@ -630,7 +652,7 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
                 frame = page.locator("[data-cabinet-stage]").bounding_box()
                 for selector in (".cabinet-glass-lid", ".cabinet-wall-front"):
-                    bounds = page.locator(selector).bounding_box()
+                    bounds = page.locator(selector).first.bounding_box()
                     self.assertGreaterEqual(bounds["x"], frame["x"] - 1, (width, selector, bounds))
                     self.assertGreaterEqual(bounds["y"], frame["y"] - 1, (width, selector, bounds))
                     self.assertLessEqual(bounds["x"] + bounds["width"], frame["x"] + frame["width"] + 1,
@@ -638,37 +660,41 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                     self.assertLessEqual(bounds["y"] + bounds["height"], frame["y"] + frame["height"] + 1,
                                          (width, selector, bounds))
                 if output:
-                    showroom.screenshot(path=str(output / f"issuer-refresh-cabinet-{width}-{theme}-open.png"))
+                    showroom.screenshot(path=str(output / f"provider-cases-{width}-{theme}-closed.png"))
                 page.locator("[data-cabinet-lid]").click()
-                self.assertEqual(page.locator("[data-cabinet-lid]").get_attribute("aria-pressed"), "true")
-                self.assertNotEqual(physical["lid"], page.locator(".cabinet-glass-lid").evaluate(
+                self.assertEqual(page.locator("[data-cabinet-lid]").get_attribute("aria-pressed"), "false")
+                self.assertNotEqual(physical["lid"], page.locator(".cabinet-glass-lid").first.evaluate(
                     "n=>getComputedStyle(n).transform"))
                 self.assertTrue(page.locator(".cabinet-badge-art").first.is_visible())
                 if output:
-                    showroom.screenshot(path=str(output / f"issuer-refresh-cabinet-{width}-{theme}-closed.png"))
+                    showroom.screenshot(path=str(output / f"provider-cases-{width}-{theme}-open.png"))
+                page.locator(".cabinet-view-controls > summary").click()
                 page.locator("[data-cabinet-turn]").focus()
                 page.locator("[data-cabinet-turn]").press("End")
                 self.assertNotEqual(physical["transform"], page.locator("[data-cabinet-case]").evaluate(
                     "n=>getComputedStyle(n).transform"))
                 page.locator("[data-cabinet-reset]").click()
                 self.assertEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
+                page.locator("[data-cabinet-stage]").scroll_into_view_if_needed()
                 stage = page.locator("[data-cabinet-stage]").bounding_box()
-                page.mouse.move(stage["x"] + 4, stage["y"] + stage["height"] - 8)
+                drag_y = stage["y"] + stage["height"] * .7
+                page.mouse.move(stage["x"] + 4, drag_y)
                 page.mouse.down()
-                page.mouse.move(stage["x"] + 48, stage["y"] + stage["height"] - 8, steps=4)
+                page.mouse.move(stage["x"] + 48, drag_y, steps=4)
                 page.mouse.up()
                 self.assertNotEqual(page.locator("[data-cabinet-turn]").input_value(), "-12")
                 page.locator("[data-cabinet-reset]").click()
+                page.locator(".cabinet-view-controls > summary").click()
                 page.locator("[data-cabinet-earned]").check()
                 self.assertEqual(page.locator(".cabinet-pin").count(), 0)
-                self.assertIn("No achievements recorded", page.locator(".cabinet-empty").inner_text())
+                self.assertIn("No recorded badges", page.locator(".cabinet-empty").inner_text())
                 page.locator("[data-cabinet-earned]").uncheck()
                 page.locator("[data-cabinet-provider]").select_option("Azure")
-                self.assertEqual(page.locator(".cabinet-pin").count(), 8)
+                self.assertEqual(page.locator(".cabinet-pin").count(), 10)
                 first = page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin")
                 page.locator("[data-cabinet-next]").click()
                 self.assertNotEqual(first, page.locator(".cabinet-pin").first.get_attribute("data-cabinet-pin"))
-                self.assertIn("Tray 2 / 7", page.locator("[data-cabinet-page]").inner_text())
+                self.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "2 / 5")
                 page.locator(".cabinet-pin").first.click()
                 self.assertEqual(errors, [])
                 self.assertTrue(page.locator("[data-cabinet-inspector] .pin-title").is_visible(),
@@ -676,13 +702,66 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertTrue(page.get_by_role("link", name="View recommended roadmap", exact=True).is_visible())
                 roadmap = page.get_by_role("link", name="View recommended roadmap", exact=True).get_attribute("href")
                 self.assertEqual(page.request.get(f"http://127.0.0.1:{server.server_port}/{roadmap}").status, 200)
-                colors = []
+                colors, forms, shapes, openings = [], [], [], set()
                 for provider in page.locator("[data-cabinet-provider] option").evaluate_all("ns=>ns.map(n=>n.value)"):
                     page.locator("[data-cabinet-provider]").select_option(provider)
+                    form = showroom.get_attribute("data-cabinet-form")
+                    forms.append(form)
+                    shapes.append(page.locator("[data-cabinet-case]").evaluate("""n=>[
+                        getComputedStyle(n.parentElement).aspectRatio,
+                        getComputedStyle(n).getPropertyValue('--cabinet-depth'),
+                        getComputedStyle(n).getPropertyValue('--cabinet-radius'),
+                        getComputedStyle(n).getPropertyValue('--cabinet-contour'),
+                        [...n.querySelectorAll('.cabinet-architecture i')].filter(e=>getComputedStyle(e).display!=='none')
+                            .map(e=>e.className).join(',')
+                    ].join('|')"""))
                     colors.append(page.locator("[data-cabinet-case]").evaluate(
                         "n=>getComputedStyle(n).getPropertyValue('--cabinet-velvet').trim()"))
+                    stage_bounds = page.locator("[data-cabinet-stage]").bounding_box()
+                    bounds = page.locator("[data-cabinet-case]").bounding_box()
+                    with self.subTest(width=width, provider=provider, state="closed"):
+                        self.assertGreaterEqual(bounds["x"], stage_bounds["x"] - 1, bounds)
+                        self.assertGreaterEqual(bounds["y"], stage_bounds["y"] - 1, bounds)
+                        self.assertLessEqual(bounds["x"] + bounds["width"],
+                                             stage_bounds["x"] + stage_bounds["width"] + 1, bounds)
+                        self.assertLessEqual(bounds["y"] + bounds["height"],
+                                             stage_bounds["y"] + stage_bounds["height"] + 1, bounds)
+                    if output and width == 1280:
+                        page.locator(".cabinet-badge-art").evaluate_all("ns=>Promise.all(ns.map(n=>n.decode()))")
+                        showroom.screenshot(path=str(output / f"provider-{form}.png"))
+                    mark = page.locator("[data-cabinet-glass-mark]")
+                    self.assertLess(float(mark.evaluate("n=>getComputedStyle(n).opacity")), .1)
+                    self.assertIn("blur(", page.locator(".cabinet-glass-pane").first.evaluate(
+                        "n=>getComputedStyle(n).backdropFilter"))
+                    logo = page.locator(f'[data-case-provider="{provider}"] .case-plaque-logo img')
+                    if logo.count():
+                        self.assertEqual(mark.locator("img").get_attribute("src"), logo.get_attribute("src"))
+                    opening = showroom.get_attribute("data-cabinet-opening")
+                    openings.add(opening)
+                    if opening != "fixed":
+                        closed_transform = page.locator(".cabinet-glass-lid").first.evaluate(
+                            "n=>getComputedStyle(n).transform")
+                        page.locator("[data-cabinet-lid]").click()
+                        self.assertNotEqual(closed_transform, page.locator(".cabinet-glass-lid").first.evaluate(
+                            "n=>getComputedStyle(n).transform"))
+                        open_frame = page.locator("[data-cabinet-stage]").bounding_box()
+                        for leaf in page.locator(".cabinet-glass-lid:visible,.cabinet-wall-front:visible").all():
+                            glass = leaf.bounding_box()
+                            with self.subTest(width=width, provider=provider, state="open"):
+                                self.assertGreaterEqual(glass["x"], open_frame["x"] - 1, glass)
+                                self.assertGreaterEqual(glass["y"], open_frame["y"] - 1, glass)
+                                self.assertLessEqual(glass["x"] + glass["width"],
+                                                     open_frame["x"] + open_frame["width"] + 1, glass)
+                                self.assertLessEqual(glass["y"] + glass["height"],
+                                                     open_frame["y"] + open_frame["height"] + 1, glass)
+                        if output and width == 1280:
+                            showroom.screenshot(path=str(output / f"opened-{form}.png"))
+                        page.locator("[data-cabinet-lid]").click()
                 self.assertEqual(len(colors), 26)
                 self.assertEqual(len(set(colors)), 26)
+                self.assertEqual(len(set(forms)), 26)
+                self.assertEqual(len(set(shapes)), 26)
+                self.assertGreaterEqual(len(openings), 7)
                 self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
                 self.assertEqual(errors, [])
                 page.locator("[data-cabinet-provider]").select_option("GitHub")
@@ -691,9 +770,14 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
                 page.reload()
                 page.locator("[data-cabinet-showroom]").wait_for(state="visible")
-                page.locator("[data-cabinet-earned]").check()
+                self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "GitHub")
+                self.assertTrue(page.locator("[data-cabinet-earned]").is_checked())
                 self.assertEqual(page.locator(".cabinet-pin").count(), 1)
                 self.assertEqual(page.locator(".cabinet-pin-record").inner_text(), "Recorded")
+                self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                page.evaluate("CertzCollection.setDemo('Azure')")
+                page.locator("[data-cabinet-provider]").select_option("Azure")
+                self.assertEqual(page.locator(".cabinet-pin").count(), 0)
                 self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
                 evidence.append({"width": width, "theme": theme, "materials": physical,
                                  "unique_velvets": len(set(colors)), "unchanged_achievements": True})

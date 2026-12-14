@@ -301,7 +301,12 @@
     const inspector = find("inspector"), stage = find("stage"), turn = find("turn"), tilt = find("tilt");
     const boxes = all("[data-case-provider]");
     if (!boxes.length) return;
-    const PAGE_SIZE = 8;
+    const openingLabels = {slide: ["Slide glass", "Close glass"], lift: ["Lift canopy", "Lower canopy"],
+      pivot: ["Swing glass", "Close glass"], split: ["Open doors", "Close doors"]};
+    function lidLabel() {
+      const labels = openingLabels[currentBox().dataset.caseOpening] || ["Open lid", "Close lid"];
+      find("lid").textContent = labels[showroom.classList.contains("cabinet-closed") ? 0 : 1];
+    }
     let page = 0, selectedId = null, dragging = null;
     function currentBox() {
       return boxes.find(box => box.dataset.caseProvider === provider.value);
@@ -320,7 +325,7 @@
       heading.append(link);
       const state = doc.createElement("p");
       state.className = "cabinet-inspector-state";
-      state.textContent = slot.querySelector(".pin-state").textContent;
+      state.textContent = earned.has(id) ? "Recorded · self-reported" : "Catalogue preview · not earned";
       const source = slot.querySelector(".pin-provenance").cloneNode(true);
       source.removeAttribute("class");
       const actions = doc.createElement("div");
@@ -348,14 +353,30 @@
       if (!box) return;
       const profile = Array.from(box.classList).find(name => name.startsWith("case-") && name !== "case-shell");
       model.className = "cabinet-case " + (profile || "case-custom");
+      const form = box.dataset.caseForm;
+      const columns = Number(box.dataset.caseColumns), rows = Number(box.dataset.caseRows);
+      const pageSize = columns * rows;
+      showroom.dataset.cabinetForm = form;
+      showroom.dataset.cabinetOpening = box.dataset.caseOpening;
+      find("lid").hidden = box.dataset.caseOpening === "fixed";
+      lidLabel();
+      const mark = find("glass-mark"), logo = box.querySelector(".case-plaque-logo img");
+      mark.replaceChildren();
+      if (logo) {
+        const printed = logo.cloneNode();
+        printed.alt = "";
+        printed.loading = "eager";
+        mark.append(printed);
+      } else mark.textContent = provider.value;
+      pins.style.setProperty("--cabinet-columns", columns);
+      pins.style.setProperty("--cabinet-rows", rows);
       const allPins = Array.from(box.querySelectorAll("[data-pin-id]"));
       // Preview never changes the collection or represents these pins as earned.
-      const shown = find("earned").checked ? allPins.filter(n => n.classList.contains("pin-earned")) : allPins;
-      const pages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
+      const shown = find("earned").checked ? allPins.filter(n => earned.has(n.dataset.pinId)) : allPins;
+      const pages = Math.max(1, Math.ceil(shown.length / pageSize));
       page = Math.max(0, Math.min(page, pages - 1));
-      const tray = shown.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE);
+      const tray = shown.slice(page * pageSize, (page + 1) * pageSize);
       pins.replaceChildren();
-      pins.classList.toggle("cabinet-pins-sparse", tray.length <= 6);
       for (const slot of tray) {
         const button = doc.createElement("button");
         button.type = "button";
@@ -363,7 +384,7 @@
         button.dataset.cabinetPin = slot.dataset.pinId;
         button.setAttribute("aria-label", slot.querySelector(".pin-trigger").getAttribute("aria-label"));
         button.setAttribute("aria-pressed", String(selectedId === slot.dataset.pinId));
-        button.classList.toggle("cabinet-pin-earned", slot.classList.contains("pin-earned"));
+        button.classList.toggle("cabinet-pin-earned", earned.has(slot.dataset.pinId));
         const image = slot.querySelector(".pin-art");
         if (image) {
           const art = image.cloneNode();
@@ -376,8 +397,7 @@
         code.textContent = slot.querySelector(".pin-code").textContent;
         const record = doc.createElement("span");
         record.className = "cabinet-pin-record";
-        record.textContent = slot.classList.contains("pin-earned") ?
-          (demo ? "Demo · not earned" : "Recorded") : "Preview · not earned";
+        record.textContent = earned.has(slot.dataset.pinId) ? "Recorded" : "Preview · not earned";
         const disclosure = slot.querySelector(".artwork-fallback-label,.artwork-reference-label");
         if (disclosure) {
           button.title = disclosure.textContent;
@@ -394,33 +414,46 @@
       if (!tray.length) {
         const empty = doc.createElement("p");
         empty.className = "cabinet-empty";
-        empty.textContent = "Your velvet is waiting. No achievements recorded for this provider.";
+        empty.textContent = "No recorded badges yet.";
         pins.append(empty);
       }
       find("engraving").textContent = provider.value.toUpperCase();
-      find("material").textContent = provider.value + " / velvet-lined case";
+      find("material").textContent = box.dataset.caseDesign;
       find("swatch").style.backgroundColor = getComputedStyle(model).getPropertyValue("--cabinet-velvet");
-      find("page").textContent = shown.length ? "Tray " + (page + 1) + " / " + pages + " · " + shown.length + " pins" : "0 recorded pins";
+      find("page").textContent = shown.length ? (page + 1) + " / " + pages : "0 badges";
       find("previous").disabled = page === 0;
       find("next").disabled = page >= pages - 1;
       find("preview-note").textContent = find("earned").checked ?
-        "Your self-reported collection — not verified by an issuer." :
-        "Catalogue preview — displayed badges are not recorded achievements. STUDY and shared artwork stay labelled.";
+        "Recorded on this browser · not issuer-verified." :
+        "Catalogue preview · not earned.";
       if (selectedId && tray.some(slot => slot.dataset.pinId === selectedId)) inspect(selectedId);
       else { inspector.hidden = true; selectedId = null; }
     }
-    provider.value = boxes.some(box => box.dataset.caseProvider === "GitHub") ? "GitHub" : boxes[0].dataset.caseProvider;
-    provider.addEventListener("change", () => { page = 0; selectedId = null; draw(); });
+    const recordedBox = boxes.find(box => Array.from(box.querySelectorAll("[data-pin-id]"))
+      .some(slot => earned.has(slot.dataset.pinId)));
+    provider.value = (recordedBox || boxes[0]).dataset.caseProvider;
+    function resetCamera() {
+      turn.value = "-12";
+      tilt.value = currentBox().dataset.caseTilt;
+      camera();
+    }
+    provider.addEventListener("change", () => {
+      page = 0; selectedId = null;
+      showroom.classList.add("cabinet-closed");
+      find("lid").setAttribute("aria-pressed", "true");
+      resetCamera();
+      draw();
+    });
     find("earned").addEventListener("change", () => { page = 0; draw(); });
     find("previous").addEventListener("click", () => { page--; draw(); });
     find("next").addEventListener("click", () => { page++; draw(); });
     find("lid").addEventListener("click", () => {
       const closed = showroom.classList.toggle("cabinet-closed");
       find("lid").setAttribute("aria-pressed", String(closed));
-      find("lid").textContent = closed ? "Open glass lid" : "Close glass lid";
+      lidLabel();
     });
     for (const input of [turn, tilt]) input.addEventListener("input", camera);
-    find("reset").addEventListener("click", () => { turn.value = "-12"; tilt.value = "52"; camera(); });
+    find("reset").addEventListener("click", resetCamera);
     stage.addEventListener("pointerdown", event => {
       if (event.button !== 0 || event.target.closest("button,a")) return;
       dragging = {id: event.pointerId, x: event.clientX, y: event.clientY,
@@ -431,7 +464,7 @@
     stage.addEventListener("pointermove", event => {
       if (!dragging || event.pointerId !== dragging.id) return;
       turn.value = String(Math.max(-28, Math.min(28, dragging.turn + (event.clientX - dragging.x) * .16)));
-      if (event.pointerType === "mouse") tilt.value = String(Math.max(38, Math.min(64,
+      if (event.pointerType === "mouse") tilt.value = String(Math.max(0, Math.min(64,
         dragging.tilt - (event.clientY - dragging.y) * .12)));
       camera();
     });
@@ -443,7 +476,7 @@
     boxes.forEach(box => box.querySelectorAll("[data-pin-id]").forEach(slot =>
       observer.observe(slot, {attributes: true, attributeFilter: ["class"]})));
     showroom.hidden = false;
-    camera();
+    resetCamera();
     draw();
   }
   function init() {

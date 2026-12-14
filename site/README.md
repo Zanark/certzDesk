@@ -73,19 +73,32 @@ are not recursively deleted.
 
 The collection's default visual is an original CSS 3D physical case with separate
 metal walls, a velvet bed, projected enamel pins and hinged transparent glazing.
-All 26 providers have unique lining colours. A provider selector and eight-pin
-trays bound the active scene; camera sliders/reset and real badge buttons offer
+All 26 live providers have distinct body construction and lining colours.
+Authoritative static-case metadata defines each form, grid and starting angle.
+Azure uses a fixed-glass 5-by-2 placard; Google a 4-by-3 gallery. Other forms
+include a reinforced trunk, folio, round cabinet and shaped vitrines.
+Grid capacity bounds the active scene; optional camera sliders/reset and real badge buttons offer
 keyboard alternatives to stage dragging. Decoration does not intercept pin clicks.
 The scene is local DOM/CSS, not WebGL, a game asset, ray tracing or a remote model.
+Static metadata also selects fixed, top-hinged, left/right book, twin-door,
+sliding, lifted-canopy or orbiting-cover mechanics. Case geometry and glass
+motion are independent, not a set of resized copies. The glazing uses a light
+backdrop frost. A very dim printed mark reuses the already-cleared local provider
+asset without recolouring; providers without cleared logos use their plain name.
+Reduced-transparency viewing removes the backdrop filter.
 
-Catalogue preview is explicitly not an earned collection. Recorded-only viewing
-reads the existing exact credential-ID records; preview, camera, lid and tray
+Recorded-only viewing is checked by default, reads the actual earned-ID set,
+and selects a provider with records when available. It never infers achievements
+from tutorial/demo styling. Catalogue preview requires explicitly unchecking
+the view control, resets on reload, and is not an earned collection. Preview, camera, lid and tray
 actions never write achievements. Inspection links preserve fallback/shared-art
 disclosures. Achievement mutations remain exclusively in the existing protected
 controls. The ordinary collection records remain below the scene for access,
 no-JS, unsupported 3D and forced-colour reading. Reduced motion removes transitions.
 Actual optional browser coverage is `PhysicalCabinetBrowserTests`; set
-`CABINET_SCREENSHOTS=docs\images` to capture the six real open/closed views.
+`CABINET_SCREENSHOTS=.agent-context\ui-evidence\provider-cases` to capture the
+real default/open/closed views and all provider bodies for visual review.
+Keep generated evidence JSON private; publish only reviewed screenshots.
 
 All credential cards and complete teaching are present without JavaScript.
 The dedicated `free.html` shelf works without JavaScript too. Search (all

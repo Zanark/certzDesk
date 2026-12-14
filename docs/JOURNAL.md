@@ -1,8 +1,41 @@
 # The certzDesk documentation notebook
 
 Newest entries first. This story covers the December 12-14, 2026 library and website
-work only, not the owner's earlier study history or certification results.
+work and subsequent case corrections only, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
+
+## 2026-12-15 - Different cases, not different carpet
+
+The next correction was specific: the lining still looked like carpet, an
+empty collection should not open full of unearned badges, and changing a
+provider's colour was not the same as giving it a different case. The owner
+liked the static provider records below and wanted those preserved, with less
+prose competing with the three-dimensional view.
+
+Azure provided the useful counterexample. Fifty entries do not belong in the
+same eight-slot hinged box as a small collection. Its replacement is a
+fixed-glass placard with ten positions; Google's gallery holds twelve.
+The remaining providers receive different proportions, silhouettes, frame
+details and hardware: trunks, folios, shaped vitrines and drawers. Broad
+directional shading, rounded piping and deep soft edges replace the noisy
+fabric treatment. Camera controls and longer explanations move into optional
+disclosures rather than disappearing.
+
+The owner sharpened the requirement again: resizing boxes was not enough.
+The cases now have different opening mechanics as well as construction:
+fixed boards, upward hinges, side-opening folios, twin doors, sliding glass,
+lifted canopies and a rotating coin cover. A very faint provider mark sits
+on the lightly frosted glazing, reusing cleared artwork rather than inventing
+new logos. Providers without a cleared mark retain their plain name.
+
+The default now reads the actual saved achievement set. That distinction
+matters because tutorial styling can also make a static slot look earned;
+using that styling as data would leak demonstration badges into a real
+collection. Preview remains an explicit, read-only choice and resets on reload.
+Early browser checks caught a camera-reset wiring error and several taller
+cases extending below their stage. Their geometry was corrected rather than
+relaxing the frame assertions. Qualification and public delivery are recorded
+separately in workstream 13.
 
 ## 2026-12-14 - A tray was not a case
 

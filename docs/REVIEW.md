@@ -1,5 +1,27 @@
 # Roadmap review record
 
+## December 15 provider-specific case correction
+
+The actual isolated Edge scene passed at 1280 dark, 390 light and 320 dark:
+all 26 provider constructions, eight opening modes, strict bounds on every
+visible open glass leaf and front wall, ten-position fixed Azure glazing,
+real pin/roadmap clicks and optional camera controls. Frosted glass and very
+faint source-bound provider marks were checked in the browser; the README
+uses the captured scenes, not generated mockups.
+
+Recorded-only viewing starts empty, selects an actually recorded provider
+when records exist, resets catalogue preview on reload, and ignores tutorial
+earned styling. Preview and demonstration left stored JSON unchanged; the
+static 188-record collection remains the no-JavaScript alternative.
+The initial taller/side-opening projections were corrected without weakening
+the frame assertions. One local run recorded a refused asset request; no
+application root cause is asserted. The isolated preview listener now has a
+bounded 64-request queue and retains strict request-error reporting.
+
+This records focused source qualification, not human aesthetic acceptance.
+The frozen full-suite gate and exact publication readback follow separately.
+The earlier unused archival-file hosting exception remains tracked below.
+
 ## December 14 physical collector's cases
 
 Feature `45d97666b195cfe0f2237b11a4c5624341da632a` passed all 74 tests,

@@ -82,18 +82,26 @@ suggested learning/reading order, not compulsory exams or issuer prerequisites.
 There are **194 credential flowcharts**: 188 individual guides and six explicitly
 excluded research guides. Their diagrams do not change admission or FREE counts.
 
-**Physical cases, not flat trays:** the collection now opens with an interactive
-3D collector's case: brushed metallic walls and corner hardware, a hinged
-transparent glass lid, cast shadows and a different velvet interior for each
-of the 26 providers. Open or close the lid, drag the stage or use the keyboard
-camera controls, change providers and turn through eight-pin trays. Select
-a badge to explore its exact credential and recommended roadmap.
+**Different providers, different cases:** the collection opens with your
+**recorded achievements only**, behind glass over softly padded velvet.
+All 26 providers have different case constructions, not just different colours:
+Azure has a fixed-glass, ten-position placard; Google a twelve-position gallery;
+AWS a reinforced trunk; Anthropic a folio; and FinOps a round coin cabinet.
+Cases do more than change size: some are permanently glazed boards, some open
+upward, some swing sideways like a book, and others have twin doors, sliding
+glass, floating canopies or an orbiting round cover. The lightly frosted glass
+carries a very faint genuine provider mark where display clearance exists;
+uncleared marks remain plain provider names.
+Drag to rotate, expand **View angle** for keyboard
+controls, or select a badge for its credential and recommended roadmap.
+The static provider cases remain below, with supporting text in disclosures.
 This is original local CSS 3D geometry, not a copied game asset or a remote 3D service.
 
 **A collection, not an issuer:** the recorded collection still starts empty.
-The clearly labelled **catalogue preview** shows badge artwork for browsing;
-it never marks those credentials earned. **Show only my recorded achievements**
-switches to the actual local collection. Only your explicit achievement controls
+Uncheck **Recorded only** to opt into the clearly labelled **catalogue preview**;
+it never marks those credentials earned. Reloading returns to recorded-only
+viewing and selects a provider with actual saved records when one exists.
+Only your explicit achievement controls
 change records, which stay in this browser and can be exported/imported as JSON. Each credential now
 has its own guide; a retired exam never awards its successor. The tour's Azure
 case selects all fifty slots in a read-only, memory-only demonstration; it is
@@ -113,23 +121,30 @@ that every credential's artwork is ready for public display. See the
 
 ### Inside the collector's vault
 
-These are real isolated Edge captures of the implemented source build. The
-five GitHub badges are labelled catalogue previews, not earned credentials.
+These are real isolated Edge captures, not mockups. All populated cases below
+are explicitly opted-in catalogue previews, **not earned credentials**.
 
-![Open physical collector's case with metallic walls, hinged glass and purple velvet](docs/images/issuer-refresh-cabinet-1280-dark-open.png)
+![Azure's ten-position metal placard behind fixed glass](docs/images/issuer-refresh-provider-azure.png)
 
-The open lid has its own 3D plane and hinges; badges rest above the shaded velvet.
-Each provider has a distinct lining, and larger collections use additional trays.
+Azure displays ten positions per page under a fixed pane, with no opening lid.
+Its fifty catalogue entries span five pages; recorded-only viewing shows only
+the owner's actual browser-local records.
 
-![Closed transparent glass lid showing the actual badges underneath](docs/images/issuer-refresh-cabinet-1280-dark-closed.png)
+![All twenty-six distinct provider constructions in the actual 3D showroom](docs/images/issuer-refresh-provider-cases.png)
 
-The closed lid remains see-through, with reflected light crossing the glazing.
-The lid button changes the physical hinge angle rather than hiding the badges.
+Body proportions, silhouettes, frame construction and hardware vary with the
+provider: compare the round cabinet, hexagonal vitrine, folio, trunk and galleries.
+Each retains its own smooth, piped cushion colour.
 
-![The complete open case and its controls fitted to a narrow mobile viewport](docs/images/issuer-refresh-cabinet-390-light-open.png)
+![Open GitHub cabinet with its own hinged glass lid and purple cushion](docs/images/issuer-refresh-provider-github.png)
 
-Mobile keeps the complete open case inside its stage. Native controls and the
-untransformed collection records provide keyboard and non-3D alternatives.
+Hinged cabinets retain separate glass and metal planes; opening the lid reveals
+the soft cushion without changing the displayed badges or awarding anything.
+
+![Recorded-only Azure placard fitted to a narrow mobile screen](docs/images/issuer-refresh-provider-mobile.png)
+
+A clean browser starts with an empty case, not a wall of unearned badges.
+The compact controls and static provider records remain usable on mobile.
 
 <details>
 <summary>Current issuer-refresh studio — actual desktop/mobile, light/dark captures</summary>
