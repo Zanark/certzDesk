@@ -14,8 +14,16 @@ reduced-motion opt-in, front/back buttons, real pointer dragging, keyboard
 rotation, Escape/focus return, tray/provider dismissal and unchanged saved
 records. The existing all-provider construction/opening/camera checks also
 pass. Desktop front and narrow-screen reverse pixels were inspected; README
-figures are actual local preview captures. Full committed-suite and exact
-public qualification remain separate release gates.
+figures are actual local preview captures.
+
+The exact committed feature db44a765cb27142cd9f13d67c5f682da5562f72c passes
+all 83 tests, including the actual automatic reverse-facing animation midpoint.
+Pages run 49412194222 succeeded. Actual public Edge at 1440/390/320 passes
+lifted source-bound front/back inspection, explicit reduced-motion opt-in,
+Escape/focus return, all prior provider mechanisms, no-JavaScript reading
+and protected achievements. Every canonical public file matches that build:
+869 files / 17,684,273 bytes, with no observed browser/network errors.
+This is technical and public qualification, not human aesthetic acceptance.
 
 ## December 15 repository-layout qualification
 

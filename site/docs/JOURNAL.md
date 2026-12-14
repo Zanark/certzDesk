@@ -25,8 +25,12 @@ these actions records an achievement.
 
 Actual Edge interaction checks pass on desktop and narrow phones, alongside
 the existing provider-case checks. The README shows actual preview pixels,
-not a generated mockup. Full committed and public qualification follow as
-separate gates rather than being inferred from the attractive local view.
+not a generated mockup. The complete committed suite then passed all 83
+tests, including a direct check that the slow automatic turn actually faces
+back at its midpoint. Feature db44a765 passed exact Pages run 49412194222.
+The real public site passed desktop/mobile front/back controls and the
+existing browsing/storage boundaries; all 869 canonical files matched.
+That establishes delivery, not the owner's future aesthetic approval.
 
 ## 2026-12-15 - A smaller root without losing the trail
 

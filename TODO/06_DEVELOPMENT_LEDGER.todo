@@ -17,6 +17,14 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-15: Clicking a pin lifts its exact source artwork on an alpha-matched
+  metal model with an explicitly illustrative reverse. Slow front/back motion,
+  pause, drag, keyboard and reduced-motion opt-in preserve award state.
+  Committed db44a765 passes83tests and exact Pages49412194222; actual public
+  Edge1440/390/320 passes front/back controls, focus return and prior browsing.
+  All869canonical public files/17,684,273bytes match. Two actual README
+  captures show desktop front and narrow-screen reverse; no new issuer
+  artwork, human aesthetic approval or resumed book/PDF edition is implied.
 - 2026-12-15: Repository migration moves credential/research sources to certz
   and website tooling/data/tests/docs/output to site. Source/public namespaces
   are separated, preserving achievement IDs, all 868 prior public paths and

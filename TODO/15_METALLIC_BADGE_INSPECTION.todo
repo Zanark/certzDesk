@@ -2,7 +2,7 @@ certzDesk metallic badge inspection
 
 ID: certz-15-metallic-inspection
 Issue: https://github.com/Zanark/certzDesk/issues/14
-Status: In progress
+Status: Complete
 Milestone: Clicking a 3D pin lifts a metallic badge for slow front/back inspection.
 Dependencies: Existing provider-specific cases, truthful artwork and protected achievements.
 Purpose: Let the owner inspect individual badges as dimensional objects rather than only opening text.
@@ -22,7 +22,16 @@ Acceptance criteria:
 - Existing cases, static/no-JavaScript reading and credential links remain usable.
 
 Completion evidence:
-- Pending implementation, actual browser qualification and exact public deployment.
+- Feature db44a765cb27142cd9f13d67c5f682da5562f72c passes all83 committed tests.
+- Exact Pages49412194222 succeeded; actual public Edge1440/390/320 passes
+  source-bound lifted front/back controls, reduced-motion opt-in and focus return.
+- All869canonical public files match the committed build:17,684,273bytes.
+- Existing188cards,26provider constructions/eight mechanisms, no-JS reading,
+  credential navigation and protected achievements pass the public checks.
+- README includes two actual reviewed inspection captures; reverse is labelled
+  illustrative. Technical/public qualification is not human aesthetic approval.
 
 Completion log:
+- 2026-12-15: Implemented, qualified, pushed and publicly verified the lifted
+  metal inspection model; no held artwork or achievement state was changed.
 - 2026-12-15: Owner requested hovering metallic badges with a slow front/back turn on click.

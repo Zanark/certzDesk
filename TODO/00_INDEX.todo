@@ -20,7 +20,7 @@ Tasks:
 - 12_VISUAL_POLISH.todo: centered logos, uniform frosted controls, credential navigation and repaired tooltips.
 - 13_PHYSICAL_BADGE_CASES.todo: completed provider-specific 3D constructions, eight glass mechanisms, cushions and recorded-only defaults.
 - 14_REPOSITORY_LAYOUT.todo: certz/site separation, source-link repair and unchanged public routes.
-- 15_METALLIC_BADGE_INSPECTION.todo: lift selected pins into a slowly turning metallic front/back view.
+- 15_METALLIC_BADGE_INSPECTION.todo: completed lifted, slowly turning metallic front/back inspection.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
@@ -36,6 +36,9 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-15: Inspection workstream15 completed as db44a765:83passing tests,
+  exact Pages49412194222, actual public desktop/mobile front/back controls
+  and all869canonical files/17,684,273bytes. Achievement state is unchanged.
 - 2026-12-15: Layout workstream14 completed. Featureaa711c02 passes82tests,
   exact Pages49404817326, actual public desktop/mobile/no-JS checks and
   all869canonical files/17,665,667bytes. Every old route/anchor survives;
