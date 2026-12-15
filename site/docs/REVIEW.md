@@ -26,7 +26,13 @@ passes. The first test incorrectly treated flex-generated innerText separators
 as visible wordmark wrapping; the assertion now checks actual textContent,
 while rendered bounds and the real desktop/mobile captures remain checked.
 README captures use clean profiles, separate from malformed-record protection
-fixtures. Exact committed qualification and publication are pending.
+fixtures. Exact feature ec67d35f3fa4aa552fef8f695cb35d9d2636777c passes
+all 85 tests in 335.079s, selected-asset checks and all 194 fresh roadmap flows.
+Pages run 49434143957 deployed that exact source. Actual public Edge repeats
+all 24 branding combinations and no-JavaScript navigation without observed
+page errors, external requests or changed protected records. Every canonical
+public file matches the committed build: 869 files, 17,755,456 bytes.
+Technical delivery remains separate from the owner's aesthetic acceptance.
 
 ## December 15 centered, unrestricted case camera
 

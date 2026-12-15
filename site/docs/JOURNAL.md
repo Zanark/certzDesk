@@ -30,9 +30,12 @@ The integrated header passes actual desktop/mobile, light/dark, nested-page
 and no-JavaScript checks without changing protected achievement storage.
 The first screenshot pass included the intentional malformed-record warning
 used by the protection test; showcase captures now use a separate clean state.
-The temporary reviewer is closed. Agent review and a working header do not
-decide whether the owner loves the design; exact committed publication is the
-next engineering step, not an already-earned outcome.
+The temporary reviewer is closed. The complete committed suite then passed
+85 tests, including the existing camera, metallic inspection and credential
+distinctions. Feature ec67d35 passed exact Pages run 49434143957; actual public
+desktop/mobile branding and all 869 canonical files matched the built source.
+The identity is now published, but neither a release nor an agent's design
+review decides whether the owner loves it.
 
 ## 2026-12-15 - Let me turn the whole case around
 
