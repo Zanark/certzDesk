@@ -24,6 +24,28 @@ dependencies installed, `python site\tools\repair_report_links.py --check`
 verifies its text, page pixels, outline, link geometry and current destinations.
 Omit `--check` to regenerate the copy without touching the original.
 
+## Original gym-badge identity
+
+`brand.svg` is the project's original Switchback emblem: a silver-rimmed
+aqua/sapphire enamel collectible with an ascending route and a diamond
+milestone. `favicon.svg` deliberately simplifies that same geometry for tiny
+browser tabs. Neither file is an issuer badge, verification seal or borrowed
+game asset. The certification-as-gym metaphor does not change credential types,
+requirements or the browser-local, self-reported nature of achievements.
+
+The shared shell uses the transparent 42px emblem beside the existing wordmark
+inside a minimum 44px home-link target. Preserve its silhouette: do not wrap it
+in a coloured app square or add CSS rotation/shadows. The linked text supplies
+the accessible name, so its adjacent image has empty alt text. Both SVG URLs
+include the selected source commit's first 12 hex characters to refresh cached
+identity assets after a release, including at nested reader depths.
+
+The ten sequential visual refinement rounds covered 16/24/38/64/128px on
+light/dark backgrounds; the actual integrated header was separately checked
+at 320/390/1440px. At 16px the simplified route survives, not every decorative
+facet. This was an agent design review, not human acceptance or exhaustive
+trademark clearance. The temporary reviewer was stopped after this logo step.
+
 ## Build from the repository root
 
 The site publishes a **committed snapshot**, not the current working tree.

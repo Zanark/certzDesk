@@ -4,6 +4,13 @@ A free-first learning library for becoming an architect who can design cloud
 applications and AI systems. Certifications are milestones, not substitutes
 for building, explaining, securing, and operating a system.
 
+![Original certzDesk Switchback enamel-badge emblem](site/docs/images/gym-badge-emblem.png)
+
+*The Switchback badge: a silver rim, blue enamel and a rising route from a
+first step to a milestone. Each certification is a gym to work toward; your
+recorded achievements fill the collection. This is the project's own emblem,
+not an issuer credential or copied game artwork.*
+
 **Free first:** 46 routes currently have standing-free assessment and issuance.
 Three further routes are conditional, not universal free awards: selective
 no-tuition programmes and actual fee waivers have different requirements and
@@ -21,6 +28,26 @@ stay visible. Static reading works without JavaScript; light/dark controls inclu
 sun and moon icons, and decorative motion can be paused.
 [Website maintenance](site/README.md) explains the committed-ref
 build; the footer identifies the actual deployed source.
+
+## The gym-badge identity
+
+The original Switchback emblem and its simpler browser-tab companion share
+one silhouette and learning route. Ten implemented, rendered critique/refinement
+rounds shaped the metal edge, enamel facets, route spacing and tiny-size clarity.
+The task-only game-fan design reviewer is now closed; that review is not the
+owner's aesthetic approval. The existing quiet glass interface and actual
+credential/achievement distinctions remain.
+
+![Current Switchback header in the light desktop website](site/docs/images/gym-badge-brand-desktop.png)
+
+*Actual 1440px-wide built-page capture in a clean, isolated browser profile.
+The transparent collectible replaces the old square mark without adding
+foreground collection text.*
+
+![Current Switchback header in the dark mobile website](site/docs/images/gym-badge-brand-mobile.png)
+
+*Actual 390px-wide dark-mode capture: the emblem, wordmark and navigation stay
+aligned. Older case/library captures below document their earlier revisions.*
 
 ## Repository layout
 

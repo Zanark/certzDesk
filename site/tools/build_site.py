@@ -316,7 +316,7 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>{escape(title)} · certzDesk</title>
-<link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 <link rel="stylesheet" href="{prefix}assets/studio.css">
 <link rel="stylesheet" href="{prefix}assets/collection.css">
@@ -327,7 +327,7 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <script src="{prefix}assets/tour.js" defer></script></head>
 <body data-root="{prefix}" data-tour-example="{escape(tour_example)}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="{prefix}index.html" aria-label="certzDesk home"><img class="brand-mark" src="{prefix}assets/brand.svg" alt="" width="38" height="38">certz<span>Desk</span></a>
+<header class="site-header"><a class="brand" href="{prefix}index.html" aria-label="certzDesk home" title="certzDesk - learn, earn, collect"><img class="brand-mark" src="{prefix}assets/brand.svg?v={commit[:12]}" alt="" width="42" height="42">certz<span>Desk</span></a>
 <nav aria-label="Main navigation">{links}</nav>
 <button class="tour-open icon-control" type="button" data-tour-open hidden aria-label="Start guided tutorial" title="Guided tutorial">?</button>
 <button class="motion-toggle icon-control" type="button" hidden aria-pressed="false" aria-label="Pause decorative motion" title="Pause motion"><span aria-hidden="true">Ⅱ</span></button>

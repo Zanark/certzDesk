@@ -529,7 +529,8 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         output = fixture / "site" / "_site"
         self.assertNotIn("load-more", (output / "index.html").read_text(encoding="utf-8"))
         html = (output / "index.html").read_text(encoding="utf-8")
-        self.assertIn('src="assets/brand.svg"', html)
+        self.assertIn(f'src="assets/brand.svg?v={report["commit"][:12]}"', html)
+        self.assertIn(f'href="assets/favicon.svg?v={report["commit"][:12]}"', html)
         self.assertLess(html.index('href="assets/collection.css"'), html.index('href="assets/typography.css"'))
         self.assertEqual((output / "assets" / "brand.svg").read_bytes(),
                          site.git(fixture, "show", report["commit"] + ":site/brand.svg"))

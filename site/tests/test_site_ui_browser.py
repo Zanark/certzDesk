@@ -15,6 +15,7 @@ import threading
 import unittest
 from unittest.mock import patch
 import uuid
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[2]
 EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
@@ -184,6 +185,88 @@ def build_ui_preview(testcase):
     with patch.object(site, "Snapshot", return_value=snapshot):
         report = site.build(fixture)
     return fixture, snapshot, report, preview_paths
+
+
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class SiteIdentityBrowserTests(unittest.TestCase):
+    def test_badge_identity_all_page_depths_themes_and_protected_records(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, snapshot, _, _ = build_ui_preview(self)
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        base = f"http://127.0.0.1:{server.server_port}/"
+        capture = os.environ.get("BRAND_SCREENSHOTS")
+        if capture:
+            Path(capture).mkdir(parents=True, exist_ok=True)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width in (320, 390, 1440):
+                for theme in ("light", "dark"):
+                    with self.subTest(width=width, theme=theme):
+                        context = browser.new_context(
+                            viewport={"width": width, "height": 900}, color_scheme=theme,
+                            reduced_motion="reduce")
+                        page = context.new_page()
+                        errors, external = [], []
+                        page.on("pageerror", lambda error: errors.append(str(error)))
+                        page.on("request", lambda request: external.append(request.url)
+                                if not request.url.startswith(base) else None)
+                        page.goto(base)
+                        reader = page.locator("a.explore-credential").first.get_attribute("href")
+                        self.assertTrue(reader.startswith("read/"))
+                        if capture and width in (390, 1440):
+                            page.screenshot(path=str(Path(capture) / f"brand-{width}-{theme}.png"),
+                                            animations="disabled")
+                        page.evaluate(
+                            "localStorage.setItem('certzdesk.collection.v2','protected-brand-review')")
+                        for route in ("index.html", "free.html", "collection.html", reader):
+                            page.goto(urljoin(base, route))
+                            brand = page.get_by_role("link", name="certzDesk home", exact=True)
+                            self.assertTrue(brand.is_visible())
+                            self.assertEqual(brand.text_content(), "certzDesk")
+                            bounds = brand.bounding_box()
+                            self.assertGreaterEqual(bounds["height"], 44)
+                            self.assertGreaterEqual(bounds["x"], 0)
+                            self.assertLessEqual(bounds["x"] + bounds["width"], width)
+                            image = brand.locator("img")
+                            self.assertTrue(image.get_attribute("src").endswith("?v=" + snapshot.commit[:12]))
+                            image.evaluate("(image) => image.decode()")
+                            self.assertTrue(image.evaluate(
+                                "(image) => image.complete && image.naturalWidth > 0"
+                                " && image.naturalWidth === image.naturalHeight"))
+                            self.assertEqual(
+                                context.request.get(urljoin(page.url, image.get_attribute("src"))).body(),
+                                (ROOT / "site" / "brand.svg").read_bytes())
+                            favicon = urljoin(page.url, page.locator('link[rel="icon"]').get_attribute("href"))
+                            self.assertTrue(favicon.endswith("?v=" + snapshot.commit[:12]))
+                            self.assertEqual(context.request.get(favicon).body(),
+                                             (ROOT / "site" / "favicon.svg").read_bytes())
+                            self.assertTrue(page.evaluate(
+                                "document.documentElement.scrollWidth <= innerWidth"))
+                            self.assertEqual(page.evaluate(
+                                "localStorage.getItem('certzdesk.collection.v2')"), "protected-brand-review")
+                            brand.focus()
+                            with page.expect_navigation():
+                                page.keyboard.press("Enter")
+                            self.assertEqual(page.url, base + "index.html")
+                        self.assertFalse(errors)
+                        self.assertFalse(external)
+                        context.close()
+            context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
+            page = context.new_page()
+            page.goto(base + "collection.html")
+            brand = page.get_by_role("link", name="certzDesk home", exact=True)
+            brand.locator("img").evaluate("(image) => image.decode()")
+            brand.click()
+            self.assertEqual(page.url, base + "index.html")
+            context.close()
+            browser.close()
 
 
 @unittest.skipUnless(EDGE.is_file(), "Optional Edge required")

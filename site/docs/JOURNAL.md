@@ -4,6 +4,36 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - A certification is a gym, not just another checkbox
+
+The owner finally named the idea behind the cases: each certification should
+feel like a gym to work toward, with its earned badge kept in a personal
+collection. A generic square verification mark did not tell that story.
+The request was not to borrow a famous game's artwork, but to give this
+learning desk its own collectible identity.
+
+A temporary game-fan/design specialist worked through ten actual visual
+revisions. The earliest blue badge was too flat; a dark engraving channel then
+made the route look outlined rather than inset. Deeper side cuts tried to make
+the silhouette distinctive, but became an hourglass and were reduced. Small
+strokes were strengthened and the final blue facet softened. The resulting
+Switchback emblem follows a round beginning through two climbing turns to a
+diamond milestone, inside a silver rim and blue enamel.
+
+Tiny browser tabs needed a sibling, not a miniature painting: the favicon keeps
+the same shape and route but drops the delicate facets. The website keeps its
+quiet glass interface, familiar wordmark and honest distinction between a
+personal record and an issuer's award. Versioned asset URLs avoid leaving a
+previous logo stuck in the browser cache.
+
+The integrated header passes actual desktop/mobile, light/dark, nested-page
+and no-JavaScript checks without changing protected achievement storage.
+The first screenshot pass included the intentional malformed-record warning
+used by the protection test; showcase captures now use a separate clean state.
+The temporary reviewer is closed. Agent review and a working header do not
+decide whether the owner loves the design; exact committed publication is the
+next engineering step, not an already-earned outcome.
+
 ## 2026-12-15 - Let me turn the whole case around
 
 The case looked dimensional but still behaved like a constrained photograph:

@@ -23,6 +23,7 @@ Tasks:
 - 15_METALLIC_BADGE_INSPECTION.todo: completed lifted, slowly turning metallic front/back inspection.
 - 16_QUIET_COLLECTION.todo: completed visual-first collection with optional help and collapsed details.
 - 17_FREE_CASE_CAMERA.todo: completed unrestricted orbit, centered framing, pan/zoom and reset.
+- 18_GYM_BADGE_IDENTITY.todo: original collectible website emblem and matching favicon, with a temporary ten-round visual reviewer.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

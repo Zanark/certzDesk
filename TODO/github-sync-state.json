@@ -163,6 +163,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABohCYYw",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRhIkE",
       "last_verified_body_sha256": "bf4c1bb63a0b64b7d47e98996654980408f031192ead0d02c86bbc4d04b017ae"
+    },
+    {
+      "id": "certz-18-gym-badge-identity",
+      "path": "TODO/18_GYM_BADGE_IDENTITY.todo",
+      "issue_number": 17,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/17",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABoh5D4A",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRh_I0",
+      "last_verified_body_sha256": "d7b805bf0caf6247b84ef44da4f4e7f2f42dc63c555cb2ce96d37a54c60c6839"
     }
   ],
   "last_verified_on": "2026-12-15"

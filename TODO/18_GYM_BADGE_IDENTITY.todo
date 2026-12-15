@@ -1,0 +1,36 @@
+certzDesk collectible gym-badge identity
+
+Status: In Progress
+Milestone: Original collectible emblem, ten actual visual refinement rounds and consistent website integration
+Dependencies: Existing shared website shell and approved publication lane; issuer-artwork research is independent.
+Purpose: Express the owner's certification-as-gym and earned-badge collection metaphor through an original website identity, without copying game assets or changing credential semantics.
+Issue: https://github.com/Zanark/certzDesk/issues/17
+
+Tasks:
+- Develop an original enamel/metal badge identity in the existing blue/aqua visual family.
+- Use one temporary game-fan/design-specialist reviewer for at least ten real visual critique and refinement iterations.
+- Retain actual reviewed candidate evidence without creating a permanent project or social persona.
+- Integrate the final header emblem and matching small-size favicon across home, FREE shelf, collection and nested readers.
+- Preserve navigation, responsive themes, credential types, artwork provenance and protected achievement records.
+- Update the showcase and maintenance/review narrative, validate the exact candidate and publish through the approved lane.
+
+Acceptance criteria:
+- At least ten distinct implemented SVG revisions have actual rendered reviews and concrete rationale.
+- Final emblem reads as a collectible challenge badge rather than a generic checkmark or copied franchise mark.
+- Header, favicon and wordmark form one identity on light/dark backgrounds and at small sizes.
+- Shared branding resolves on all generated page depths, without external assets or runtime requests.
+- Actual narrow/desktop layouts, accessible home link and existing navigation/achievement behavior remain usable.
+- The temporary reviewer is stopped after the logo step; no persistent persona is registered.
+- Exact committed/public evidence and issue/Project readback remain distinct from human aesthetic acceptance.
+- Books and journal-PDF production remain deferred under the existing owner exception.
+
+Completion evidence:
+- Ten actual sequential design revisions and final native-size/light-dark proof reviewed; final concept is the original Switchback silver/enamel learning-route badge.
+- Matching simplified favicon and42px header emblem resolve with source-commit cache keys at every page depth.
+- Actual Edge24page/theme/viewport combinations at320/390/1440and no-JavaScript navigation pass, including exact SVG responses and unchanged protected storage.
+- Task-only reviewer stopped; no permanent/social persona registered. Agent review is not owner aesthetic approval.
+- Exact committed candidate and public release remain pending.
+
+Completion log:
+- 2026-12-15: Owner requested a certification gym-badge identity and at least ten critique/refinement iterations with a task-only game-fan design persona.
+- 2026-12-15: Completed the ten-round design review, shared header integration and initial real-browser checks; preparing exact committed/public qualification.

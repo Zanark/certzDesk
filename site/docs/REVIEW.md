@@ -1,5 +1,33 @@
 # Roadmap review record
 
+## December 15 original gym-badge identity
+
+The owner described certifications as gyms to complete and their earned badges
+as a personal collection. The new original Switchback emblem puts a rising
+learning route inside a silver-rimmed aqua/sapphire enamel badge. Its matching
+favicon simplifies the same silhouette rather than shrinking every facet.
+No franchise asset, issuer mark, award claim or achievement record was changed.
+
+One explicitly task-only game-fan/design-specialist author completed ten
+sequential implemented, rendered and visually inspected revisions. Actual
+criticism drove changes: flat metal gained bevel lighting; an over-dark route
+channel was softened; deep side notches were rejected as hourglass-like; small
+route strokes were strengthened; the final dark facet was reduced. The actual
+ten-round contact sheet and final 16/24/38/64/128px light/dark proof were reviewed.
+The reviewer is stopped and was not registered as a persistent/social persona.
+This is agent judgment, not maximum human satisfaction or trademark clearance.
+
+Actual Edge coverage passes 24 page/theme/viewport combinations across home,
+FREE, collection and a nested credential reader at 320/390/1440px. It checks
+exact versioned SVG responses, image decoding, accessible home navigation,
+minimum 44px link height, overflow, external requests and unchanged protected
+achievement storage; no-JavaScript 320px collection-to-home navigation also
+passes. The first test incorrectly treated flex-generated innerText separators
+as visible wordmark wrapping; the assertion now checks actual textContent,
+while rendered bounds and the real desktop/mobile captures remain checked.
+README captures use clean profiles, separate from malformed-record protection
+fixtures. Exact committed qualification and publication are pending.
+
 ## December 15 centered, unrestricted case camera
 
 The owner's screenshot and feedback called for genuine360 freedom and correct

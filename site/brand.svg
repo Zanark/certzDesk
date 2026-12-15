@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>certzDesk: an open route and a personal milestone</title>
-  <rect x="2" y="2" width="60" height="60" rx="18" fill="#145bcc"/>
-  <path d="M43 17H28a15 15 0 0 0 0 30h15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-  <path d="M30 34l7 7 15-17" fill="none" stroke="#a8e0ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="43" cy="17" r="3" fill="#a8e0ff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>certzDesk — the Switchback badge</title>
+  <desc>An original blue enamel collectible with an ascending learning route. A personal progress symbol, not an official certification award.</desc>
+  <defs>
+    <linearGradient id="rim" x2=".8" y2="1"><stop stop-color="#f2faff"/><stop offset=".35" stop-color="#98aec4"/><stop offset=".58" stop-color="#e0eef8"/><stop offset="1" stop-color="#607b98"/></linearGradient>
+    <linearGradient id="enamel" x2=".6" y2="1"><stop stop-color="#46dce3"/><stop offset=".48" stop-color="#138dc9"/><stop offset="1" stop-color="#155ab0"/></linearGradient>
+  </defs>
+  <path d="M23 3h18l7 8h6l7 14-2 7 2 7-7 14h-6l-7 8H23l-7-8h-6L3 39l2-7-2-7 7-14h6Z" fill="url(#rim)" stroke="#172d47" stroke-width="1.5"/>
+  <path d="M12 13h5l7-8h16" fill="none" stroke="#f6fdff" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="m43 57 4-5h6l6-13" fill="none" stroke="#486781" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M24 9h16l7 8h5l4 9v12l-4 9h-5l-7 8H24l-7-8h-5l-4-9V26l4-9h5Z" fill="url(#enamel)" stroke="#38617c" stroke-width="1"/>
+  <path d="M24 10h15l7 8h5l4 9-46 9V26l4-8h5Z" fill="#d7ffff" opacity=".16"/>
+  <path d="M55 29v9l-4 8h-5l-7 8H25l10-15Z" fill="#102c83" opacity=".12"/>
+  <path d="M22 42v-9h10V23h10" fill="none" stroke="#12669c" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 42v-9h10V23h10" fill="none" stroke="#e1fcff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="42" r="3.8" fill="#e1fcff"/>
+  <path d="m42 17.5 5.5 5.5-5.5 5.5-5.5-5.5Z" fill="#b5f8ee" stroke="#1683ac" stroke-width=".7"/>
+  <path d="M42 17.5v11L36.5 23Z" fill="#efffff" opacity=".55"/>
 </svg>
