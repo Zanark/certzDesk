@@ -1,0 +1,30 @@
+certzDesk visual front README
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/20
+Project item: PVTI_lAHOAe2wCs4BvndjzhRjTSQ (Project 21)
+Milestone: Banner-led, image-first project showcase with separate certification details
+Dependencies: Existing approved branding, actual screenshots and catalogue generator.
+Purpose: Follow the owner's request for approximately 90% imagery, minimal front-page text and a linked detail README.
+
+Tasks:
+- Use an original coordinated banner as the visible README title.
+- Make the front README a visual showcase with short captions and useful links.
+- Move all previous certification/catalogue detail into a separate README under certz.
+- Repair relative links, generator targets and public reader admission.
+- Preserve catalogue records, source boundaries, pricing and research caveats.
+- Verify rendered desktop/mobile presentation, catalogue regeneration and linked destinations.
+- Publish through the approved clone, then verify exact remote and public results.
+
+Acceptance criteria:
+- The front README is overwhelmingly images, with no certification inventory or detailed provider prose.
+- The banner supplies the title; certification details are one clear link away.
+- Existing detail content remains available with valid links and generated tables.
+- Recorded achievements and official/preview imagery distinctions are not misrepresented.
+- No unrelated site UI changes, private history publication or new book/PDF production.
+
+Completion evidence:
+- Pending implementation, rendered review and exact publication.
+
+Completion log:
+- 2026-12-15: Owner requested a 90% image / 10% text front README, separate certification README and banner title.

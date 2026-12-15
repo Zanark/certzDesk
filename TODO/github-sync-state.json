@@ -190,6 +190,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoi9SAQ",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRjAyI",
       "last_verified_body_sha256": "7db5f810b095c176d706dd5519562e539238d83cf4610ad7f8db9a47fa53bbf8"
+    },
+    {
+      "id": "certz-21-visual-front-readme",
+      "path": "TODO/21_VISUAL_FRONT_README.todo",
+      "issue_number": 20,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/20",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABojRQfw",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRjTSQ",
+      "last_verified_body_sha256": "0b7f1dffa282ced4bf0c2480a717d30c60d9a5b0052c687314e234d67fcb74cb"
     }
   ],
   "last_verified_on": "2026-12-15"

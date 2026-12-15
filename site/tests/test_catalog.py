@@ -2,6 +2,7 @@ import importlib.util
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from decimal import Decimal
 from pathlib import Path
 
@@ -88,6 +89,37 @@ class CurrencyTests(unittest.TestCase):
         )
         self.assertIn("Exam-based knowledge certificate", rendered)
         self.assertNotIn("Professional certification", rendered)
+
+    def test_generation_updates_only_the_separate_catalogue_with_relative_links(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "site" / "data").mkdir(parents=True)
+            (root / "site" / "data" / "fx-reference.json").write_text(
+                json.dumps({"observed_on": "2026-12-11", "units_per_eur": self.rates}),
+                encoding="utf-8",
+            )
+            front = root / "README.md"
+            front.write_text("![Visual title](site/docs/images/readme-banner.png)\n", encoding="utf-8")
+            catalogue = root / "certz" / "catalogue" / "README.md"
+            catalogue.parent.mkdir(parents=True)
+            catalogue.write_text(
+                "# Details\n\n" + CATALOG.START + "\nstale\n" + CATALOG.END + "\n\nKeep this caveat.\n",
+                encoding="utf-8",
+            )
+            with patch.object(CATALOG, "ROOT", root), \
+                    patch.object(CATALOG, "load_entries", return_value=[self.example_entry()]), \
+                    patch("sys.argv", ["build_catalog.py"]):
+                CATALOG.main()
+            generated = catalogue.read_text(encoding="utf-8")
+            self.assertIn("[Fictional example](../Example/README.md)", generated)
+            self.assertIn("Keep this caveat.", generated)
+            self.assertEqual(front.read_text(encoding="utf-8"),
+                             "![Visual title](site/docs/images/readme-banner.png)\n")
+            with patch.object(CATALOG, "ROOT", root), \
+                    patch.object(CATALOG, "load_entries", return_value=[self.example_entry()]), \
+                    patch("sys.argv", ["build_catalog.py", "--check"]):
+                CATALOG.main()
+            self.assertEqual(catalogue.read_text(encoding="utf-8"), generated)
 
     def test_unreleased_inflight_manifest_is_not_read(self):
         with tempfile.TemporaryDirectory() as directory:

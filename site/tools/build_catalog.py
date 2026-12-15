@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import posixpath
 import re
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
@@ -166,7 +167,7 @@ def fee_cells(entry, rates):
     return original, estimate
 
 
-def render(entries, fx):
+def render(entries, fx, base_path="."):
     rates = fx["units_per_eur"]
     out = [
         f"Catalogue: **{len(entries)} credential entries**. Source dates and fee "
@@ -190,7 +191,7 @@ def render(entries, fx):
             original, converted = fee_cells(entry, rates)
             price = entry.get("price") or {}
             name = cell(entry["name"])
-            link = entry["roadmap"].replace("\\", "/").replace(" ", "%20")
+            link = posixpath.relpath(entry["roadmap"].replace("\\", "/"), base_path).replace(" ", "%20")
             label = f"[{name}]({link})"
             if category == "always_free":
                 label = "**FREE** " + label
@@ -223,7 +224,7 @@ def main():
     args = parser.parse_args()
     fx = json.loads((ROOT / "site" / "data" / "fx-reference.json").read_text(encoding="utf-8"))
     entries = load_entries(ROOT, fx["units_per_eur"])
-    readme = ROOT / "README.md"
+    readme = ROOT / "certz" / "catalogue" / "README.md"
     original = readme.read_text(encoding="utf-8")
     if original.count(START) != 1 or original.count(END) != 1:
         raise ValueError("README needs exactly one ordered catalogue marker pair")
@@ -231,7 +232,7 @@ def main():
     if END not in remainder:
         raise ValueError("README catalogue markers are out of order")
     _, after = remainder.split(END)
-    updated = before + START + "\n" + render(entries, fx) + END + after
+    updated = before + START + "\n" + render(entries, fx, "certz/catalogue") + END + after
     if args.check:
         if original != updated:
             raise SystemExit("README catalogue is stale; run python site\\tools\\build_catalog.py")

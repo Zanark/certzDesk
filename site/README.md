@@ -1,5 +1,19 @@
 # certzDesk static website
 
+## Repository showcase and catalogue
+
+The root `README.md` is an image-first GitHub showcase. Its editable banner
+source is `docs\images\readme-banner.svg`; `readme-banner.png` is the rendered
+title image. Preserve the existing Switchback emblem rather than inventing
+issuer artwork. The detailed catalogue and all previous front-page reference
+content live in `certz\catalogue\README.md` from the repository root.
+
+`python site\tools\build_catalog.py` updates only that catalogue's managed
+region, with paths relative to its new directory. Its public reader route is
+`read/catalogue/README.html`; `read/README.html` remains the root showcase's
+reader route. README screenshots are repository illustrations, not additional
+public website assets; the existing Markdown sanitizer boundary is unchanged.
+
 ## Source layout and stable URLs
 
 All credential source content is in `certz\`, including provider catalogues,

@@ -4,6 +4,33 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - The front door becomes a picture wall
+
+The owner's direction was specific: roughly 90% images and 10% text, no
+certification details on the front README, and a banner instead of a text
+title. The old front door had grown into a long reference manual. That
+information still matters, but it no longer has to greet every visitor.
+
+The new banner reuses the original silver-and-blue Switchback geometry above
+a glass display. Actual website captures do the explaining beneath it,
+with only a few links and short captions. A catalogue-preview label stays:
+an attractive picture must not imply that sample pins were earned. The
+illustrative metal reverse is also labelled, not presented as issuer artwork.
+
+The full previous README moved to `certz/catalogue/README.md`. All 282
+relative destinations were rebased, and the catalogue generator now writes
+there instead of repopulating the front page. A focused regression checks
+that generation and check mode leave the visual README untouched. The new
+detail route is explicitly admitted to the site's reader without colliding
+with its existing About URL.
+
+The first local composition check counted blank margins as non-image content;
+the refined report records both whole-article and actual image/text block
+proportions. The final light/dark desktop/mobile preview is overwhelmingly
+visual, with no overflow or broken images. This is a local rendered review,
+not a claim about exact GitHub sizing or the owner's aesthetic acceptance.
+The change still needs exact-candidate and public-release evidence.
+
 ## 2026-12-15 - Take that preview card away
 
 The owner pointed to the floating THE BIG PICTURE card and said to remove it.

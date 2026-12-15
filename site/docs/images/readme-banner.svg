@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img">
+  <title>certzDesk</title>
+  <desc>Your next milestone, on display. An original silver-and-blue Switchback badge rests above a frosted glass display.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#081426"/><stop offset=".52" stop-color="#10334c"/><stop offset="1" stop-color="#092b3c"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#48dbe5" stop-opacity=".23"/><stop offset="1" stop-color="#48dbe5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#e4ffff" stop-opacity=".16"/><stop offset=".48" stop-color="#b2e8ff" stop-opacity=".04"/><stop offset="1" stop-color="#8bdde7" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".8" y2="1"><stop stop-color="#f2faff"/><stop offset=".35" stop-color="#98aec4"/><stop offset=".58" stop-color="#e0eef8"/><stop offset="1" stop-color="#607b98"/></linearGradient>
+    <linearGradient id="enamel" x2=".6" y2="1"><stop stop-color="#46dce3"/><stop offset=".48" stop-color="#138dc9"/><stop offset="1" stop-color="#155ab0"/></linearGradient>
+    <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#f3fdff"/><stop offset=".42" stop-color="#a8c0d2"/><stop offset=".55" stop-color="#dcecf4"/><stop offset="1" stop-color="#506b86"/></linearGradient>
+    <linearGradient id="sheen" x2="1" y2="1"><stop stop-color="#e7ffff" stop-opacity=".24"/><stop offset=".52" stop-color="#e7ffff" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="2"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#020a14" flood-opacity=".5"/></filter>
+    <g id="switchback">
+      <path d="M23 3h18l7 8h6l7 14-2 7 2 7-7 14h-6l-7 8H23l-7-8h-6L3 39l2-7-2-7 7-14h6Z" fill="url(#rim)" stroke="#172d47" stroke-width="1.5"/>
+      <path d="M12 13h5l7-8h16" fill="none" stroke="#f6fdff" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="m43 57 4-5h6l6-13" fill="none" stroke="#486781" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M24 9h16l7 8h5l4 9v12l-4 9h-5l-7 8H24l-7-8h-5l-4-9V26l4-9h5Z" fill="url(#enamel)" stroke="#38617c"/>
+      <path d="M24 10h15l7 8h5l4 9-46 9V26l4-8h5Z" fill="#d7ffff" opacity=".16"/>
+      <path d="M55 29v9l-4 8h-5l-7 8H25l10-15Z" fill="#102c83" opacity=".12"/>
+      <path d="M22 42v-9h10V23h10" fill="none" stroke="#12669c" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 42v-9h10V23h10" fill="none" stroke="#e1fcff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="22" cy="42" r="3.8" fill="#e1fcff"/>
+      <path d="m42 17.5 5.5 5.5-5.5 5.5-5.5-5.5Z" fill="#b5f8ee" stroke="#1683ac" stroke-width=".7"/>
+      <path d="M42 17.5v11L36.5 23Z" fill="#efffff" opacity=".55"/>
+    </g>
+  </defs>
+  <rect width="1600" height="480" rx="28" fill="url(#background)"/>
+  <ellipse cx="1240" cy="200" rx="570" ry="440" fill="url(#glow)"/>
+  <path d="M0 400 410 200 620 280 910 104 1180 190 1600 20M0 430 410 230 620 310 910 134 1180 220 1600 50" fill="none" stroke="#90d5e5" stroke-opacity=".07"/>
+  <rect x="26" y="26" width="1548" height="428" rx="18" fill="none" stroke="#bce9f5" stroke-opacity=".2"/>
+  <path d="M76 85h38m-19-19v38M1505 384h20m-10-10v20" stroke="#8edce9" stroke-opacity=".45" stroke-width="2"/>
+  <text x="116" y="238" fill="#f3fbff" font-family="Georgia, serif" font-size="108" letter-spacing="-5">certz<tspan fill="#87deed">Desk</tspan></text>
+  <text x="122" y="295" fill="#bad4e3" font-family="Segoe UI, Arial, sans-serif" font-size="27" letter-spacing="1">Your next milestone, on display.</text>
+  <path d="M122 338h52" stroke="#72e5e9" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="187" cy="338" r="3" fill="#72e5e9"/>
+  <g transform="translate(1030 86) rotate(9 180 160)">
+    <rect x="-55" y="64" width="401" height="274" rx="28" fill="#03111e" opacity=".34" filter="url(#shadow)"/>
+    <rect x="-55" y="44" width="401" height="274" rx="28" fill="url(#silver)" stroke="#c6e8ed"/>
+    <rect x="-45" y="54" width="381" height="254" rx="21" fill="#103344" stroke="#385f6d" stroke-width="2"/>
+    <rect x="-26" y="74" width="343" height="214" rx="17" fill="#164458"/>
+    <rect x="-16" y="84" width="323" height="194" rx="14" fill="url(#glass)" stroke="#d7faff" stroke-opacity=".25"/>
+    <path d="M2 91h295L85 278H-7V101Z" fill="url(#sheen)"/>
+    <path d="M-31 281h351" stroke="#b3dfea" stroke-opacity=".4"/>
+    <path d="M93 318h98" stroke="#d6e5ec" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="141" cy="235" rx="95" ry="24" fill="#020e1c" opacity=".3"/>
+    <g transform="translate(35 6) scale(3.35)" filter="url(#shadow)"><use href="#switchback"/></g>
+  </g>
+  <path d="M1351 82v28m-14-14h28m-24-10 20 20m0-20-20 20" fill="none" stroke="#d6ffff" stroke-width="2" opacity=".8"/>
+  <circle cx="1463" cy="201" r="3" fill="#88e8ed" opacity=".65"/>
+  <circle cx="972" cy="357" r="2" fill="#88e8ed" opacity=".5"/>
+</svg>

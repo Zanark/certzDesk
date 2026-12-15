@@ -1,5 +1,28 @@
 # Roadmap review record
 
+## December 15 image-first front README
+
+The root README is now a banner-led visual showcase, not a credential table.
+Its original Switchback/glass banner supplies the title; actual desktop,
+case, reflection and mobile captures carry the presentation. Short links
+lead to the website, collection, full catalogue and maintenance guide.
+The preview caption explicitly distinguishes catalogue pins from achievements.
+
+All previous detail content is retained in `certz/catalogue/README.md`,
+with 282 relative destinations rebased. The generator updates only that
+README's managed region and emits links relative to its new directory.
+The separate document is explicitly admitted to the static reader; root
+and detail URLs do not collide. No credential records or site controls changed.
+
+Local desktop/mobile, light/dark README previews load all five images without
+overflow. Images occupy approximately 97%/90% of image-plus-text block height;
+that measurement excludes whitespace and is not an exact GitHub pixel ratio.
+The initial whole-article ratio included padding and paragraph spacing.
+The original banner and rendered README were reviewed directly; automated
+rendering is not owner aesthetic acceptance. Catalogue generation and its
+focused regression checks pass; every local Markdown destination resolves.
+Exact candidate and publication qualification follow separately.
+
 ## December 15 remove the big-picture hero card
 
 The owner supplied a screenshot of THE BIG PICTURE and requested its removal.

@@ -166,6 +166,7 @@ class WebsiteTests(unittest.TestCase):
 
 [Free overview](certz/Example/free/README.md)
 [Learning sequence](certz/ARCHITECT_PATH.md#read-next)
+[Detailed catalogue](certz/catalogue/README.md#read-next)
 [Frozen HTML](certz/2027/editions/2026-12-12/report.html)
 [Frozen PDF](certz/2027/editions/2026-12-12/report.pdf)
 [Private](.agent-context/STATE.md)
@@ -179,6 +180,8 @@ class WebsiteTests(unittest.TestCase):
 <a href="https://example.org/official" onclick="evil()">Official</a>
 """)
         cls.write("certz/Example/README.md", "# Example provider\n\n[Free](free/README.md)\n")
+        cls.write("certz/catalogue/README.md",
+                  "# Catalogue\n\n## Read next\n\n[Free overview](../Example/free/README.md)\n")
         cls.frozen = (b'<!doctype html><html lang="en"><title>Frozen</title>'
                       b'<p>Untouched edition.</p><a href="../../../Example/free/README.md">'
                       b'Original source link</a><a href="../../../README.md">'
@@ -282,6 +285,9 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn('aria-label="Guide pages"', rendered)
         self.assertIn("<table>", rendered)
         self.assertIn("&lt;safe&gt;", rendered)
+        self.assertIn('href="catalogue/README.html#read-next"', self.text("read/README.html"))
+        self.assertIn('href="../Example/free/README.html"',
+                      self.text("read/catalogue/README.html"))
 
     def test_all_generated_local_links_and_anchors_resolve(self):
         output = self.fixture / "site" / "_site"

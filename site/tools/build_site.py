@@ -33,7 +33,7 @@ CASE_SPEC = importlib.util.spec_from_file_location("badge_cases", ROOT / "site" 
 cases = importlib.util.module_from_spec(CASE_SPEC)
 CASE_SPEC.loader.exec_module(cases)
 PUBLIC_DOCS = (
-    "README.md", "certz/ARCHITECT_PATH.md", "certz/Azure/00_START_HERE.md",
+    "README.md", "certz/catalogue/README.md", "certz/ARCHITECT_PATH.md", "certz/Azure/00_START_HERE.md",
     "certz/Azure/REVISION_SYSTEM.md", "certz/FreeLearning/GAPS.md",
     "site/docs/README.md", "site/docs/PRICING.md", "site/docs/COVERAGE.md",
     "site/docs/RESEARCH_GAPS.md", "site/docs/REVIEW.md", "site/docs/CATALOGUE_MAINTENANCE.md",

@@ -1,6 +1,6 @@
 # Maintain the catalogue without publishing unfinished research
 
-[Library](../../README.md) | [Pricing rules](PRICING.md) | [Coverage](COVERAGE.md)
+[Catalogue](../../certz/catalogue/README.md) | [Pricing rules](PRICING.md) | [Coverage](COVERAGE.md)
 
 The provider folders contain the teaching. Their `catalogue.json` files carry
 structured identity, status, fee, waiver, prerequisite, and renewal evidence.
@@ -22,7 +22,8 @@ conversion. Neither a manifest nor a passing script proves its claims true.
    routes; do not silently drop the original Azure collection when generating
    the first expanded table.
 4. Generate the table, check its reader-visible meaning, and update the
-   README's introductory counts/provider navigation to match the actual batch.
+   [catalogue README's](../../certz/catalogue/README.md) introductory counts/provider navigation
+   to match the actual batch. The root README is an image-first project showcase.
 5. Commit a coherent public-safe milestone and push using the approved manual
    credential runner and verified Zanark identity. Verify the exact remote ref.
 
@@ -67,7 +68,7 @@ an active exam's status to pretend the teaching review passed or the exam
 retired. The filter is not a privacy boundary: the partial files are public
 when deliberately included in a release.
 
-Show deferred guides and their fee/INR limits separately on the main README.
+Show deferred guides and their fee/INR limits separately in the catalogue README.
 Remove a deferral only after the missing evidence, repaired teaching, both
 reviewer roles, and the final rendered scope are checked. Do not equate
 removing a deferral with exhaustive exam training or learner testing.
@@ -89,7 +90,8 @@ release list. With an empty list, the builder deliberately fails instead of
 inventing an empty or successful-looking catalogue.
 
 Generation replaces only the `CATALOGUE:START` / `CATALOGUE:END` region in the
-main README. `--check` does not write: it fails if the generated table differs.
+`certz/catalogue/README.md`, never the front README. `--check` does not write:
+it fails if the generated table differs.
 Malformed manifests, duplicate IDs, missing credential files, unsupported
 currencies, and inconsistent zero/paid amounts must fail explicitly.
 
