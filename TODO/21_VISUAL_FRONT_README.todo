@@ -1,6 +1,6 @@
 certzDesk visual front README
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/20
 Project item: PVTI_lAHOAe2wCs4BvndjzhRjTSQ (Project 21)
 Milestone: Banner-led, image-first project showcase with separate certification details
@@ -24,7 +24,24 @@ Acceptance criteria:
 - No unrelated site UI changes, private history publication or new book/PDF production.
 
 Completion evidence:
-- Pending implementation, rendered review and exact publication.
+- Front README contains five images, one short navigation row and two honest
+  preview/illustrative-art captions. The original banner supplies the title.
+- All previous detail content is preserved except the title/backlinks and
+  282 relative-link rebases; the separate catalogue retains 188 reviewed entries.
+- Catalogue generation and --check leave the front README untouched; relative
+  catalogue links and both public reader routes are covered by regressions.
+- All 36 targeted candidate tests pass; the 873-file committed build succeeds.
+- Feature fd65adb90cf5847a24cdcb47863b9d4e9579bb16 passes exact Pages
+  49446820846, including the existing CI suite, catalogue, artwork and flow checks.
+- Actual GitHub renders at 1440/390 load all five images without README
+  overflow, certification tables or text headings. Seven exact remote README/
+  image files match. Actual public desktop/mobile navigation opens the separate
+  catalogue and its existing disclosure, with valid provider links and no page errors.
+- Both actual public reader documents match their committed build bytes.
+- Rendered review is not owner aesthetic acceptance. Local image/text block
+  proportions are approximate and do not claim an exact universal GitHub ratio.
 
 Completion log:
 - 2026-12-15: Owner requested a 90% image / 10% text front README, separate certification README and banner title.
+- 2026-12-15: Banner-led README and separate linked catalogue are published
+  and verified through actual GitHub rendering and the live static reader.

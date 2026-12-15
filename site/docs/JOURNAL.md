@@ -29,7 +29,20 @@ the refined report records both whole-article and actual image/text block
 proportions. The final light/dark desktop/mobile preview is overwhelmingly
 visual, with no overflow or broken images. This is a local rendered review,
 not a claim about exact GitHub sizing or the owner's aesthetic acceptance.
-The change still needs exact-candidate and public-release evidence.
+All 36 targeted checks passed on the exact candidate, and Pages 49446820846
+published fd65adb90cf5847a24cdcb47863b9d4e9579bb16. The actual GitHub README
+loads all five images on desktop and phone, without a certification table
+or duplicate text title. Both screenshots were reviewed directly. Seven
+remote README/image files match the source, and the live site's two reader
+documents match the committed build.
+
+The public check first tried a guessed old-style alias that had never been
+generated. It then needed to open the reader's existing catalogue disclosure
+before asserting visible count text. These were test assumptions, not broken
+production links or missing credentials. After using the actual routes and
+opening the section as a reader would, desktop/mobile navigation and the
+preserved provider links passed without page errors. The information is
+still there; it simply no longer occupies the project's front door.
 
 ## 2026-12-15 - Take that preview card away
 

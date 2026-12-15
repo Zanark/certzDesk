@@ -21,7 +21,20 @@ The initial whole-article ratio included padding and paragraph spacing.
 The original banner and rendered README were reviewed directly; automated
 rendering is not owner aesthetic acceptance. Catalogue generation and its
 focused regression checks pass; every local Markdown destination resolves.
-Exact candidate and publication qualification follow separately.
+All 36 targeted candidate tests pass and the 873-file committed build succeeds.
+Feature fd65adb90cf5847a24cdcb47863b9d4e9579bb16 passes exact Pages
+49446820846, including the existing CI suite and catalogue/artwork/flow checks.
+Actual GitHub rendering at 1440/390 loads all five images, with no README
+overflow, certification table or text heading. Seven remote README/image
+files match the selected source. Actual public desktop/mobile navigation
+opens the separate catalogue and its existing disclosure; provider links
+and 188-entry text remain usable, with no page errors. Both actual reader
+documents match the committed build.
+
+The public-check helper initially guessed an alias that the build never
+generated, then assumed collapsed catalogue text was visible before opening
+its existing disclosure. Correcting those two test assumptions verified the
+actual supported routes and user interaction; no production fix was needed.
 
 ## December 15 remove the big-picture hero card
 
