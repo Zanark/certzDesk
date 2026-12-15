@@ -49,6 +49,23 @@ foreground collection text.*
 *Actual 390px-wide dark-mode capture: the emblem, wordmark and navigation stay
 aligned. Older case/library captures below document their earlier revisions.*
 
+## Metallic badge shimmer
+
+The 3D pins catch a soft, staggered glint; lifted badges shimmer across their
+front and illustrative metal reverse. Each 11-second cycle leaves a long
+quiet interval. System reduced motion and the decorative-motion pause stop
+the effect. Artwork and achievement records stay unchanged.
+
+![Actual badge at rest and during its passing metallic reflection](site/docs/images/metallic-badge-shimmer.png)
+
+*Actual rendered frames of the same inspected badge, not replacement artwork.
+The reflection follows its transparent outline and leaves the text readable.*
+
+![Current glass-fronted Azure case with silhouette-clipped pin reflections](site/docs/images/metallic-badge-case-shimmer.png)
+
+*Actual 1280px-wide collection view in catalogue-preview mode: these pins are
+not recorded achievements. Recorded-only remains the normal default.*
+
 ## Repository layout
 
 - [`certz/`](certz/): every provider's credential guides, source catalogues,

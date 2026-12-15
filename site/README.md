@@ -46,6 +46,23 @@ at 320/390/1440px. At 16px the simplified route survives, not every decorative
 facet. This was an agent design review, not human acceptance or exhaustive
 trademark clearance. The temporary reviewer was stopped after this logo step.
 
+## Metallic badge reflections
+
+The visible 3D pins have staggered, alpha-clipped reflections; the lifted
+badge's enamel face and illustrative metal reverse share the same quiet
+11-second lighting cycle. Most of that cycle is still. The lighting is a
+non-interactive CSS overlay, not replacement issuer imagery or an earned-state
+indicator. The static provider list, provenance labels and empty recesses
+do not shimmer.
+
+Preserve the surface wrapper's matching image/mask contain geometry when
+changing pin layout. Reflections pause behind the open inspection and when
+the inspected turn is paused. System reduced motion and the global decorative
+pause remove them entirely, including live preference changes and reloads;
+starting a reduced-motion badge turn does not opt into decorative lighting.
+Hidden-tab decorative pause also stops the overlays. Only the current case
+page's pins are instantiated, not the whole catalogue.
+
 ## Build from the repository root
 
 The site publishes a **committed snapshot**, not the current working tree.

@@ -172,6 +172,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoh5D4A",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRh_I0",
       "last_verified_body_sha256": "bc7e436cecba969523aec284c85178746bfe9502375bb178ce854a43988af711"
+    },
+    {
+      "id": "certz-19-metallic-badge-shimmer",
+      "path": "TODO/19_METALLIC_BADGE_SHIMMER.todo",
+      "issue_number": 18,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/18",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABoidNQA",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRih4Q",
+      "last_verified_body_sha256": "d1e4e73d30e12bfb23ab8084043b6555094b74074f73d738378018f73172234b"
     }
   ],
   "last_verified_on": "2026-12-15"

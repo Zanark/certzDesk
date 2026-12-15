@@ -1,5 +1,24 @@
 # Roadmap review record
 
+## December 15 metallic badge shimmer
+
+Visible 3D pin surfaces now carry staggered diagonal reflections, clipped to
+the original image alpha with matching contain geometry. The lifted front
+and illustrative brushed-metal reverse use the same quiet 11-second cycle.
+The source images, credential distinctions, achievements and selected-only
+case pagination are unchanged; no provider logo or empty recess is animated.
+
+Actual Edge coverage at 1280/light, 390/dark and 320/light compares real
+quiet/highlight pixels on a pin and the lifted face, checks matching masks,
+click-through/focus, phase offsets and inspection pause, and exercises global
+pause/reload/resume and live reduced-motion changes. Starting the optional
+reduced-motion turn still does not start shimmer. The first frame-sampling
+attempt omitted pseudo-elements from getAnimations; adding subtree:true
+corrected the test, not the production animation. Reviewed actual desktop
+rest/reflection frames and the narrow dark-mode inspection; reflections
+remain inside the image silhouette and text remains legible. This is agent
+visual review, not owner aesthetic acceptance. Exact publication is pending.
+
 ## December 15 original gym-badge identity
 
 The owner described certifications as gyms to complete and their earned badges

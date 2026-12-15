@@ -1011,6 +1011,108 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 context.close()
             browser.close()
 
+    def test_metallic_shimmer_pixels_masks_pause_and_reduced_motion(self):
+        from PIL import Image, ImageChops, ImageDraw
+        from playwright.sync_api import sync_playwright
+        fixture, _, _, _ = build_ui_preview(self)
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        output = Path(os.environ["SHIMMER_SCREENSHOTS"]) if os.environ.get("SHIMMER_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, theme in ((1280, "light"), (390, "dark"), (320, "light")):
+                context = browser.new_context(viewport={"width": width, "height": 1000}, color_scheme=theme)
+                page = context.new_page()
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
+                self.assertEqual(page.locator(".cabinet-badge-surface").count(), 0)
+                page.locator("[data-cabinet-earned]").uncheck()
+                pin = page.locator(".cabinet-pin").first
+                surface = pin.locator(".cabinet-badge-surface")
+                art = pin.locator("img").get_attribute("src")
+                reflection = lambda node: node.evaluate("""n=>({
+                    name:getComputedStyle(n,'::after').animationName,
+                    state:getComputedStyle(n,'::after').animationPlayState,
+                    delay:getComputedStyle(n,'::after').animationDelay,
+                    mask:getComputedStyle(n,'::after').maskImage,
+                    pointer:getComputedStyle(n,'::after').pointerEvents
+                })""")
+                style = reflection(surface)
+                self.assertEqual(style["name"], "badge-shimmer")
+                self.assertEqual(style["state"], "running")
+                self.assertEqual(style["pointer"], "none")
+                self.assertIn(art, style["mask"])
+                self.assertNotEqual(style["delay"], reflection(page.locator(".cabinet-badge-surface").nth(1))["delay"])
+                pin_frames = []
+                surface.evaluate("n=>n.getAnimations({subtree:true}).forEach(a=>a.pause())")
+                for time in (0, 8500):
+                    surface.evaluate("""(n,time)=>n.getAnimations({subtree:true}).find(
+                        a=>a.animationName==='badge-shimmer').currentTime=time""", time)
+                    page.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))")
+                    pin_frames.append(Image.open(BytesIO(pin.screenshot())).convert("RGB"))
+                self.assertGreater(sum(ImageChops.difference(*pin_frames).convert("L").histogram()[1:]), 20)
+                if output:
+                    page.locator("[data-cabinet-showroom]").screenshot(
+                        path=str(output / f"shimmer-case-{width}-{theme}.png"))
+                pin.click()
+                viewer = page.locator("[data-cabinet-inspection]")
+                self.assertTrue(viewer.is_visible())
+                self.assertEqual(reflection(surface)["state"], "paused")
+                page.locator("[data-cabinet-lift]").evaluate("n=>Promise.all(n.getAnimations().map(a=>a.finished))")
+                page.locator(".badge-face-art").evaluate("n=>n.decode()")
+                page.locator("[data-cabinet-front]").click()
+                front, back = page.locator(".badge-front"), page.locator(".badge-back")
+                for face in (front, back):
+                    self.assertEqual(reflection(face)["name"], "badge-shimmer")
+                    self.assertIn(art, face.evaluate("n=>getComputedStyle(n).maskImage"))
+                viewer.evaluate("n=>n.getAnimations({subtree:true}).forEach(a=>a.pause())")
+                frames = []
+                for time in (0, 8500):
+                    front.evaluate("""(n,time)=>n.getAnimations({subtree:true}).find(
+                        a=>a.animationName==='badge-shimmer').currentTime=time""", time)
+                    page.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))")
+                    frames.append(Image.open(BytesIO(front.screenshot())).convert("RGB"))
+                self.assertGreater(sum(ImageChops.difference(*frames).convert("L").histogram()[1:]), 500)
+                if output:
+                    sheet = Image.new("RGB", (frames[0].width * 2, frames[0].height + 32), "#142235")
+                    draw = ImageDraw.Draw(sheet)
+                    for index, frame in enumerate(frames):
+                        x = index * frame.width
+                        sheet.paste(frame, (x, 32))
+                        draw.text((x + 8, 8), "Rest" if not index else "Passing reflection", fill="white")
+                    sheet.save(output / f"shimmer-{width}-{theme}.png")
+                    viewer.screenshot(path=str(output / f"shimmer-inspection-{width}-{theme}.png"))
+                page.get_by_role("button", name="Pause decorative motion", exact=True).click()
+                self.assertEqual(reflection(front)["name"], "none")
+                page.reload()
+                page.locator("[data-cabinet-earned]").uncheck()
+                self.assertEqual(reflection(page.locator(".cabinet-badge-surface").first)["name"], "none")
+                page.locator(".cabinet-pin").first.click()
+                page.get_by_role("button", name="Enable decorative motion", exact=True).click()
+                self.assertEqual(reflection(page.locator(".badge-front"))["name"], "badge-shimmer")
+                page.locator("[data-cabinet-auto]").click()
+                self.assertEqual(reflection(page.locator(".badge-front"))["state"], "paused")
+                page.locator("[data-cabinet-auto]").click()
+                self.assertEqual(reflection(page.locator(".badge-front"))["state"], "running")
+                page.emulate_media(reduced_motion="reduce")
+                self.assertEqual(reflection(page.locator(".badge-front"))["name"], "none")
+                page.locator("[data-cabinet-auto]").click()
+                self.assertEqual(reflection(page.locator(".badge-front"))["name"], "none")
+                page.emulate_media(reduced_motion="no-preference")
+                self.assertEqual(reflection(page.locator(".badge-front"))["name"], "badge-shimmer")
+                self.assertEqual(page.locator(".badge-face-art").get_attribute("src"), art)
+                self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
+                self.assertEqual(errors, [])
+                context.close()
+            browser.close()
+
     def test_lifted_badge_front_back_motion_drag_and_unchanged_records(self):
         try:
             from playwright.sync_api import sync_playwright

@@ -544,7 +544,7 @@
       page = Math.max(0, Math.min(page, pages - 1));
       const tray = shown.slice(page * pageSize, (page + 1) * pageSize);
       pins.replaceChildren();
-      for (const slot of tray) {
+      for (const [index, slot] of tray.entries()) {
         const button = doc.createElement("button");
         button.type = "button";
         button.className = "cabinet-pin";
@@ -555,9 +555,14 @@
         const image = slot.querySelector(".pin-art");
         if (image) {
           const art = image.cloneNode();
+          const surface = doc.createElement("span");
+          surface.className = "cabinet-badge-surface";
+          surface.style.setProperty("--badge-mask", "url(" + JSON.stringify(image.src) + ")");
+          surface.style.setProperty("--badge-shimmer-delay", -index * .8 + "s");
           art.className = "cabinet-badge-art";
           art.loading = "eager";
-          button.append(art);
+          surface.append(art);
+          button.append(surface);
         }
         const code = doc.createElement("span");
         code.className = "cabinet-pin-code";

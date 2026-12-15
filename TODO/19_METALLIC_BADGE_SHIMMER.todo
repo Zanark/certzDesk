@@ -1,0 +1,39 @@
+certzDesk metallic badge shimmer
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/18
+Project item: PVTI_lAHOAe2wCs4BvndjzhRih4Q (Project 21)
+Milestone: Subtle animated metal reflections in the 3D case and lifted inspection
+Dependencies: Existing silhouette-matched pins, metallic inspection and decorative-motion preferences.
+Purpose: Make the metallic badges catch the light without replacing artwork, obscuring labels or fabricating achievements.
+
+Tasks:
+- Add occasional staggered glints to visible 3D pins, clipped to their actual image alpha.
+- Refine the lifted badge's front reflection and add a related reverse-metal reflection.
+- Preserve pointer targeting, original artwork bytes, camera controls and recorded-only defaults.
+- Respect system reduced motion, the decorative-motion toggle and inspection pause.
+- Check real rendered frames, light/dark mobile/desktop views and unchanged local records.
+- Update documentation/tracking and publish the exact verified candidate through the approved clone.
+
+Acceptance criteria:
+- Moving reflections stay inside badge silhouettes, not rectangular image boxes.
+- The shimmer has a quiet interval and avoids synchronized flashing.
+- Reduced motion and decorative pause suppress the shimmer, including after reload and live preference changes.
+- Front/back inspection and physical badge clicks still work without modifying achievements.
+- Actual rendered/browser and exact public evidence remain separate from aesthetic acceptance.
+- Books and journal-PDF production remain deferred.
+
+Completion evidence:
+- The complete 86-test suite passes in 354.353s, including actual Edge
+  1280/light, 390/dark and 320/light shimmer frame/mask/motion checks.
+- Actual badge rest/reflection frames and desktop case preview reviewed;
+  root README embeds the real captures with their preview distinction.
+- Original artwork, credential data and collection records are unchanged.
+- Exact candidate publication and public readback remain pending.
+
+Completion log:
+- 2026-12-15: Owner requested a nice shimmer animation for metallic badges.
+- 2026-12-15: Implemented staggered 11-second alpha-clipped reflections and
+  front/reverse inspection lighting. Actual pixel changes and pause/preference
+  behavior pass. A pseudo-element animation-sampling error was corrected by
+  enumerating subtree animations; no production shortcut or fabricated award.

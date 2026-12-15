@@ -4,6 +4,28 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - Let the metal catch the light
+
+After giving the collection its own enamel-badge identity, the owner asked
+for shimmer on the metallic badges themselves. A rectangular shine laid over
+an image would also light the empty cushion around its corners. Instead the
+reflection follows the badge's own transparent outline, keeping the existing
+artwork and its labels rather than painting a new award.
+
+The visible case pins catch the light at different moments. A lifted badge
+has a related reflection on its front and its illustrative metal back, with
+a long quiet interval between passes. Opening that inspection stops the
+reflections behind it; pausing the turn also pauses its lighting. System
+reduced motion or the existing decorative-motion pause removes the effect,
+even if someone explicitly starts a reduced-motion turn.
+
+The first attempt to freeze a highlight for a picture could not find the
+animation: the browser's default animation enumeration did not include that
+pseudo-element. Asking for the subtree fixed the test. Actual rest/highlight
+frames now show the difference, while desktop/mobile checks exercise pause,
+reload and live preference changes without creating an achievement.
+The visual review is not the owner's acceptance; publication is still pending.
+
 ## 2026-12-15 - A certification is a gym, not just another checkbox
 
 The owner finally named the idea behind the cases: each certification should
