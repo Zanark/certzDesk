@@ -17,6 +17,11 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-15: Final shimmer compatibility pass versions the coupled collection
+  CSS/JavaScript pair with the selected source commit. Twenty generation
+  checks plus actual shimmer Edge coverage pass after the change. This
+  prevents newly loaded pages mixing cached layout generations; no actual
+  owner-cache outage was observed or claimed.
 - 2026-12-15: Metallic pins and lifted faces gain staggered silhouette-clipped
   reflections with a long quiet interval. Actual browser pixels, matching
   image masks, global pause/reload/resume and reduced-motion changes pass at

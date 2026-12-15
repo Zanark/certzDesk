@@ -30,6 +30,13 @@ checks; all 869 canonical files matched the built source. The shimmer is now
 published. Neither that delivery nor the visual review is the owner's
 aesthetic acceptance.
 
+The final handoff also caught a release risk: the new surface wrapper and its
+layout rules should not be paired with only one old cached file. Collection
+styles and scripts now share the selected commit's URL key, like the identity
+assets. Twenty generation checks and the actual shimmer browser case pass.
+This is a preventative compatibility fix, not a claimed outage in the owner's
+browser.
+
 ## 2026-12-15 - A certification is a gym, not just another checkbox
 
 The owner finally named the idea behind the cases: each certification should

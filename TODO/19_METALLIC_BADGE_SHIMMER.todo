@@ -29,6 +29,9 @@ Completion evidence:
 - Actual badge rest/reflection frames and desktop case preview reviewed;
   root README embeds the real captures with their preview distinction.
 - Original artwork, credential data and collection records are unchanged.
+- Collection CSS/JavaScript share a commit-versioned URL key, preventing a
+  newly loaded page from pairing the new surface wrapper with old cached
+  layout rules. Root and nested emitted links are checked together.
 - Feature 4ae1880360d488d0d43c9f50811f99042370b8fc passed exact
   Pages run 49439038384. Actual public Edge repeats shimmer/mask/turn,
   global pause/reload and reduced-motion behavior at the same three widths,

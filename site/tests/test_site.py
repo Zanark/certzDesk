@@ -531,7 +531,13 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         html = (output / "index.html").read_text(encoding="utf-8")
         self.assertIn(f'src="assets/brand.svg?v={report["commit"][:12]}"', html)
         self.assertIn(f'href="assets/favicon.svg?v={report["commit"][:12]}"', html)
-        self.assertLess(html.index('href="assets/collection.css"'), html.index('href="assets/typography.css"'))
+        self.assertLess(html.index(f'href="assets/collection.css?v={report["commit"][:12]}"'),
+                        html.index('href="assets/typography.css"'))
+        for path, prefix in (("index.html", ""), ("free.html", ""), ("collection.html", ""),
+                             ("read/README.html", "../")):
+            page = (output / path).read_text(encoding="utf-8")
+            for name, attribute in (("collection.css", "href"), ("collection.js", "src")):
+                self.assertIn(f'{attribute}="{prefix}assets/{name}?v={report["commit"][:12]}"', page)
         self.assertEqual((output / "assets" / "brand.svg").read_bytes(),
                          site.git(fixture, "show", report["commit"] + ":site/brand.svg"))
         indexes = {}

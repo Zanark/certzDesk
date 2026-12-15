@@ -63,6 +63,10 @@ starting a reduced-motion badge turn does not opt into decorative lighting.
 Hidden-tab decorative pause also stops the overlays. Only the current case
 page's pins are instantiated, not the whole catalogue.
 
+The shared shell gives `collection.css` and `collection.js` the same selected
+source-commit query key. Their markup/layout contracts change together; a new
+page must not reuse just one old unversioned cached member of that pair.
+
 ## Build from the repository root
 
 The site publishes a **committed snapshot**, not the current working tree.

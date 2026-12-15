@@ -319,11 +319,11 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 <link rel="stylesheet" href="{prefix}assets/studio.css">
-<link rel="stylesheet" href="{prefix}assets/collection.css">
+<link rel="stylesheet" href="{prefix}assets/collection.css?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/typography.css">
 <script src="{prefix}assets/site.js" defer></script>
 <script src="{prefix}assets/collection-data.js" defer></script>
-<script src="{prefix}assets/collection.js" defer></script>
+<script src="{prefix}assets/collection.js?v={commit[:12]}" defer></script>
 <script src="{prefix}assets/tour.js" defer></script></head>
 <body data-root="{prefix}" data-tour-example="{escape(tour_example)}">
 <a class="skip" href="#main">Skip to content</a>

@@ -27,6 +27,13 @@ recorded-only defaults, real pin clicks, pause/reload/resume, live reduced
 motion and preserved achievement records without observed page errors or
 external requests. All 869 canonical public files match: 17,762,228 bytes.
 
+A final compatibility pass identified a coupled-cache risk, not an observed
+user outage: new pin wrappers require their matching layout rules. The shared
+shell now versions collection CSS and JavaScript with the same source-commit
+key, following the existing identity-asset pattern. All 20 site-generation
+checks and the actual shimmer browser case pass after this narrow follow-up,
+including home/FREE/collection/nested-reader URL resolution.
+
 ## December 15 original gym-badge identity
 
 The owner described certifications as gyms to complete and their earned badges
