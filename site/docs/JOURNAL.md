@@ -26,8 +26,14 @@ closed glass and the camera's full-turn, touch pan and zoom behavior. The
 visible button works from the keyboard with the settings still closed.
 Actual desktop and phone captures show the new control alongside the case,
 and the README's case illustration is refreshed from that real rendering.
-Public delivery is the next separate qualification, not something inferred
-from a successful local screenshot.
+Twenty generation checks also pass on the frozen candidate. Feature
+ab6dcbb212957289ca22013bd8281487a91700cd then passed Pages49598506151.
+The real public site repeats every provider in desktop and phone light/dark
+views, plus the narrow320px layout. Both pointer and keyboard reset restore
+the view while keeping the selected tray, provider, preview choice and
+recorded badge data. The live HTML and versioned collection assets match the
+committed build, and returning from badge inspection still works. That is
+verified delivery, not a claim that the owner has approved the appearance.
 
 ## 2026-12-15 - The front door becomes a picture wall
 

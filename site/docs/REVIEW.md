@@ -19,8 +19,16 @@ safe recorded defaults and existing opening/inspection behavior. Camera tests
 exercise full turns, touch pan/zoom and keyboard activation of the exposed
 button with Case controls closed; the initial matrix, normal zoom and zero
 pan return while provider, preview selection and storage remain unchanged.
-Desktop/mobile closed-case captures were reviewed directly. Public release
-qualification is pending; these checks are not owner aesthetic acceptance.
+Desktop/mobile closed-case captures were reviewed directly. Twenty generation
+checks also pass, and the frozen873-file build succeeds. Feature
+ab6dcbb212957289ca22013bd8281487a91700cd passes exact Pages49598506151.
+Actual public Edge repeats all26providers at1280/light/dark,390/light/dark
+and320/dark: clear primary/secondary panes, retained accent frost, faint
+marks and pointer/keyboard reset pass. Provider, tray, preview selection and
+recorded data survive reset; badge inspection/back-to-case remains usable.
+Actual public HTML and versioned CSS/JavaScript match committed build bytes.
+No page/console errors were reported. These checks are not owner aesthetic
+acceptance.
 
 ## December 15 image-first front README
 

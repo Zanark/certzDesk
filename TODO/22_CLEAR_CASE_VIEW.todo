@@ -1,6 +1,6 @@
 certzDesk clear case view and visible orientation reset
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/21
 Project item: PVTI_lAHOAe2wCs4BvndjzhRxz9A (Project 21)
 Milestone: Clear badge viewing glass with a discoverable reset control
@@ -28,9 +28,20 @@ Completion evidence:
   1280/dark, 390/light and 320/dark and unrestricted camera/touch coverage.
 - Keyboard activation of the visible reset clears touch pan/zoom and restores
   the initial model matrix without changing provider, preview selection or storage.
-- Actual desktop/mobile closed-case captures reviewed; publication pending.
+- Twenty generation checks pass on the frozen candidate; exact committed
+  build produces873files. Actual desktop/mobile closed-case captures reviewed.
+- Featureab6dcbb212957289ca22013bd8281487a91700cd passes exact
+  Pages49598506151 and is independently read back as public main.
+- Actual public Edge at1280/light/dark,390/light/dark and320/dark
+  verifies all26providers, clear primary/secondary panes, retained accent
+  blur and dim marks. Visible keyboard/pointer reset restores orientation,
+  pan and zoom while provider, tray, preview choice and recorded data survive.
+- Public collection HTML and versioned CSS/JavaScript match the committed
+  build bytes. Inspection/back-to-case remains usable; no page/console errors.
 
 Completion log:
 - 2026-12-15: Owner clarified clear viewing glass, frosted accents and requested
   an orientation-reset button. Reused the existing camera reset rather than
   introducing a second camera or collection-reset path.
+- 2026-12-15: Published and verified the requested clear front/visible reset.
+  Technical/public qualification is not owner aesthetic acceptance.
