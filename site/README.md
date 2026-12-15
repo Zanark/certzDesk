@@ -161,15 +161,19 @@ All 26 live providers have distinct body construction and lining colours.
 Authoritative static-case metadata defines each form, grid and starting angle.
 Azure uses a fixed-glass 5-by-2 placard; Google a 4-by-3 gallery. Other forms
 include a reinforced trunk, folio, round cabinet and shaped vitrines.
-Grid capacity bounds the active scene; optional camera sliders/reset and real badge buttons offer
-keyboard alternatives to stage dragging. Decoration does not intercept pin clicks.
+Grid capacity bounds the active scene; optional camera sliders and real badge buttons offer
+keyboard alternatives to stage dragging. The always-visible Reset view button restores
+orientation, position and zoom without changing the provider, tray or collection.
+Decoration does not intercept pin clicks.
 The scene is local DOM/CSS, not WebGL, a game asset, ray tracing or a remote model.
 Static metadata also selects fixed, top-hinged, left/right book, twin-door,
 sliding, lifted-canopy or orbiting-cover mechanics. Case geometry and glass
-motion are independent, not a set of resized copies. The glazing uses a light
-backdrop frost. A very dim printed mark reuses the already-cleared local provider
+motion are independent, not a set of resized copies. Viewing glass has no
+backdrop blur or filter; frosting belongs on UI accents, not over the badges.
+Clear reflection gradients, rims and the very dim printed mark remain.
+The mark reuses the already-cleared local provider
 asset without recolouring; providers without cleared logos use their plain name.
-Reduced-transparency viewing removes the backdrop filter.
+Reduced-transparency viewing also removes reflection gradients.
 
 Recorded-only viewing is checked by default, reads the actual earned-ID set,
 and selects a provider with records when available. It never infers achievements

@@ -1,5 +1,27 @@
 # Roadmap review record
 
+## December 15 clear viewing glass and visible reset
+
+The owner clarified that frosting belongs on accents, not on the front pane
+where it blurs badge faces. Both main and secondary viewing panes now have no
+backdrop filter; existing reflection gradients, dim provider marks and metal
+rims remain. Accent frosting is unchanged. Artwork bytes were not sharpened,
+replaced or otherwise edited to disguise the display problem.
+
+The existing reset button was hidden inside optional Case controls. It now
+sits visibly below the 3D view as Reset view, using the same camera-reset
+handler. It restores orientation, pan and zoom, not collection data. The
+sliders remain optional and no duplicate reset path was introduced.
+
+Twelve focused tests pass. Actual Edge checks cover all 26 provider forms at
+1280/dark, 390/light and 320/dark, both viewing panes, retained accent blur,
+safe recorded defaults and existing opening/inspection behavior. Camera tests
+exercise full turns, touch pan/zoom and keyboard activation of the exposed
+button with Case controls closed; the initial matrix, normal zoom and zero
+pan return while provider, preview selection and storage remain unchanged.
+Desktop/mobile closed-case captures were reviewed directly. Public release
+qualification is pending; these checks are not owner aesthetic acceptance.
+
 ## December 15 image-first front README
 
 The root README is now a banner-led visual showcase, not a credential table.

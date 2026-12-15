@@ -245,7 +245,8 @@ def render_collection(entries, artworks):
 <p>Drag the case to orbit freely, including over the top and underneath.
 Drag around its edge to roll; Shift-drag or right-drag to pan. Scroll to zoom.
 On touchscreens use one finger to orbit and two fingers to pan or pinch.
-Case controls provides full-axis sliders, zoom and Reset.
+Case controls provides full-axis sliders and zoom. Reset view restores the
+case orientation, position and zoom without changing your collection.
 With the view focused, arrow keys orbit, Shift-arrows roll, Alt-arrows pan,
 plus/minus zoom and Home resets. Select a badge to lift it into a slowly turning
 metal study model. Drag the badge or use Front, Back and Pause turn to inspect
@@ -293,8 +294,9 @@ Fallback permission does not resolve issuer identity or rights. Shared-guide ill
 <p>Metal study model · reverse is illustrative.</p></div>
 </section></div>
 <div class="cabinet-console">
-<details class="cabinet-view-controls"><summary>Case controls</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-180" max="180" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="-180" max="180" value="24"></label><label>Roll <input data-cabinet-roll type="range" min="-180" max="180" value="0"></label><label>Zoom <input data-cabinet-zoom type="range" min="25" max="200" value="100" aria-label="Case zoom percent"></label><button type="button" data-cabinet-reset>Reset</button></fieldset>
+<details class="cabinet-view-controls"><summary>Case controls</summary><fieldset class="cabinet-camera"><legend>View angle</legend><label>Turn <input data-cabinet-turn type="range" min="-180" max="180" value="-12"></label><label>Tilt <input data-cabinet-tilt type="range" min="-180" max="180" value="24"></label><label>Roll <input data-cabinet-roll type="range" min="-180" max="180" value="0"></label><label>Zoom <input data-cabinet-zoom type="range" min="25" max="200" value="100" aria-label="Case zoom percent"></label></fieldset>
 <div class="cabinet-material"><span class="cabinet-swatch" data-cabinet-swatch aria-hidden="true"></span><strong data-cabinet-material></strong></div></details>
+<button type="button" data-cabinet-reset title="Reset case orientation, position and zoom">Reset view</button>
 <div class="cabinet-pages"><button type="button" data-cabinet-previous aria-label="Previous tray">←</button><span data-cabinet-page role="status"></span><button type="button" data-cabinet-next aria-label="Next tray">→</button></div>
 </div>
 <section class="cabinet-inspector" data-cabinet-inspector aria-label="Selected badge" hidden></section>

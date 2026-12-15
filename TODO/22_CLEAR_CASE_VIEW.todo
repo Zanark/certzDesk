@@ -1,0 +1,36 @@
+certzDesk clear case view and visible orientation reset
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/21
+Project item: PVTI_lAHOAe2wCs4BvndjzhRxz9A (Project 21)
+Milestone: Clear badge viewing glass with a discoverable reset control
+Dependencies: Existing provider cases and unrestricted camera behavior.
+Purpose: Keep badges sharp behind the viewing pane and make returning to the starting view obvious.
+
+Tasks:
+- Remove blur from every provider's viewing glass without removing frosted UI accents.
+- Preserve dim provider marks, clear reflections, hardware and distinct mechanisms.
+- Move the existing camera reset outside optional Case controls and label it Reset view.
+- Preserve provider, tray, preview/recorded selection and recorded achievements.
+- Verify desktop/mobile glass, keyboard reset, pan/zoom and unchanged collection data.
+- Refresh the actual case illustration and publish through the approved clone.
+
+Acceptance criteria:
+- Both viewing panes have no backdrop blur or ordinary filter, across all 26 providers.
+- Existing accent frosting remains; no artwork is edited to simulate clarity.
+- Reset view is visible with Case controls closed and works with pointer or keyboard.
+- Reset restores starting orientation, centered position and normal zoom.
+- Recorded-only defaults, safe catalogue preview and static collection remain intact.
+- Public behavior is verified separately from local checks and owner aesthetic acceptance.
+
+Completion evidence:
+- Twelve focused collection/browser tests pass, including all 26 providers at
+  1280/dark, 390/light and 320/dark and unrestricted camera/touch coverage.
+- Keyboard activation of the visible reset clears touch pan/zoom and restores
+  the initial model matrix without changing provider, preview selection or storage.
+- Actual desktop/mobile closed-case captures reviewed; publication pending.
+
+Completion log:
+- 2026-12-15: Owner clarified clear viewing glass, frosted accents and requested
+  an orientation-reset button. Reused the existing camera reset rather than
+  introducing a second camera or collection-reset path.

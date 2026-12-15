@@ -4,6 +4,31 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - A display should not hide its collection
+
+The owner could not see the badges clearly. The glass treatment had put
+frost directly over the thing the case was supposed to display. The
+clarification was simple: frost the accents, not the viewing pane.
+
+The correction removes the pane's backdrop blur without stripping away the
+metal rim, faint provider printing or glass reflections. Both leaves use the
+same clear treatment, including the split-door case. Existing frosted
+interface accents stay as they were; no badge image needed alteration.
+
+The next request was an orientation-reset button. That behavior already
+existed, but its button was tucked into optional Case controls. Instead of
+adding another camera path, the same control moved into the visible bottom
+bar and became Reset view. Its help explains that position and zoom return
+too, while the collection remains untouched.
+
+Twelve focused collection/browser tests pass, including every provider's
+closed glass and the camera's full-turn, touch pan and zoom behavior. The
+visible button works from the keyboard with the settings still closed.
+Actual desktop and phone captures show the new control alongside the case,
+and the README's case illustration is refreshed from that real rendering.
+Public delivery is the next separate qualification, not something inferred
+from a successful local screenshot.
+
 ## 2026-12-15 - The front door becomes a picture wall
 
 The owner's direction was specific: roughly 90% images and 10% text, no

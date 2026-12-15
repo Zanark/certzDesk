@@ -199,6 +199,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABojRQfw",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRjTSQ",
       "last_verified_body_sha256": "168ddf3acc7d7764fd00a783413fa0da9e0936d9ca30a21eee55624a1290bb4c"
+    },
+    {
+      "id": "certz-22-clear-case-view",
+      "path": "TODO/22_CLEAR_CASE_VIEW.todo",
+      "issue_number": 21,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/21",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABoyo0iA",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRxz9A",
+      "last_verified_body_sha256": "bcad27df474cf60989943a7721cd998f6081c61daf497bfd8d749cfa056a61c8"
     }
   ],
   "last_verified_on": "2026-12-15"

@@ -713,6 +713,10 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertLessEqual(page.locator("main h1").bounding_box()["width"], 1)
                 self.assertEqual(page.locator(".case-design").count(), 0)
                 self.assertTrue(page.locator("[data-cabinet-material]").is_hidden())
+                self.assertTrue(page.get_by_role("button", name="Reset view", exact=True).is_visible())
+                self.assertIsNone(page.locator(".cabinet-view-controls").get_attribute("open"))
+                self.assertIn("blur(", help_panel.locator("summary").evaluate(
+                    "n=>getComputedStyle(n).backdropFilter"))
                 help_button = help_panel.locator("summary")
                 self.assertEqual(help_button.get_attribute("aria-label"), "Collection help")
                 help_button.focus()
@@ -854,8 +858,11 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                         showroom.screenshot(path=str(output / f"provider-{form}.png"))
                     mark = page.locator("[data-cabinet-glass-mark]")
                     self.assertLess(float(mark.evaluate("n=>getComputedStyle(n).opacity")), .1)
-                    self.assertIn("blur(", page.locator(".cabinet-glass-pane").first.evaluate(
-                        "n=>getComputedStyle(n).backdropFilter"))
+                    for pane in page.locator(".cabinet-glass-pane").all():
+                        self.assertEqual(pane.evaluate(
+                            "n=>getComputedStyle(n).backdropFilter"), "none")
+                        self.assertEqual(pane.evaluate(
+                            "n=>getComputedStyle(n).filter"), "none")
                     logo = page.locator(f'[data-case-provider="{provider}"] .case-plaque-logo img')
                     if logo.count():
                         self.assertEqual(mark.locator("img").get_attribute("src"), logo.get_attribute("src"))
@@ -1009,9 +1016,17 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                     "n=>({x:new DOMMatrixReadOnly(getComputedStyle(n).transform).m41,y:new DOMMatrixReadOnly(getComputedStyle(n).transform).m42})")
                 self.assertGreater(pan["x"], 10)
                 self.assertLess(pan["y"], -10)
-                stage.press("Home")
+                reset = page.get_by_role("button", name="Reset view", exact=True)
+                self.assertIsNone(page.locator(".cabinet-view-controls").get_attribute("open"))
+                reset.focus()
+                reset.press("Enter")
                 self.assertEqual(matrix(), initial)
                 self.assertEqual(page.locator("[data-cabinet-zoom]").input_value(), "100")
+                self.assertEqual(page.locator(".cabinet-orbit").evaluate(
+                    "n=>{const m=new DOMMatrixReadOnly(getComputedStyle(n).transform);return [m.m41,m.m42]}"),
+                    [0, 0])
+                self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "OpenAI")
+                self.assertFalse(page.locator("[data-cabinet-earned]").is_checked())
                 self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
                 self.assertEqual(errors, [])
                 context.close()
