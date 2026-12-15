@@ -1,6 +1,6 @@
 certzDesk metallic badge shimmer
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/18
 Project item: PVTI_lAHOAe2wCs4BvndjzhRih4Q (Project 21)
 Milestone: Subtle animated metal reflections in the 3D case and lifted inspection
@@ -29,7 +29,13 @@ Completion evidence:
 - Actual badge rest/reflection frames and desktop case preview reviewed;
   root README embeds the real captures with their preview distinction.
 - Original artwork, credential data and collection records are unchanged.
-- Exact candidate publication and public readback remain pending.
+- Feature 4ae1880360d488d0d43c9f50811f99042370b8fc passed exact
+  Pages run 49439038384. Actual public Edge repeats shimmer/mask/turn,
+  global pause/reload and reduced-motion behavior at the same three widths,
+  without observed errors, external requests or changed achievement records.
+- All 869 canonical public files match the committed build: 17,762,228 bytes.
+- Issue/Project closure and the evidence-only publication retain this exact
+  feature receipt; no owner aesthetic acceptance is inferred.
 
 Completion log:
 - 2026-12-15: Owner requested a nice shimmer animation for metallic badges.
@@ -37,3 +43,5 @@ Completion log:
   front/reverse inspection lighting. Actual pixel changes and pause/preference
   behavior pass. A pseudo-element animation-sampling error was corrected by
   enumerating subtree animations; no production shortcut or fabricated award.
+- 2026-12-15: Published exact feature 4ae1880 through Pages 49439038384;
+  actual public browser behavior and 869/869 canonical bytes pass.

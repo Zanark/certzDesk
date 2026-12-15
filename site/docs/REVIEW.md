@@ -17,7 +17,15 @@ attempt omitted pseudo-elements from getAnimations; adding subtree:true
 corrected the test, not the production animation. Reviewed actual desktop
 rest/reflection frames and the narrow dark-mode inspection; reflections
 remain inside the image silhouette and text remains legible. This is agent
-visual review, not owner aesthetic acceptance. Exact publication is pending.
+visual review, not owner aesthetic acceptance.
+
+All 86 local tests pass in 354.353s. Exact feature
+4ae1880360d488d0d43c9f50811f99042370b8fc passes catalogue/selected-asset/
+flow checks and Pages run 49439038384. Actual public Edge repeats the
+three widths, genuine animation-clock progression, masked front/reverse,
+recorded-only defaults, real pin clicks, pause/reload/resume, live reduced
+motion and preserved achievement records without observed page errors or
+external requests. All 869 canonical public files match: 17,762,228 bytes.
 
 ## December 15 original gym-badge identity
 

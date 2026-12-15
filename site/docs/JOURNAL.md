@@ -24,7 +24,11 @@ animation: the browser's default animation enumeration did not include that
 pseudo-element. Asking for the subtree fixed the test. Actual rest/highlight
 frames now show the difference, while desktop/mobile checks exercise pause,
 reload and live preference changes without creating an achievement.
-The visual review is not the owner's acceptance; publication is still pending.
+The complete 86-test suite passed. Exact feature 4ae1880 then passed Pages
+49439038384 and actual public desktop/mobile motion and record-preservation
+checks; all 869 canonical files matched the built source. The shimmer is now
+published. Neither that delivery nor the visual review is the owner's
+aesthetic acceptance.
 
 ## 2026-12-15 - A certification is a gym, not just another checkbox
 
