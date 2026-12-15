@@ -1,6 +1,6 @@
 certzDesk remove the big-picture card
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/19
 Project item: PVTI_lAHOAe2wCs4BvndjzhRjAyI (Project 21)
 Milestone: Remove the screenshot-identified preview card without removing the learning path
@@ -29,7 +29,13 @@ Completion evidence:
   learner records. Actual clean-profile README captures are refreshed.
 - The changed hero stylesheet uses a source-commit URL key to avoid retaining
   the old reserved-column rules on a newly loaded page.
-- Exact publication is pending; no owner aesthetic acceptance is inferred.
+- Exact feature ccfb94374fba0d151d6360100371ffbc86a0aa28 passes
+  Pages 49443284805. Actual public Edge passes 16 library/FREE cases at
+  1440/768/390/320 in light/dark: absent card, full-width hero, preserved
+  route link and learner records. All 869 canonical files match 17,793,445 bytes.
+- No owner aesthetic acceptance is inferred from technical delivery.
 
 Completion log:
 - 2026-12-15: Owner supplied a screenshot of THE BIG PICTURE and said "remove this man".
+- 2026-12-15: Removed and published the card-free shared hero; 20 generation
+  checks, local 24-case browser coverage and actual public 16-case checks pass.

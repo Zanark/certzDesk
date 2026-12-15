@@ -12,7 +12,12 @@ Generated-page checks and actual Edge coverage at 320/390/1440 in light/dark
 pass: no card, full-width hero content, preserved route link, existing header
 navigation and unchanged protected records. Clean-profile desktop/mobile
 README captures are refreshed. Studio CSS is commit-versioned so a new page
-does not retain old column rules. Exact publication is pending.
+does not retain old column rules. All 20 generation checks pass. Feature
+ccfb94374fba0d151d6360100371ffbc86a0aa28 passes Pages 49443284805.
+Actual public Edge repeats library/FREE views at 1440/768/390/320 in both
+themes: all 16 cases pass without the card or reserved column, with route
+link and learner records preserved. All 869 canonical public files match
+17,793,445 bytes. Technical delivery is not owner aesthetic acceptance.
 
 ## December 15 metallic badge shimmer
 

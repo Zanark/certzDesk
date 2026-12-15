@@ -15,7 +15,9 @@ not the same as removing the teaching.
 Actual desktop/mobile light/dark views confirm the card-free layout while
 navigation and protected records survive. README captures now show this
 quieter header. The changed stylesheet receives a commit key so a fresh page
-does not pair new markup with the old column rules. Publication is pending.
+does not pair new markup with the old column rules. Feature ccfb943 passed
+Pages 49443284805 and actual public desktop/tablet/phone checks in both themes;
+all 869 canonical files matched. The card is now gone from the published site.
 
 ## 2026-12-15 - Let the metal catch the light
 
