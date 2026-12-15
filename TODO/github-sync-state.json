@@ -181,6 +181,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABoidNQA",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRih4Q",
       "last_verified_body_sha256": "3634a5ce3198ac87e53fc3bb0d20388e1510221ff8a06bf24a45a35cb5886e7a"
+    },
+    {
+      "id": "certz-20-remove-hero-preview",
+      "path": "TODO/20_REMOVE_HERO_PREVIEW.todo",
+      "issue_number": 19,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/19",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABoi9SAQ",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhRjAyI",
+      "last_verified_body_sha256": "5d1622591dfe78fd31d6114885ac43c1f9e9c36a1fda48805d69cc62aad60601"
     }
   ],
   "last_verified_on": "2026-12-15"

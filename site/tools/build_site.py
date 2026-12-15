@@ -318,7 +318,7 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <title>{escape(title)} · certzDesk</title>
 <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/site.css">
-<link rel="stylesheet" href="{prefix}assets/studio.css">
+<link rel="stylesheet" href="{prefix}assets/studio.css?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/collection.css?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/typography.css">
 <script src="{prefix}assets/site.js" defer></script>

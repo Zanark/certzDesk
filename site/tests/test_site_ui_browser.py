@@ -227,6 +227,12 @@ class SiteIdentityBrowserTests(unittest.TestCase):
                             "localStorage.setItem('certzdesk.collection.v2','protected-brand-review')")
                         for route in ("index.html", "free.html", "collection.html", reader):
                             page.goto(urljoin(base, route))
+                            if route in ("index.html", "free.html"):
+                                self.assertEqual(page.locator(".desk-route-preview").count(), 0)
+                                self.assertTrue(page.get_by_role("link", name="New here? Start from zero").is_visible())
+                                hero = page.locator(".studio-hero")
+                                self.assertAlmostEqual(hero.bounding_box()["width"],
+                                                       hero.locator(":scope > div").bounding_box()["width"], delta=1)
                             brand = page.get_by_role("link", name="certzDesk home", exact=True)
                             self.assertTrue(brand.is_visible())
                             self.assertEqual(brand.text_content(), "certzDesk")

@@ -1,5 +1,19 @@
 # Roadmap review record
 
+## December 15 remove the big-picture hero card
+
+The owner supplied a screenshot of THE BIG PICTURE and requested its removal.
+The card is removed from the shared library/FREE hero, together with its
+unused styling and reserved desktop/tablet column. The separate Start from
+zero link and full architecture learning path remain. No curriculum,
+credential, collection or shimmer behavior was removed.
+
+Generated-page checks and actual Edge coverage at 320/390/1440 in light/dark
+pass: no card, full-width hero content, preserved route link, existing header
+navigation and unchanged protected records. Clean-profile desktop/mobile
+README captures are refreshed. Studio CSS is commit-versioned so a new page
+does not retain old column rules. Exact publication is pending.
+
 ## December 15 metallic badge shimmer
 
 Visible 3D pin surfaces now carry staggered diagonal reflections, clipped to

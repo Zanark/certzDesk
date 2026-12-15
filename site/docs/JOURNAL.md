@@ -4,6 +4,19 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - Take that preview card away
+
+The owner pointed to the floating THE BIG PICTURE card and said to remove it.
+The small three-stop preview is now gone from the library and FREE-page
+hero, along with the layout column that held it. The separate Start from zero
+link still opens the full learning path; removing a decorative shortcut is
+not the same as removing the teaching.
+
+Actual desktop/mobile light/dark views confirm the card-free layout while
+navigation and protected records survive. README captures now show this
+quieter header. The changed stylesheet receives a commit key so a fresh page
+does not pair new markup with the old column rules. Publication is pending.
+
 ## 2026-12-15 - Let the metal catch the light
 
 After giving the collection its own enamel-badge identity, the owner asked

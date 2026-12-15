@@ -224,6 +224,11 @@ class WebsiteTests(unittest.TestCase):
 
     def test_credential_types_are_visible_and_exploration_has_distinct_destinations(self):
         main = self.text()
+        for path in ("index.html", "free.html"):
+            page = self.text(path)
+            self.assertNotIn('class="desk-route-preview"', page)
+            self.assertNotIn("THE BIG PICTURE", page)
+            self.assertIn('href="read/ARCHITECT_PATH.html#the-route-in-one-picture"', page)
         self.assertIn("Not every credential is a professional certification.", main)
         self.assertLess(main.index('name="kind"'), main.index('class="filter-disclosure"'))
         self.assertEqual(main.count('name="kind"'), 1)
@@ -536,7 +541,8 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         for path, prefix in (("index.html", ""), ("free.html", ""), ("collection.html", ""),
                              ("read/README.html", "../")):
             page = (output / path).read_text(encoding="utf-8")
-            for name, attribute in (("collection.css", "href"), ("collection.js", "src")):
+            for name, attribute in (("studio.css", "href"), ("collection.css", "href"),
+                                    ("collection.js", "src")):
                 self.assertIn(f'{attribute}="{prefix}assets/{name}?v={report["commit"][:12]}"', page)
         self.assertEqual((output / "assets" / "brand.svg").read_bytes(),
                          site.git(fixture, "show", report["commit"] + ":site/brand.svg"))

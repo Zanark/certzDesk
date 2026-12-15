@@ -25,6 +25,7 @@ Tasks:
 - 17_FREE_CASE_CAMERA.todo: completed unrestricted orbit, centered framing, pan/zoom and reset.
 - 18_GYM_BADGE_IDENTITY.todo: original collectible website emblem and matching favicon, with a temporary ten-round visual reviewer.
 - 19_METALLIC_BADGE_SHIMMER.todo: subtle silhouette-clipped pin/inspection reflections with motion-preference protection.
+- 20_REMOVE_HERO_PREVIEW.todo: remove the redundant big-picture hero card and reserved layout column.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

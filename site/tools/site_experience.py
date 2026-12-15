@@ -190,10 +190,7 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
 <section class="hero studio-hero" data-tour="welcome"><div><span class="eyebrow">CLOUD / AI / ARCHITECTURE</span>
 <h1>{hero_title}</h1><p class="hero-copy">{hero_copy}</p>
 <a class="start-route" href="{reader('certz/ARCHITECT_PATH.md')}#the-route-in-one-picture">New here? Start from zero <span aria-hidden="true">↗</span></a>
-<div class="studio-stats"><span><strong>{len(entries)}</strong> reviewed entries</span><span><strong>{len({e['roadmap'] for e in entries})}</strong> guides</span><a href="free.html"><strong>{free_count}</strong> FREE</a></div></div>
-<a class="desk-route-preview" href="{reader('certz/ARCHITECT_PATH.md')}#the-route-in-one-picture" aria-label="Open the architect visual learning path">
-<span class="route-preview-label">THE BIG PICTURE ↗</span><span class="preview-stop">01 <b>Foundations</b></span><i aria-hidden="true"></i>
-<span class="preview-stop">02 <b>Choose a cloud</b></span><i aria-hidden="true"></i><span class="preview-stop">03 <b>Build & revise</b></span></a></section>
+<div class="studio-stats"><span><strong>{len(entries)}</strong> reviewed entries</span><span><strong>{len({e['roadmap'] for e in entries})}</strong> guides</span><a href="free.html"><strong>{free_count}</strong> FREE</a></div></div></section>
 <aside class="free-callout free-mini" data-tour="free"><a href="free.html"><span class="free-spark" aria-hidden="true">✦</span> {free_count} genuinely FREE credentials <span aria-hidden="true">↗</span></a>
 <details class="context-help"><summary aria-label="What does FREE include?" title="What FREE includes">i</summary><p>FREE means no mandatory assessment or issuance fee under the dated standing programme. Runtime, optional subscriptions and future prices are separate. A collection tick is self-reported, not issuer verification.</p></details></aside>
 <section class="library" aria-labelledby="library-title"><div class="section-heading"><h2 id="library-title">{'The free shelf' if free_only else 'Find your next route'}</h2><button class="quiet-button" type="button" data-tour-open hidden>Show me around ↗</button></div>

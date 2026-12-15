@@ -1,0 +1,35 @@
+certzDesk remove the big-picture card
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/19
+Project item: PVTI_lAHOAe2wCs4BvndjzhRjAyI (Project 21)
+Milestone: Remove the screenshot-identified preview card without removing the learning path
+Dependencies: Existing shared library/FREE hero and committed-snapshot publication.
+Purpose: Follow the owner's screenshot feedback to remove the redundant floating THE BIG PICTURE card.
+
+Tasks:
+- Remove the shared hero's preview-card markup on the library and FREE pages.
+- Remove its unused styling and reserved desktop/tablet column.
+- Preserve the separate Start from zero link, architecture roadmap, search and credential records.
+- Check generated HTML and actual responsive views; refresh affected README captures.
+- Publish through the approved clone and verify the actual public result.
+
+Acceptance criteria:
+- No preview card or reserved empty card column remains at desktop/mobile sizes.
+- The architecture learning path remains reachable and unchanged.
+- Existing branding, collection/shimmer, accessibility and learner records are preserved.
+- Actual publication evidence is distinct from owner aesthetic acceptance.
+- Books/journal-PDF production remains deferred.
+
+Completion evidence:
+- Generated HTML checks confirm card removal on the library/FREE pages while
+  retaining the separate Start from zero path link.
+- Actual Edge passes 24 page/theme/viewport cases at 320/390/1440, including
+  removed-card and full-width hero checks, header navigation and protected
+  learner records. Actual clean-profile README captures are refreshed.
+- The changed hero stylesheet uses a source-commit URL key to avoid retaining
+  the old reserved-column rules on a newly loaded page.
+- Exact publication is pending; no owner aesthetic acceptance is inferred.
+
+Completion log:
+- 2026-12-15: Owner supplied a screenshot of THE BIG PICTURE and said "remove this man".

@@ -42,7 +42,7 @@ credential/achievement distinctions remain.
 
 *Actual 1440px-wide built-page capture in a clean, isolated browser profile.
 The transparent collectible replaces the old square mark without adding
-foreground collection text.*
+foreground collection text. The redundant big-picture preview card is removed.*
 
 ![Current Switchback header in the dark mobile website](site/docs/images/gym-badge-brand-mobile.png)
 
