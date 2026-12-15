@@ -1,0 +1,44 @@
+certzDesk persistent metallic roadmap badges
+
+Status: In Progress
+Milestone: Keep the current credential's metallic badge visible while reading
+Dependencies: Existing credential artwork registry, reader sidebar and metal inspection renderer.
+Purpose: Follow the owner's screenshot-directed request for a slow-spinning badge on the left of credential guides.
+GitHub issue: https://github.com/Zanark/certzDesk/issues/22
+Project item: PVTI_lAHOAe2wCs4BvndjzhRyfQ0
+
+Tasks:
+- Add the matching reviewed credential artwork to its overview, roadmap and source readers.
+- Keep the model visible while scrolling, including when contents are expanded.
+- Reuse the case's silhouette-masked metal edge, enamel front and illustrative reverse.
+- Provide a compact left-aligned bottom dock on narrow screens without squeezing article text.
+- Preserve visible fallback/shared-reference labels and distinct shared-guide credential IDs.
+- Respect decorative pause, hidden tabs, reduced motion and no-JavaScript reading.
+- Verify actual rendered layout, motion, existing case inspection and unchanged achievement data.
+- Publish through the approved clone and verify the actual public reader.
+
+Acceptance criteria:
+- The matching badge is visible on the left throughout guide reading.
+- The model turns slowly through front and metal reverse without changing artwork provenance.
+- Shared guides show their separate reviewed credential bindings, not a guessed single identity.
+- The dock does not cause horizontal overflow or hide the final source note.
+- Motion can be paused; no-JavaScript readers retain a static badge and provenance.
+- Generic documents and excluded research do not acquire misleading credential badges.
+- Technical/public qualification remains distinct from owner aesthetic acceptance.
+
+Completion evidence:
+- Twenty-two generation checks and three focused browser regressions pass.
+- Actual Edge at 1440/dark, 1280/light, 390/dark, 320/light and short
+  1280x480/dark verifies sticky/docked models and long-roadmap end visibility.
+- Front/back captures reviewed; new caption contrast corrected in light mode.
+- Pause/reload/resume, reduced motion, no-JavaScript provenance and unchanged
+  seeded achievement records pass; existing case inspection/shimmer passes.
+- Frozen-candidate and actual public qualification remain pending.
+
+Completion log:
+- 2026-12-15: Owner requested an always-visible, slow-spinning metallic badge
+  on the left of a credential reader, illustrated by the Claude101 guide.
+- 2026-12-15: Registered actual issue22 and its original Project21 item.
+  Corrected two browser assumptions: no duplicate raw released guide paths
+  and no guaranteed compositor frame within100ms. Shared-guide identities
+  retain synthetic coverage; no artwork or achievement data changed.

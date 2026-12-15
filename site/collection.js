@@ -381,41 +381,7 @@
       find("auto").setAttribute("aria-pressed", "true");
     }
     function liftBadge(slot) {
-      const art = slot.querySelector(".pin-art");
-      spin.replaceChildren();
-      spin.style.setProperty("--badge-mask", art ? "url(" + JSON.stringify(art.src) + ")" : "none");
-      for (let depth = -4; depth <= 4; depth++) {
-        const edge = doc.createElement("span");
-        edge.className = "badge-edge";
-        edge.style.transform = "translateZ(" + depth + "px)";
-        edge.setAttribute("aria-hidden", "true");
-        spin.append(edge);
-      }
-      const front = doc.createElement("div"), back = doc.createElement("div");
-      front.className = "badge-face badge-front";
-      back.className = "badge-face badge-back";
-      back.setAttribute("role", "img");
-      back.setAttribute("aria-label", "Illustrative brushed-metal reverse, not issuer artwork");
-      if (art) {
-        const image = art.cloneNode();
-        image.className = "badge-face-art";
-        image.loading = "eager";
-        front.append(image);
-      } else front.textContent = "Artwork unavailable";
-      const engraving = doc.createElement("span");
-      engraving.className = "badge-engraving";
-      engraving.textContent = "CERTZDESK";
-      const code = doc.createElement("span");
-      code.className = "badge-back-code";
-      code.textContent = slot.dataset.pinDirectory.split("/").pop();
-      for (let index = 0; index < 2; index++) {
-        const clasp = doc.createElement("i");
-        clasp.className = "badge-clasp";
-        clasp.setAttribute("aria-hidden", "true");
-        back.append(clasp);
-      }
-      back.append(engraving, code);
-      spin.append(front, back);
+      renderMetalBadge(spin, slot.querySelector(".pin-art"), slot.dataset.pinDirectory.split("/").pop());
       find("inspection-name").textContent = slot.querySelector(".pin-code").textContent;
       delete inspection.dataset.manual;
       inspection.dataset.paused = String(motion.matches);
@@ -705,11 +671,61 @@
     draw();
     paintCamera();
   }
+  function renderMetalBadge(spin, art, identifier) {
+    spin.replaceChildren();
+    spin.style.setProperty("--badge-mask", art ? "url(" + JSON.stringify(art.src) + ")" : "none");
+    for (let depth = -4; depth <= 4; depth++) {
+      const edge = doc.createElement("span");
+      edge.className = "badge-edge";
+      edge.style.transform = "translateZ(" + depth + "px)";
+      edge.setAttribute("aria-hidden", "true");
+      spin.append(edge);
+    }
+    const front = doc.createElement("div"), back = doc.createElement("div");
+    front.className = "badge-face badge-front";
+    back.className = "badge-face badge-back";
+    back.setAttribute("role", "img");
+    back.setAttribute("aria-label", "Illustrative brushed-metal reverse, not issuer artwork");
+    if (art) {
+      const image = art.cloneNode();
+      image.className = "badge-face-art";
+      image.loading = "eager";
+      front.append(image);
+    } else front.textContent = "Artwork unavailable";
+    const engraving = doc.createElement("span");
+    engraving.className = "badge-engraving";
+    engraving.textContent = "CERTZDESK";
+    const code = doc.createElement("span");
+    code.className = "badge-back-code";
+    code.textContent = identifier;
+    for (let index = 0; index < 2; index++) {
+      const clasp = doc.createElement("i");
+      clasp.className = "badge-clasp";
+      clasp.setAttribute("aria-hidden", "true");
+      back.append(clasp);
+    }
+    back.append(engraving, code);
+    spin.append(front, back);
+  }
+  function initReaderBadges() {
+    all("[data-reader-badge]").forEach(figure => {
+      const stage = figure.querySelector(".reader-badge-stage");
+      const art = stage.querySelector("img");
+      if (!art) return;
+      const spin = doc.createElement("div");
+      spin.className = "badge-spin reader-badge-spin";
+      renderMetalBadge(spin, art, figure.dataset.badgeCode);
+      stage.querySelectorAll(".artwork-fallback-label,.artwork-reference-label").forEach(
+        label => figure.querySelector("figcaption").append(label));
+      stage.replaceChildren(spin);
+    });
+  }
   function init() {
     if (hydrateCatalogue()) load();
     ready = true;
     render(false);
     initCabinet();
+    initReaderBadges();
     if (!locksAvailable) warnLock("Web Locks cross-tab protection is unavailable in this browser or context. Recording, import and clearing are disabled rather than risking lost updates. Existing valid records can still be exported.");
     doc.addEventListener("change", async event => {
       const input = event.target;

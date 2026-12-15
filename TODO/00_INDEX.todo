@@ -28,6 +28,7 @@ Tasks:
 - 20_REMOVE_HERO_PREVIEW.todo: remove the redundant big-picture hero card and reserved layout column.
 - 21_VISUAL_FRONT_README.todo: banner-led image showcase with certification details in a separate linked README.
 - 22_CLEAR_CASE_VIEW.todo: clear front glass, frosted accents and a visible Reset view button.
+- 23_ROADMAP_METAL_BADGE.todo: persistent left-side metallic credential models while reading.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

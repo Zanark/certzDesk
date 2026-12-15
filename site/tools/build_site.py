@@ -597,14 +597,17 @@ def build(root=ROOT, ref="HEAD"):
                     'View recommended roadmap for this site\'s suggested learning order; '
                     'it is not an issuer requirement or a guarantee of readiness.</p></aside>')
             page_entries = [e for e in entries if experience.folder(e) == parent]
+            reader_badges = experience.reader_badges(
+                page_entries, artworks,
+                posixpath.relpath(".", posixpath.dirname(routes[path])) + "/")
             reader_award = ('<div class="reader-award">' + "".join(
                             f'<div><span class="reader-award-name">{escape(e["name"])}'
                             f' · {escape(e["status"])}</span>{experience.award_control(e)}</div>'
                             for e in page_entries) +
                             '<a href="' + posixpath.relpath('collection.html', posixpath.dirname(routes[path]))
                             + '">Open badge case ↗</a></div>') if page_entries else ""
-            body = f"""<main id="main" class="reader"><aside class="reader-sidebar"><a href="{posixpath.relpath('index.html', posixpath.dirname(routes[path]))}">← Back to library</a>
-<details class="reader-contents"><summary>On this page <span aria-hidden="true">+</span></summary><nav aria-label="On this page"><ol>{toc}</ol></nav></details>{reader_award}</aside>
+            body = f"""<main id="main" class="reader{" reader-has-badge" if reader_badges else ""}"><aside class="reader-sidebar"><a href="{posixpath.relpath('index.html', posixpath.dirname(routes[path]))}">← Back to library</a>
+{reader_badges}<details class="reader-contents"><summary>On this page <span aria-hidden="true">+</span></summary><nav aria-label="On this page"><ol>{toc}</ol></nav></details>{reader_award}</aside>
 <article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{credential_context}{warning}{content}
 <p class="source-note">Source: <code>{escape(path)}</code> at <code>{snapshot.commit[:12]}</code>. Links without a destination point outside this publication's explicit scope or to an unavailable anchor.</p></article></main>"""
             generated[routes[path]] = shell(title, body, routes[path], snapshot.commit, tour_example).encode()

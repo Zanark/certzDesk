@@ -81,6 +81,25 @@ The shared shell gives `collection.css` and `collection.js` the same selected
 source-commit query key. Their markup/layout contracts change together; a new
 page must not reuse just one old unversioned cached member of that pair.
 
+## Persistent credential-reader badge
+
+Reviewed credential overviews, roadmaps and sources show their matching badge
+in the sticky left sidebar. The shared case renderer supplies the original
+alpha-masked silhouette, enamel front, metal edge and illustrative reverse.
+A complete turn takes 36 seconds; the existing motion controls, reduced-motion
+preference and hidden-tab pause apply. No achievement is recorded by viewing it.
+
+On screens up to 800px wide, a compact left-aligned bottom dock preserves the
+article's width. Reserved page space keeps the final source note above it.
+Fallback and shared-reference labels remain visible in both themes; without
+JavaScript, the original static artwork and labels remain available. Generic
+documents and excluded research do not receive credential models.
+
+![Actual desktop credential reader with a metallic badge on the left](docs/images/roadmap-metal-badge.png)
+
+Actual Edge rendering of the Claude101 study fallback, not issuer artwork or
+an earned credential. The metal reverse is a display illustration.
+
 ## Build from the repository root
 
 The site publishes a **committed snapshot**, not the current working tree.

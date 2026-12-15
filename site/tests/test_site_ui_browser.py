@@ -674,6 +674,112 @@ class SiteUIBrowserTests(unittest.TestCase):
 
 @unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
 class PhysicalCabinetBrowserTests(unittest.TestCase):
+    def test_reader_badges_stay_visible_turn_and_preserve_provenance_and_records(self):
+        from playwright.sync_api import sync_playwright
+        fixture, snapshot, _, _ = build_ui_preview(self)
+        release = snapshot.json("site/data/catalogue-release.json")
+        deferred = {e["id"] for e in release.get("deferred_credentials", [])}
+        entries = [e for path in release["manifests"] for e in snapshot.json(path)["credentials"]
+                   if e["id"] not in deferred]
+        artwork = snapshot.json("site/data/badge-artwork.json")["badges"]
+        samples = [next(e for e in entries if e["roadmap"].endswith("/Anthropic/Claude101/README.md")),
+                   next(e for e in entries if e["roadmap"].endswith("/Azure/AZ900/README.md")),
+                   next(e for e in entries if artwork[e["id"]]["kind"] != "study-fallback"
+                        and not artwork[e["id"]].get("shared_reference"))]
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        base = f"http://127.0.0.1:{server.server_port}/"
+        output = Path(os.environ["READER_BADGE_SCREENSHOTS"]) if os.environ.get("READER_BADGE_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, height, theme in ((1440, 1000, "dark"), (1280, 1000, "light"),
+                                         (390, 844, "dark"), (320, 640, "light"), (1280, 480, "dark")):
+                context = browser.new_context(viewport={"width": width, "height": height}, color_scheme=theme)
+                page = context.new_page()
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                page.goto(base)
+                raw = json.dumps({"schema_version": 2, "earned": [samples[1]["id"]]})
+                page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+                for entry in samples:
+                    route = "read/" + entry["roadmap"].removeprefix("certz/").removesuffix(".md") + ".html"
+                    page.goto(base + route)
+                    expected = {e["id"] for e in entries if e["roadmap"] == entry["roadmap"]}
+                    self.assertEqual(set(page.locator("[data-reader-badge]").evaluate_all(
+                        "ns=>ns.map(n=>n.dataset.credentialId)")), expected)
+                    stage = page.locator(".reader-badge-stage").first
+                    spin = stage.locator(".reader-badge-spin")
+                    image = stage.locator("img")
+                    image.evaluate("n=>n.decode()")
+                    self.assertIn(image.evaluate("n=>n.src"), spin.evaluate(
+                        "n=>getComputedStyle(n).getPropertyValue('--badge-mask')"))
+                    self.assertEqual(spin.locator(".badge-edge").count(), 9)
+                    self.assertIn("not issuer artwork", spin.locator(".badge-back").get_attribute("aria-label"))
+                    animation = spin.evaluate("n=>getComputedStyle(n).animationName")
+                    self.assertEqual(animation, "reader-badge-turn")
+                    before = spin.evaluate("n=>n.getAnimations()[0].currentTime")
+                    page.wait_for_function(
+                        "before=>document.querySelector('.reader-badge-spin').getAnimations()[0].currentTime>before",
+                        arg=before)
+                    self.assertGreater(spin.evaluate("n=>n.getAnimations()[0].currentTime"), before)
+                    page.locator(".reader-contents>summary").click()
+                    page.locator(".source-note").evaluate("n=>n.scrollIntoView({block:'end'})")
+                    bounds = stage.bounding_box()
+                    self.assertGreaterEqual(bounds["y"], 0, (width, bounds))
+                    self.assertLessEqual(bounds["y"] + bounds["height"], height, (width, height, bounds))
+                    self.assertLess(bounds["x"], width / 2)
+                    if width > 800:
+                        self.assertLess(bounds["x"] + bounds["width"],
+                                        page.locator(".document").bounding_box()["x"])
+                    else:
+                        self.assertLessEqual(page.locator(".source-note").bounding_box()["y"] +
+                                             page.locator(".source-note").bounding_box()["height"],
+                                             page.locator(".reader-badges").bounding_box()["y"])
+                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
+                    self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                    if entry == samples[0]:
+                        self.assertTrue(page.locator(".reader-badge-caption .artwork-fallback-label").is_visible())
+                        if output:
+                            spin.evaluate("n=>{const a=n.getAnimations()[0];a.pause();a.currentTime=0}")
+                            page.screenshot(path=str(output / f"reader-{width}-{theme}-front.png"))
+                            spin.evaluate("n=>n.getAnimations()[0].currentTime=18000")
+                            stage.screenshot(path=str(output / f"reader-{width}-{theme}-back.png"))
+                            spin.evaluate("n=>n.getAnimations()[0].play()")
+                    page.get_by_role("button", name="Pause decorative motion", exact=True).click()
+                    self.assertEqual(spin.evaluate("n=>getComputedStyle(n).animationName"), "none")
+                    page.reload()
+                    self.assertEqual(page.locator(".reader-badge-spin").first.evaluate(
+                        "n=>getComputedStyle(n).animationName"), "none")
+                    page.get_by_role("button", name="Enable decorative motion", exact=True).click()
+                    page.emulate_media(reduced_motion="reduce")
+                    self.assertEqual(page.locator(".reader-badge-spin").first.evaluate(
+                        "n=>getComputedStyle(n).animationName"), "none")
+                    page.emulate_media(reduced_motion="no-preference")
+                page.goto(base + "read/Anthropic/Claude101/ROADMAP.html")
+                page.locator(".source-note").evaluate("n=>n.scrollIntoView({block:'end'})")
+                roadmap_badge = page.locator(".reader-badge-stage").first.bounding_box()
+                self.assertGreaterEqual(roadmap_badge["y"], 0, (width, height, roadmap_badge))
+                self.assertLessEqual(roadmap_badge["y"] + roadmap_badge["height"], height)
+                self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                page.goto(base + "read/docs/PRICING.html")
+                self.assertEqual(page.locator("[data-reader-badge]").count(), 0)
+                self.assertEqual(errors, [])
+                context.close()
+            context = browser.new_context(java_script_enabled=False)
+            page = context.new_page()
+            page.goto(base + "read/Anthropic/Claude101/README.html")
+            self.assertTrue(page.locator(".reader-badge-stage img").is_visible())
+            self.assertTrue(page.locator(".reader-badge-stage .artwork-fallback-label").is_visible())
+            self.assertEqual(page.locator(".reader-badge-spin").count(), 0)
+            context.close()
+            browser.close()
+
     def test_physical_case_materials_camera_lid_and_safe_preview(self):
         try:
             from playwright.sync_api import sync_playwright

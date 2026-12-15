@@ -4,6 +4,37 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-15 - Keep the goal beside the lesson
+
+The owner circled the empty left side of the Claude101 reader. The badge
+should not disappear when the collection closes: it should stay beside the
+roadmap, slowly turning like a small metal object.
+
+Rather than creating a second imitation of the case's material, the reader
+now uses the same enamel front, silhouette-matched edge and brushed-metal
+reverse. The artwork still says what it is. A study fallback stays labelled
+as a fallback, and seeing a model does not record an achievement.
+
+The desktop sidebar keeps that goal in view as the lesson scrolls. A phone
+cannot spare a full reading column, so the model moves into a small dock at
+the bottom left, with space reserved below the article. Its provenance text
+initially inherited a pale colour on the light surface; actual image review
+caught that and the new caption now uses the theme's readable ink.
+
+The first browser check assumed two released entries still shared a raw
+guide path. The current manifest did not contain that example. Sampling the
+actual artwork categories fixed the test, while a separate synthetic case
+keeps coverage for distinct identities on a shared guide. The motion check
+also stopped assuming that the compositor would paint within 100ms: it now
+waits for the animation itself to advance.
+
+Actual desktop, narrow-phone and short-landscape readers keep the badge in
+view, including at the end of the long roadmap. Pause, reduced motion,
+static no-JavaScript reading and stored achievements remain intact. The
+existing lifted-badge and shimmer checks still pass after sharing the
+renderer. Publication is the next boundary, not something inferred from
+these local results.
+
 ## 2026-12-15 - A display should not hide its collection
 
 The owner could not see the badges clearly. The glass treatment had put

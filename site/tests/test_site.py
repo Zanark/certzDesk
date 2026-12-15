@@ -253,6 +253,32 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn('href="ROADMAP.html#visual-roadmap">View recommended roadmap', reader)
         self.assertIn("not an issuer requirement", reader)
 
+    def test_reader_badges_follow_reviewed_credentials_not_generic_documents(self):
+        for entry in self.entries:
+            for name in site.SOURCE_FILES:
+                page = self.text("read/Example/" + entry["id"] + "/" + name.replace(".md", ".html"))
+                with self.subTest(credential=entry["id"], document=name):
+                    if entry["id"].startswith("partial-"):
+                        self.assertNotIn("data-reader-badge", page)
+                    else:
+                        self.assertIn(f'data-credential-id="{entry["id"]}"', page)
+                        self.assertIn('src="../../../assets/badges/fixture.svg"', page)
+                        self.assertIn("Display model, not an achievement", page)
+                        self.assertIn(f'data-award-toggle="{entry["id"]}"', page)
+        for path in ("read/README.html", "read/ARCHITECT_PATH.html", "read/docs/PRICING.html"):
+            self.assertNotIn("data-reader-badge", self.text(path))
+
+    def test_reader_badges_keep_distinct_bindings_when_a_guide_is_shared(self):
+        first = self.entries[0]
+        second = {**first, "id": "separate-award", "name": "Separate credential"}
+        artwork = copy.deepcopy(self.artworks)
+        artwork["badges"][second["id"]] = artwork["badges"][first["id"]]
+        rendered = site.experience.reader_badges([first, second], artwork, "../../../")
+        for entry in (first, second):
+            self.assertIn(f'data-credential-id="{entry["id"]}"', rendered)
+            self.assertIn(f'aria-label="Metal study model: {entry["name"]}"', rendered)
+        self.assertEqual(rendered.count("data-reader-badge "), 2)
+
     def test_committed_ref_excludes_dirty_ignored_private_and_unreleased(self):
         self.assertEqual(self.report["commit"], self.commit)
         combined = b"\n".join(p.read_bytes() for p in (self.fixture / "site" / "_site").rglob("*") if p.is_file())

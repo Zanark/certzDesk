@@ -1,5 +1,33 @@
 # Roadmap review record
 
+## December 15 persistent metallic reader badge
+
+The owner's Claude101 screenshot identified unused left-side space and asked
+for an always-visible, slowly spinning metallic badge. Reviewed credential
+overview, roadmap and source readers now bind their own registered artwork
+to a sticky model. The case's existing metal-face construction is shared,
+not duplicated; source images and achievement state remain unchanged.
+
+Actual Edge covers 1440/dark, 1280/light, 390/dark, 320/light and a short
+1280x480/dark viewport. The badge remains visible after expanding contents
+and scrolling to the end of overview and long roadmap documents. Original
+image/mask alignment, nine edge layers, actual animation-clock advancement,
+pause/reload/resume, live reduced motion, visible provenance, no-JavaScript
+artwork and unchanged seeded achievement records pass. Mobile source notes
+remain above the left-aligned dock without horizontal overflow. Front/back
+and desktop/mobile captures were directly reviewed; low-contrast fallback
+text on the new light-theme dock was corrected before publication.
+
+Twenty-two generation checks and the existing lifted-badge/shimmer browser
+regressions pass. A synthetic shared-guide regression preserves separate
+credential identities; the current released manifest has no duplicate raw
+guide paths. The first browser sample incorrectly assumed such a path existed.
+Its replacement uses actual released artwork categories. Animation assertions
+wait for real compositor progress rather than assuming a first frame within
+100ms. These were test-assumption corrections, not observed production faults.
+Publication and actual public qualification remain pending at this source cut.
+None of these checks establishes owner aesthetic acceptance.
+
 ## December 15 clear viewing glass and visible reset
 
 The owner clarified that frosting belongs on accents, not on the front pane

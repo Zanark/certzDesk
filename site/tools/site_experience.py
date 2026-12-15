@@ -72,6 +72,20 @@ def badge(entry, artworks, prefix=""):
             if fallback else image)
 
 
+def reader_badges(entries, artworks, prefix):
+    models = "".join(
+        f'<figure class="reader-badge" data-reader-badge data-credential-id="{esc(e["id"])}" '
+        f'data-badge-code="{esc(e.get("exam") or PurePosixPath(folder(e)).name)}" '
+        f'aria-label="Metal study model: {esc(e["name"])}" '
+        'title="Display model, not an achievement. Reverse is illustrative, not issuer artwork.">'
+        f'<div class="reader-badge-stage">{badge(e, artworks, prefix)}</div>'
+        '<figcaption class="reader-badge-caption"><span class="cabinet-sr">'
+        'Display model, not an achievement. Reverse is illustrative, not issuer artwork.'
+        '</span></figcaption></figure>'
+        for e in entries)
+    return f'<div class="reader-badges">{models}</div>' if models else ""
+
+
 def award_control(entry):
     return (f'<label class="collect-check"><input type="checkbox" '
             f'data-award-toggle="{esc(entry["id"])}" '

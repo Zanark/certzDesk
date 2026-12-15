@@ -206,6 +206,29 @@ a, button, summary { text-underline-offset: .22em; }
 .reader-contents nav { max-height: 60vh; overflow-y: auto; }
 .reader-award { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0; padding: .4rem; }
 .reader-award a { font-size: .7rem; }
+.reader-has-badge .reader-sidebar { max-height: none; overflow: visible; }
+.reader-has-badge .reader-contents nav { max-height: min(28vh,240px); }
+.reader-badges { display: grid; grid-template-columns: repeat(auto-fit,minmax(80px,1fr)); gap: .5rem; margin: 1.4rem 0 1rem; }
+.reader-badge { min-width: 0; margin: 0; text-align: center; }
+.reader-badge-stage { position: relative; width: min(100%,26vh); aspect-ratio: 1; margin: auto; perspective: 900px; }
+.reader-badge-stage .credential-sticker { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; }
+.reader-badge-caption { margin-top: .5rem; font-size: .6rem; line-height: 1.4; color: var(--muted); }
+.reader-badge-caption:has(>.cabinet-sr:only-child) { margin: 0; }
+.reader-badge-caption :is(.artwork-fallback-label,.artwork-reference-label) { display: block; position: static; font-size: inherit; color: var(--ink); }
+.reader-badge .reader-badge-spin { transform: rotateX(-9deg) rotateY(-18deg); animation: none; }
+.motion-on .reader-badge-spin { animation: reader-badge-turn 36s linear infinite; }
+.decorative-paused .reader-badge-spin { animation-play-state: paused; }
+@keyframes reader-badge-turn { from { transform: rotateX(-9deg) rotateY(-18deg); } to { transform: rotateX(-9deg) rotateY(342deg); } }
+@media (max-width: 800px) {
+  body:has(.reader-has-badge) { padding-bottom: 110px; }
+  html:has(.reader-has-badge) { scroll-padding-bottom: 110px; }
+  .reader-has-badge .reader-badges { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; display: flex; align-items: center; gap: 1rem; margin: 0; padding: .5rem 1rem; height: 100px; background: var(--panel); border-top: 1px solid var(--line); box-shadow: 0 -5px 25px var(--blue-shadow); }
+  .reader-badges .reader-badge { display: flex; align-items: center; gap: .7rem; max-width: 100%; }
+  .reader-badges .reader-badge-stage { flex: 0 0 76px; width: 76px; }
+  .reader-badges .reader-badge-caption { max-width: 110px; margin: 0; text-align: left; }
+  .reader-badges:has(>.reader-badge:nth-child(2)) .reader-badge { min-width: 0; flex: 1; gap: .4rem; }
+  .reader-badges:has(>.reader-badge:nth-child(2)) .reader-badge-stage { flex-basis: 56px; width: 56px; }
+}
 .document { border-radius: 5px 22px 5px 5px; padding: clamp(1rem,3vw,2.4rem); background-color: var(--glass-strong); }
 .document>.eyebrow { font-size: .56rem; }
 .document>h1 { font-size: clamp(1.8rem,3.4vw,2.8rem); }
