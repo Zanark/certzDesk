@@ -32,8 +32,12 @@ Actual desktop, narrow-phone and short-landscape readers keep the badge in
 view, including at the end of the long roadmap. Pause, reduced motion,
 static no-JavaScript reading and stored achievements remain intact. The
 existing lifted-badge and shimmer checks still pass after sharing the
-renderer. Publication is the next boundary, not something inferred from
-these local results.
+renderer. The frozen feature6365a96 passes25targeted checks, its873-file
+build and exact Pages49608916512. The real public readers then repeat the
+five desktop/phone/short-view cases across three artwork categories, retaining
+the long roadmap's model, readable provenance, motion controls and recorded
+data. Seven public document/asset files match the committed build, with no
+page errors. That verifies delivery, not the owner's aesthetic acceptance.
 
 ## 2026-12-15 - A display should not hide its collection
 

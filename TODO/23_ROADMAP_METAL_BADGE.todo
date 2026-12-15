@@ -1,6 +1,6 @@
 certzDesk persistent metallic roadmap badges
 
-Status: In Progress
+Status: Complete
 Milestone: Keep the current credential's metallic badge visible while reading
 Dependencies: Existing credential artwork registry, reader sidebar and metal inspection renderer.
 Purpose: Follow the owner's screenshot-directed request for a slow-spinning badge on the left of credential guides.
@@ -33,7 +33,12 @@ Completion evidence:
 - Front/back captures reviewed; new caption contrast corrected in light mode.
 - Pause/reload/resume, reduced motion, no-JavaScript provenance and unchanged
   seeded achievement records pass; existing case inspection/shimmer passes.
-- Frozen-candidate and actual public qualification remain pending.
+- Exact feature6365a96c671038a47013438c395c83ff6d0add0f passes all25targeted
+  checks, the873-file build and Pages49608916512.
+- Actual public Edge repeats all five viewport/theme cases across three
+  artwork categories and the long roadmap, with static no-JavaScript artwork.
+  Four reader documents and three UI assets match committed build bytes.
+  No page/console errors; no owner aesthetic acceptance is inferred.
 
 Completion log:
 - 2026-12-15: Owner requested an always-visible, slow-spinning metallic badge
@@ -42,3 +47,6 @@ Completion log:
   Corrected two browser assumptions: no duplicate raw released guide paths
   and no guaranteed compositor frame within100ms. Shared-guide identities
   retain synthetic coverage; no artwork or achievement data changed.
+- 2026-12-15: Published and verified the exact feature, public motion/layout/
+  provenance and unchanged records. Issue22/Project completion mirrors this
+  verified delivery, not owner aesthetic approval.

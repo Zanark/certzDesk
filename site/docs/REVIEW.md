@@ -25,7 +25,12 @@ guide paths. The first browser sample incorrectly assumed such a path existed.
 Its replacement uses actual released artwork categories. Animation assertions
 wait for real compositor progress rather than assuming a first frame within
 100ms. These were test-assumption corrections, not observed production faults.
-Publication and actual public qualification remain pending at this source cut.
+The exact frozen feature6365a96c671038a47013438c395c83ff6d0add0f passes
+all25targeted checks, the873-file build and Pages49608916512. Actual public
+Edge repeats the five viewport/theme cases across three artwork categories,
+with long-roadmap end visibility, pause/reload/reduced motion, static no-JS
+artwork and unchanged seeded records. Four reader documents and all three
+coupled UI assets match committed build bytes; no page/console errors occur.
 None of these checks establishes owner aesthetic acceptance.
 
 ## December 15 clear viewing glass and visible reset
