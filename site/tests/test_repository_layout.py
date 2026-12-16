@@ -74,7 +74,17 @@ class RepositoryLayoutTests(unittest.TestCase):
         self.assertEqual({e["id"] for e in rows}, set(previous) | additions)
         registry = json.loads((ROOT / "site" / "data" / "badge-artwork.json").read_text("utf-8"))
         self.assertEqual(set(registry["badges"]), set(previous) | additions)
-        self.assertEqual({key: registry["badges"][key] for key in previous}, previous)
+        provenance = json.loads((ROOT / "site" / "badges" / "provenance.json").read_text("utf-8"))
+        for identifier, record in previous.items():
+            current = registry["badges"][identifier]
+            if record["kind"] == "study-fallback":
+                self.assertEqual(current["kind"], record["kind"])
+                self.assertEqual(current["status"], record["status"])
+                self.assertTrue(current["asset"].endswith("-study.png"))
+                details = provenance["assets"][current["asset"]]
+                self.assertEqual(details["replaces"]["registry"], record)
+            else:
+                self.assertEqual(current, record)
 
     def test_source_moves_do_not_change_public_reader_download_or_frozen_routes(self):
         for source, public in (

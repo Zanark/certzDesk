@@ -60,6 +60,23 @@ at 320/390/1440px. At 16px the simplified route survives, not every decorative
 facet. This was an agent design review, not human acceptance or exhaustive
 trademark clearance. The temporary reviewer was stopped after this logo step.
 
+## Realistic study artwork
+
+All 121 selected study/research illustrations are now individually generated
+photorealistic PNGs: 115 live study badges and six excluded research entries.
+They follow each provider's visual family with distinct topic sculptures,
+metal, enamel and readable short labels. They are original AI-generated
+collectibles, not official issuer badge images or proof of earning.
+
+The registry retains unresolved issuer dispositions and all existing genuine,
+supplied and shared references. Provenance binds each PNG to its generated
+sheet hash, complete silhouette crop and previous historical artwork record.
+Connected silhouettes avoid clipping or neighboring fragments when generated
+grid spacing drifts. No SVG study fallback is selected; historical sources
+remain available for provenance. PNGs preserve native resolution and use
+lossless optimization. Reviewed generation intermediates are removed after
+the individual images and their hashes are verified.
+
 ## Metallic badge reflections
 
 The visible 3D pins have staggered, alpha-clipped reflections; the lifted

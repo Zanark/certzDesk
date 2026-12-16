@@ -4,6 +4,31 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-16 - Make the badge look like something worth collecting
+
+The owner was direct: another vector emblem was not the answer. The website's
+gym-badge idea needed realistic objects, designed in each provider's visual
+language. Eighteen generated sheets now supply all 121 study/research images,
+with individual topic sculptures, brushed metal, enamel and engraved labels.
+The existing genuine and supplied references did not need replacement.
+
+The image model did not always respect its requested grid. A first dark-
+background review revealed pieces of neighboring badges and cropped lettering.
+Extracting each whole connected silhouette, rather than cutting equal cells,
+recovered the complete objects. A separate six-badge sheet arrived against a
+gray studio backdrop; local segmentation removed it without redrawing the
+badge. An attempted background-only model correction had retained the gray
+backdrop and was not selected. These are generated study interpretations,
+not newly verified issuer badges.
+
+The owner then asked us not to waste disk space. Once all individual PNGs,
+their transparent contours and provenance passed checks, nineteen temporary
+generation images were removed. Final native-resolution, losslessly optimized
+PNGs occupy about 33.6 MiB; the cleanup released about 42.7 MiB. Source hashes
+and a compact reviewed contact sheet remain, rather than duplicate atlases.
+Six research records stay excluded and no achievement is awarded by the images.
+Committed-candidate browser qualification and publication are the next gates.
+
 ## 2026-12-16 - A picture search had hidden a catalogue gap
 
 The owner spotted badges on Credly that had no corresponding credential in the

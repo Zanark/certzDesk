@@ -6,6 +6,25 @@ remain separate; no substitute company marks are invented.
 
 ## December 16 credential-coverage follow-up
 
+### Later artwork replacement
+
+The owner subsequently requested realistic provider-themed images instead of
+SVG fallbacks. All **121** selected study/research illustrations now use
+individually generated, transparent **PNG** artwork: **115 live STUDY** badges
+and six still-excluded RESEARCH entries. Brand-family palettes and distinct
+sculpted topics inform the originals; these are not official issuer images.
+All 78 existing issuer/supplied/shared records and 19 company marks are unchanged.
+
+Each PNG retains the exact credential ID, unresolved issuer disposition,
+generated-sheet hash, native silhouette crop and original historical record.
+The 18 selected generated sheets and final dark-background contact sheet were
+directly inspected. Fixed-grid cuts initially clipped neighboring rows;
+whole-sheet connected silhouettes corrected that before qualification.
+The final PNGs total 35,203,033 bytes. Nineteen disposable generation images
+totaling 44,752,471 bytes were removed after individual-image verification.
+The earlier enamel derivatives below describe the preceding source cutoff,
+not the currently selected study artwork.
+
 The current catalogue has **193 live entries: 78 issuer/supplied or explicitly
 shared references and 115 labelled STUDY fallbacks**. The complete registry
 retains 199 exact IDs, including six excluded research records. There are 173

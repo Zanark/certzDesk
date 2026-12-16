@@ -17,6 +17,13 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-16: Owner requests realistic generated PNGs instead of SVG study
+  artwork. Eighteen provider-themed sheets yield 121 distinct transparent
+  crops:115live STUDY/six excluded RESEARCH. Official identities,78existing
+  reference records,19marks and earning state are unchanged. Whole-sheet
+  silhouette extraction fixes observed grid drift/clipping; a regression
+  rejects neighboring fragments.19temporary images/44,752,471bytes removed
+  after final PNG verification. Committed browser/publication gates pending.
 - 2026-12-16: Credly credential audit separates inventory gaps from artwork.
   Offline17-file comparison:6773unique templates, not certifications.
   Added five distinct paid, partner-only professional Claude routes from

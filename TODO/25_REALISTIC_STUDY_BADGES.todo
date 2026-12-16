@@ -1,0 +1,36 @@
+certzDesk realistic provider-themed raster study badges
+
+Status: In progress
+Issue: https://github.com/Zanark/certzDesk/issues/24
+Milestone: Replace every selected vector study fallback with generated realistic PNG artwork
+Dependencies: Existing exact-ID artwork registry and original issuer/reuse dispositions
+Purpose: Make the collectible imagery physically convincing and provider-specific without pretending it is official issuer artwork.
+
+Tasks:
+- Generate original realistic raster artwork for all 121 fallback IDs.
+- Follow provider palettes, typography character and topic-specific imagery.
+- Preserve 78 issuer/supplied/shared records, 19 provider marks and exact credential IDs.
+- Keep all six research credentials excluded and all achievement data unchanged.
+- Extract complete transparent silhouettes, not arbitrary grid slices or rectangular backings.
+- Retain generation/crop hashes and historical replacement evidence.
+- Optimize final PNGs losslessly and remove verified disposable intermediates.
+- Qualify exact committed card, case, inspection and reader rendering before publication.
+
+Acceptance criteria:
+- All 115 live study illustrations and six excluded research illustrations select PNG, never SVG.
+- Each generated image is unique, transparent, correctly mapped and visibly labelled STUDY or RESEARCH.
+- No generated image is classified as official or used to clear issuer restrictions.
+- No neighboring sheet fragments, clipped badge outlines or changed earning records.
+- Existing local checks and actual browser checks pass for the committed candidate.
+- Publish only from the approved clone; never push the private-history root.
+
+Completion evidence:
+- 18 selected generated sheets cover all 121 fallback identities.
+- All 121 native-resolution crops pass hash, transparency, single-silhouette and historical-provenance checks.
+- 78 existing non-fallback records and 19 provider marks remain unchanged.
+- Final PNGs total 35,203,033 bytes; 19 disposable image intermediates totaling 44,752,471 bytes removed after verification.
+- Full committed-candidate browser and publication qualification pending.
+
+Completion log:
+- 2026-12-16: Owner explicitly requests realistic AI-generated provider-themed images and no SVG replacements, then requests ongoing local-disk cleanup.
+- 2026-12-16: Direct sheet review caught generated-grid drift and neighboring fragments. Whole-sheet connected silhouettes replace fixed slicing; a regression rejects disjoint fragments.

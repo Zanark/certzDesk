@@ -30,7 +30,7 @@ class BadgeRegistryTests(unittest.TestCase):
             self.assertNotEqual(record["kind"], "original-marker")
             if record["status"] != "verified":
                 self.assertEqual(record["kind"], "study-fallback")
-                self.assertTrue(record["asset"].endswith("-marker.svg"))
+                self.assertTrue(record["asset"].endswith("-study.png"))
                 self.assertIn("not issuer artwork", record["label"])
                 self.assertTrue(record["issuer_artwork_label"])
 
@@ -113,12 +113,19 @@ class BadgeRegistryTests(unittest.TestCase):
             if record["kind"] != "study-fallback":
                 continue
             details = provenance["assets"][record["asset"]]
+            asset = record["asset"]
+            if details.get("original_design", {}).get("revision") == "photoreal-png-v1":
+                self.assertTrue(asset.endswith("-study.png"))
+                self.assertEqual(details["credential_ids"], [identifier])
+                self.assertEqual(details["replaces"]["registry"]["kind"], "study-fallback")
+                asset = details["replaces"]["asset"]
+                details = details["replaces"]["provenance"]
             origin = details.get("derived_from")
             source_commit = origin["source_commit"] if origin else details["source_commit"]
-            source_asset = origin["asset"] if origin else record["asset"]
+            source_asset = origin["asset"] if origin else asset
             original = badges.subprocess.check_output(
                 ["git", "-C", str(ROOT), "show", source_commit + ":" + source_asset])
-            actual = (ROOT / record["asset"]).read_bytes()
+            actual = (ROOT / asset).read_bytes()
             if origin:
                 self.assertEqual(badges.sha256(original), origin["sha256"])
                 def geometry(data):
@@ -136,6 +143,44 @@ class BadgeRegistryTests(unittest.TestCase):
             altered["badges"][identifier].update(changes)
             with self.assertRaises(ValueError):
                 badges.validate_registry(altered, self.grouped)
+
+    def test_generated_rasters_are_unique_transparent_and_not_misclassified_as_official(self):
+        provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))
+        hashes = set()
+        for identifier, record in self.registry["badges"].items():
+            if record["kind"] != "study-fallback":
+                continue
+            with self.subTest(identifier=identifier):
+                details = provenance["assets"][record["asset"]]
+                self.assertEqual(details["original_design"]["revision"], "photoreal-png-v1")
+                self.assertEqual(details["original_design"]["research"], identifier in self.excluded)
+                self.assertNotIn(details["sha256"], hashes)
+                hashes.add(details["sha256"])
+                with Image.open(ROOT / record["asset"]) as image:
+                    self.assertEqual(image.format, "PNG")
+                    self.assertEqual(list(image.size), details["dimensions"])
+                    self.assertGreaterEqual(min(image.size), 240)
+                    alpha = image.convert("RGBA").getchannel("A")
+                    self.assertEqual(alpha.getextrema(), (0, 255))
+                    silhouette = alpha.point(lambda value: 255 if value else 0)
+                    start = silhouette.tobytes().find(b"\xff")
+                    ImageDraw.floodfill(silhouette, (start % image.width, start // image.width), 128)
+                    self.assertEqual(silhouette.histogram()[255], 0, "Neighboring sheet fragment remains")
+                    for point in ((0, 0), (image.width - 1, 0),
+                                  (0, image.height - 1), (image.width - 1, image.height - 1)):
+                        self.assertEqual(alpha.getpixel(point), 0)
+                self.assertEqual(record["status"], details["replaces"]["registry"]["status"])
+                for key in ("issuer_artwork_source_url",):
+                    self.assertEqual(record[key], details["replaces"]["registry"][key])
+                for change in (
+                    {"atlas_sha256": "bad"}, {"grid": [0, 3]}, {"cell": [99, 0]},
+                    {"crop_box": [-1, 0, 10, 10]}, {"tool": "svg-renderer"},
+                ):
+                    altered = copy.deepcopy(details)
+                    altered["generation"].update(change)
+                    with self.assertRaises(ValueError):
+                        badges.validate_study_design(record["asset"], altered)
+        self.assertEqual(len(hashes), 121)
 
     def test_unreviewed_google_listing_rasters_remain_separate_from_runtime(self):
         ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))
@@ -262,6 +307,10 @@ class StickerTests(unittest.TestCase):
         self.assertEqual(result.getpixel((0, 0)), (16, 36, 66, 255))
         self.assertEqual(result.getpixel((10, 10)), (255, 255, 255, 255))
         self.assertEqual(result.getpixel((15, 20)), (36, 121, 174, 255))
+        full = badges.sticker(image, crop=False)
+        self.assertEqual(full.size, image.size)
+        self.assertEqual(full.getpixel((0, 0))[3], 0)
+        self.assertEqual(full.crop(full.getbbox()).tobytes(), result.tobytes())
         with self.assertRaises(ValueError):
             badges.sticker(image, cutline=4)
 

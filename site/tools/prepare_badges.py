@@ -100,7 +100,7 @@ def validate_raster(data, require_alpha=True):
             raise ValueError("Badge requires a nonempty transparent silhouette")
 
 
-def sticker(image, threshold=240, cutline=0, padding=0):
+def sticker(image, threshold=240, cutline=0, padding=0, crop=True):
     """Remove edge-connected near-white only; retain enclosed white and exact contour.
 
     No dilation, backing, redrawing or generated cutline is permitted.
@@ -141,12 +141,44 @@ def sticker(image, threshold=240, cutline=0, padding=0):
     box = image.getbbox()
     if box is None:
         raise ValueError("Sticker input contains no foreground")
-    return image.crop(box)
+    return image.crop(box) if crop else image
 
 
 def expected_registry(grouped, excluded):
     """The reviewed ID registry is authoritative; never guess from names or folders."""
     return json.loads(REGISTRY.read_text("utf-8")), {}
+
+
+def validate_study_design(asset, details):
+    revision = details.get("original_design", {}).get("revision")
+    if details.get("kind") != "study-fallback":
+        raise ValueError("Study artwork requires independent fallback provenance")
+    if revision == "enamel-v1":
+        if not asset.endswith("-marker.svg") or details.get("source_sha256") != details.get("sha256"):
+            raise ValueError("Historical fallback must retain its original SVG bytes")
+        return
+    generation = details.get("generation", {})
+    if (revision != "photoreal-png-v1" or not asset.endswith("-study.png")
+            or generation.get("tool") != "image_generation"
+            or not re.fullmatch(r"[a-z0-9-]+", generation.get("batch", ""))
+            or not re.fullmatch(r"[0-9a-f]{64}", generation.get("atlas_sha256", ""))
+            or details.get("source_sha256") != generation.get("atlas_sha256")
+            or not details.get("replaces", {}).get("registry")
+            or details.get("visual_review") != "reviewed-generated-sheet-and-transparent-crop"):
+        raise ValueError("Generated fallback requires reviewed raster-generation provenance")
+    grid, cell = generation.get("grid"), generation.get("cell")
+    source, box = generation.get("source_dimensions"), generation.get("crop_box")
+    dimensions = details.get("dimensions")
+    for values, length in ((grid, 2), (cell, 2), (source, 2), (box, 4), (dimensions, 2)):
+        if not isinstance(values, list) or len(values) != length or any(type(v) is not int for v in values):
+            raise ValueError("Generated fallback requires integer crop geometry")
+    if (min(grid + source + dimensions) <= 0
+            or not 0 <= cell[0] < grid[0] or not 0 <= cell[1] < grid[1]
+            or not 0 <= box[0] < box[2] <= source[0]
+            or not 0 <= box[1] < box[3] <= source[1]
+            or dimensions[0] > box[2] - box[0] + 4
+            or dimensions[1] > box[3] - box[1] + 4):
+        raise ValueError("Generated fallback crop lies outside its source or was upscaled")
 
 
 def validate_registry(registry, grouped, root=ROOT, provenance=None):
@@ -190,12 +222,8 @@ def validate_registry(registry, grouped, root=ROOT, provenance=None):
         if not public_source(record.get("source_url")) and (provider or record["kind"] != "user-supplied"):
             raise ValueError("Credential-free public HTTPS source required")
         details = provenance.get("assets", {}).get(asset, {})
-        if record["kind"] == "study-fallback" and (
-                details.get("kind") != "study-fallback"
-                or not asset.endswith("-marker.svg")
-                or details.get("original_design", {}).get("revision") != "enamel-v1"
-                or details.get("source_sha256") != details.get("sha256")):
-            raise ValueError("Fallback must be an unchanged, provenance-labelled original study design")
+        if record["kind"] == "study-fallback":
+            validate_study_design(asset, details)
         if not details.get("permission_basis"):
             raise ValueError("Reuse basis missing")
         scope = details.get("provider_names" if provider else "credential_ids", [])
