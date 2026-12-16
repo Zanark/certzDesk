@@ -2,7 +2,7 @@
 
 **Target:** CCDV-P, November 2026 blueprint. This original route uses a fictional
 maintenance-planning service to teach production reasoning. The partner exam's
-list fee isUSD 175. No real deployment, incident, paid API or exam was executed.
+list fee is USD 175. No real deployment, incident, paid API or exam was executed.
 
 <!-- certzdesk:roadmap-flow:start -->
 ## Visual roadmap

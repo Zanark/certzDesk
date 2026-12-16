@@ -291,6 +291,10 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
         self.addCleanup(server.server_close)
         self.addCleanup(server.shutdown)
         base = f"http://127.0.0.1:{server.server_port}/"
+        capture = Path(os.environ["CLAUDE_COVERAGE_SCREENSHOTS"]) if os.environ.get(
+            "CLAUDE_COVERAGE_SCREENSHOTS") else None
+        if capture:
+            capture.mkdir(parents=True, exist_ok=True)
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
             for width, theme in ((320, "light"), (1280, "dark")):
@@ -310,6 +314,8 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                 self.assertEqual(page.locator('[data-card]:visible:not([data-cost="paid"])').count(), 0)
                 overviews = cards.locator(".explore-credential").evaluate_all("ns=>ns.map(n=>n.getAttribute('href'))")
                 self.assertEqual(len(set(overviews)), 5)
+                if capture:
+                    page.screenshot(path=str(capture / f"paid-family-{width}.png"))
                 for entry in entries:
                     route = "read/" + entry["roadmap"].removeprefix("certz/").removesuffix(".md") + ".html"
                     self.assertIn(route, overviews)
@@ -322,6 +328,14 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                         self.assertIn("partner", page.locator(".document").inner_text().lower())
                         self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
                         self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                        if capture and filename == "README":
+                            spin = page.locator(".reader-badge-spin")
+                            spin.evaluate("n=>{const a=n.getAnimations()[0];a.pause();a.currentTime=0}")
+                            page.screenshot(path=str(capture / f"{entry['exam']}-{width}.png"))
+                            if width == 1280:
+                                page.locator(".reader-badge-stage").screenshot(
+                                    path=str(capture / f"{entry['exam']}-study-art.png"))
+                            spin.evaluate("n=>n.getAnimations()[0].play()")
                 page.goto(base + "free.html")
                 self.assertEqual(page.locator('[data-card][data-provider="Anthropic"][data-kind="professional_certification"]').count(), 0)
                 page.goto(base + "collection.html")

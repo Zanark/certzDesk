@@ -1,8 +1,9 @@
 # Claude Architect Foundations: make the boundaries executable
 
 **Target:** CCAR-F, July 2026 official blueprint. Five domains, a scenario-based
-examination and aUSD 125 list fee. The examples below are original teaching,
-not official or recalled exam questions. No deployment, paid API or exam was run.
+examination and a USD 125 list fee. Access is restricted to Anthropic partners.
+The examples below are original teaching, not official or recalled exam
+questions. No deployment, paid API or exam was run.
 
 <!-- certzdesk:roadmap-flow:start -->
 ## Visual roadmap

@@ -3,7 +3,7 @@
 **Target:** CCDV-F, July 2026 blueprint. This original route teaches the public
 objectives using a fictional ticket-routing application. It is not official
 training, an executed deployment or a guarantee of passing. The partner exam
-costsUSD 125; local mock exercises do not require a paid API.
+costs USD 125; local mock exercises do not require a paid API.
 
 <!-- certzdesk:roadmap-flow:start -->
 ## Visual roadmap
