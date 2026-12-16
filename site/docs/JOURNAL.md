@@ -4,6 +4,16 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-17 - The FREE strip belongs on its own shelf
+
+The owner points at the full-width FREE-credentials strip and asks to move
+it to the FREE tab. It was being rendered on both library pages. The shared
+renderer now emits it only for the FREE shelf, including its information
+button and fee explanation. The main page keeps normal FREE navigation and
+its count, without a hidden placeholder taking up the old strip's space.
+The tour's last home-page step moves to the existing start-route link;
+its dedicated FREE explanation still highlights the strip on the FREE page.
+
 ## 2026-12-17 - Nineteen skills stop wearing the same star
 
 The owner did not want another shared Applied Skills emblem. Every skill

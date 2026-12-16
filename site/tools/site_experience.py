@@ -218,6 +218,8 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
             '<div class="card-grid">' + "".join(
                 card(e, catalogue, fx["units_per_eur"], artworks, provider_key, True)
                 for e in partial) + '</div></details>')
+    free_callout = f"""<aside class="free-callout free-mini" data-tour="free"><a href="free.html"><span class="free-spark" aria-hidden="true">✦</span> {free_count} genuinely FREE credentials <span aria-hidden="true">↗</span></a>
+<details class="context-help"><summary aria-label="What does FREE include?" title="What FREE includes">i</summary><p>FREE means no mandatory assessment or issuance fee under the dated standing programme. Runtime, optional subscriptions and future prices are separate. A collection tick is self-reported, not issuer verification.</p></details></aside>""" if free_only else ""
     hero_title = "Good skills. Zero award fees." if free_only else "Your credential desk."
     hero_copy = "Standing-free assessment + issuance. Not trials or promised scholarships." if free_only else "Find a credential. Follow its path. Keep what you earn."
     return f"""<main id="main" class="studio-main">
@@ -225,8 +227,7 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
 <h1>{hero_title}</h1><p class="hero-copy">{hero_copy}</p>
 <a class="start-route" href="{reader('certz/ARCHITECT_PATH.md')}#the-route-in-one-picture">New here? Start from zero <span aria-hidden="true">↗</span></a>
 </div><div class="studio-stats"><span><strong>{len(entries)}</strong> reviewed entries</span><span><strong>{len({e['roadmap'] for e in entries})}</strong> guides</span><a href="free.html"><strong>{free_count}</strong> FREE</a></div></section>
-<aside class="free-callout free-mini" data-tour="free"><a href="free.html"><span class="free-spark" aria-hidden="true">✦</span> {free_count} genuinely FREE credentials <span aria-hidden="true">↗</span></a>
-<details class="context-help"><summary aria-label="What does FREE include?" title="What FREE includes">i</summary><p>FREE means no mandatory assessment or issuance fee under the dated standing programme. Runtime, optional subscriptions and future prices are separate. A collection tick is self-reported, not issuer verification.</p></details></aside>
+{free_callout}
 <section class="library" aria-label="{'Free credential library' if free_only else 'Credential library'}"><div class="section-heading">
 <details class="context-help library-help"><summary aria-label="About this credential library" title="Library help">i</summary><div class="help-panel">
 <div class="credential-guide" id="credential-types"><p><strong>Not every credential is a professional certification.</strong>

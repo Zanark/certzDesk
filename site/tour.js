@@ -38,7 +38,7 @@
         copy: "Records stay in this browser on this site; another browser or clearing site data will not retain them. Export JSON regularly. Imports are validated and require confirmation. Real storage failures and concurrent-tab conflicts remain visible." },
       { page: "index.html", selector: ".theme-toggle", try: ".theme-toggle", title: "Make this desk comfortable.",
         copy: "Sun and moon switch the blue glass between light and dark. The neighbouring motion control pauses decoration; system reduced motion takes precedence. Solid high-contrast fallbacks are available when transparency is unsupported or reduced." },
-      { page: "index.html", selector: '[data-tour="free"]', title: "One useful route is enough.",
+      { page: "index.html", selector: ".start-route", title: "One useful route is enough.",
         copy: "Start with a genuine skill gap, not an obligation to fill every case. Find a credential, check its conditions, follow its map, and keep revising. This tutorial is always available from the question-mark button." },
     ];
     const panel = dialog.querySelector(".tour-panel");

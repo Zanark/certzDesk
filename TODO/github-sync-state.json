@@ -316,6 +316,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpMLn0w",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSJ3OE",
       "last_verified_body_sha256": "4916c2fc790e5c91bb5bd1e6ad01fe362e25301ebee6ca05ab3a9955add8f62f"
+    },
+    {
+      "id": "certz-35-free-callout-placement",
+      "path": "TODO/35_FREE_CALLOUT_PLACEMENT.todo",
+      "issue_number": 34,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/34",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpNwClg",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSLO-U",
+      "last_verified_body_sha256": "85f325712785252598b7426bde874c8d4de930136d991ba9a4b34299d4e6b210"
     }
   ],
   "last_verified_on": "2026-12-16"

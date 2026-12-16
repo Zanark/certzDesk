@@ -1,5 +1,14 @@
 # Roadmap review record
 
+## December 17 FREE-strip placement
+
+The screenshot's FREE-count strip now renders only on the FREE page, not
+hidden on the main page. The count, eligibility rules and accessible fee
+explanation are unchanged. The final home tour step targets the existing
+start-route link; the dedicated FREE step still targets the strip on FREE.
+Focused generated-page assertions cover absence on main and exactly one
+accessible strip on FREE. Live qualification follows implementation.
+
 ## December 17 unique Applied Skills artwork
 
 The renewed request explicitly asks for a different badge for every Microsoft

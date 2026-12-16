@@ -1,0 +1,23 @@
+certzDesk FREE callout placement
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/34
+Milestone: Keep the FREE-credential information strip in the FREE tab only
+Dependencies: Existing library renderer, FREE eligibility rules and guided tour
+Purpose: Remove the screenshot's redundant FREE strip from the main page without hiding its explanation.
+
+Tasks:
+- Render the FREE-count strip and information disclosure only on the FREE page.
+- Keep header navigation, credential counts and FREE eligibility unchanged.
+- Retarget the home tour's final step to the existing start-route link.
+
+Acceptance criteria:
+- Main page has no FREE strip or reserved strip space.
+- FREE page retains one strip with its count and accessible explanation.
+- Guided tour targets resolve and browser-local achievements are untouched.
+
+Completion evidence:
+- Implementation and focused regression assertions added; qualification pending.
+
+Completion log:
+- 2026-12-17: Owner identifies the FREE strip in a screenshot and asks to move it to the FREE tab.

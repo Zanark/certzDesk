@@ -235,6 +235,9 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn(candidate_reason, self.text())
         self.assertIn(candidate_reason, self.text("read/Example/partial-three/README.html"))
         self.assertNotIn("partial-one", self.text("free.html"))
+        self.assertNotIn('class="free-callout', self.text())
+        self.assertEqual(self.text("free.html").count('class="free-callout'), 1)
+        self.assertIn('aria-label="What does FREE include?"', self.text("free.html"))
 
     def test_credential_types_are_visible_and_exploration_has_distinct_destinations(self):
         main = self.text()
