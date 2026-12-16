@@ -20,7 +20,17 @@ The first full-tour check exposed a subtle target mistake. Pointing at the
 summary automatically opened its parent help panel; that top-layer popover
 could cover the tour's Next button. Targeting the closed help control itself
 preserves the original opt-in explanation and leaves the coach usable.
-Actual keyboard, no-JavaScript and corrected full-tour checks are pending.
+The browser check also needed to wait for actual popover visibility after
+Enter instead of asserting before that asynchronous transition finished.
+An unidentified HTTP503 interrupted one public pass; a full subsequent run
+passed both profiles without suppressing console errors.
+
+Twenty-three generation tests and the exact 911-file build pass. Actual
+local/public 320/dark and 1280/light runs verify keyboard help with and without
+JavaScript, all twelve tour steps, retained totals/cards and unchanged saved
+records. Phone-open and desktop-closed captures were inspected.
+Feature `f128214c` passes Pages run `49904419747`. Human visual acceptance
+has not been inferred from those checks.
 
 ## 2026-12-17 - The reverse stops being anonymous silver
 

@@ -1,6 +1,6 @@
 certzDesk merged library and FREE information
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/38
 Milestone: Remove the FREE banner and consolidate its information
 Dependencies: Existing library help, FREE navigation and guided tour
@@ -19,7 +19,14 @@ Acceptance criteria:
 - The guided tour reaches its FREE step and continues without a missing target.
 
 Completion evidence:
-- Pending focused rendering and actual local/public browser qualification.
+- Twenty-three site-generation tests pass; the exact candidate builds 911 files.
+- Feature f128214ccfcc28453d8dc1b2471aef2d35399723 passes Pages 49904419747.
+- Actual local/public 320/dark and 1280/light checks confirm no banner, one library information control, complete merged explanations, retained totals/cards and unchanged saved records.
+- Keyboard help works with and without JavaScript. All twelve tour steps complete in both enhanced profiles, including the remaining closed help control on FREE.
+- Actual phone-open and desktop-closed captures were inspected.
 
 Completion log:
+- 2026-12-17: Removed banner delivered publicly; its information is merged into existing library help.
+- 2026-12-17: Initial summary-target choice automatically opened a popover over tour Next; highlighting the closed help control fixes the interaction without removing information.
+- 2026-12-17: Browser assertions now wait for actual popover transitions. An unidentified HTTP503 interrupted one public pass; the final complete pass has no console errors.
 - 2026-12-17: Owner explicitly supersedes earlier banner placement: remove it completely and merge its information into the lower information button.

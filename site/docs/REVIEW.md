@@ -7,8 +7,16 @@ the banner completely and merge its information into the lower information
 button. Both library pages now keep the complete fee-scope, runtime,
 subscription, future-price and self-report explanations in their existing
 library help panel. The hero FREE total and normal navigation remain.
-The guided FREE step targets that remaining information control rather than
-the removed banner. Actual keyboard, fallback and tour qualification pending.
+The guided FREE step targets that remaining closed information control rather
+than the removed banner. Targeting its summary initially auto-opened the help
+popover over the coach's Next button; targeting the control itself preserves
+opt-in help and usable tour navigation.
+
+Twenty-three generation tests pass. Feature `f128214c` builds 911 files and
+passes Pages run `49904419747`. Actual local/public 320/dark and 1280/light
+checks cover keyboard help with/without JavaScript, complete merged caveats,
+retained totals and cards, all twelve enhanced tour steps and unchanged saved
+records. Actual phone-open and desktop-closed captures were inspected.
 
 ## December 17 provider-tinted metal reverses
 

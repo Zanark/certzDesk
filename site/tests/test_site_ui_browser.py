@@ -542,7 +542,7 @@ def check_merged_free_help(testcase, browser, base, width, theme, output=None):
             if output and javascript:
                 page.screenshot(path=str(output / f"free-help-{width}-{theme}-open.png"))
             summary.press("Enter")
-            testcase.assertFalse(definition.is_visible())
+            definition.wait_for(state="hidden")
             page.goto(urljoin(base, "index.html"))
             if javascript:
                 page.wait_for_function("()=>Boolean(window.CertzCollection)")
@@ -550,7 +550,7 @@ def check_merged_free_help(testcase, browser, base, width, theme, output=None):
             summary = page.locator(".library-help>summary")
             summary.focus()
             summary.press("Enter")
-            testcase.assertTrue(page.locator(".free-definition").is_visible())
+            page.locator(".free-definition").wait_for(state="visible")
             if javascript:
                 page.locator(".library-help [data-tour-open]").click()
                 for number in range(12):

@@ -20,7 +20,11 @@ Completion log:
 - 2026-12-17: Owner supersedes the earlier FREE-strip placement request:
   remove that banner completely and merge its explanation into library help.
   Hero totals and FREE navigation remain; the tour targets the remaining
-  information button. Actual browser qualification pending.
+  closed information control to avoid an automatically opened popover
+  blocking Next. Twenty-three generation tests and actual local/public
+  320/dark,1280/light checks pass, including keyboard help with/without
+  JavaScript, all twelve tour steps and unchanged records.
+  Feature f128214c passes Pages 49904419747.
 - 2026-12-17: Bind shared provider identity to case, library and reader badge
   models; add provider-specific brushed-metal reverse and clasp palettes
   without altering front artwork or achievement data. Actual local/public
