@@ -43,10 +43,15 @@ selected new images; 125 local files match 22,948,619 bytes.
 
 The first Pages attempt, 49830392410, stopped before deployment: its existing
 layout assertion found 116 historical replacement labels corrupted by
-Windows text decoding. Those fields are restored directly from the original
-UTF-8 Git bytes, without changing selected images or weakening the assertion.
-Public qualification remains a separate gate; no human aesthetic approval
-is inferred.
+Windows text decoding. Those fields and their copied predecessor records are
+restored directly from the original UTF-8 Git bytes, without changing selected
+images or weakening the assertion. The full 96-case Windows run exposed the
+second copy and one `ERR_CONNECTION_REFUSED` console failure in the existing
+320px/dark exploration case. After the ancestry repair, all 18 artwork and
+four layout tests pass; the browser case passes unchanged in a 39.573-second
+isolated rerun. That does not establish the connection failure's cause.
+Public qualification remains a separate gate; no human aesthetic approval is
+inferred.
 
 ## December 16 realistic provider-themed raster study badges
 
