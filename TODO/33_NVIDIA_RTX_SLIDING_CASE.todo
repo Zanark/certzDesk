@@ -1,0 +1,32 @@
+certzDesk NVIDIA RTX-inspired sliding case
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/32
+Milestone: Graphics-card shroud that detaches completely to the left
+Dependencies: Existing case camera, provider selection and badge inspection
+Purpose: Give NVIDIA an original RTX 4050-inspired enclosure with a tactile removable cover, without changing credentials or badge artwork.
+
+Tasks:
+- Replace the fixed deck's appearance with fans, graphite shroud and GPU detailing.
+- Slide the whole opaque cover left with pointer/touch or an accessible button.
+- Keep the open tray readable on phones and frame the detached cover on desktop.
+- Prevent hidden badge activation and preserve records, inspection and other cases.
+- Verify actual browser geometry/pixels and publish the qualified case.
+
+Acceptance criteria:
+- The closed NVIDIA cover reads as an RTX-inspired graphics card.
+- Opening moves the entire cover clear of every pin, not a partial vertical slide.
+- Pointer/touch cancellation, keyboard and reduced motion remain reliable.
+- Other providers and persisted achievement records remain unchanged.
+- The illustrative case is not represented as an official RTX 4050 desktop product.
+
+Completion evidence:
+- Four local320/390/800/1280profiles pass full separation, mouse/touch,
+  keyboard, cancellation, reduced motion, inspection, provider restoration
+  and unchanged records. Actual desktop/phone open/closed pixels reviewed.
+- A fractional-width browser assertion was corrected after measuring actual
+  travel; no production endpoint fault was found.
+- Public qualification pending; no owner visual acceptance inferred.
+
+Completion log:
+- 2026-12-16: Owner requested an RTX4050-like NVIDIA case with its cover sliding fully off to the left.

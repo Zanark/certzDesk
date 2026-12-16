@@ -312,11 +312,14 @@
     const motion = root.matchMedia("(prefers-reduced-motion: reduce)");
     const boxes = all("[data-case-provider]");
     if (!boxes.length) return;
-    const openingLabels = {slide: ["Slide glass", "Close glass"], lift: ["Lift canopy", "Lower canopy"],
+    const openingLabels = {"slide-left": ["Slide cover left", "Replace cover"],
+      slide: ["Slide glass", "Close glass"], lift: ["Lift canopy", "Lower canopy"],
       pivot: ["Swing glass", "Close glass"], split: ["Open doors", "Close doors"]};
     function lidLabel() {
       const labels = openingLabels[currentBox().dataset.caseOpening] || ["Open lid", "Close lid"];
       find("lid").textContent = labels[showroom.classList.contains("cabinet-closed") ? 0 : 1];
+      pins.inert = currentBox().dataset.caseOpening === "slide-left" &&
+        showroom.classList.contains("cabinet-closed");
     }
     let page = 0, selectedId = null, dragging = null, badgeDragging = null;
     let orientation = [0, 0, 0, 1], pan = [0, 0];
@@ -343,9 +346,13 @@
       const open = !showroom.classList.contains("cabinet-closed");
       if (!stage.clientWidth || !orbit.offsetHeight) return;
       const book = ["book", "book-right"].includes(currentBox().dataset.caseOpening);
-      const fit = Math.min(1, stage.clientHeight * (open ? .30 : .78) / orbit.offsetHeight,
-        stage.clientWidth * (open ? (book ? .40 : .60) : .90) / orbit.offsetWidth);
-      orbit.style.transform = `translate3d(${pan[0]}px,${pan[1]}px,0) scale(${fit * Number(zoom.value) / 100})`;
+      const sliding = open && currentBox().dataset.caseOpening === "slide-left";
+      const beside = sliding && root.innerWidth > 600;
+      const fit = Math.min(1, stage.clientHeight * (open && !sliding ? .30 : .78) / orbit.offsetHeight,
+        stage.clientWidth * (beside ? .40 : sliding ? .90 : open ? (book ? .40 : .60) : .90) / orbit.offsetWidth);
+      const scale = fit * Number(zoom.value) / 100;
+      const offset = beside ? orbit.offsetWidth * .56 * scale : 0;
+      orbit.style.transform = `translate3d(${pan[0] + offset}px,${pan[1]}px,0) scale(${scale})`;
       if (sync) {
         const m13 = 2 * (x * z + y * w);
         const pitch = Math.abs(m13) < .9999999 ?
@@ -587,6 +594,7 @@
       camera();
     }
     provider.addEventListener("change", () => {
+      cancelCoverDrag();
       page = 0; selectedId = null;
       showroom.classList.add("cabinet-closed");
       find("lid").setAttribute("aria-pressed", "true");
@@ -597,12 +605,51 @@
     find("earned").addEventListener("change", () => { page = 0; draw(); });
     find("previous").addEventListener("click", () => { page--; draw(); });
     find("next").addEventListener("click", () => { page++; draw(); });
-    find("lid").addEventListener("click", () => {
-      const closed = showroom.classList.toggle("cabinet-closed");
+    function setLid(closed) {
+      showroom.classList.toggle("cabinet-closed", closed);
       find("lid").setAttribute("aria-pressed", String(closed));
       lidLabel();
       paintCamera();
+    }
+    find("lid").addEventListener("click", () => setLid(!showroom.classList.contains("cabinet-closed")));
+    const cover = find("gpu-cover"), lid = cover.parentElement;
+    let coverDrag = null;
+    function cancelCoverDrag() {
+      if (!coverDrag) return;
+      const pointer = coverDrag.id;
+      coverDrag = null;
+      showroom.classList.remove("cabinet-cover-dragging");
+      lid.style.removeProperty("--cabinet-cover-x");
+      if (cover.hasPointerCapture(pointer)) cover.releasePointerCapture(pointer);
+    }
+    cover.addEventListener("pointerdown", event => {
+      if (event.button !== 0 || coverDrag || currentBox().dataset.caseOpening !== "slide-left") return;
+      event.stopPropagation();
+      event.preventDefault();
+      coverDrag = {id: event.pointerId, x: event.clientX, width: cover.getBoundingClientRect().width,
+        closed: showroom.classList.contains("cabinet-closed")};
+      showroom.classList.add("cabinet-cover-dragging");
+      cover.setPointerCapture(event.pointerId);
     });
+    cover.addEventListener("pointermove", event => {
+      if (!coverDrag || coverDrag.id !== event.pointerId) return;
+      const shift = (event.clientX - coverDrag.x) / coverDrag.width * 100;
+      const position = Math.max(-112, Math.min(0, (coverDrag.closed ? 0 : -112) + shift));
+      lid.style.setProperty("--cabinet-cover-x", position + "%");
+    });
+    function releaseCover(event) {
+      if (!coverDrag || coverDrag.id !== event.pointerId) return;
+      const original = coverDrag;
+      coverDrag = null;
+      showroom.classList.remove("cabinet-cover-dragging");
+      lid.style.removeProperty("--cabinet-cover-x");
+      const distance = event.clientX - original.x, threshold = Math.max(24, original.width * .18);
+      const cancelled = event.type !== "pointerup";
+      setLid(cancelled ? original.closed : original.closed ? distance > -threshold : distance > threshold);
+    }
+    for (const event of ["pointerup", "pointercancel", "lostpointercapture"]) {
+      cover.addEventListener(event, releaseCover);
+    }
     for (const input of [turn, tilt, roll]) input.addEventListener("input", camera);
     zoom.addEventListener("input", () => paintCamera());
     find("reset").addEventListener("click", resetCamera);
@@ -735,9 +782,9 @@
       control.sync();
     });
   }) : null;
-  function attachSpinMomentum(button, spin) {
+  function attachSpinMomentum(button, spin, showModel) {
     let excess = 0, frame = 0, previous = 0;
-    const control = {visible: true, sync};
+    const control = {visible: !spinVisibility, sync};
     function enabled() {
       return control.visible && !doc.hidden && doc.documentElement.classList.contains("motion-on");
     }
@@ -748,6 +795,7 @@
       spin.getAnimations().forEach(animation => animation.updatePlaybackRate(1));
     }
     function sync() {
+      if (showModel) showModel(control.visible && !doc.hidden);
       button.disabled = !enabled();
       spin.style.animationPlayState = enabled() ? "" : "paused";
       spin.style.setProperty("--badge-play-state", enabled() ? "running" : "paused");
@@ -777,6 +825,7 @@
     if (spinVisibility) spinVisibility.observe(button);
   }
   function initLibraryBadges() {
+    if (!spinVisibility) return;
     all(".credential-card .sticker-stage").forEach(stage => {
       const art = stage.querySelector("img");
       if (!art || stage.tagName !== "A") return;
@@ -786,14 +835,19 @@
       button.className = stage.className;
       button.setAttribute("aria-label", "Spin badge: " + card.dataset.title);
       spin.className = "badge-spin library-badge-spin";
-      renderMetalBadge(spin, art, card.dataset.code);
-      const front = spin.querySelector("img");
-      front.classList.add("credential-sticker");
-      front.loading = "lazy";
-      art.replaceWith(spin);
       button.append(...stage.childNodes);
       stage.replaceWith(button);
-      attachSpinMomentum(button, spin);
+      attachSpinMomentum(button, spin, visible => {
+        if (visible === spin.isConnected) return;
+        if (visible) {
+          renderMetalBadge(spin, art, card.dataset.code);
+          spin.querySelector("img").classList.add("credential-sticker");
+          art.replaceWith(spin);
+        } else {
+          spin.replaceWith(art);
+          spin.replaceChildren();
+        }
+      });
     });
   }
   function initReaderBadges() {

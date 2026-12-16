@@ -4,6 +4,48 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-16 - Stop building the badges nobody can see
+
+The owner spotted the cost of the new relief before we had measured it:
+the front page felt laggy and the artwork looked blurry. Making every badge
+smaller internally had not been enough. The browser still held 199 models,
+including offscreen and tutorial cards, with thousands of compositor layers.
+Pausing their rotation did not release their surfaces. Their masks were
+also pulling in images that were supposedly lazy.
+
+The library now builds the small metal model only when its badge comes into
+view, returning to the original image as it leaves. Filtering and coming
+back rebuild it normally; repeated clicks still build momentum and then
+settle. The same local desktop profile fell from 2,736 to 255 compositor layers and
+from 242 to 17 image/badge requests. Those are measured savings, not a promise
+about frame rate on every machine.
+
+The artwork also no longer sits inside an unnecessary second face mask.
+Its own transparency does that job, while the quieter lighting keeps its
+shape without washing out the printing. Actual high-density before/after
+captures were reviewed. This does not conjure missing pixels in the small
+supplied AWS image or change the artwork's provenance.
+
+The phone check briefly failed because opening the motion control scrolled
+the badge out of view: its model had correctly disappeared. The test now
+checks the retained handle and brings the badge back before expecting a
+running animation. No record is earned by any of these interactions.
+
+## 2026-12-16 - A graphics card with something different under its cover
+
+The owner wanted the NVIDIA case to look like RTX 4050 hardware, then slide
+its cover completely off to the left. The result is an original graphite
+dual-fan shroud with a metallic brace and a green grip, not a claim to have
+found an official desktop 4050 card. The tray sits beside the removed cover
+on desktop; on a phone the cover leaves the stage to keep the badges visible.
+
+Mouse, touch and the keyboard button reach the same state. Cancelling a
+drag puts the cover back where it started, and the closed opaque case
+blocks badges that cannot be seen. Existing records and other cases stay
+independent. The 320px check initially mistrusted correct travel because it
+rounded a fractional CSS width; measuring the real width resolved that
+test error. Local captures and behavior checks precede public publication.
+
 ## 2026-12-16 - Give the picture a shoulder, not another replacement
 
 The owner wanted the 3D badges to feel almost touchable, but explicitly did

@@ -38,6 +38,8 @@ Tasks:
 - 30_BADGE_CLICK_MOMENTUM.todo: cumulative click/keyboard spin speed with smooth decay and motion safeguards.
 - 31_AZURE_SHIELDS_AND_EARNED_BASELINE.todo: supplied tier/shield theme and only AZ-900/AI-901 in the fresh earned baseline; new Applied Skills generation currently blocked.
 - 32_TACTILE_BADGE_BEVELS.todo: completed image-preserving raised bevels, convex lighting and minimal front-page models.
+- 33_NVIDIA_RTX_SLIDING_CASE.todo: original RTX4050-inspired NVIDIA enclosure and fully left-removable cover.
+- 34_LIBRARY_PERFORMANCE_AND_CLARITY.todo: viewport-bounded 3D rendering and clearer original badge faces.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

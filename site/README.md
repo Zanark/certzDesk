@@ -99,6 +99,19 @@ Readers and enlarged inspection retain nine side slices, three shoulders
 and their fuller illustrative reverse. No additional image, rendering
 dependency or per-badge animation loop is needed for this relief.
 
+Library relief is instantiated only while its button intersects the viewport.
+Leaving the viewport, filtering a card out or hiding the tab releases those
+planes and restores the original lazy image; returning rebuilds a normal-speed
+model. One shared observer controls this lifecycle. Browsers without that
+observer retain original images and credential links instead of constructing
+the entire catalogue. Reader and enlarged-inspection geometry stays independent.
+
+Library fronts display the original alpha image directly, without a second
+whole-face mask or metallic underpaint. Only their lighting is masked, with a
+quieter static highlight to preserve printed contrast. This improves rendering
+clarity without inventing image detail: the supplied AWS Associate source is
+still 64x73 pixels. No upscaling or replacement source is claimed.
+
 The visible 3D pins have staggered, alpha-clipped reflections; the lifted
 badge's enamel face and illustrative metal reverse share the same quiet
 11-second lighting cycle. Most of that cycle is still. The lighting is a
@@ -117,6 +130,17 @@ page's pins are instantiated, not the whole catalogue.
 The shared shell gives `collection.css` and `collection.js` the same selected
 source-commit query key. Their markup/layout contracts change together; a new
 page must not reuse just one old unversioned cached member of that pair.
+
+## NVIDIA removable graphics-card case
+
+The original graphite dual-fan shroud, metallic brace and green grip suggest
+RTX 4050 hardware without claiming to reproduce an official desktop 4050 card.
+Slide its opaque cover completely left using mouse/touch or the native toolbar
+button. Desktop frames the detached cover beside the tray; phones move it beyond
+the stage so the badges stay readable. Cancellation restores the starting state,
+and reduced motion removes the transition. Closed opaque NVIDIA trays are inert;
+opening restores inspection. Other providers keep their existing mechanisms.
+The decorative case never records an achievement.
 
 ## Persistent credential-reader badge
 

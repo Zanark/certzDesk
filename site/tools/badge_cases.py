@@ -35,7 +35,7 @@ PROFILES = {
     "Databricks": ("DB", "Stepped foundry case", "databricks"),
     "Snowflake": ("SF", "Frost-cut crystal chest", "snowflake"),
     "MongoDB": ("M", "Botanical specimen box", "mongodb"),
-    "NVIDIA": ("NV", "Circuit-board flight deck", "nvidia"),
+    "NVIDIA": ("NV", "RTX 4050-inspired graphics-card case", "nvidia"),
     "Red Hat": ("RH", "Stitched field satchel", "redhat"),
     "Confluent": ("CF", "Streamline transit case", "confluent"),
     "GitHub": ("GH", "Repository specimen cabinet", "github"),
@@ -77,7 +77,8 @@ CASE_LAYOUTS = {
 }
 
 CASE_OPENINGS = {
-    **dict.fromkeys(("placard", "gallery", "portfolio", "shield", "deck", "index", "window"), "fixed"),
+    **dict.fromkeys(("placard", "gallery", "portfolio", "shield", "index", "window"), "fixed"),
+    "deck": "slide-left",
     "trunk": "split", "toolbox": "split",
     "folio": "book", "ledger": "book", "vault": "book-right",
     "capsule": "lift", "hexagon": "lift", "crystal": "lift",
@@ -281,7 +282,11 @@ Fallback permission does not resolve issuer identity or rights. Shared-guide ill
 <div class="cabinet-wall cabinet-wall-front" aria-hidden="true"><span class="cabinet-engraving" data-cabinet-engraving></span><i class="cabinet-lock"></i></div>
 <div class="cabinet-bed"><div class="cabinet-velvet" aria-hidden="true"></div><div class="cabinet-pins" data-cabinet-pins></div></div>
 <div class="cabinet-hinge cabinet-hinge-left" aria-hidden="true"></div><div class="cabinet-hinge cabinet-hinge-right" aria-hidden="true"></div>
-<div class="cabinet-glass-lid" aria-hidden="true"><div class="cabinet-glass-pane"><span class="cabinet-glass-mark" data-cabinet-glass-mark></span></div><div class="cabinet-glass-rim"></div></div>
+<div class="cabinet-glass-lid" aria-hidden="true"><div class="cabinet-glass-pane"><span class="cabinet-glass-mark" data-cabinet-glass-mark></span></div><div class="cabinet-glass-rim"></div>
+<div class="cabinet-gpu-shroud" data-cabinet-gpu-cover title="Drag the cover left, or use Slide cover left">
+<span class="gpu-fan gpu-fan-left"><i>NV</i></span><span class="gpu-fan gpu-fan-right"><i>NV</i></span>
+<span class="gpu-wordmark">GEFORCE RTX<strong>4050</strong><small>STUDY CASE</small></span>
+<span class="gpu-cover-grip"></span></div></div>
 <div class="cabinet-glass-lid cabinet-glass-secondary" aria-hidden="true"><div class="cabinet-glass-pane"></div><div class="cabinet-glass-rim"></div></div>
 <div class="cabinet-corner cabinet-corner-left" aria-hidden="true"></div><div class="cabinet-corner cabinet-corner-right" aria-hidden="true"></div>
 <div class="cabinet-architecture" aria-hidden="true"><i class="cabinet-spine"></i><i class="cabinet-handle"></i><i class="cabinet-rail cabinet-rail-left"></i><i class="cabinet-rail cabinet-rail-right"></i><i class="cabinet-pedestal"></i><i class="cabinet-tier cabinet-tier-one"></i><i class="cabinet-tier cabinet-tier-two"></i></div>

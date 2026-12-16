@@ -1,0 +1,36 @@
+certzDesk lightweight library and clear artwork
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/33
+Milestone: Viewport-bounded 3D models and unmasked original badge faces
+Dependencies: Existing minimal library models, visibility observer and spin controls
+Purpose: Reduce front-page rendering work and improve artwork clarity without changing credential identity, navigation or achievements.
+
+Tasks:
+- Measure actual front-page model, compositor and image-loading costs.
+- Build relief only for visible badges and release offscreen model planes.
+- Preserve native artwork rendering and contour-bound bevel lighting.
+- Verify scrolling, filtering, cumulative spin, motion controls and record safety.
+- Publish and verify the actual public application.
+
+Acceptance criteria:
+- Offscreen and filtered badges do not retain expensive 3D models.
+- Returning badges retain their original image, accessible control and normal spin.
+- Native-resolution artwork is not flattened behind a redundant face mask.
+- Full reader/inspection models and saved achievement bytes remain protected.
+- Performance observations distinguish browser measurements from user-device guarantees.
+
+Completion evidence:
+- Baseline local Edge1280/DPR2:199models,995relief planes,597animations,
+  2736compositor layers and242image/badge resource requests.
+- Same local profile after fix:4models,20relief planes,12animations,
+  255compositor layers and17image/badge requests. Not an FPS guarantee.
+- Actual320/light,800/dark,1280/dark library helpers pass geometry,
+  remount/filter, click/keyboard spin, motion controls and record protection.
+- DPR2 before/after pixels reviewed; original art bytes remain unchanged.
+- Public qualification pending; no owner visual acceptance inferred.
+
+Completion log:
+- 2026-12-16: Owner reported a laggy front page and blurry logos.
+- Confirmed all library models were built up front; CSS masks forced image
+  requests independently of the images' lazy-loading attributes.

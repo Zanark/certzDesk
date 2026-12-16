@@ -201,13 +201,18 @@ def check_raised_badge(testcase, spin, compact=False):
         edges:[...n.querySelectorAll('.badge-edge')].map(matrix),
         shoulders:[...n.querySelectorAll('.badge-bevel')].map(matrix),
         mask:getComputedStyle(front).maskImage,source:art.src,
+        lightingMask:getComputedStyle(front,'::before').maskImage,
         lighting:getComputedStyle(front,'::before').backgroundImage,
         lightingZ:getComputedStyle(front,'::before').zIndex,
         clasps:n.querySelectorAll('.badge-clasp').length,
         engraving:n.querySelectorAll('.badge-engraving').length
       };
     }""")
-    testcase.assertIn(model["source"], model["mask"])
+    if compact:
+        testcase.assertEqual(model["mask"], "none")
+        testcase.assertIn(model["source"], model["lightingMask"])
+    else:
+        testcase.assertIn(model["source"], model["mask"])
     testcase.assertIn("radial-gradient", model["lighting"])
     testcase.assertGreater(int(model["lightingZ"]), 0)
     testcase.assertEqual(len(model["edges"]), 3 if compact else 9)
@@ -235,6 +240,10 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
     try:
         page.goto(urljoin(base, "index.html"))
         page.wait_for_function("window.CertzCollection")
+        page.wait_for_function("document.querySelectorAll('.library-badge-spin').length<=16")
+        evidence["initial_models"] = page.locator(".library-badge-spin").count()
+        testcase.assertGreater(page.locator("[data-card]").count(), 100)
+        testcase.assertLessEqual(evidence["initial_models"], 16)
         testcase.assertEqual(set(page.locator("[data-award-toggle]:checked").evaluate_all(
             "ns=>ns.map(n=>n.dataset.awardToggle)")), expected)
         testcase.assertIsNone(page.evaluate("key=>localStorage.getItem(key)", key))
@@ -269,6 +278,8 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         card = page.locator("[data-card]:visible:has(.credential-fallback)").first
         button = card.locator("[data-spin-badge]")
         spin = button.locator(".library-badge-spin")
+        button.scroll_into_view_if_needed()
+        spin.wait_for()
         evidence["library_geometry"] = check_raised_badge(testcase, spin, compact=True)
         testcase.assertTrue(page.locator(".library-badge-spin").evaluate_all("""ns=>ns.every(n=>
           n.querySelectorAll('.badge-edge').length===3 &&
@@ -304,15 +315,16 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
             page.wait_for_function("n=>n.getAnimations()[0]?.playbackRate===1", arg=model, timeout=15000)
         page.locator(".motion-toggle").click()
         testcase.assertTrue(button.is_disabled())
-        testcase.assertEqual(spin.evaluate("n=>n.getAnimations().length"), 0)
+        testcase.assertEqual(model.evaluate("n=>n.getAnimations().length"), 0)
         button.evaluate("n=>n.click()")
-        testcase.assertEqual(spin.evaluate("n=>n.getAnimations().length"), 0)
+        testcase.assertEqual(model.evaluate("n=>n.getAnimations().length"), 0)
         page.locator(".motion-toggle").click()
         page.emulate_media(reduced_motion="reduce")
         page.wait_for_function("n=>n.disabled", arg=button.element_handle())
         testcase.assertTrue(button.is_disabled())
-        testcase.assertEqual(spin.evaluate("n=>n.getAnimations().length"), 0)
+        testcase.assertEqual(model.evaluate("n=>n.getAnimations().length"), 0)
         page.emulate_media(reduced_motion="no-preference")
+        button.scroll_into_view_if_needed()
         page.wait_for_function("n=>n.getAnimations()[0]?.playbackRate===1", arg=model)
         if output:
             card.screenshot(path=str(output / f"library-study-{width}-{theme}.jpg"),
@@ -328,14 +340,18 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         first_button.scroll_into_view_if_needed()
         page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
         first_button.click()
+        previous_model = first_spin.element_handle()
         page.locator("footer").scroll_into_view_if_needed()
-        page.wait_for_function("n=>n.getAnimations()[0]?.playState==='paused'",
-                               arg=first_spin.element_handle())
-        paused_time = first_spin.evaluate("n=>n.getAnimations()[0].currentTime")
-        page.wait_for_timeout(120)
-        testcase.assertEqual(first_spin.evaluate("n=>n.getAnimations()[0].currentTime"), paused_time)
-        testcase.assertEqual(first_spin.locator(".badge-front").evaluate(
-            "n=>getComputedStyle(n,'::after').animationPlayState"), "paused")
+        page.wait_for_function("n=>!n.isConnected && !n.childNodes.length", arg=previous_model)
+        testcase.assertEqual(previous_model.evaluate("n=>n.getAnimations().length"), 0)
+        testcase.assertEqual(first_button.locator("img.credential-sticker").count(), 1)
+        first_button.scroll_into_view_if_needed()
+        page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
+        testcase.assertEqual(first_spin.evaluate("n=>n.getAnimations()[0].playbackRate"), 1)
+        page.locator('input[name="q"]').fill("no-credential-matches-this-query")
+        page.wait_for_function("!document.querySelector('.library-badge-spin')")
+        testcase.assertEqual(page.locator("[data-card]:visible").count(), 0)
+        page.locator('input[name="q"]').fill("")
         first_button.scroll_into_view_if_needed()
         page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
         testcase.assertEqual(first_spin.evaluate("n=>n.getAnimations()[0].playbackRate"), 1)
@@ -387,6 +403,154 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         return evidence
     finally:
         context.close()
+
+
+def check_nvidia_case(testcase, browser, base, width, theme, motion, output=None):
+    """Exercise the removable GPU shroud against a local or actual public build."""
+    context = browser.new_context(viewport={"width": width, "height": 900},
+                                  color_scheme=theme, reduced_motion=motion,
+                                  has_touch=width <= 600, is_mobile=width <= 600)
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+    try:
+        page.goto(urljoin(base, "collection.html"))
+        page.wait_for_function("window.CertzCollection")
+        key = "certzdesk.collection.v2"
+        original = page.evaluate("key=>localStorage.getItem(key)", key)
+        provider = page.locator("[data-cabinet-provider]")
+        provider.select_option("NVIDIA")
+        page.locator("[data-cabinet-earned]").uncheck()
+        showroom = page.locator("[data-cabinet-showroom]")
+        cover = page.locator("[data-cabinet-gpu-cover]")
+        lid = cover.locator("..")
+        button = page.locator("[data-cabinet-lid]")
+        pins = page.locator("[data-cabinet-pins]")
+        stage = page.locator("[data-cabinet-stage]")
+        model = page.locator("[data-cabinet-case]")
+        testcase.assertEqual(showroom.get_attribute("data-cabinet-opening"), "slide-left")
+        testcase.assertEqual(button.inner_text(), "Slide cover left")
+        testcase.assertTrue(pins.evaluate("n=>n.inert"))
+        testcase.assertGreater(pins.locator(".cabinet-pin").count(), 0)
+        testcase.assertTrue(cover.is_visible())
+        testcase.assertIn("4050", cover.inner_text())
+        testcase.assertEqual(cover.locator(".gpu-fan").count(), 2)
+        if motion == "reduce":
+            testcase.assertEqual(lid.evaluate("n=>getComputedStyle(n).transitionDuration"), "0s")
+        if output:
+            showroom.screenshot(path=str(output / f"rtx-{width}-{theme}-closed.jpg"),
+                                animations="disabled", quality=86)
+
+        def wait_lid(opened):
+            page.wait_for_function("""([n,opened])=>{
+              const m=new DOMMatrix(getComputedStyle(n).transform);
+              const target=opened ? -parseFloat(getComputedStyle(n).width)*(innerWidth<=600?1.8:1.12):0;
+              return Math.abs(m.m41-target)<.5 && Math.abs(m.m42)<.01;
+            }""", arg=[lid.element_handle(), opened])
+
+        button.focus()
+        button.press("Enter")
+        wait_lid(True)
+        testcase.assertEqual(button.inner_text(), "Replace cover")
+        testcase.assertFalse(pins.evaluate("n=>n.inert"))
+        bounds = {"cover": cover.bounding_box(), "case": model.bounding_box(),
+                  "stage": stage.bounding_box()}
+        testcase.assertLess(bounds["cover"]["x"] + bounds["cover"]["width"], bounds["case"]["x"])
+        if width <= 600:
+            testcase.assertLess(bounds["cover"]["x"] + bounds["cover"]["width"], bounds["stage"]["x"])
+        else:
+            testcase.assertGreaterEqual(bounds["cover"]["x"], bounds["stage"]["x"])
+        testcase.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth"))
+        for pin in pins.locator(".cabinet-pin").all():
+            box = pin.bounding_box()
+            testcase.assertGreaterEqual(box["x"], bounds["stage"]["x"])
+            testcase.assertLessEqual(box["x"] + box["width"],
+                                     bounds["stage"]["x"] + bounds["stage"]["width"])
+        if output:
+            showroom.screenshot(path=str(output / f"rtx-{width}-{theme}-open.jpg"),
+                                animations="disabled", quality=86)
+        pins.locator(".cabinet-pin").first.click()
+        testcase.assertTrue(page.locator("[data-cabinet-inspection]").is_visible())
+        page.locator("[data-cabinet-return]").click()
+        button.click()
+        wait_lid(False)
+
+        rotation = model.evaluate("n=>getComputedStyle(n).transform")
+        box = cover.bounding_box()
+        x, y = box["x"] + box["width"] * .65, box["y"] + box["height"] * .5
+        end = x - box["width"] * .45
+        if width <= 600:
+            client = context.new_cdp_session(page)
+            client.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [{"x": x, "y": y}]})
+            client.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": [{"x": end, "y": y}]})
+        else:
+            page.mouse.move(x, y)
+            page.mouse.down()
+            page.mouse.move(end, y, steps=6)
+        testcase.assertLess(lid.evaluate("n=>new DOMMatrix(getComputedStyle(n).transform).m41"), -10)
+        testcase.assertEqual(model.evaluate("n=>getComputedStyle(n).transform"), rotation)
+        if width <= 600:
+            client.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []})
+        else:
+            page.mouse.up()
+        wait_lid(True)
+        testcase.assertFalse(pins.evaluate("n=>n.inert"))
+        testcase.assertEqual(page.evaluate("key=>localStorage.getItem(key)", key), original)
+
+        if width <= 600:
+            button.click()
+            wait_lid(False)
+            box = cover.bounding_box()
+            x, y = box["x"] + box["width"] * .6, box["y"] + box["height"] * .5
+            client.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [{"x": x, "y": y}]})
+            client.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": [{"x": x - 40, "y": y}]})
+            client.send("Input.dispatchTouchEvent", {"type": "touchCancel", "touchPoints": []})
+            wait_lid(False)
+            testcase.assertTrue(pins.evaluate("n=>n.inert"))
+            testcase.assertFalse(showroom.evaluate("n=>n.classList.contains('cabinet-cover-dragging')"))
+
+        provider.select_option("Azure")
+        testcase.assertTrue(cover.is_hidden())
+        testcase.assertTrue(button.is_hidden())
+        testcase.assertFalse(pins.evaluate("n=>n.inert"))
+        testcase.assertEqual(showroom.get_attribute("data-cabinet-opening"), "fixed")
+        testcase.assertEqual(page.evaluate("key=>localStorage.getItem(key)", key), original)
+        testcase.assertFalse(errors, errors)
+        return {"width": width, "theme": theme, "motion": motion, "open_bounds": bounds,
+                "pointer_or_touch_slide": True, "touch_cancel": width <= 600,
+                "record_bytes_unchanged": True, "other_provider_restored": True}
+    finally:
+        context.close()
+
+
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class NvidiaCaseBrowserTests(unittest.TestCase):
+    def test_rtx_cover_detaches_left_with_keyboard_pointer_touch_and_unchanged_records(self):
+        from playwright.sync_api import sync_playwright
+        fixture, _, _, _ = build_ui_preview(self)
+        server = PreviewServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        output = Path(os.environ["RTX_SCREENSHOTS"]) if os.environ.get("RTX_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        checks = []
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            try:
+                for width, theme, motion in ((1280, "dark", "no-preference"), (800, "light", "no-preference"),
+                                              (390, "dark", "reduce"), (320, "light", "no-preference")):
+                    with self.subTest(width=width, theme=theme, motion=motion):
+                        checks.append(check_nvidia_case(
+                            self, browser, f"http://127.0.0.1:{server.server_port}/",
+                            width, theme, motion, output))
+            finally:
+                browser.close()
+        if output:
+            (output / "checks.json").write_text(json.dumps(checks, indent=2) + "\n", encoding="utf-8")
 
 
 @unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
@@ -1282,7 +1446,8 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                         self.assertEqual(mark.locator("img").get_attribute("src"), logo.get_attribute("src"))
                     opening = showroom.get_attribute("data-cabinet-opening")
                     openings.add(opening)
-                    if opening != "fixed":
+                    # The detachable shroud has separate phone/desktop framing checks.
+                    if opening not in ("fixed", "slide-left"):
                         closed_transform = page.locator(".cabinet-glass-lid").first.evaluate(
                             "n=>getComputedStyle(n).transform")
                         page.locator("[data-cabinet-lid]").click()

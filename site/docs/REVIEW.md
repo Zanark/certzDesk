@@ -1,5 +1,41 @@
 # Roadmap review record
 
+## December 16 front-page rendering and removable NVIDIA shroud
+
+Local Edge at 1280x900 with device pixel ratio 2 measured 199 library models,
+995 relief planes, 597 animations, 2,736 compositor layers and 242 image/badge requests.
+The shared observer previously paused offscreen turns but left every3D
+stack mounted; CSS masks also loaded art despite lazy image attributes.
+The same bounded profile after viewport-based construction/release measures
+4 models, 20 relief planes, 12 animations, 255 layers and 17 image/badge requests.
+These are local browser observations, not an FPS or all-device guarantee.
+
+Original alpha images now paint directly on library fronts; only the
+highlight/shimmer layers retain their contour mask. Lighter static lighting
+preserves printed contrast and no white cutout outline is added to static
+fallbacks. Original image/provenance bytes are unchanged; the small supplied
+64x73 AWS image cannot acquire new detail through CSS. Actual DPR2 before/after
+pixels were reviewed. Phone/tablet/desktop browser checks cover remounting,
+filter-to-empty/restoration, cumulative pointer/keyboard spin and decay,
+motion controls, enlarged reader/inspection and protected achievement data.
+Without IntersectionObserver, original images and credential links remain.
+
+The NVIDIA case has an original dual-fan graphite 4050-inspired cover with
+a metallic brace and green accent. It slides completely left, retaining a
+beside-tray desktop view and leaving the phone stage clear. Four actual
+320/390/800/1280px profiles pass keyboard, mouse/CDP touch, cancellation,
+geometry, reduced motion, inspection, other-provider restoration and exact
+record preservation. Actual closed/open pixels include the 320px case.
+This is not a claim that an official desktop RTX 4050 enclosure exists.
+
+The 320px endpoint check initially compared a fractional 236.516px CSS
+width against rounded offsetWidth 237, predicting 426.6px rather than the
+actual 425.728px travel. Measuring resolved CSS width fixes the assertion;
+the production cover already detached correctly. A phone motion-control
+check was likewise updated to inspect its retained element handle after
+the new lifecycle correctly removed an offscreen model. Local qualification
+and agent pixel review are not public delivery or owner aesthetic acceptance.
+
 ## December 16 tactile bevels and minimal front-page models
 
 The owner requested a bulging, touchable-looking bevel without changing

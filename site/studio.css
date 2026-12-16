@@ -173,13 +173,16 @@ a, button, summary { text-underline-offset: .22em; }
 }
 .credential-sticker {
   max-width: 130px; max-height: 132px; width: 130px; height: 132px; object-fit: contain;
-  filter: drop-shadow(0 3px 0 #ffffff) drop-shadow(2px 0 0 #ffffff) drop-shadow(-2px 0 0 #ffffff) drop-shadow(0 -2px 0 #ffffff) drop-shadow(0 7px 6px #071a403b);
+  filter: drop-shadow(0 7px 6px #071a403b);
 }
 .credential-card .sticker-stage:has(.credential-fallback,.credential-reference) { height: 160px; text-decoration: none; }
 .credential-card :is(.credential-fallback,.credential-reference) { gap: .75rem; }
 .credential-card :is(.artwork-fallback-label,.artwork-reference-label) { font-size: .5rem; line-height: 1.4; font-weight: 400; color: var(--muted); opacity: .5; }
 .credential-card .library-badge-spin { --badge-front-depth: 5px; --badge-front-scale: .97; --badge-back-depth: 3px; display: block; flex: 0 0 auto; width: 130px; height: 132px; animation: none; }
 .library-badge-spin .credential-sticker { inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; filter: none; }
+.library-badge-spin .badge-front { mask: none; background: none; }
+.library-badge-spin .badge-front::before,.library-badge-spin .badge-front::after { mask: var(--badge-mask) center/contain no-repeat; }
+.library-badge-spin .badge-front::before { opacity: .45; }
 .motion-on .library-badge-spin { animation: reader-badge-turn 36s linear infinite; }
 .decorative-paused .library-badge-spin { animation-play-state: paused; }
 .sticker-stage:disabled { cursor: default; }

@@ -298,6 +298,24 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpLV10w",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSJD1o",
       "last_verified_body_sha256": "a6b0e5b277d50d7e9d4c4336068d5202eb6fa8c42d8f0dc0e8a5c9e6ac9a0106"
+    },
+    {
+      "id": "certz-33-nvidia-rtx-case",
+      "path": "TODO/33_NVIDIA_RTX_SLIDING_CASE.todo",
+      "issue_number": 32,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/32",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpL-anQ",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSJrAI",
+      "last_verified_body_sha256": "27438b5afd26b1eec641f23718c4cdaf1a5e725b72804fa61705fbeeae8c724f"
+    },
+    {
+      "id": "certz-34-library-performance",
+      "path": "TODO/34_LIBRARY_PERFORMANCE_AND_CLARITY.todo",
+      "issue_number": 33,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/33",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpMLn0w",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSJ3OE",
+      "last_verified_body_sha256": "f1343d5a3dc86e211cc25d8da950e834154a6e7c3d6c6848db89515f56b10bab"
     }
   ],
   "last_verified_on": "2026-12-16"
