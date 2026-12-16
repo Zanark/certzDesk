@@ -21,7 +21,20 @@ Google sub-lanes consistent without guessing from an exam code. The same
 renderer still builds the original fronts, rounded bevels and metal hardware.
 No achievement is added and no artwork file is changed.
 
-The candidate still needs actual rendered reverse review before release.
+The first reader-brand fixture used ROADMAP.md where the case-brand helper
+expects a credential README.md path. Fixing the fixture, rather than weakening
+the production validator, lets it exercise Azure and Google grouping properly.
+Actual local and public phone/desktop runs then compared all 26 populated
+providers across the case, compact library and reader models. The finish is
+shared, the front sources and raised hardware remain, and saved records stay
+byte-identical. The library still mounts models only near the viewport.
+
+An initial public pass reported an unidentified HTTP503. The diagnostic full
+repeat passed both profiles without changing production or suppressing console
+errors; its cause is not established. The actual all-provider desktop and
+phone captures show brushed/specular metal rather than flat recoloured art,
+with readable engraving. Feature `3545c977` passes Pages run `49899910364`. These are
+agent qualification results, not an assertion of the owner's visual approval.
 
 ## 2026-12-17 - One tray instead of five
 

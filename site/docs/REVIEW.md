@@ -16,8 +16,16 @@ display finishes, not issuer artwork or claims about a physical award.
 Metal grain, specular bands, clasp hardware, original fronts and bevels remain.
 No new assets, animation loops or achievement-storage writes are introduced.
 
-Qualification is pending the exact committed candidate and actual rendered
-phone/desktop reverse review.
+Nineteen storage and eleven collection-rendering checks pass, along with
+focused reader-brand and lifted-interaction regressions. Feature `3545c977`
+builds 911 files and passes exact Pages run `49899910364`. Actual local/public
+390/light and 1280/dark checks compare every one of the 26 populated providers
+across case, compact library and reader models: distinct primary/accent
+pairs, matching alloy backgrounds, original fronts, contour masks, bevels,
+hardware, reduced motion and unchanged seeded achievements all pass.
+Compact models remain visibility-bounded. Actual local phone and local/public
+all-provider desktop contact sheets were inspected; this is agent review,
+not a claim of human acceptance.
 
 ## December 17 single-view provider cases
 

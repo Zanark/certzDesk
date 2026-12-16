@@ -1,6 +1,6 @@
 certzDesk provider-tinted metallic badge backs
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/37
 Milestone: Distinct provider-coloured metal reverses across all badge models
 Dependencies: Existing shared metal renderer, provider identity and motion-safe display
@@ -18,7 +18,14 @@ Acceptance criteria:
 - Actual rendered reverses retain brushed/specular metal and readable markings on phone and desktop.
 
 Completion evidence:
-- Pending focused source and real-browser qualification.
+- Nineteen storage and eleven collection-rendering checks pass, along with focused reader-brand and lifted-interaction regressions.
+- Exact committed candidate builds 911 files. Feature 3545c9779678c85018587011d02991021b3d9cbb passes Pages 49899910364.
+- Actual local/public 390/light and 1280/dark checks qualify all 26 populated providers across case inspection, compact library models and reader routes.
+- Provider primary/accent pairs are distinct; brushed/conic metal, contour masks, original front sources, bevels, clasp hardware and reduced-motion behavior remain.
+- Seeded browser-local achievements are byte-identical; library models remain visibility-bounded.
+- Actual local phone and local/public all-provider desktop contact sheets were inspected for metallic finish, distinct colour and legible engraving.
 
 Completion log:
+- 2026-12-17: Provider-tinted reverse finishes delivered and publicly qualified without changing artwork or achievements.
+- 2026-12-17: An initial public pass reported an unidentified HTTP503; a diagnostic full repeat passed both profiles. No production workaround or ignored console error was introduced.
 - 2026-12-17: Owner requests provider-coloured metallic backs with distinct accents for all providers.
