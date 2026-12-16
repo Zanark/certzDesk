@@ -12,6 +12,12 @@ the 3D note derived from it. Its shared-tier binding and source remain in the
 pin's optional Artwork source disclosure; no badge image or classification
 changes. This extends the explicit request, rather than silently treating
 the original study-caption screenshot as permission to remove every label.
+Azure's case uses fixed glass, so it has no lid button to open. Respecting
+that existing design fixes the follow-up browser harness, not the app.
+Eleven focused tests and actual local/public phone-dark and desktop-light
+checks pass. Follow-up1c5efb6 passes Pages49891201444: both note types are
+gone, both source explanations remain accessible and saved records stay
+unchanged.
 
 The earlier request made study-artwork labels smaller and dimmer. The new
 screenshot makes the next decision explicit: the owner wants that repeated

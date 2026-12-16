@@ -7,6 +7,12 @@ The source pin no longer emits either artwork-note label, so enhanced trays
 also have neither note. Shared-tier descriptions and official source links
 remain in per-pin Artwork source disclosure. A focused regression covers
 absent shared-reference markup with retained credential code and provenance.
+Eleven renderer tests pass. Follow-up1c5efb6 passes exact Pages49891201444.
+Actual local/public390-dark and1280-light check zero captions/3D notes,
+all193pins,134study/31shared source explanations, both disclosure types
+and unchanged saved records. The private harness initially assumed every
+case had a lid control; Azure deliberately has fixed glass and hides that
+control. Qualification now respects the existing construction.
 
 Initial study-caption delivery: the showcase no longer emits repeated study-fallback captions. Enhanced
 3D pins derive artwork notes from that markup, so study pins no longer

@@ -1,6 +1,6 @@
 certzDesk quiet badge showcase
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/35
 Milestone: Remove repeated study-artwork and shared-reference captions from the badge showcase
 Dependencies: Existing case renderer and per-pin provenance disclosure
@@ -18,12 +18,15 @@ Acceptance criteria:
 - Existing badges and browser-local achievements are preserved.
 
 Completion evidence:
+- Follow-up 1c5efb65654b9a8cca2881fc7133fbd5b3544c78 passes exact Pages 49891201444 and eleven renderer tests.
+- Actual public 390/dark and 1280/light verify zero study/shared captions and 3D notes, all 193 pins, 134 study and 31 shared provenance explanations, functioning source disclosures and byte-identical saved achievements.
 - Ten focused collection-rendering tests pass; exact committed release builds 911 files.
 - Feature 621b46055c1e4ec94913a731bfabcb7b2ffca94a passes Pages 49888041475.
 - Actual public 390/dark and 1280/light checks find zero study captions, 193 pins, 134 intact study provenance disclosures and 31 unchanged shared references.
 - Both actual 3D trays omit study-artwork notes; opening Artwork source still reveals the selected study illustration's explanation and link. Seeded saved achievements remain byte-identical.
 
 Completion log:
+- 2026-12-17: Shared-reference follow-up delivered and publicly verified on Azure's fixed-glass tray as well as the original study pins.
 - 2026-12-17: Owner's follow-up explicitly also rejects Shared reference text; extend this same showcase workstream without removing its inspection provenance.
 - 2026-12-17: Delivered and publicly verified; badge images, names, source classifications and achievement records remain unchanged.
 - 2026-12-17: Owner explicitly requests no STUDY fallback text on the badge showcase, superseding the earlier quiet-caption treatment for this surface only.

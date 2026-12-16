@@ -20,6 +20,8 @@ Completion log:
 - 2026-12-17: Follow-up explicitly includes Shared reference: remove both
   showcase label types and their derived 3D notes, retaining31shared
   provenance descriptions in Artwork source. Eleven renderer tests pass.
+  Follow-up1c5efb6 passes exact Pages49891201444 and actual public phone/
+  desktop checks of both note types, both disclosures and unchanged records.
 - 2026-12-17: Owner supersedes the earlier dim-caption treatment for the
   showcase: remove repeated study-fallback labels entirely from case pins.
   Their 3D counterparts no longer derive a study-artwork note; per-pin
