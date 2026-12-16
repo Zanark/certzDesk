@@ -4,6 +4,25 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-17 - The reverse stops being anonymous silver
+
+The owner wants the back of each badge to belong to its provider too: still
+metal, but tinted with that provider's colours or accents, and different
+across the collection. Replacing the badge images would solve the wrong
+problem. The shared three-dimensional model already makes its own reverse,
+so its brushed alloy now takes a provider-specific primary/accent palette.
+Azure leans blue/cyan, NVIDIA lime/gunmetal, AWS amber and OpenAI emerald;
+Google gets a four-colour alloy rather than another blue reverse.
+
+The important connection was missing in the readers. The library cards and
+cases already knew their canonical display provider, but reader figures did
+not. Passing the existing grouping into reader markup keeps Azure and the
+Google sub-lanes consistent without guessing from an exam code. The same
+renderer still builds the original fronts, rounded bevels and metal hardware.
+No achievement is added and no artwork file is changed.
+
+The candidate still needs actual rendered reverse review before release.
+
 ## 2026-12-17 - One tray instead of five
 
 The owner wants every provider's badges together, behind a toggle that starts

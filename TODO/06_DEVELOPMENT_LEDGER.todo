@@ -17,6 +17,9 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-17: Bind shared provider identity to case, library and reader badge
+  models; add provider-specific brushed-metal reverse and clasp palettes
+  without altering front artwork or achievement data. Qualification pending.
 - 2026-12-17: Add default-on Single view for all provider cases, retaining
   independent Recorded only filtering and original pagination as an opt-out.
   Adaptive grids fit the complete matching pin set inside each case without

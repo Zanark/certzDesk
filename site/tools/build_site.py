@@ -599,7 +599,7 @@ def build(root=ROOT, ref="HEAD"):
             page_entries = [e for e in entries if experience.folder(e) == parent]
             reader_badges = experience.reader_badges(
                 page_entries, artworks,
-                posixpath.relpath(".", posixpath.dirname(routes[path])) + "/")
+                posixpath.relpath(".", posixpath.dirname(routes[path])) + "/", cases.provider_key)
             reader_award = ('<div class="reader-award">' + "".join(
                             f'<div><span class="reader-award-name">{escape(e["name"])}'
                             f' · {escape(e["status"])}</span>{experience.award_control(e)}</div>'

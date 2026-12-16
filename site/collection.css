@@ -217,10 +217,39 @@
 .badge-back::after{--badge-shimmer-delay:-3.2s}
 .badge-inspection[data-paused=true] .badge-face::after,.cabinet-inspecting .cabinet-badge-surface::after,.decorative-paused .cabinet-badge-surface::after,.decorative-paused .badge-face::after{animation-play-state:paused}
 .badge-face-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.badge-back{transform:rotateY(180deg) translateZ(var(--badge-back-depth,5px));background:repeating-linear-gradient(2deg,#ffffff12 0 .6px,#00000008 .6px 1.4px),conic-gradient(from 25deg at 45% 45%,#75838d,#dce4e4 15%,#677581 30%,#c5ced0 48%,#647481 65%,#e7e4d8 80%,#788994);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:#374854;text-shadow:0 1px #ffffffa6,0 -1px #111a;border-radius:4px}
+.badge-spin{--badge-back-tint:#657b8c;--badge-back-accent:#c7dce5;--badge-back-angle:25deg}
+.badge-spin[data-badge-provider="Azure"]{--badge-back-tint:#1679c7;--badge-back-accent:#57d5f5;--badge-back-angle:18deg}
+.badge-spin[data-badge-provider="AWS"]{--badge-back-tint:#a45d16;--badge-back-accent:#ffb347;--badge-back-angle:32deg}
+.badge-spin[data-badge-provider="Google"]{--badge-back-tint:#4285f4;--badge-back-accent:#34a853;--badge-back-angle:45deg;--badge-back-alloy:conic-gradient(from 45deg at 45% 45%,#376cad,#e4edff 12%,#9e4545 26%,#f8ce81 43%,#48866a 62%,#dcf0df 78%,#376cad)}
+.badge-spin[data-badge-provider="Anthropic"]{--badge-back-tint:#b07859;--badge-back-accent:#e9c5a5;--badge-back-angle:8deg}
+.badge-spin[data-badge-provider="Hugging Face"]{--badge-back-tint:#d6a11c;--badge-back-accent:#fbe773;--badge-back-angle:62deg}
+.badge-spin[data-badge-provider="IBM SkillsBuild"]{--badge-back-tint:#285fb3;--badge-back-accent:#9ddaff;--badge-back-angle:0deg}
+.badge-spin[data-badge-provider="Neo4j"]{--badge-back-tint:#168b76;--badge-back-accent:#75c6ed;--badge-back-angle:38deg}
+.badge-spin[data-badge-provider="Redis"]{--badge-back-tint:#b83144;--badge-back-accent:#ff9b72;--badge-back-angle:12deg}
+.badge-spin[data-badge-provider="Cisco"]{--badge-back-tint:#087ba8;--badge-back-accent:#72dce3;--badge-back-angle:90deg}
+.badge-spin[data-badge-provider="OpenAI"]{--badge-back-tint:#18846f;--badge-back-accent:#afe6ce;--badge-back-angle:54deg}
+.badge-spin[data-badge-provider="Linux Foundation / CNCF"]{--badge-back-tint:#3e6ba2;--badge-back-accent:#e3c36a;--badge-back-angle:24deg}
+.badge-spin[data-badge-provider="HashiCorp"]{--badge-back-tint:#6d55a1;--badge-back-accent:#cec1f1;--badge-back-angle:70deg}
+.badge-spin[data-badge-provider="The Open Group"]{--badge-back-tint:#2f6591;--badge-back-accent:#acd5e1;--badge-back-angle:104deg}
+.badge-spin[data-badge-provider="Cloud Security Alliance"]{--badge-back-tint:#306c9b;--badge-back-accent:#85bde7;--badge-back-angle:146deg}
+.badge-spin[data-badge-provider="ISC2"]{--badge-back-tint:#368049;--badge-back-accent:#b8d981;--badge-back-angle:42deg}
+.badge-spin[data-badge-provider="IAPP"]{--badge-back-tint:#775e38;--badge-back-accent:#e2c285;--badge-back-angle:112deg}
+.badge-spin[data-badge-provider="FinOps Foundation"]{--badge-back-tint:#347c94;--badge-back-accent:#e4c66b;--badge-back-angle:78deg}
+.badge-spin[data-badge-provider="Oracle"]{--badge-back-tint:#a93940;--badge-back-accent:#f4a19a;--badge-back-angle:6deg}
+.badge-spin[data-badge-provider="Databricks"]{--badge-back-tint:#bd523c;--badge-back-accent:#ffb18a;--badge-back-angle:154deg}
+.badge-spin[data-badge-provider="Snowflake"]{--badge-back-tint:#3899c0;--badge-back-accent:#c6f4ff;--badge-back-angle:126deg}
+.badge-spin[data-badge-provider="MongoDB"]{--badge-back-tint:#25804e;--badge-back-accent:#a2dc8a;--badge-back-angle:58deg}
+.badge-spin[data-badge-provider="NVIDIA"]{--badge-back-tint:#60991c;--badge-back-accent:#c6ed67;--badge-back-angle:138deg}
+.badge-spin[data-badge-provider="Red Hat"]{--badge-back-tint:#a92d46;--badge-back-accent:#ee8b7b;--badge-back-angle:96deg}
+.badge-spin[data-badge-provider="Confluent"]{--badge-back-tint:#c56e39;--badge-back-accent:#58c4d7;--badge-back-angle:164deg}
+.badge-spin[data-badge-provider="GitHub"]{--badge-back-tint:#53516d;--badge-back-accent:#baa5e3;--badge-back-angle:118deg}
+.badge-spin[data-badge-provider="CompTIA"]{--badge-back-tint:#aa4843;--badge-back-accent:#efb18a;--badge-back-angle:172deg}
+.badge-spin[data-badge-provider="ISACA"]{--badge-back-tint:#24677b;--badge-back-accent:#8ac9d1;--badge-back-angle:84deg}
+.badge-spin[data-badge-provider="Microsoft"]{--badge-back-tint:#087fc5;--badge-back-accent:#7dbb35;--badge-back-angle:132deg;--badge-back-alloy:conic-gradient(from 132deg at 45% 45%,#287aaf,#d9effc 12%,#73a154 28%,#f5da94 45%,#bd7051 63%,#f9ded4 78%,#287aaf)}
+.badge-back{transform:rotateY(180deg) translateZ(var(--badge-back-depth,5px));background:repeating-linear-gradient(var(--badge-back-angle),#ffffff16 0 .6px,#0000000a .6px 1.4px),radial-gradient(ellipse at 30% 20%,#ffffff45,transparent 58%),var(--badge-back-alloy,conic-gradient(from var(--badge-back-angle) at 45% 45%,color-mix(in srgb,var(--badge-back-tint) 62%,#33434c),color-mix(in srgb,var(--badge-back-accent) 32%,#f0f3f2) 15%,color-mix(in srgb,var(--badge-back-tint) 70%,#53616b) 30%,color-mix(in srgb,var(--badge-back-accent) 50%,#dce4e8) 48%,color-mix(in srgb,var(--badge-back-tint) 64%,#46565f) 65%,color-mix(in srgb,var(--badge-back-accent) 24%,#f2eee4) 80%,color-mix(in srgb,var(--badge-back-tint) 60%,#526472)));display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:color-mix(in srgb,var(--badge-back-tint) 24%,#172633);text-shadow:0 1px #ffffffb8,0 -1px #1118;border-radius:4px}
 .badge-engraving{font:700 clamp(.55rem,1.3vw,.78rem)/1.4 system-ui,sans-serif;letter-spacing:.24em;margin-top:24%;max-width:70%}
 .badge-back-code{max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:600 .6rem/1.5 Consolas,monospace;letter-spacing:.08em}
-.badge-clasp{position:absolute;top:31%;left:33%;width:13%;height:13%;border-radius:50%;background:radial-gradient(circle at 36% 30%,#f5edd4 0 10%,#a6a99f 22%,#49535b 39%,#cdd1c5 46%,#68737b 62%,#d1d2bc 72%,#57636b 78%);box-shadow:1px 4px 3px #14212c80,inset 0 1px #fff9}
+.badge-clasp{position:absolute;top:31%;left:33%;width:13%;height:13%;border-radius:50%;background:radial-gradient(circle at 36% 30%,#fff9e8 0 10%,color-mix(in srgb,var(--badge-back-accent) 35%,#a6a99f) 22%,color-mix(in srgb,var(--badge-back-tint) 42%,#49535b) 39%,#e4e6dc 46%,color-mix(in srgb,var(--badge-back-tint) 36%,#68737b) 62%,color-mix(in srgb,var(--badge-back-accent) 40%,#d1d2bc) 72%,#57636b 78%);box-shadow:1px 4px 3px #14212c80,inset 0 1px #fff9}
 .badge-clasp:nth-child(2){left:auto;right:33%}
 .badge-display-shadow{position:absolute;bottom:2%;left:28%;width:44%;height:8%;border-radius:50%;background:#0009;filter:blur(13px);pointer-events:none}
 .badge-inspection-controls{display:flex;flex-direction:column;align-items:center;gap:.45rem}

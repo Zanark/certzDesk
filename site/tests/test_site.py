@@ -287,11 +287,24 @@ class WebsiteTests(unittest.TestCase):
         second = {**first, "id": "separate-award", "name": "Separate credential"}
         artwork = copy.deepcopy(self.artworks)
         artwork["badges"][second["id"]] = artwork["badges"][first["id"]]
-        rendered = site.experience.reader_badges([first, second], artwork, "../../../")
+        rendered = site.experience.reader_badges([first, second], artwork, "../../../", site.cases.provider_key)
         for entry in (first, second):
             self.assertIn(f'data-credential-id="{entry["id"]}"', rendered)
+            self.assertIn(f'data-provider="{site.cases.provider_key(entry)}"', rendered)
             self.assertIn(f'aria-label="Metal study model: {entry["name"]}"', rendered)
         self.assertEqual(rendered.count("data-reader-badge "), 2)
+
+    def test_reader_badges_reuse_case_brand_grouping(self):
+        first = self.entries[0]
+        for lane, issuer, expected in (
+                ("Azure", "Microsoft Applied Skills", "Azure"),
+                ("Google-Career", "Google Career Certificates", "Google"),
+                ("AWS", "AWS", "AWS")):
+            with self.subTest(lane=lane):
+                entry = {**first, "provider": issuer, "roadmap": f"{lane}/sample/README.md"}
+                rendered = site.experience.reader_badges(
+                    [entry], self.artworks, "../../../", site.cases.provider_key)
+                self.assertIn(f'data-provider="{expected}"', rendered)
 
     def test_committed_ref_excludes_dirty_ignored_private_and_unreleased(self):
         self.assertEqual(self.report["commit"], self.commit)

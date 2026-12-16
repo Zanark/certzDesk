@@ -343,6 +343,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpO1D6w",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSMHaE",
       "last_verified_body_sha256": "067e961b73d1b4dc697d24a5a56a035f5c9fc34ddc1975a7f7800b5307b37eb4"
+    },
+    {
+      "id": "certz-38-provider-metal-backs",
+      "path": "TODO/38_PROVIDER_METAL_BADGE_BACKS.todo",
+      "issue_number": 37,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/37",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpPMgbQ",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSMbAo",
+      "last_verified_body_sha256": "d00d5b72ee9e898a1f18408fa4c5d66825e4641c6441ba79eb6a35ae0ad924ea"
     }
   ],
   "last_verified_on": "2026-12-16"

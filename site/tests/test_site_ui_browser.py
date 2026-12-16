@@ -493,6 +493,112 @@ def check_single_view_cases(testcase, browser, base, width, theme, output=None):
         context.close()
 
 
+def check_provider_metal_backs(testcase, browser, base, width, theme, output=None):
+    """Compare actual case, reader and visibility-mounted compact reverse finishes."""
+    context = browser.new_context(viewport={"width": width, "height": 1000},
+                                  color_scheme=theme, reduced_motion="reduce")
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+    sample = """n=>({provider:n.dataset.badgeProvider,
+        background:getComputedStyle(n.querySelector('.badge-back')).backgroundImage,
+        tint:getComputedStyle(n).getPropertyValue('--badge-back-tint').trim(),
+        accent:getComputedStyle(n).getPropertyValue('--badge-back-accent').trim(),
+        label:n.querySelector('.badge-back').getAttribute('aria-label'),
+        source:n.querySelector('.badge-face-art').src,
+        edgeCount:n.querySelectorAll('.badge-edge').length,
+        bevelCount:n.querySelectorAll('.badge-bevel').length,
+        clasps:n.querySelectorAll('.badge-clasp').length,
+        masked:getComputedStyle(n.querySelector('.badge-back')).maskImage!=='none',
+        motion:getComputedStyle(n).animationPlayState,
+        shimmer:getComputedStyle(n.querySelector('.badge-back'),'::after').animationName})"""
+    raw = '{"schema_version":2,"earned":["microsoft-azure-fundamentals"]}'
+    try:
+        page.goto(urljoin(base, "collection.html"))
+        page.wait_for_function("()=>Boolean(window.CertzCollection)")
+        page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+        page.reload()
+        page.wait_for_function("()=>Boolean(window.CertzCollection)")
+        page.locator("[data-cabinet-earned]").uncheck()
+        provider = page.locator("[data-cabinet-provider]")
+        names = provider.locator("option").evaluate_all("ns=>ns.map(n=>n.value)")
+        finishes, captures = {}, []
+        for name in names:
+            provider.select_option(name)
+            lid = page.locator("[data-cabinet-lid]")
+            if lid.is_visible() and page.locator("[data-cabinet-showroom]").evaluate(
+                    "n=>n.classList.contains('cabinet-closed')"):
+                lid.click()
+            pin = page.locator(".cabinet-pin").first
+            source = pin.locator("img").evaluate("n=>n.src")
+            pin.click()
+            spin = page.locator("[data-cabinet-spin]")
+            page.locator(".badge-face-art").evaluate("n=>n.decode()")
+            finish = spin.evaluate(sample)
+            testcase.assertEqual(finish["provider"], name)
+            testcase.assertEqual(finish["source"], source)
+            testcase.assertIn("repeating-linear-gradient", finish["background"])
+            testcase.assertIn("conic-gradient", finish["background"])
+            testcase.assertIn(name, finish["label"])
+            testcase.assertIn("not issuer artwork", finish["label"])
+            testcase.assertEqual((finish["edgeCount"], finish["bevelCount"], finish["clasps"]), (9, 3, 2))
+            testcase.assertTrue(finish["masked"])
+            testcase.assertEqual((finish["motion"], finish["shimmer"]), ("paused", "none"))
+            rotation = page.locator("[data-cabinet-rotation]")
+            rotation.focus()
+            rotation.press("End")
+            if output and (width >= 1000 or name in ("Azure", "Google", "NVIDIA", "Anthropic")):
+                captures.append((name, page.locator("[data-cabinet-lift]").screenshot(animations="disabled")))
+            finishes[name] = finish
+            page.locator("[data-cabinet-return]").click()
+        testcase.assertEqual(len({(v["tint"], v["accent"]) for v in finishes.values()}), len(names))
+        page.goto(base)
+        page.wait_for_function("()=>Boolean(window.CertzCollection)")
+        routes = []
+        for name in names:
+            card = page.locator(f'[data-card][data-provider={json.dumps(name)}]').first
+            card.scroll_into_view_if_needed()
+            page.wait_for_function("n=>Boolean(n.querySelector('.library-badge-spin'))", arg=card.element_handle())
+            compact = card.locator(".library-badge-spin").evaluate(sample)
+            testcase.assertEqual(compact["provider"], name)
+            testcase.assertEqual(compact["background"], finishes[name]["background"])
+            testcase.assertEqual((compact["edgeCount"], compact["bevelCount"], compact["clasps"]), (3, 2, 0))
+            routes.append((name, card.locator(".explore-credential").get_attribute("href")))
+        testcase.assertLess(page.locator(".library-badge-spin").count(), page.locator("[data-card]").count())
+        for name, route in routes:
+            page.goto(urljoin(base, route))
+            page.wait_for_selector(".reader-badge-spin")
+            for figure in page.locator("[data-reader-badge]").all():
+                reader_provider = figure.get_attribute("data-provider")
+                finish = figure.locator(".reader-badge-spin").evaluate(sample)
+                testcase.assertEqual(finish["provider"], reader_provider)
+                testcase.assertEqual(finish["background"], finishes[reader_provider]["background"])
+                testcase.assertEqual((finish["edgeCount"], finish["bevelCount"], finish["clasps"]), (9, 3, 2))
+            testcase.assertIn(name, page.locator("[data-reader-badge]").evaluate_all(
+                "ns=>ns.map(n=>n.dataset.provider)"))
+        testcase.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+        testcase.assertFalse(errors, errors)
+        sheet_name = None
+        if captures:
+            from PIL import Image, ImageDraw
+            images = [(name, Image.open(BytesIO(pixels)).convert("RGB")) for name, pixels in captures]
+            tile_width = max(image.width for _, image in images) + 16
+            tile_height = max(image.height for _, image in images) + 34
+            sheet = Image.new("RGB", (tile_width * 4, tile_height * ((len(images) + 3) // 4)), "#142235")
+            draw = ImageDraw.Draw(sheet)
+            for index, (name, image) in enumerate(images):
+                x, y = index % 4 * tile_width + 8, index // 4 * tile_height
+                draw.text((x, y + 6), name, fill="#edf6ff")
+                sheet.paste(image, (x, y + 26))
+            sheet_name = f"provider-metal-reverses-{width}-{theme}.png"
+            sheet.save(output / sheet_name)
+        return {"width": width, "theme": theme, "providers": finishes,
+                "reader_routes": routes, "records_unchanged": True, "contact_sheet": sheet_name}
+    finally:
+        context.close()
+
+
 def check_nvidia_case(testcase, browser, base, width, theme, motion, output=None):
     """Exercise the removable GPU shroud against a local or actual public build."""
     context = browser.new_context(viewport={"width": width, "height": 900},
@@ -1806,6 +1912,26 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertEqual(errors, [])
                 context.close()
             browser.close()
+
+    def test_provider_tinted_reverses_across_case_library_and_readers(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, _, _, _ = build_ui_preview(self)
+        server = PreviewServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            try:
+                for width, theme in ((390, "light"), (1280, "dark")):
+                    check_provider_metal_backs(
+                        self, browser, f"http://127.0.0.1:{server.server_port}/", width, theme)
+            finally:
+                browser.close()
 
     def test_lifted_badge_front_back_motion_drag_and_unchanged_records(self):
         try:

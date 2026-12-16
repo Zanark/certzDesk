@@ -1,5 +1,24 @@
 # Roadmap review record
 
+## December 17 provider-tinted metal reverses
+
+Every model receives its canonical provider identity through the existing
+shared case-brand grouping. Case inspection, visibility-mounted compact
+library models and reader models use the same renderer and CSS palettes.
+Reader markup now receives that grouping explicitly instead of inferring a
+provider from the exam code. Azure and Google sub-lanes therefore keep the
+same finish as their parent cases.
+
+All 28 existing provider profiles have distinct primary/accent pairs and
+brushing angles; the 26 currently populated providers use them immediately.
+Google and Microsoft have four-colour alloy gradients. These are illustrative
+display finishes, not issuer artwork or claims about a physical award.
+Metal grain, specular bands, clasp hardware, original fronts and bevels remain.
+No new assets, animation loops or achievement-storage writes are introduced.
+
+Qualification is pending the exact committed candidate and actual rendered
+phone/desktop reverse review.
+
 ## December 17 single-view provider cases
 
 Single view is checked by default for all provider cases. It lays out the

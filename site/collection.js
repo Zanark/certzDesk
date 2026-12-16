@@ -396,7 +396,8 @@
       find("auto").setAttribute("aria-pressed", "true");
     }
     function liftBadge(slot) {
-      renderMetalBadge(spin, slot.querySelector(".pin-art"), slot.dataset.pinDirectory.split("/").pop());
+      renderMetalBadge(spin, slot.querySelector(".pin-art"), slot.dataset.pinDirectory.split("/").pop(),
+        currentBox().dataset.caseProvider);
       find("inspection-name").textContent = slot.querySelector(".pin-code").textContent;
       delete inspection.dataset.manual;
       inspection.dataset.paused = String(motion.matches);
@@ -744,8 +745,9 @@
     draw();
     paintCamera();
   }
-  function renderMetalBadge(spin, art, identifier) {
+  function renderMetalBadge(spin, art, identifier, provider) {
     spin.replaceChildren();
+    spin.dataset.badgeProvider = provider;
     spin.style.setProperty("--badge-mask", art ? "url(" + JSON.stringify(art.src) + ")" : "none");
     const compact = spin.classList.contains("library-badge-spin");
     const halfDepth = compact ? 2 : 4;
@@ -767,7 +769,7 @@
     front.className = "badge-face badge-front";
     back.className = "badge-face badge-back";
     back.setAttribute("role", "img");
-    back.setAttribute("aria-label", "Illustrative brushed-metal reverse, not issuer artwork");
+    back.setAttribute("aria-label", "Illustrative " + provider + "-tinted brushed-metal reverse, not issuer artwork");
     if (art) {
       const image = art.cloneNode();
       image.className = "badge-face-art";
@@ -858,7 +860,7 @@
       attachSpinMomentum(button, spin, visible => {
         if (visible === spin.isConnected) return;
         if (visible) {
-          renderMetalBadge(spin, art, card.dataset.code);
+          renderMetalBadge(spin, art, card.dataset.code, card.dataset.provider);
           spin.querySelector("img").classList.add("credential-sticker");
           art.replaceWith(spin);
         } else {
@@ -875,7 +877,7 @@
       if (!art) return;
       const spin = doc.createElement("div");
       spin.className = "badge-spin reader-badge-spin";
-      renderMetalBadge(spin, art, figure.dataset.badgeCode);
+      renderMetalBadge(spin, art, figure.dataset.badgeCode, figure.dataset.provider);
       stage.querySelectorAll(".artwork-fallback-label,.artwork-reference-label").forEach(
         label => figure.querySelector("figcaption").append(label));
       const button = doc.createElement("button");
