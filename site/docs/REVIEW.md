@@ -1,5 +1,40 @@
 # Roadmap review record
 
+## December 16 missing Claude credentials and bounded Credly coverage
+
+Five professional partner examinations now have independent credential IDs,
+overview/roadmap/source trios and explicitly original STUDY artwork. Official
+exam guides, not FREE registration-container labels, establish paid fees and
+distinct blueprints. Developer Professional uses its November guide rather
+than inheriting a different exam's syllabus. Partner access, maintenance and
+conflicting source policies remain visible.
+
+The committed 989df45 candidate builds 893 files: 193 live entries, 46 FREE
+and six excluded research records. All 199 source flows are current; exact-ID
+artwork validation selects 173 assets. Existing historical artwork bindings
+are unchanged. The new actual Edge regression exercises all 15 reader routes
+at 320/light and 1280/dark, five separate paid cards, exclusion from FREE,
+decodable labelled study art and unchanged disposable achievement records.
+It initially caught missing local partner eligibility in the Architect
+Foundations roadmap; that introduction was corrected before release.
+
+The complete 91-case local run records 90 passes and one failure: two
+ERR_CONNECTION_REFUSED console messages during the existing desktop/dark
+exploration test. That exact test passes unchanged in an isolated 32.602-second
+rerun. The earlier failure remains evidence; this is not a claimed causal
+repair or a claim that the first complete run passed. No assertion, timeout,
+motion control or product behavior was weakened.
+
+One contact sheet of all five original designs and desktop/mobile readers,
+plus full-size mobile and desktop captures, was directly inspected. These are
+agent implementation/visual checks, not owner aesthetic acceptance, executed
+exam/lab work or demonstrated human learning.
+
+The [coverage record](COVERAGE.md#credly-coverage-follow-up) separates retained
+template/source-link counts from reviewed credentials. Unreviewed mixed awards
+and 69 permission-blocked child collections prevent an exhaustive claim.
+This closes five concrete credential gaps, not the overall coverage workstream.
+
 ## December 15 persistent metallic reader badge
 
 The owner's Claude101 screenshot identified unused left-side space and asked

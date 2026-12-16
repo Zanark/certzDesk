@@ -42,6 +42,16 @@ Credly permission stop. No new automated Credly requests were made. Other
 captured candidates still need their own identity, availability and teaching
 review; raw research remains private and the coverage workstream stays open.
 
+Opening each new roadmap directly caught a small but important short-memory
+failure: Architect Foundations repeated the fee but not partner eligibility.
+The introduction now carries both. The five designs and actual desktop/mobile
+readers were inspected together rather than judging filenames alone.
+
+The complete local run retained one failure among 91 cases: two refused
+loopback resources during an existing desktop/dark exploration check. That
+same check passed unchanged when rerun alone. There is no established cause
+or claimed product repair, and the original failure remains in the evidence.
+
 ## 2026-12-15 - Keep the goal beside the lesson
 
 The owner circled the empty left side of the Claude101 reader. The badge
