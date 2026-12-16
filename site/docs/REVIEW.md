@@ -36,6 +36,14 @@ check was likewise updated to inspect its retained element handle after
 the new lifecycle correctly removed an offscreen model. Local qualification
 and agent pixel review are not public delivery or owner aesthetic acceptance.
 
+The first frozen feature passes 20 Node checks, 22 committed site contracts,
+the real built-app/CSP/decode/demo-storage check and an 893-file build.
+Exact Pages run 49868116487 succeeds for b106bdf. Its first public browser
+qualification exposed a harness issue: a newly added string-expression wait
+used dynamic evaluation while polling, blocked by the site's strict CSP.
+Explicit function predicates replace those waits; no unsafe-eval permission
+or production-code workaround was added. Public requalification follows.
+
 ## December 16 tactile bevels and minimal front-page models
 
 The owner requested a bulging, touchable-looking bevel without changing

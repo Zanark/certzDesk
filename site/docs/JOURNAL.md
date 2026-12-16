@@ -31,6 +31,12 @@ the badge out of view: its model had correctly disappeared. The test now
 checks the retained handle and brings the badge back before expecting a
 running animation. No record is earned by any of these interactions.
 
+The first feature passed its committed build and reached Pages successfully.
+The live browser then caught something the local preview had not: one new
+test wait asked the browser to evaluate a string while polling. The public
+site correctly blocks that under its content policy. The harness now passes
+functions instead; weakening the site's policy was neither needed nor done.
+
 ## 2026-12-16 - A graphics card with something different under its cover
 
 The owner wanted the NVIDIA case to look like RTX 4050 hardware, then slide

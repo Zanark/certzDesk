@@ -239,8 +239,8 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
     evidence = {"width": width, "theme": theme}
     try:
         page.goto(urljoin(base, "index.html"))
-        page.wait_for_function("window.CertzCollection")
-        page.wait_for_function("document.querySelectorAll('.library-badge-spin').length<=16")
+        page.wait_for_function("()=>Boolean(window.CertzCollection)")
+        page.wait_for_function("()=>document.querySelectorAll('.library-badge-spin').length<=16")
         evidence["initial_models"] = page.locator(".library-badge-spin").count()
         testcase.assertGreater(page.locator("[data-card]").count(), 100)
         testcase.assertLessEqual(evidence["initial_models"], 16)
@@ -349,7 +349,7 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
         testcase.assertEqual(first_spin.evaluate("n=>n.getAnimations()[0].playbackRate"), 1)
         page.locator('input[name="q"]').fill("no-credential-matches-this-query")
-        page.wait_for_function("!document.querySelector('.library-badge-spin')")
+        page.wait_for_function("()=>!document.querySelector('.library-badge-spin')")
         testcase.assertEqual(page.locator("[data-card]:visible").count(), 0)
         page.locator('input[name="q"]').fill("")
         first_button.scroll_into_view_if_needed()
@@ -416,7 +416,7 @@ def check_nvidia_case(testcase, browser, base, width, theme, motion, output=None
     page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
     try:
         page.goto(urljoin(base, "collection.html"))
-        page.wait_for_function("window.CertzCollection")
+        page.wait_for_function("()=>Boolean(window.CertzCollection)")
         key = "certzdesk.collection.v2"
         original = page.evaluate("key=>localStorage.getItem(key)", key)
         provider = page.locator("[data-cabinet-provider]")
