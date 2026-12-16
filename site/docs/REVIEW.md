@@ -27,7 +27,19 @@ credential's active/retired status. The previous SVG is retained unchanged
 for historical evidence but is no longer selected. Existing achievements,
 fresh AZ-900/AI-901 defaults, pricing and learning content are untouched.
 
-Local and live qualification results are recorded below after execution.
+Eighteen badge, twenty-two site and four layout checks pass. The actual built
+app decodes 193 cards/aligned pins, 134 study fallbacks, 31 shared references
+and 19 provider marks. The committed release builds 911 files.
+
+Feature77193df passes exact Pages run49878018134. All70 checked public files
+match7,333,322bytes, including all nineteen new PNGs and their38 overview/
+roadmap readers. Actual public Edge390/dark and1280/light checks every one
+of the nineteen identities in library, full reader and collection, native
+decode, correct disclosure and unchanged storage/defaults. Separate320/light,
+800/dark and1280/dark library profiles preserve viewport-bounded residency,
+filter/remount, click/keyboard spin and decay, motion controls, reader/
+inspection geometry and protected records. Agent visual review of actual
+interface contact sheets is not owner aesthetic acceptance.
 
 ## December 16 front-page rendering and removable NVIDIA shroud
 

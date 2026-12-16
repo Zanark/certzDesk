@@ -4,6 +4,32 @@ Real/supplied references, official shared tier illustrations and explicitly requ
 original study fallbacks never prove earning or issuer verification. Company logos
 remain separate; no substitute company marks are invented.
 
+## December 17 unique Applied Skills selection
+
+All nineteen Microsoft Applied Skills now use distinct blue-enamel, silver-bezel
+PNG study shields with topic-specific icons and short titles. They are original
+illustrations, not official Microsoft badge artwork, certification tiers or
+proof of earning. There are no professional certification stars.
+
+The current 193 live entries contain 59 issuer/supplied/shared references and
+134 labelled study illustrations. The full 199-ID registry includes six
+excluded research illustrations: 140 study PNGs in total. There are 191 selected
+assets including the 19 unchanged provider marks.
+
+Each replacement preserves its exact ID, individual official credential link,
+native crop, generated-sheet hash and historical shared-reference record.
+The old Microsoft Learn Applied Skills SVG remains unchanged as historical
+evidence but is no longer selected. The new artwork disposition is unresolved
+because these are not issuer images; credential active/retired status and
+earned records are independent and unchanged.
+
+All nineteen transparent crops were reviewed on light/dark backgrounds,
+retaining white interiors and silver bezels. Actual public phone/dark and
+desktop/light checks cover every badge in library, reader and collection;
+three further library profiles preserve bounded residency, motion and records.
+Feature77193df passes exact Pages49878018134 and70 matching public files.
+The following dated sections describe their historical source cutoffs.
+
 ## December 16 credential-coverage follow-up
 
 ### Later artwork replacement
@@ -25,7 +51,7 @@ totaling 44,752,471 bytes were removed after individual-image verification.
 The earlier enamel derivatives below describe the preceding source cutoff,
 not the currently selected study artwork.
 
-The current catalogue has **193 live entries: 78 issuer/supplied or explicitly
+At that cutoff the catalogue had **193 live entries: 78 issuer/supplied or explicitly
 shared references and 115 labelled STUDY fallbacks**. The complete registry
 retains 199 exact IDs, including six excluded research records. There are 173
 selected assets, including 19 company marks.
@@ -115,7 +141,7 @@ silently lose the unresolved study fallbacks. Live fallback pins/cards have visi
 Exact named issuer images and supplied references remain separate from those shared tiers.
 Applied Skills pins visibly retain each distinctive credential name, removing only
 the common `Microsoft Applied Skills:` prefix. Names wrap without truncation;
-the shared-reference disclosure remains separate. Other pin exam-code captions,
+study/reference disclosure remains separate from the name. Other pin exam-code captions,
 stable IDs, full inspector titles and source links are unchanged.
 For an immutable freeze, select every non-null `asset` from both `badges` and
 `providers`, including unresolved study fallbacks and the six excluded research

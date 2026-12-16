@@ -25,14 +25,20 @@ light surfaces. The unusually tall DevOps original keeps its own shape.
 These are clearly disclosed original study illustrations, not newly found
 official Microsoft artwork. Each replacement keeps the old shared reference
 and its evidence in provenance. Nothing here awards a skill, changes a
-retired credential or rewrites someone's saved achievements. Qualification
-and publication evidence follows only after those steps actually succeed.
+retired credential or rewrites someone's saved achievements.
 
 The historical layout check caught an assumption that issuer-reference
 selections could never change. Its narrow Applied Skills exception now
 requires the exact old shared record in replacement provenance, while other
 issuer selections remain protected. The focused artwork checks and actual
 built app already pass; that failure was not hidden as an artwork success.
+
+The corrected release77193df then passed its exact Pages run49878018134.
+All nineteen designs were checked in the actual public library, reader and
+collection on phone/dark and desktop/light; seventy public files matched the
+committed build. Three more library profiles retained the recent performance
+boundaries, spin behaviour and unchanged achievement records. The repeated
+star is gone without turning a new illustration into an official award.
 
 ## 2026-12-16 - Stop building the badges nobody can see
 
