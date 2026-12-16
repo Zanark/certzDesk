@@ -32,6 +32,9 @@ EXPERIENCE_SPEC.loader.exec_module(experience)
 CASE_SPEC = importlib.util.spec_from_file_location("badge_cases", ROOT / "site" / "tools" / "badge_cases.py")
 cases = importlib.util.module_from_spec(CASE_SPEC)
 CASE_SPEC.loader.exec_module(cases)
+ARTWORK_SPEC = importlib.util.spec_from_file_location("badge_artwork", ROOT / "site" / "tools" / "prepare_badges.py")
+artwork = importlib.util.module_from_spec(ARTWORK_SPEC)
+ARTWORK_SPEC.loader.exec_module(artwork)
 PUBLIC_DOCS = (
     "README.md", "certz/catalogue/README.md", "certz/ARCHITECT_PATH.md", "certz/Azure/00_START_HERE.md",
     "certz/Azure/REVISION_SYSTEM.md", "certz/FreeLearning/GAPS.md",
@@ -403,11 +406,8 @@ def load_artwork(snapshot, entries):
         if not re.fullmatch(r"site/badges/[a-z0-9-]+\.(?:svg|png|webp)", asset):
             raise ValueError(f"Unsafe badge artwork asset: {asset}")
         details = provenance.get("assets", {}).get(asset, {})
-        if fallback and (details.get("kind") != "study-fallback"
-                         or not asset.endswith("-marker.svg")
-                         or details.get("original_design", {}).get("revision") != "enamel-v1"
-                         or details.get("source_sha256") != details.get("sha256")):
-            raise ValueError(f"Fallback must be an unchanged original study design: {folder}")
+        if fallback:
+            artwork.validate_study_design(asset, details)
         if (not details.get("permission_basis")
                 or folder not in details.get("provider_names" if provider else "credential_ids", [])):
             raise ValueError(f"Missing exact-identity reuse scope: {folder}")

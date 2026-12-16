@@ -27,7 +27,14 @@ generation images were removed. Final native-resolution, losslessly optimized
 PNGs occupy about 33.6 MiB; the cleanup released about 42.7 MiB. Source hashes
 and a compact reviewed contact sheet remain, rather than duplicate atlases.
 Six research records stay excluded and no achievement is awarded by the images.
-Committed-candidate browser qualification and publication are the next gates.
+
+The first committed rehearsal exposed another boundary: the source artwork
+checker accepted the new provenance, but the website builder still duplicated
+the old SVG-only rule. Both now call the same study-design validator, so a
+valid image cannot pass maintenance checks and then be rejected by publication.
+One initial browser alpha comparison also failed; an unchanged isolated
+diagnostic rendered identical contours. That observation does not establish
+its cause. Full corrected-candidate qualification and publication remain gates.
 
 ## 2026-12-16 - A picture search had hidden a catalogue gap
 
