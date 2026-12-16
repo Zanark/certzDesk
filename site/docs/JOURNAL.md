@@ -37,7 +37,11 @@ diagnostic rendered identical contours. That observation does not establish
 its cause. The corrected committed candidate passed all 92 tests. Separate
 desktop and phone checks followed every case tray and put an actual new PNG
 through front/back inspection, motion and the persistent roadmap display.
-The imagery is ready for publication; human aesthetic acceptance is unrecorded.
+The imagery then reached the actual website through the approved publication
+clone. The exact Pages run succeeded, and public PNG bytes, case trays,
+inspection and persistent readers matched the qualified release. The image
+request is delivered; human aesthetic acceptance is unrecorded. The unfinished
+Credly inventory and official-artwork holds were not silently closed with it.
 
 ## 2026-12-16 - A picture search had hidden a catalogue gap
 

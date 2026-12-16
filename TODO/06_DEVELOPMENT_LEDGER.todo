@@ -26,7 +26,10 @@ Completion log:
   after final PNG verification. Shared source/publication provenance guard
   corrects an initial SVG-only build rejection. Corrected0ecc7b3 passes all92
   tests; actual new PNG cards/all193trays, model front/back/motion/shimmer,
-  reduced motion and sticky readers pass. Public release remains pending.
+  reduced motion and sticky readers pass. Releasedd770bc1 passes exact
+  Pages49814749548; actual public125files/36,686,991bytes match and browser
+  checks repeat successfully. This closes only finite raster workstream25,
+  not official-artwork acquisition or worldwide credential coverage.
 - 2026-12-16: Credly credential audit separates inventory gaps from artwork.
   Offline17-file comparison:6773unique templates, not certifications.
   Added five distinct paid, partner-only professional Claude routes from

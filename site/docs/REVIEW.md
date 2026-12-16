@@ -34,7 +34,13 @@ page/runtime files match 36,686,991 built bytes. No observed page/console errors
 or external requests. All 121 crop designs and a six-panel actual interface
 contact sheet were directly inspected; refreshed showcase captures are actual
 catalogue previews, not owner achievements or human aesthetic acceptance.
-Public deployment verification remains a separate release gate.
+Feature **d770bc1fe472836fdd84dc0e80cde469aad3ac54** passes exact Pages
+**49814749548**. Actual public Edge repeats the two viewport/theme cases,
+all 193 case-tray identities, generated metallic inspection and persistent
+reader checks with unchanged stored records and no observed errors/external
+requests. All 125 selected public files match the same 36,686,991 built bytes.
+This closes original-study-image replacement, not official artwork acquisition
+or exhaustive Credly coverage.
 
 ## December 16 missing Claude credentials and bounded Credly coverage
 
