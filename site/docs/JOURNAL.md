@@ -28,6 +28,12 @@ still expected an empty showcase and was reconciled with the already-live
 AZ-900/AI-901 starting pair. Neither was a new production defect.
 Local qualification is not publication or the owner's visual approval.
 
+The frozen feature `00d7b9a` subsequently passed the committed site/app
+checks and exact Pages run `49858618436`. Fresh public phone, tablet and
+desktop profiles repeated the raised geometry, minimal construction and
+interaction/record checks. Twenty-one public files matched 2,351,200 bytes.
+The original badge images did not change.
+
 ## 2026-12-16 - Let the badge speak, and let the reader play
 
 The next screenshots were about attention, not another artwork replacement.

@@ -27,7 +27,12 @@ rather than testing class names alone. Actual desktop/phone library and
 inspection captures and phone case pixels were visually reviewed. This is
 agent qualification, not owner aesthetic acceptance. An old shimmer fixture
 was updated to expect the already-published two-record starting display.
-Committed/public qualification remains a separate gate.
+The frozen `00d7b9a57841a66103e82472dab379c78593d5ce` candidate also
+passes 22 site checks, the actual built-app/CSP/demo-state check and its
+893-file build. Exact Pages `49858618436` succeeds. Actual public
+320/light, 800/dark and 1280/dark profiles repeat the complete geometry/
+interaction/record helper; 21 runtime/reader files match 2,351,200 bytes.
+No selected badge images or provenance bytes changed.
 
 ## December 16 quiet library, click momentum and earned starting set
 

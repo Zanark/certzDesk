@@ -37,7 +37,7 @@ Tasks:
 - 29_QUIET_FALLBACK_LABELS.todo: quiet spaced captions, correctly sized AWS art, large right-side totals and optional library help.
 - 30_BADGE_CLICK_MOMENTUM.todo: cumulative click/keyboard spin speed with smooth decay and motion safeguards.
 - 31_AZURE_SHIELDS_AND_EARNED_BASELINE.todo: supplied tier/shield theme and only AZ-900/AI-901 in the fresh earned baseline; new Applied Skills generation currently blocked.
-- 32_TACTILE_BADGE_BEVELS.todo: image-preserving raised bevels, convex lighting and minimal front-page models.
+- 32_TACTILE_BADGE_BEVELS.todo: completed image-preserving raised bevels, convex lighting and minimal front-page models.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
@@ -53,6 +53,10 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-16: Workstream32 complete as00d7b9a through Pages49858618436.
+  Actual public320/light,800/dark,1280/dark verifies raised/tapered full
+  and minimal models, motion, navigation and protected achievement records;
+  21runtime/reader files match2,351,200bytes, with no image replacements.
 - 2026-12-16: Workstreams29/30 complete as86b9a20 through successful
   Pages49851146587. Actual public320/light,800/dark,1280/dark verifies quiet
   hierarchy, help/tour, cumulative spin/decay, motion gates and protected
