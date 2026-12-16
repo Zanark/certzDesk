@@ -62,14 +62,14 @@ trademark clearance. The temporary reviewer was stopped after this logo step.
 
 ## Realistic study artwork
 
-All 121 selected study/research illustrations are now individually generated
-photorealistic PNGs: 115 live study badges and six excluded research entries.
-They retain reference-shaped outlines, printed layout, palette and typography,
+All 140 selected study/research illustrations are individually generated
+PNG collectibles: 134 live study badges and six excluded research entries.
+The existing provider adaptations retain reference-shaped outlines, printed layout, palette and typography,
 with restrained metal edges rather than invented topic sculptures. They are original AI-generated
 collectibles, not official issuer badge images or proof of earning.
 
-The registry retains unresolved issuer dispositions and all existing genuine,
-supplied and shared references. Provenance binds each PNG to its generated
+The registry retains unresolved issuer dispositions and existing genuine,
+supplied and remaining shared references. Provenance binds each PNG to its generated
 sheet hash, complete silhouette crop and previous historical artwork record.
 Connected silhouettes avoid clipping or neighboring fragments when generated
 grid spacing drifts. No SVG study fallback is selected; historical sources
@@ -77,12 +77,23 @@ remain available for provenance. PNGs preserve native resolution and use
 lossless optimization. Reviewed generation intermediates are removed after
 the individual images and their hashes are verified.
 
-Reference quality is explicit in each asset's `style_review`: a credential
+Reference quality for provider adaptations is explicit in each asset's `style_review`: a credential
 sample, a related programme, a course cover and a company-brand adaptation
 are not equivalent evidence. OpenAI follows the supplied blue/violet orbital
 family; AWS follows the supplied white/dark hexagon family. Where no exact
 badge reference is available, the illustration remains a labelled adaptation,
 not a claim to match official issuer artwork.
+
+All nineteen Microsoft Applied Skills now have individual blue-enamel,
+silver-bezel study shields with unique topic icons and short names. These are
+original illustrations, not official Microsoft badge designs or professional
+certification tiers; they have no certification stars. Full credential names
+remain in the library, readers and collection. Transparent silhouettes retain
+white interior details and the complete metal edge. Their individual
+`applied_skills_design_review` records explain the icon/topic mapping.
+The earlier shared Microsoft Learn SVG and its provenance remain historical
+evidence, but that shared image is no longer selected for any Applied Skill.
+Credential status, learning content, prices and earned records are unchanged.
 
 ## Metallic badge reflections
 

@@ -976,39 +976,6 @@
       "shared_tier_reference": true,
       "reviewed_on": "2026-12-13"
     },
-    "site/badges/microsoft-applied-skills-learn.svg": {
-      "kind": "issuer-art",
-      "credential_ids": [
-        "microsoft-applied-skills-build-a-generative-ai-chat-app",
-        "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
-        "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
-        "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
-        "microsoft-applied-skills-create-an-ai-agent",
-        "microsoft-applied-skills-deploy-and-configure-azure-monitor",
-        "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
-        "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
-        "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
-        "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
-        "microsoft-applied-skills-get-started-with-azure-management-tasks",
-        "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
-        "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
-        "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
-        "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
-        "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
-        "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
-        "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
-        "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
-      ],
-      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
-      "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
-      "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
-      "bytes": 2591,
-      "owner": "Microsoft; copyright and trademarks retained",
-      "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
-      "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
-      "shared_tier_reference": true,
-      "reviewed_on": "2026-12-13"
-    },
     "site/badges/source-parent-github-actions.svg": {
       "kind": "issuer-art",
       "source_url": "https://learn.microsoft.com/en-us/media/learn/certification/badges/github-actions.svg",
@@ -27984,6 +27951,1982 @@
           "sha256": "46342398dbbf89ee02783eb98281abbe0eae7048121ca4a9165d257dfeac0972"
         }
       }
+    },
+    "site/badges/azure-applied-cloud-guard-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-cloud-guard-study.png",
+      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+      "sha256": "19f98908c22620e44ac1157229d4357392a9f9a0c0f9302a99ef9fb3d2d37c8e",
+      "bytes": 212213,
+      "dimensions": [
+        373,
+        436
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-1",
+        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          0,
+          0
+        ],
+        "crop_box": [
+          98,
+          59,
+          467,
+          491
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Get started with cloud security and monitoring tasks; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Cloud Guard",
+        "distinctive_icon": "cloud, shield and monitoring pulse",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-foundry-chat-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-build-a-generative-ai-chat-app"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-foundry-chat-study.png",
+      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+      "sha256": "74d784aaee4b47beded55c9aede6f96133cff661a143df0e5832d37231a2c54c",
+      "bytes": 209269,
+      "dimensions": [
+        375,
+        436
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-1",
+        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          1,
+          0
+        ],
+        "crop_box": [
+          582,
+          59,
+          953,
+          491
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Develop a Generative AI Chat App Using the Microsoft Foundry SDK; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-a-generative-ai-chat-app/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Foundry Chat",
+        "distinctive_icon": "overlapping conversation bubbles and AI sparkle",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-container-apps-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-container-apps-study.png",
+      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+      "sha256": "34d6062dd750d732076518f9c8bb2ae48a5b32b9dd22d9088f1565a9a5f0b282",
+      "bytes": 224168,
+      "dimensions": [
+        373,
+        436
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-1",
+        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          2,
+          0
+        ],
+        "crop_box": [
+          1070,
+          59,
+          1439,
+          491
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Deploy cloud-native apps using Azure Container Apps; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-cloud-native-apps-using-azure-container-apps/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Container Apps",
+        "distinctive_icon": "three connected software cubes",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-secure-ai-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-secure-ai-solutions-in-the-cloud"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-ai-study.png",
+      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+      "sha256": "77340157294d185553e835e9c57e8d51487b3d676e6ba97e7d2c77a1c0db6501",
+      "bytes": 210438,
+      "dimensions": [
+        373,
+        438
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-1",
+        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          0,
+          1
+        ],
+        "crop_box": [
+          98,
+          535,
+          467,
+          969
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Secure AI solutions in the cloud; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-ai-solutions-in-the-cloud/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Secure AI",
+        "distinctive_icon": "shield containing a locked microchip",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-ai-search-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-ai-search-study.png",
+      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+      "sha256": "7fa5020649be037369d5165c03c18cf7b3b745f8836f8460926673df83d494ac",
+      "bytes": 205309,
+      "dimensions": [
+        375,
+        438
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-1",
+        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          1,
+          1
+        ],
+        "crop_box": [
+          582,
+          535,
+          953,
+          969
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Implement knowledge mining with Azure AI Search; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-knowledge-mining-with-azure-ai-search/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "AI Search",
+        "distinctive_icon": "magnifier over indexed documents",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-postgres-ai-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-postgres-ai-study.png",
+      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+      "sha256": "5bbf6e56a3a37954229a767923556389877a2966796838b1bd6cf9d0607d4e72",
+      "bytes": 214141,
+      "dimensions": [
+        373,
+        439
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-1",
+        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          2,
+          1
+        ],
+        "crop_box": [
+          1070,
+          535,
+          1439,
+          970
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Build AI-powered solutions by using Microsoft Azure Database for PostgreSQL; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Postgres AI",
+        "distinctive_icon": "elephant, database and AI circuitry",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-azure-ops-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-get-started-with-azure-management-tasks"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-azure-ops-study.png",
+      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+      "sha256": "c49139ff7b8578f357a2dc8078f7f06a85b47a3881fe50248656697b86e0708e",
+      "bytes": 185657,
+      "dimensions": [
+        390,
+        437
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-2",
+        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          0,
+          0
+        ],
+        "crop_box": [
+          86,
+          47,
+          472,
+          480
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Get started with Azure management tasks; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-azure-management-tasks/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Azure Ops",
+        "distinctive_icon": "cloud, adjustment sliders and spanner",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-mcp-tools-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-mcp-tools-study.png",
+      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+      "sha256": "ec5a06e2e0dd841bd321933198a109f2cfeffd834dca54a6247974e6e23aea81",
+      "bytes": 186729,
+      "dimensions": [
+        386,
+        438
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-2",
+        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          1,
+          0
+        ],
+        "crop_box": [
+          577,
+          47,
+          959,
+          481
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Integrate model context protocol tools with agents in Microsoft Foundry; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "MCP Tools",
+        "distinctive_icon": "hexagonal hub with three plugs",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-defender-controls-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-defender-controls-study.png",
+      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+      "sha256": "5a8c1cabf9f64dd93db9ea0107ee7513db51a9ea87262ec5af1f0a0b86ed7f14",
+      "bytes": 196129,
+      "dimensions": [
+        391,
+        438
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-2",
+        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          2,
+          0
+        ],
+        "crop_box": [
+          1062,
+          47,
+          1449,
+          481
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Defender Controls",
+        "distinctive_icon": "shield and compliance checklist",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-secure-network-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-network-study.png",
+      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+      "sha256": "4f2a30b66fe12fce3b90c1bd7f4f52ad6c1bb4f5e53a4d64daa8d8f0469fc731",
+      "bytes": 199324,
+      "dimensions": [
+        393,
+        441
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-2",
+        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          0,
+          1
+        ],
+        "crop_box": [
+          85,
+          534,
+          474,
+          971
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Configure secure access to your workloads using Azure networking; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-secure-workloads-use-azure-virtual-networking/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Secure Network",
+        "distinctive_icon": "network triangle and padlock",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-postgres-migrate-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-postgres-migrate-study.png",
+      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+      "sha256": "0d60455ef3bd5314a2d2510b280589fc66fe9bbba65c153c536d49b81e9ab944",
+      "bytes": 210060,
+      "dimensions": [
+        387,
+        441
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-2",
+        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          1,
+          1
+        ],
+        "crop_box": [
+          577,
+          534,
+          960,
+          971
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Configure and migrate to Azure Database for PostgreSQL; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-and-migrate-to-azure-database-for-postgresql/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Postgres Migrate",
+        "distinctive_icon": "elephant and two databases linked by migration arrow",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-agent-tools-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-develop-an-agent-with-integrated-tools"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-agent-tools-study.png",
+      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+      "sha256": "eabee3869bef87a4a30772efa84c98fd8020d0aa766be25e0305835e8478dc9d",
+      "bytes": 194892,
+      "dimensions": [
+        391,
+        442
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-2",
+        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          2,
+          1
+        ],
+        "crop_box": [
+          1062,
+          534,
+          1449,
+          972
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Develop an agent with integrated tools; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-an-agent-with-integrated-tools/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Agent Tools",
+        "distinctive_icon": "robot with spanner and plug",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-create-agent-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-create-an-ai-agent"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-create-agent-study.png",
+      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+      "sha256": "53da01970fc94f781c5fbeb5dada6fe7998a2f437393c5182a2c17a8a442b014",
+      "bytes": 186191,
+      "dimensions": [
+        380,
+        444
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-3",
+        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          0,
+          0
+        ],
+        "crop_box": [
+          83,
+          52,
+          459,
+          492
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Create an AI agent; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/create-an-ai-agent/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Create Agent",
+        "distinctive_icon": "robot head with large creation plus",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-secure-storage-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-storage-study.png",
+      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+      "sha256": "c1f4b26ba4e4b3e5f51fd773860cf00d88b1130044a7d86893100a59e1b4a1ea",
+      "bytes": 198319,
+      "dimensions": [
+        396,
+        447
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-3",
+        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          1,
+          0
+        ],
+        "crop_box": [
+          572,
+          51,
+          964,
+          494
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Secure storage for Azure Files and Azure Blob Storage; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-storage-azure-files-azure-blob-storage/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Secure Storage",
+        "distinctive_icon": "folder, database and padlock",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-azure-monitor-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-deploy-and-configure-azure-monitor"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-azure-monitor-study.png",
+      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+      "sha256": "1d67b7725a80cb9c0ccc46521f55c41f1313955b62dbae006a032f8b722350d7",
+      "bytes": 188845,
+      "dimensions": [
+        382,
+        445
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-3",
+        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          2,
+          0
+        ],
+        "crop_box": [
+          1076,
+          51,
+          1454,
+          492
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Deploy and configure Azure Monitor; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-and-configure-azure-monitor/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Azure Monitor",
+        "distinctive_icon": "telemetry display and alert bell",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-sql-migrate-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-sql-migrate-study.png",
+      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+      "sha256": "9af2df998563ca4a5d903c2001f176d903b5777c1208c0bf23c30750c0388253",
+      "bytes": 190859,
+      "dimensions": [
+        380,
+        442
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-3",
+        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          0,
+          1
+        ],
+        "crop_box": [
+          82,
+          533,
+          458,
+          971
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Migrate SQL Server workloads to Azure SQL Database; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/migrate-sql-workloads-azure-sql-database/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "SQL Migrate",
+        "distinctive_icon": "two databases, migration arrow and destination cog",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-sql-apps-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-sql-apps-study.png",
+      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+      "sha256": "7b6082a28e9edb415d52525ac220aa3c39720c40bfd2baa213a932fef2e1f18c",
+      "bytes": 187482,
+      "dimensions": [
+        393,
+        443
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-3",
+        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          1,
+          1
+        ],
+        "crop_box": [
+          573,
+          532,
+          962,
+          971
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Develop data-driven applications by using Microsoft Azure SQL Database; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-data-driven-applications-by-using-microsoft-azure-sql-database/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "SQL Apps",
+        "distinctive_icon": "application window, bar chart and database",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-foundry-start-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-foundry-start-study.png",
+      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+      "sha256": "298abfec37d0e6113f6a21006a88d6400fd4a9027ee41cf7bd5d205effcb909e",
+      "bytes": 195334,
+      "dimensions": [
+        381,
+        444
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-3",
+        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+        "source_dimensions": [
+          1536,
+          1024
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "cell": [
+          2,
+          1
+        ],
+        "crop_box": [
+          1076,
+          532,
+          1453,
+          972
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Get started developing agents in Microsoft Foundry; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Foundry Start",
+        "distinctive_icon": "robot, starting flag and compass",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
+    },
+    "site/badges/azure-applied-secure-devops-study.png": {
+      "kind": "study-fallback",
+      "credential_ids": [
+        "microsoft-applied-skills-implement-security-through-pipeline-using-devops"
+      ],
+      "admission": "admitted",
+      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
+      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-devops-study.png",
+      "source_sha256": "ef438045aa792b1de4e0d65977006722c0b503e35e49d0ea17c11526317906c5",
+      "sha256": "5a80c11f951456df27da46719f07f9c470093b451caa9a2029274429d9eee60e",
+      "bytes": 1007083,
+      "dimensions": [
+        769,
+        1035
+      ],
+      "reviewed_on": "2026-12-17",
+      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "original_design": {
+        "revision": "photoreal-png-v1",
+        "provider_profile": "Azure Applied Skills",
+        "research": false,
+        "label_basis": "original-study-collectible-not-official-credential-art"
+      },
+      "generation": {
+        "tool": "image_generation",
+        "batch": "azure-applied-skills-4",
+        "atlas_sha256": "ef438045aa792b1de4e0d65977006722c0b503e35e49d0ea17c11526317906c5",
+        "source_dimensions": [
+          1024,
+          1536
+        ],
+        "grid": [
+          1,
+          1
+        ],
+        "cell": [
+          0,
+          0
+        ],
+        "crop_box": [
+          129,
+          271,
+          894,
+          1302
+        ]
+      },
+      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "replaces": {
+        "asset": "site/badges/microsoft-applied-skills-learn.svg",
+        "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+        "registry": {
+          "status": "verified",
+          "kind": "issuer-art",
+          "asset": "site/badges/microsoft-applied-skills-learn.svg",
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "label": "Official Microsoft Learn shared applied-skills reference for Microsoft Applied Skills: Implement security through a pipeline using Azure DevOps; not a unique named badge, exam-version proof, or issuer-verified achievement.",
+          "shared_reference": true,
+          "reference_tier": "applied-skills",
+          "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-security-through-pipeline-using-devops/",
+          "reference_label": "Shared Applied Skills reference"
+        },
+        "provenance": {
+          "kind": "issuer-art",
+          "credential_ids": [
+            "microsoft-applied-skills-build-a-generative-ai-chat-app",
+            "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+            "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+            "microsoft-applied-skills-create-an-ai-agent",
+            "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+            "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+            "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+            "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+            "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-get-started-with-azure-management-tasks",
+            "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+            "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+            "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+            "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+            "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+            "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+            "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+            "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+          ],
+          "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+          "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+          "bytes": 2591,
+          "owner": "Microsoft; copyright and trademarks retained",
+          "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+          "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+          "shared_tier_reference": true,
+          "reviewed_on": "2026-12-13"
+        }
+      },
+      "applied_skills_design_review": {
+        "topic_label": "Secure DevOps",
+        "distinctive_icon": "three-stage code, protected pipeline and checkmark",
+        "unofficial": true,
+        "certification_stars": false,
+        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+      }
     }
   },
   "fallback_illustration_review": {
@@ -29104,5 +31047,66 @@
     "coverage_complete": false,
     "uncompleted_technical_children": 69,
     "limits": "Only this source-backed family is added. Retained listing links do not establish exhaustive identity, syllabus or current-availability review."
+  },
+  "applied_skills_unique_artwork_review": {
+    "reviewed_on": "2026-12-17",
+    "credential_ids": [
+      "microsoft-applied-skills-build-a-generative-ai-chat-app",
+      "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+      "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+      "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+      "microsoft-applied-skills-create-an-ai-agent",
+      "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+      "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+      "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+      "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+      "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+      "microsoft-applied-skills-get-started-with-azure-management-tasks",
+      "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+      "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+      "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+      "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+      "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+      "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+      "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+      "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+    ],
+    "count": 19,
+    "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
+    "historical_shared_asset": "site/badges/microsoft-applied-skills-learn.svg",
+    "historical_shared_provenance": {
+      "kind": "issuer-art",
+      "credential_ids": [
+        "microsoft-applied-skills-build-a-generative-ai-chat-app",
+        "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+        "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
+        "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
+        "microsoft-applied-skills-create-an-ai-agent",
+        "microsoft-applied-skills-deploy-and-configure-azure-monitor",
+        "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
+        "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
+        "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+        "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
+        "microsoft-applied-skills-get-started-with-azure-management-tasks",
+        "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
+        "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
+        "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
+        "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+        "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
+        "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
+        "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+        "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
+      ],
+      "source_url": "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg",
+      "sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+      "source_sha256": "6e6082fb47f685488ae4a4f78cc9c8bb9dadb607d8fd9c08075fbf464a5e6283",
+      "bytes": 2591,
+      "owner": "Microsoft; copyright and trademarks retained",
+      "permission_basis": "Explicit user-selected, unchanged official Microsoft Learn reference for independent educational identification of its published certification listing, linked directly to the official image. This is a scoped reference-display decision, not a general Microsoft badge licence, an earned-status claim, or third-party trademark/copyright clearance.",
+      "transformation": "Unchanged official SVG bytes; no crop, recolouring, traced silhouette or named-credential overlay.",
+      "shared_tier_reference": true,
+      "reviewed_on": "2026-12-13"
+    },
+    "boundary": "Historical Microsoft Learn shared-reference bindings remain evidence, not current display selection. New unique PNGs are original labelled study illustrations; credential status, objectives, pricing and achievements are unchanged."
   }
 }

@@ -4,6 +4,30 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-17 - Nineteen skills stop wearing the same star
+
+The owner did not want another shared Applied Skills emblem. Every skill
+needed its own badge. The earlier failed generation attempt remained a
+failure; this renewed request led to four successful generations, yielding
+nineteen different designs rather than nineteen copies with new filenames.
+
+The common family is blue enamel inside a silver shield, but the centre
+explains the task: connected cubes for containers, an elephant and migration
+arrow for PostgreSQL, a locked network for networking, or a protected
+pipeline for DevOps. Short printed names help recognition without replacing
+the full credential titles. No Associate/Expert stars were borrowed.
+
+Removing the backgrounds required keeping the face intact. White icons
+are part of the badge, not unwanted background, and the complete silver
+edge matters. All transparent crops were reviewed against both dark and
+light surfaces. The unusually tall DevOps original keeps its own shape.
+
+These are clearly disclosed original study illustrations, not newly found
+official Microsoft artwork. Each replacement keeps the old shared reference
+and its evidence in provenance. Nothing here awards a skill, changes a
+retired credential or rewrites someone's saved achievements. Qualification
+and publication evidence follows only after those steps actually succeed.
+
 ## 2026-12-16 - Stop building the badges nobody can see
 
 The owner spotted the cost of the new relief before we had measured it:

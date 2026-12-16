@@ -36,7 +36,7 @@ Tasks:
 - 28_PROVIDER_ARTWORK_FIDELITY.todo: replace invented medal designs with reference-shaped raster artwork and explicitly distinguish unverified programme adaptations.
 - 29_QUIET_FALLBACK_LABELS.todo: quiet spaced captions, correctly sized AWS art, large right-side totals and optional library help.
 - 30_BADGE_CLICK_MOMENTUM.todo: cumulative click/keyboard spin speed with smooth decay and motion safeguards.
-- 31_AZURE_SHIELDS_AND_EARNED_BASELINE.todo: supplied tier/shield theme and only AZ-900/AI-901 in the fresh earned baseline; new Applied Skills generation currently blocked.
+- 31_AZURE_SHIELDS_AND_EARNED_BASELINE.todo: supplied tier/shield theme, nineteen unique Applied Skills raster shields and only AZ-900/AI-901 in the fresh earned baseline; artwork qualification in progress.
 - 32_TACTILE_BADGE_BEVELS.todo: completed image-preserving raised bevels, convex lighting and minimal front-page models.
 - 33_NVIDIA_RTX_SLIDING_CASE.todo: completed RTX4050-inspired NVIDIA enclosure and fully left-removable cover.
 - 34_LIBRARY_PERFORMANCE_AND_CLARITY.todo: completed viewport-bounded 3D rendering and clearer original badge faces.

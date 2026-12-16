@@ -89,14 +89,33 @@ class BadgeRegistryTests(unittest.TestCase):
             "microsoft-azure-data-fundamentals",
             "microsoft-security-compliance-and-identity-fundamentals",
         }
-        self.assertEqual(sum(self.registry["badges"][i].get("reference_tier") == "applied-skills"
-                             for i in ids), 19)
+        applied = {entry["id"] for rows in self.grouped.values() for entry in rows
+                   if entry["credential_kind"] == "applied_skills"}
+        self.assertEqual(len(applied), 19)
+        self.assertEqual(len({self.registry["badges"][i]["asset"] for i in applied}), 19)
+        self.assertFalse(any(self.registry["badges"][i].get("reference_tier") == "applied-skills"
+                             for i in ids))
         for identifier in ids:
             record = self.registry["badges"][identifier]
             self.assertTrue(record["credential_source_url"].startswith("https://learn.microsoft.com/"))
             details = provenance["assets"][record["asset"]]
             self.assertIn(identifier, details["credential_ids"])
-            if not record.get("shared_reference", False):
+            if identifier in applied:
+                self.assertEqual(record["kind"], "study-fallback")
+                self.assertEqual(record["status"], "unresolved")
+                self.assertFalse(record.get("shared_reference", False))
+                self.assertEqual(details["credential_ids"], [identifier])
+                review = details["applied_skills_design_review"]
+                self.assertTrue(review["unofficial"])
+                self.assertFalse(review["certification_stars"])
+                self.assertTrue(review["topic_label"] and review["distinctive_icon"])
+                self.assertEqual(details["replaces"]["registry"]["kind"], "issuer-art")
+                self.assertTrue(details["replaces"]["registry"]["shared_reference"])
+                self.assertEqual(details["replaces"]["asset"],
+                                 "site/badges/microsoft-applied-skills-learn.svg")
+                original = (ROOT / details["replaces"]["asset"]).read_bytes()
+                self.assertEqual(badges.sha256(original), details["replaces"]["provenance"]["sha256"])
+            elif not record.get("shared_reference", False):
                 self.assertIn(identifier, named)
                 self.assertFalse(record.get("shared_reference", False))
                 self.assertIn("images.credly.com/", record["image_url"])
@@ -114,6 +133,11 @@ class BadgeRegistryTests(unittest.TestCase):
                 continue
             details = provenance["assets"][record["asset"]]
             asset = record["asset"]
+            if "applied_skills_design_review" in details:
+                # Its predecessor is a shared issuer reference, not historical study geometry.
+                self.assertEqual(details["replaces"]["registry"]["kind"], "issuer-art")
+                self.assertNotIn("alpha_cleanup", details)
+                continue
             if details.get("original_design", {}).get("revision") == "photoreal-png-v1":
                 self.assertTrue(asset.endswith("-study.png"))
                 self.assertEqual(details["credential_ids"], [identifier])
@@ -169,9 +193,16 @@ class BadgeRegistryTests(unittest.TestCase):
                     for point in ((0, 0), (image.width - 1, 0),
                                   (0, image.height - 1), (image.width - 1, image.height - 1)):
                         self.assertEqual(alpha.getpixel(point), 0)
-                self.assertEqual(record["status"], details["replaces"]["registry"]["status"])
-                for key in ("issuer_artwork_source_url",):
-                    self.assertEqual(record[key], details["replaces"]["registry"][key])
+                previous = details["replaces"]["registry"]
+                if "applied_skills_design_review" in details:
+                    self.assertEqual(record["status"], "unresolved")
+                    self.assertEqual(previous["status"], "verified")
+                    self.assertEqual(record["issuer_artwork_source_url"],
+                                     previous["credential_source_url"])
+                else:
+                    self.assertEqual(record["status"], previous["status"])
+                    self.assertEqual(record["issuer_artwork_source_url"],
+                                     previous["issuer_artwork_source_url"])
                 for change in (
                     {"atlas_sha256": "bad"}, {"grid": [0, 3]}, {"cell": [99, 0]},
                     {"crop_box": [-1, 0, 10, 10]}, {"tool": "svg-renderer"},
@@ -180,7 +211,7 @@ class BadgeRegistryTests(unittest.TestCase):
                     altered["generation"].update(change)
                     with self.assertRaises(ValueError):
                         badges.validate_study_design(record["asset"], altered)
-        self.assertEqual(len(hashes), 121)
+        self.assertEqual(len(hashes), 140)
 
     def test_unreviewed_google_listing_rasters_remain_separate_from_runtime(self):
         ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))
@@ -207,6 +238,8 @@ class BadgeRegistryTests(unittest.TestCase):
             with self.subTest(credential=identifier):
                 details = provenance[record["asset"]]
                 self.assertEqual(record["asset_revision"], details["sha256"][:12])
+                if "applied_skills_design_review" in details:
+                    continue
                 style = details.get("style_review")
                 if style:
                     self.assertNotIn("alpha_cleanup", details)

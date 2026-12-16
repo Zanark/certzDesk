@@ -108,7 +108,7 @@ def qualify_full_app(testcase, output):
                     if entry["credential_kind"] == "applied_skills":
                         testcase.assertEqual(row["caption"], entry["name"].removeprefix("Microsoft Applied Skills:").lstrip())
                         testcase.assertTrue(row["named"])
-                        testcase.assertEqual(row["disclosure"], "Shared Applied Skills reference")
+                        testcase.assertIsNone(row["disclosure"])
                         names.append(row["caption"])
                     else:
                         label = str(entry.get("exam") or cases.directory(entry).split("/")[-1])

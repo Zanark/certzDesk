@@ -1,5 +1,34 @@
 # Roadmap review record
 
+## December 17 unique Applied Skills artwork
+
+The renewed request explicitly asks for a different badge for every Microsoft
+Applied Skill. All nineteen now select distinct native-resolution raster study
+shields: blue/cyan enamel, a complete silver bezel and a topic-specific icon
+and short title. Cloud security, chat, containers, AI security, search,
+PostgreSQL AI/operations/migration, management, MCP integration, Defender,
+networking, agent creation/tools, storage, monitoring, SQL migration/apps,
+Foundry introduction and secure pipelines each have their own design.
+
+The generated sheets and all nineteen transparent crops were visually
+reviewed on both light and dark backgrounds. Outer-contour extraction keeps
+opaque white symbols and lettering; it does not remove all white pixels.
+Native crops and lossless optimization avoid inventing resolution. The
+standalone DevOps shield retains its slightly taller original proportions.
+Short printed names distinguish illustrations; full credential names remain
+the identity source. No professional certification stars or earning claims
+were added. This is agent critique/readability review, not owner approval.
+
+Registry/provenance binds each PNG to its source sheet, crop, exact hash,
+individual credential ID and prior shared official reference. Because the
+new art is original rather than issuer-issued, it is labelled study artwork
+and its artwork disposition is unresolved; that does not alter any
+credential's active/retired status. The previous SVG is retained unchanged
+for historical evidence but is no longer selected. Existing achievements,
+fresh AZ-900/AI-901 defaults, pricing and learning content are untouched.
+
+Local and live qualification results are recorded below after execution.
+
 ## December 16 front-page rendering and removable NVIDIA shroud
 
 Local Edge at 1280x900 with device pixel ratio 2 measured 199 library models,
