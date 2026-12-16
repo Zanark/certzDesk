@@ -18,6 +18,15 @@ interiors below the original pin minimum height. Compact single-view
 spacing also applies to shallow interiors, with responsive refitting through
 the existing observer rather than remounting pins during resizing.
 
+Nineteen storage and eleven rendering checks pass. Featurece5e1bf passes
+exact Pages49895396767. Actual local/public320-dark,390-light and1280-dark
+cover all26providers and193exact identities, including Azure50/Google57,
+empty/one-record filters, keyboard toggling, opt-out paging/page reset,
+bounded interiors and responsive refitting. Saved records remain byte-identical.
+Dense Azure desktop and Google phone captures were inspected. The local
+server's connection backlog must be set before binding; correcting that
+harness setup resolves refused asset requests without weakening error checks.
+
 ## December 17 quiet showcase artwork
 
 Follow-up scope: the owner also explicitly rejects Shared reference captions.

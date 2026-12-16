@@ -24,6 +24,17 @@ uses compact pin spacing there too, not only when the badge count grows.
 The existing resize observer refits that grid without rebuilding pins or
 discarding the camera and selected badge.
 
+The local asset server also needed its connection backlog configured before
+binding, not afterward, to serve the fast provider-switching check reliably.
+With that harness corrected, all twenty-six provider cases pass on narrow
+phone, phone and desktop, both locally and publicly. All 193 identities are
+present exactly once across their cases; Azure shows fifty and Google
+fifty-seven without tray arrows. Empty and one-record filters, keyboard
+toggling, original pagination and resize fitting preserve saved achievements.
+Nineteen storage and eleven rendering tests pass; featurece5e1bf passes
+exact Pages49895396767. Dense Azure desktop and Google phone captures were
+visually inspected, not owner-approved.
+
 ## 2026-12-17 - Let the showcase show the badges
 
 The next screenshot also rejects Shared reference above the Azure shields.

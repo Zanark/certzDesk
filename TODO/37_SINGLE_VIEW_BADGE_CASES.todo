@@ -1,6 +1,6 @@
 certzDesk single-view badge cases
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/36
 Milestone: Default every provider case to one unpaginated tray
 Dependencies: Existing case geometry, independent Recorded only filter and safe inspection controls
@@ -19,7 +19,12 @@ Acceptance criteria:
 - Dense grids remain inside each case on phone and desktop; saved records are unchanged.
 
 Completion evidence:
-- Pending focused rendering, storage and actual-browser qualification.
+- Nineteen collection-storage tests and eleven rendering tests pass; exact committed release builds 911 files.
+- Feature ce5e1bfe9fab2f68759c775da90c4962f6866725 passes exact Pages 49895396767.
+- Actual local/public 320/dark, 390/light and 1280/dark checks cover all 26 providers and 193 exact IDs, including Azure50 and Google57.
+- Default-on display, independent empty/one-record filtering, keyboard toggling, original paginated opt-out/page reset, bounded interiors and responsive refitting pass.
+- Seeded browser-local records remain byte-identical; actual dense Azure desktop and Google phone captures were inspected.
 
 Completion log:
+- 2026-12-17: Default single-view cases delivered and publicly verified; achievement filters/storage and provider-specific case mechanics preserved.
 - 2026-12-17: Owner requests an enabled-by-default all-in-one display toggle for every provider case.

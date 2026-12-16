@@ -42,7 +42,7 @@ Tasks:
 - 34_LIBRARY_PERFORMANCE_AND_CLARITY.todo: completed viewport-bounded 3D rendering and clearer original badge faces.
 - 35_FREE_CALLOUT_PLACEMENT.todo: completed FREE-count strip and explanation on the FREE tab only, retaining guided-tour navigation.
 - 36_QUIET_BADGE_SHOWCASE.todo: completed removal of repeated study-artwork and shared-reference captions from showcase pins while preserving inspection provenance.
-- 37_SINGLE_VIEW_BADGE_CASES.todo: default single-tray provider views with optional original pagination and independent achievement filtering.
+- 37_SINGLE_VIEW_BADGE_CASES.todo: completed default single-tray provider views with optional original pagination and independent achievement filtering.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
