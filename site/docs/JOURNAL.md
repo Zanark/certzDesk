@@ -16,7 +16,11 @@ The existing library help now carries its complete explanation alongside
 credential types and navigation guidance. Hero totals, the FREE navigation
 link, filters and achievement behavior stay intact. The guided tour follows
 the remaining information button instead of looking for a deleted target.
-Actual keyboard, no-JavaScript and full-tour checks are pending.
+The first full-tour check exposed a subtle target mistake. Pointing at the
+summary automatically opened its parent help panel; that top-layer popover
+could cover the tour's Next button. Targeting the closed help control itself
+preserves the original opt-in explanation and leaves the coach usable.
+Actual keyboard, no-JavaScript and corrected full-tour checks are pending.
 
 ## 2026-12-17 - The reverse stops being anonymous silver
 

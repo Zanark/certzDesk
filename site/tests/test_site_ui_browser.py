@@ -559,9 +559,9 @@ def check_merged_free_help(testcase, browser, base, width, theme, output=None):
                         (number + 1))
                     if number == 3:
                         testcase.assertTrue(page.url.split("?")[0].endswith("/free.html"))
-                        testcase.assertTrue(page.locator(".library-help>summary").evaluate(
+                        testcase.assertTrue(page.locator(".library-help").evaluate(
                             "n=>n.classList.contains('tour-highlight')"))
-                        page.locator(".free-definition").wait_for(state="visible")
+                        testcase.assertFalse(page.locator(".free-definition").is_visible())
                     page.locator("[data-tour-next]").click()
                 testcase.assertFalse(page.locator(".guided-tour").evaluate("n=>n.open"))
             testcase.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
