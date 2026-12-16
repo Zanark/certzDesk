@@ -34,7 +34,10 @@ the old SVG-only rule. Both now call the same study-design validator, so a
 valid image cannot pass maintenance checks and then be rejected by publication.
 One initial browser alpha comparison also failed; an unchanged isolated
 diagnostic rendered identical contours. That observation does not establish
-its cause. Full corrected-candidate qualification and publication remain gates.
+its cause. The corrected committed candidate passed all 92 tests. Separate
+desktop and phone checks followed every case tray and put an actual new PNG
+through front/back inspection, motion and the persistent roadmap display.
+The imagery is ready for publication; human aesthetic acceptance is unrecorded.
 
 ## 2026-12-16 - A picture search had hidden a catalogue gap
 

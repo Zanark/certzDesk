@@ -1,5 +1,41 @@
 # Roadmap review record
 
+## December 16 realistic provider-themed raster study badges
+
+All 121 selected fallback illustrations now use unique transparent PNGs from
+18 actually generated provider/family sheets: 115 live STUDY and six excluded
+RESEARCH records. Existing 78 issuer/supplied/shared records, 19 provider marks,
+credential IDs, official-artwork restrictions and achievement semantics remain.
+Generated imagery is original study artwork, not newly authenticated issuer art.
+
+The first sheet review caught clipped lettering and adjacent badge fragments
+from imperfect generated-grid placement. Complete four-connected silhouettes
+replace nominal-cell slicing. A regression checks transparent corners and a
+single connected foreground; historical replacement records and source/crop/
+output hashes remain. Final PNGs total 35,203,033 bytes. Nineteen exact reviewed
+generation intermediates totaling 44,752,471 bytes were removed; their hashes
+do not make discarded source pixels recoverable.
+
+The first committed 92-case rehearsal had ten build errors from a duplicated
+SVG-only provenance guard and one browser alpha mismatch. The publication
+builder now shares the source checker's strict study-design validator. An
+unchanged isolated alpha diagnostic showed identical contours without proving
+the initial failure's cause. The corrected **0ecc7b3** complete suite passes
+all **92 tests in 540.637 seconds**, including actual Edge alpha alignment.
+Original failure evidence is retained; no assertion or tolerance was weakened.
+
+Additional actual Edge checks decode all 115 live PNG card images, traverse
+all 193 pin IDs across 26 provider cases and compare every selected filename.
+Desktop/dark and phone/light exercise the generated NVIDIA model's front/back,
+advancing rotation, silhouette masks, shimmer and reduced motion. Anthropic and
+Google roadmap badges remain visible after end scrolling, with original-study
+labels and unchanged disposable achievement JSON. All 121 PNGs plus four
+page/runtime files match 36,686,991 built bytes. No observed page/console errors
+or external requests. All 121 crop designs and a six-panel actual interface
+contact sheet were directly inspected; refreshed showcase captures are actual
+catalogue previews, not owner achievements or human aesthetic acceptance.
+Public deployment verification remains a separate release gate.
+
 ## December 16 missing Claude credentials and bounded Credly coverage
 
 Five professional partner examinations now have independent credential IDs,

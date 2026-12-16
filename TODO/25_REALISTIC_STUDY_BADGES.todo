@@ -29,8 +29,11 @@ Completion evidence:
 - All 121 native-resolution crops pass hash, transparency, single-silhouette and historical-provenance checks.
 - 78 existing non-fallback records and 19 provider marks remain unchanged.
 - Final PNGs total 35,203,033 bytes; 19 disposable image intermediates totaling 44,752,471 bytes removed after verification.
-- Full committed-candidate browser and publication qualification pending.
+- Corrected committed candidate0ecc7b3 passes all92tests in540.637seconds.
+- Actual Edge decodes115live PNG cards and193pins/26provider trays; generated NVIDIA inspection, motion/shimmer/reduced motion and persistent Anthropic/Google readers pass desktop/dark and phone/light.
+- All121PNGs plus four page/runtime files match36,686,991local built bytes; actual six-panel capture reviewed. Public deployment remains pending.
 
 Completion log:
 - 2026-12-16: Owner explicitly requests realistic AI-generated provider-themed images and no SVG replacements, then requests ongoing local-disk cleanup.
 - 2026-12-16: Direct sheet review caught generated-grid drift and neighboring fragments. Whole-sheet connected silhouettes replace fixed slicing; a regression rejects disjoint fragments.
+- 2026-12-16: First committed run exposed a duplicated SVG-only builder guard and one alpha comparison failure. Shared strict validation fixes the build boundary; unchanged isolated alpha diagnostic and corrected complete92-case suite pass without weakened assertions or a claimed cause.

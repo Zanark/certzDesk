@@ -23,7 +23,10 @@ Completion log:
   reference records,19marks and earning state are unchanged. Whole-sheet
   silhouette extraction fixes observed grid drift/clipping; a regression
   rejects neighboring fragments.19temporary images/44,752,471bytes removed
-  after final PNG verification. Committed browser/publication gates pending.
+  after final PNG verification. Shared source/publication provenance guard
+  corrects an initial SVG-only build rejection. Corrected0ecc7b3 passes all92
+  tests; actual new PNG cards/all193trays, model front/back/motion/shimmer,
+  reduced motion and sticky readers pass. Public release remains pending.
 - 2026-12-16: Credly credential audit separates inventory gaps from artwork.
   Offline17-file comparison:6773unique templates, not certifications.
   Added five distinct paid, partner-only professional Claude routes from

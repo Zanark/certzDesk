@@ -11,12 +11,12 @@
 
 [![The light desktop library](site/docs/images/gym-badge-brand-desktop.png)](https://zanark.github.io/certzDesk/)
 
-[![The interactive metal-and-glass display](site/docs/images/metallic-badge-case-shimmer.png)](https://zanark.github.io/certzDesk/collection.html)
+[![Realistic study badges in the interactive metal-and-glass display](site/docs/images/realistic-badge-case.jpg)](https://zanark.github.io/certzDesk/collection.html)
 
-*Turn, explore, collect. Catalogue preview shown—not earned.*
+*Turn, explore, collect. AI-generated study artwork; catalogue preview—not earned.*
 
 <p align="center">
-  <img src="site/docs/images/metallic-badge-shimmer.png" alt="An inspected pin catching a soft metallic reflection" width="616">
+  <img src="site/docs/images/realistic-badge-inspection.jpg" alt="An original realistic study pin lifted for metallic inspection" width="616">
 </p>
 
 <p align="center">
