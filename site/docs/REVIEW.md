@@ -20,21 +20,33 @@ actual cached paths were resolved rather than fabricating references.
 Extraction initially exposed nominal-grid clipping, then eleven Education
 images with alpha capped at254 and diagonal-only fragments. Opaque native-RGB
 faces and explicit four-connectivity fix those assets; existing assertions
-remain intact. Final121PNGs occupy21,411,268bytes. The18artwork and15catalogue
-tests pass, with199IDs,193live/six excluded,78nonfallback records,19marks
+remain intact. Final 121 PNGs occupy 21,411,268 bytes. The 18 artwork and 15 catalogue
+tests pass, with 199 IDs, 193 live/six excluded, 78 nonfallback records, 19 marks
 and all issuer-acquisition holds unchanged. Each replacement retains the
 superseded generation ancestry and a current twelve-character asset hash.
 
-All50previously deferred Azure-family prices now have independent India
-planning estimates. Official amounts remainnull; the five prerequisite
-totals use one target plus one prerequisite. Applied Skills0-2000is an
+All 50 previously deferred Azure-family prices now have independent India
+planning estimates. Official amounts remain null; the five prerequisite
+totals use one target plus one prerequisite. Applied Skills' INR 0-2,000 is an
 optional practice allowance with an expected-zero assessment, not an asserted
 assessment charge or FREE reclassification. Numeric anchors and rounded
 reserve assumptions are distinguished from official regional checkout.
 The managed catalogue and offline artwork manifest checks pass.
 
-Committed-site and actual public browser/release evidence follows after
-qualification; no human aesthetic approval is inferred.
+The committed candidate passes another 22 site tests and builds 893 files.
+Actual desktop/dark and phone/light browsers traverse all 193 case identities,
+decode all 115 live generated cards, retain the two sticky raster readers and
+exercise advancing spin, front/back and reduced-motion shimmer. All 50 budget
+cards show numeric ranges and five prerequisite totals. Seeded disposable
+achievement JSON is unchanged. OpenAI and AWS card captures confirm the
+selected new images; 125 local files match 22,948,619 bytes.
+
+The first Pages attempt, 49830392410, stopped before deployment: its existing
+layout assertion found 116 historical replacement labels corrupted by
+Windows text decoding. Those fields are restored directly from the original
+UTF-8 Git bytes, without changing selected images or weakening the assertion.
+Public qualification remains a separate gate; no human aesthetic approval
+is inferred.
 
 ## December 16 realistic provider-themed raster study badges
 

@@ -1541,7 +1541,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/nvidia-nca-aiio-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-aiio-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: NVIDIA-Certified Associate AI Infrastructure and Operations",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Associate AI Infrastructure and Operations",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/"
         },
@@ -1762,7 +1762,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/nvidia-nca-genl-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-nca-genl-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: NVIDIA-Certified Associate Generative AI LLMs",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Associate Generative AI LLMs",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/"
         },
@@ -1983,7 +1983,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/nvidia-agentic-ai-professional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-agentic-ai-professional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: NVIDIA-Certified Professional Agentic AI (NCP-AAI)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Professional Agentic AI (NCP-AAI)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/"
         },
@@ -2202,7 +2202,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/nvidia-ncp-genl-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/nvidia-ncp-genl-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: NVIDIA-Certified Professional Generative AI LLMs",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: NVIDIA-Certified Professional Generative AI LLMs",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/"
         },
@@ -2423,7 +2423,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/anthropic-aifluency-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-aifluency-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AI Fluency: Framework and foundations",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Fluency: Framework and foundations",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://academy.claude.com/courses/ai-fluency-framework-foundations"
         },
@@ -2640,7 +2640,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/anthropic-claude101-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-claude101-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Claude 101",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Claude 101",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://academy.claude.com/courses/claude-101"
         },
@@ -2857,7 +2857,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/anthropic-claudecodeinaction-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-claudecodeinaction-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Claude Code in action",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Claude Code in action",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://academy.claude.com/courses/claude-code-in-action"
         },
@@ -3074,7 +3074,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/anthropic-mcpadvanced-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-mcpadvanced-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Model Context Protocol: Advanced topics",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Model Context Protocol: Advanced topics",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://academy.claude.com/courses/model-context-protocol-advanced-topics"
         },
@@ -3291,7 +3291,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/anthropic-mcpintroduction-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/anthropic-mcpintroduction-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Introduction to Model Context Protocol",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Introduction to Model Context Protocol",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://academy.claude.com/courses/introduction-to-model-context-protocol"
         },
@@ -4643,7 +4643,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-aipractitioner-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-aipractitioner-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified AI Practitioner",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified AI Practitioner",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-ai-practitioner/"
         },
@@ -4862,7 +4862,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-cloudopsengineerassociate-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-cloudopsengineerassociate-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified CloudOps Engineer - Associate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified CloudOps Engineer - Associate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/"
         },
@@ -5083,7 +5083,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-dataengineerassociate-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-dataengineerassociate-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified Data Engineer - Associate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Data Engineer - Associate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-data-engineer-associate/"
         },
@@ -5304,7 +5304,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-devopsengineerprofessional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-devopsengineerprofessional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified DevOps Engineer - Professional",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified DevOps Engineer - Professional",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
         },
@@ -5525,7 +5525,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-generative-ai-developer-professional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-generative-ai-developer-professional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified Generative AI Developer - Professional",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Generative AI Developer - Professional",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/"
         },
@@ -5742,7 +5742,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-machinelearningengineerassociate-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-machinelearningengineerassociate-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified Machine Learning Engineer - Associate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Machine Learning Engineer - Associate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/"
         },
@@ -5963,7 +5963,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-securityspecialty-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-securityspecialty-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified Security - Specialty",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Security - Specialty",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-security-specialty/"
         },
@@ -6184,7 +6184,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/aws-solutionsarchitectprofessional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/aws-solutionsarchitectprofessional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AWS Certified Solutions Architect - Professional",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AWS Certified Solutions Architect - Professional",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-solutions-architect-professional/"
         },
@@ -6405,7 +6405,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-advanceddataanalytics-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-advanceddataanalytics-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Advanced Data Analytics Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Advanced Data Analytics Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics"
         },
@@ -6626,7 +6626,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-businessintelligence-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-businessintelligence-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Business Intelligence Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Business Intelligence Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-business-intelligence"
         },
@@ -6847,7 +6847,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-cybersecurity-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-cybersecurity-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Cybersecurity Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cybersecurity Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-cybersecurity"
         },
@@ -7066,7 +7066,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-dataanalytics-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-dataanalytics-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Data Analytics Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Data Analytics Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-data-analytics"
         },
@@ -7285,7 +7285,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-digitalmarketingecommerce-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-digitalmarketingecommerce-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Digital Marketing & E-commerce Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Digital Marketing & E-commerce Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce"
         },
@@ -7504,7 +7504,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-itautomationpython-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-itautomationpython-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google IT Automation with Python Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google IT Automation with Python Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-it-automation"
         },
@@ -7723,7 +7723,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-itsupport-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-itsupport-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google IT Support Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google IT Support Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-it-support"
         },
@@ -7944,7 +7944,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-projectmanagement-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-projectmanagement-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Project Management Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Project Management Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-project-management"
         },
@@ -8163,7 +8163,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecareer-uxdesign-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecareer-uxdesign-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google UX Design Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google UX Design Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-ux-design"
         },
@@ -8382,7 +8382,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-associatecloudengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-associatecloudengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Associate Cloud Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Associate Cloud Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-engineer"
         },
@@ -8603,7 +8603,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-associatedatapractitioner-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-associatedatapractitioner-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Associate Data Practitioner",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Associate Data Practitioner",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/data-practitioner"
         },
@@ -8824,7 +8824,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-associategoogleworkspaceadministrator-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-associategoogleworkspaceadministrator-marker.svg",
-          "label": "User-requested RESEARCH fallback illustration â€” not issuer artwork or proof of earning: Associate Google Workspace Administrator",
+          "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Associate Google Workspace Administrator",
           "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/associate-google-workspace-administrator"
         },
@@ -9045,7 +9045,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-clouddigitalleader-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-clouddigitalleader-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Cloud Digital Leader",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Cloud Digital Leader",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-digital-leader"
         },
@@ -9266,7 +9266,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-generativeaileader-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-generativeaileader-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Generative AI Leader",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Generative AI Leader",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/generative-ai-leader"
         },
@@ -9487,7 +9487,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalagenticarchitect-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalagenticarchitect-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Agentic Architect",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Agentic Architect",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/agentic-architect/"
         },
@@ -9708,7 +9708,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalcloudarchitect-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalcloudarchitect-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Cloud Architect",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Architect",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-architect"
         },
@@ -9929,7 +9929,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalclouddatabaseengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalclouddatabaseengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Cloud Database Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Database Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-database-engineer"
         },
@@ -10150,7 +10150,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalclouddevopsengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalclouddevopsengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Cloud DevOps Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud DevOps Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-devops-engineer"
         },
@@ -10369,7 +10369,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalclouddeveloper-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalclouddeveloper-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Cloud Developer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Developer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-developer"
         },
@@ -10590,7 +10590,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalcloudnetworkengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalcloudnetworkengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Cloud Network Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Network Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-network-engineer"
         },
@@ -10811,7 +10811,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalcloudsecurityengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalcloudsecurityengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Cloud Security Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Cloud Security Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/cloud-security-engineer"
         },
@@ -11032,7 +11032,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionaldataengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionaldataengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Data Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Data Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/data-engineer"
         },
@@ -11253,7 +11253,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalmachinelearningengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalmachinelearningengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Machine Learning Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Machine Learning Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/machine-learning-engineer"
         },
@@ -11474,7 +11474,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googlecloud-professionalsecurityoperationsengineer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googlecloud-professionalsecurityoperationsengineer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Professional Security Operations Engineer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Professional Security Operations Engineer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certification/security-operations-engineer"
         },
@@ -11695,7 +11695,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-cloudcomputingfoundations-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-cloudcomputingfoundations-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Cloud Computing Foundations Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cloud Computing Foundations Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
         },
@@ -11916,7 +11916,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-cloudcybersecurity-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-cloudcybersecurity-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Cloud Cybersecurity Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cloud Cybersecurity Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
         },
@@ -12137,7 +12137,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-clouddataanalytics-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-clouddataanalytics-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Cloud Data Analytics Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Cloud Data Analytics Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
         },
@@ -12358,7 +12358,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-aiessentials-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-aiessentials-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google AI Essentials",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google AI Essentials",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://grow.google/ai-essentials/"
         },
@@ -12579,7 +12579,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-aihealthcare-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-aihealthcare-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google AI for Healthcare Professionals Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google AI for Healthcare Professionals Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://grow.google/intl/en_in/healthcare-professionals/"
         },
@@ -12796,7 +12796,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-aiprofessional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-aiprofessional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google AI Professional Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google AI Professional Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://grow.google/ai-professional/"
         },
@@ -13017,7 +13017,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-promptingessentials-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-promptingessentials-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Prompting Essentials",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Prompting Essentials",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.coursera.org/specializations/prompting-essentials-google"
         },
@@ -13236,7 +13236,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-jobsearchwithai-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-jobsearchwithai-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Accelerate Your Job Search with AI",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Accelerate Your Job Search with AI",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://grow.google/job-search-with-ai/"
         },
@@ -13453,7 +13453,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskills-cloudengineering-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskills-cloudengineering-marker.svg",
-          "label": "User-requested RESEARCH fallback illustration â€” not issuer artwork or proof of earning: Google Cloud Engineering Certificate",
+          "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Google Cloud Engineering Certificate",
           "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
           "issuer_artwork_source_url": "https://cloud.google.com/learn/certificates"
         },
@@ -13674,7 +13674,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googledevelopers-playstorelisting-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googledevelopers-playstorelisting-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Play Store Listing Certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Play Store Listing Certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://playacademy.withgoogle.com/certificate/"
         },
@@ -13891,7 +13891,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-certifiedcoach-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedcoach-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google for Education Certified Coach",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google for Education Certified Coach",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-coach/"
         },
@@ -14106,7 +14106,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-certifiedgegleader-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedgegleader-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Certified GEG Leader",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified GEG Leader",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-geg-leader/"
         },
@@ -14323,7 +14323,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-certifiedinnovator-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedinnovator-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google for Education Certified Innovator",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google for Education Certified Innovator",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-innovator/"
         },
@@ -14538,7 +14538,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-certifiedtrainer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-certifiedtrainer-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google for Education Certified Trainer",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google for Education Certified Trainer",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/for-educators/certification-programs/professional-expertise/certified-trainer/"
         },
@@ -14753,7 +14753,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-educatorlevel1-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-educatorlevel1-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Certified Educator Level 1",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Certified Educator Level 1",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
         },
@@ -14970,7 +14970,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-educatorlevel2-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-educatorlevel2-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Certified Educator Level 2",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Certified Educator Level 2",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
         },
@@ -15187,7 +15187,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-geminieducator-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geminieducator-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Gemini Certified Educator",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Educator",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
         },
@@ -15404,7 +15404,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-geminifaculty-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geminifaculty-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Gemini Certified Faculty",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Faculty",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
         },
@@ -15621,7 +15621,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-geministudentk12-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geministudentk12-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Gemini Certified Student (K-12, 13-17)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Student (K-12, 13-17)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
         },
@@ -15838,7 +15838,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-geminiuniversitystudent-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-geminiuniversitystudent-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Gemini Certified Student (University, 18+)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Gemini Certified Student (University, 18+)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/"
         },
@@ -16055,7 +16055,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleeducation-trainerskillsassessment-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleeducation-trainerskillsassessment-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Trainer Skills Assessment",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Trainer Skills Assessment",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://support.google.com/googleforeducation/answer/17376341?hl=en"
         },
@@ -16272,7 +16272,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-adsapps-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsapps-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Ads Apps Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Apps Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/17287/google-ads-apps-certification"
         },
@@ -16487,7 +16487,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-adscreative-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adscreative-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Ads Creative Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Creative Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8992/google-ads-creative-certification"
         },
@@ -16704,7 +16704,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-adsdisplay-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsdisplay-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Ads Display Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Display Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8696/google-ads-display-certification"
         },
@@ -16919,7 +16919,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-adsmeasurement-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsmeasurement-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Ads Measurement Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Measurement Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18539/google-ads-measurement-certification"
         },
@@ -17134,7 +17134,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-adssearch-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adssearch-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Ads Search Certification (2026)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Search Certification (2026)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18616/google-ads-search-certification-2026"
         },
@@ -17349,7 +17349,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-adsvideo-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-adsvideo-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Ads Video Certification (2026)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Ads Video Certification (2026)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18615/google-ads-video-certification-2026"
         },
@@ -17564,7 +17564,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-advancedomnichannel-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-advancedomnichannel-marker.svg",
-          "label": "User-requested RESEARCH fallback illustration â€” not issuer artwork or proof of earning: Advanced Omnichannel Certificate",
+          "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Advanced Omnichannel Certificate",
           "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
           "issuer_artwork_source_url": "https://skillshop.exceedlms.com/student/path/547898-advanced-omnichannel-certificate"
         },
@@ -17779,7 +17779,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-aiperformanceads-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-aiperformanceads-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AI-Powered Performance Ads Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI-Powered Performance Ads Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8510/ai-powered-performance-ads-certification"
         },
@@ -17994,7 +17994,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-googleanalytics-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-googleanalytics-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Google Analytics Certification (2026)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Google Analytics Certification (2026)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18609/google-analytics-certification-2026"
         },
@@ -18209,7 +18209,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-campaignmanager360-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-campaignmanager360-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Campaign manager 360 Certification (2026)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Campaign manager 360 Certification (2026)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18608/campaign-manager-360-certification-2026"
         },
@@ -18426,7 +18426,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-conversionoptimization-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-conversionoptimization-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Conversion Optimization Certification Exam (Available through December 2026)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Conversion Optimization Certification Exam (Available through December 2026)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8855/conversion-optimization-certification-exam-available-through-december-2026"
         },
@@ -18641,7 +18641,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-displayvideo360-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-displayvideo360-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Display & Video 360 Certification (2026)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Display & Video 360 Certification (2026)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18611/display-video-360-certification-2026"
         },
@@ -18858,7 +18858,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-offlinesales-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-offlinesales-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Grow Offline Sales Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Grow Offline Sales Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8542/grow-offline-sales-certification"
         },
@@ -19073,7 +19073,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-searchads360-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-searchads360-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Search Ads 360 Certification (2026)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Search Ads 360 Certification (2026)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/18610/search-ads-360-certification-2026"
         },
@@ -19290,7 +19290,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/googleskillshop-shoppingads-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/googleskillshop-shoppingads-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AI-Powered Shopping ads Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI-Powered Shopping ads Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/9348/ai-powered-shopping-ads-certification"
         },
@@ -19505,7 +19505,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/security-cc-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-cc-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Certified in Cybersecurity (CC)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified in Cybersecurity (CC)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.isc2.org/certifications/cc"
         },
@@ -19724,7 +19724,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/security-ccsk-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-ccsk-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Certificate of Cloud Security Knowledge (CCSK), v5",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certificate of Cloud Security Knowledge (CCSK), v5",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://cloudsecurityalliance.org/education/ccsk"
         },
@@ -19943,7 +19943,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/security-ccsp-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-ccsp-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Certified Cloud Security Professional (CCSP)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified Cloud Security Professional (CCSP)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.isc2.org/certifications/ccsp"
         },
@@ -20162,7 +20162,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/security-cissp-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/security-cissp-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Certified Information Systems Security Professional (CISSP)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Certified Information Systems Security Professional (CISSP)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.isc2.org/certifications/cissp"
         },
@@ -20381,7 +20381,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/isaca-aaism-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/isaca-aaism-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Advanced in AI Security Management (AAISM)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Advanced in AI Security Management (AAISM)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.isaca.org/credentialing/aaism"
         },
@@ -20600,7 +20600,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/architecture-togaffoundation-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togaffoundation-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: TOGAF Enterprise Architecture Foundation",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: TOGAF Enterprise Architecture Foundation",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.opengroup.org/certifications/togaf-certification-portfolio"
         },
@@ -20821,7 +20821,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/architecture-togafpractitioner-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/architecture-togafpractitioner-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: TOGAF Enterprise Architecture Practitioner",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: TOGAF Enterprise Architecture Practitioner",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.opengroup.org/certifications/togaf-certification-portfolio"
         },
@@ -21042,7 +21042,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/hashicorp-terraformassociate-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/hashicorp-terraformassociate-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: HashiCorp Certified: Terraform Associate (004)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: HashiCorp Certified: Terraform Associate (004)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://developer.hashicorp.com/certifications/terraform-associate"
         },
@@ -21263,7 +21263,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/hashicorp-vaultassociate-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/hashicorp-vaultassociate-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: HashiCorp Certified: Vault Associate (003)",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: HashiCorp Certified: Vault Associate (003)",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://developer.hashicorp.com/certifications/vault-associate"
         },
@@ -21484,7 +21484,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/huggingface-agentscompletion-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-agentscompletion-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AI Agents Course - Certificate of completion",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Agents Course - Certificate of completion",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction"
         },
@@ -21705,7 +21705,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/huggingface-agentsfundamentals-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-agentsfundamentals-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: AI Agents Course - Fundamentals certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: AI Agents Course - Fundamentals certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction"
         },
@@ -21926,7 +21926,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/huggingface-mcpcompletion-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-mcpcompletion-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: MCP Course - Certificate of completion",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: MCP Course - Certificate of completion",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
         },
@@ -22143,7 +22143,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/huggingface-mcpfundamentals-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/huggingface-mcpfundamentals-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: MCP Course - Fundamentals certificate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: MCP Course - Fundamentals certificate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
         },
@@ -22364,7 +22364,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/ibm-aifundamentals-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/ibm-aifundamentals-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Artificial Intelligence Fundamentals",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Artificial Intelligence Fundamentals",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/artificial-intelligence-fundamentals"
         },
@@ -22583,7 +22583,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/ibm-cybersecurityfundamentals-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/ibm-cybersecurityfundamentals-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Cybersecurity Fundamentals",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Cybersecurity Fundamentals",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals"
         },
@@ -22802,7 +22802,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/ibm-datafundamentals-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/ibm-datafundamentals-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Data Fundamentals",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Data Fundamentals",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals"
         },
@@ -23021,7 +23021,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/comptia-cloudplus-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/comptia-cloudplus-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: CompTIA Cloud+",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: CompTIA Cloud+",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.comptia.org/en/certifications/cloud/"
         },
@@ -23240,7 +23240,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/comptia-linuxplus-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/comptia-linuxplus-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: CompTIA Linux+",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: CompTIA Linux+",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.comptia.org/en/certifications/linux/"
         },
@@ -23459,7 +23459,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/comptia-securityplus-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/comptia-securityplus-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: CompTIA Security+",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: CompTIA Security+",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.comptia.org/en/certifications/security/v8/"
         },
@@ -23678,7 +23678,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/neo4j-certifiedprofessional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/neo4j-certifiedprofessional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Neo4j Certified Professional",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Neo4j Certified Professional",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications"
         },
@@ -23895,7 +23895,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/neo4j-generativeai-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/neo4j-generativeai-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Neo4j & Generative AI Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Neo4j & Generative AI Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications"
         },
@@ -24110,7 +24110,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/neo4j-graphdatascience-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/neo4j-graphdatascience-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Neo4j Graph Data Science Certification",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Neo4j Graph Data Science Certification",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications"
         },
@@ -24327,7 +24327,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/confluent-administrator-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/confluent-administrator-marker.svg",
-          "label": "User-requested RESEARCH fallback illustration â€” not issuer artwork or proof of earning: Confluent Certified Administrator for Apache Kafka",
+          "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Confluent Certified Administrator for Apache Kafka",
           "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
           "issuer_artwork_source_url": "https://www.confluent.io/certification/"
         },
@@ -24544,7 +24544,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/confluent-developer-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/confluent-developer-marker.svg",
-          "label": "User-requested RESEARCH fallback illustration â€” not issuer artwork or proof of earning: Confluent Certified Developer for Apache Kafka",
+          "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Confluent Certified Developer for Apache Kafka",
           "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
           "issuer_artwork_source_url": "https://www.confluent.io/certification/"
         },
@@ -24761,7 +24761,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/redis-getstarted-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redis-getstarted-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Get Started with Redis",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Get Started with Redis",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://redis.io/tutorials/university/"
         },
@@ -24978,7 +24978,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/redhat-openshiftai-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-openshiftai-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Red Hat Certified Developer in AI",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified Developer in AI",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.redhat.com/en/services/training/ex267-red-hat-certified-developer-in-ai"
         },
@@ -25199,7 +25199,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/redhat-openshiftadministration-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-openshiftadministration-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Red Hat Certified System Administrator in OpenShift",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified System Administrator in OpenShift",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam"
         },
@@ -25420,7 +25420,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/redhat-rhce-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-rhce-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Red Hat Certified Engineer in Ansible",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified Engineer in Ansible",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.redhat.com/en/services/certification/red-hat-certified-engineer-in-ansible"
         },
@@ -25639,7 +25639,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/redhat-rhcsa-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/redhat-rhcsa-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Red Hat Certified System Administrator",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Red Hat Certified System Administrator",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam"
         },
@@ -25858,7 +25858,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/cisco-introductiondatascience-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/cisco-introductiondatascience-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Introduction to Data Science",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Introduction to Data Science",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.credly.com/org/cisco/badge/introduction-to-data-science"
         },
@@ -26079,7 +26079,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/cisco-networkingbasics-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/cisco-networkingbasics-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Networking Basics",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Networking Basics",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.credly.com/org/cisco/badge/networking-basics"
         },
@@ -26300,7 +26300,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/oracle-oci-ai-foundations-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-ai-foundations-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Oracle Cloud Infrastructure AI Foundations Associate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure AI Foundations Associate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-ai-foundations-associate-1z0-1122-26/163544/271370"
         },
@@ -26517,7 +26517,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/oracle-oci-architect-associate-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-architect-associate-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Associate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Associate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-architect-associate-1z0-1072-26/162234/274067"
         },
@@ -26734,7 +26734,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/oracle-oci-architect-professional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-architect-professional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Professional",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Professional",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-architect-professional-1z0-997-26/163295/161770/271322"
         },
@@ -26951,7 +26951,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/oracle-oci-data-science-professional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-data-science-professional-marker.svg",
-          "label": "User-requested RESEARCH fallback illustration â€” not issuer artwork or proof of earning: Oracle Cloud Infrastructure Data Science Professional",
+          "label": "User-requested RESEARCH fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Data Science Professional",
           "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
           "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-data-science-professional-1z0-1110-26/163295/161787/271323"
         },
@@ -27168,7 +27168,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/oracle-oci-enterprise-ai-professional-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-enterprise-ai-professional-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Oracle Cloud Infrastructure Enterprise AI Professional",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Enterprise AI Professional",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-enterprise-ai-professional-1z0-1158-26/163295/161772/271326"
         },
@@ -27385,7 +27385,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/oracle-oci-foundations-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/oracle-oci-foundations-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Oracle Cloud Infrastructure Foundations Associate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Oracle Cloud Infrastructure Foundations Associate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-foundations-associate-1z0-1085-26/163541/271368"
         },
@@ -27602,7 +27602,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/databricks-machine-learning-associate-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/databricks-machine-learning-associate-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: Databricks Certified Machine Learning Associate",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: Databricks Certified Machine Learning Associate",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://www.databricks.com/learn/certification/machine-learning-associate"
         },
@@ -27819,7 +27819,7 @@
           "kind": "study-fallback",
           "asset": "site/badges/openai-apipathway-marker.svg",
           "source_url": "https://github.com/Zanark/certzDesk/blob/843fc628c846f03e79b17fcf5263c68954c06d2a/site/badges/openai-apipathway-marker.svg",
-          "label": "User-requested STUDY fallback illustration â€” not issuer artwork or proof of earning: API pathway - OpenAI Academy certificate of completion",
+          "label": "User-requested STUDY fallback illustration — not issuer artwork or proof of earning: API pathway - OpenAI Academy certificate of completion",
           "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; no replacement invented.",
           "issuer_artwork_source_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses"
         },

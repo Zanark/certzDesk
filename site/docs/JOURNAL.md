@@ -42,6 +42,12 @@ superseded alpha-only cleanup rather than claiming their RGB never changed.
 Final site/publication evidence is recorded separately in the review record;
 these agent checks do not imply the owner's aesthetic acceptance.
 
+The first public release attempt did not deploy. CI checked the older
+replacement lineage as well as today's assets and found mangled em dashes in
+116 historical labels. A Windows text-decoding step had damaged the copied
+metadata, not the PNGs. Restoring those fields from the original UTF-8 Git
+bytes preserves the historical comparison rather than relaxing it.
+
 ## 2026-12-16 - A price can be uncertain without being useless
 
 "Deferred pricing" protected the catalogue from pretending to know a regional
