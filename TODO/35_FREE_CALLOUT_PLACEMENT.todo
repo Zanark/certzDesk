@@ -1,6 +1,6 @@
 certzDesk FREE callout placement
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/34
 Milestone: Keep the FREE-credential information strip in the FREE tab only
 Dependencies: Existing library renderer, FREE eligibility rules and guided tour
@@ -17,7 +17,11 @@ Acceptance criteria:
 - Guided tour targets resolve and browser-local achievements are untouched.
 
 Completion evidence:
-- Implementation and focused regression assertions added; qualification pending.
+- Focused generated-page regression passes; committed release builds911files.
+- Feature2a1c2abea91aa82bb8e733c33220780c1289f6e0 passes exact Pages49883876395.
+- Actual public390/dark and1280/light verifies zero main strips, one FREE strip,46FREE cards, keyboard-accessible information and affected tour steps3/11.
+- Five public files match1,467,908bytes. Seeded browser-local records remain byte-identical.
 
 Completion log:
+- 2026-12-17: Placement and both affected tour steps delivered and publicly verified; counts, navigation and achievement records unchanged.
 - 2026-12-17: Owner identifies the FREE strip in a screenshot and asks to move it to the FREE tab.

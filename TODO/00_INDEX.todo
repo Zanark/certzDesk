@@ -40,7 +40,7 @@ Tasks:
 - 32_TACTILE_BADGE_BEVELS.todo: completed image-preserving raised bevels, convex lighting and minimal front-page models.
 - 33_NVIDIA_RTX_SLIDING_CASE.todo: completed RTX4050-inspired NVIDIA enclosure and fully left-removable cover.
 - 34_LIBRARY_PERFORMANCE_AND_CLARITY.todo: completed viewport-bounded 3D rendering and clearer original badge faces.
-- 35_FREE_CALLOUT_PLACEMENT.todo: move the FREE-count strip and its explanation to the FREE tab only, retaining guided-tour navigation.
+- 35_FREE_CALLOUT_PLACEMENT.todo: completed FREE-count strip and explanation on the FREE tab only, retaining guided-tour navigation.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

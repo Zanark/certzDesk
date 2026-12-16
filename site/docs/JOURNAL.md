@@ -14,6 +14,15 @@ its count, without a hidden placeholder taking up the old strip's space.
 The tour's last home-page step moves to the existing start-route link;
 its dedicated FREE explanation still highlights the strip on the FREE page.
 
+The browser check initially looked for a native summary as a button, then
+read its enhanced popover before the toggle event had made it visible.
+Waiting for the real explanation and closing it before the tour avoids
+those harness mistakes without changing the existing disclosure behaviour.
+The corrected local and public phone/dark and desktop/light profiles pass:
+no strip on main, one on FREE, forty-six FREE cards, usable information,
+both affected tour steps and unchanged records. Release2a1c2ab passes exact
+Pages49883876395 and five matching public files.
+
 ## 2026-12-17 - Nineteen skills stop wearing the same star
 
 The owner did not want another shared Applied Skills emblem. Every skill

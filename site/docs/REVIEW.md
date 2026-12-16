@@ -7,7 +7,10 @@ hidden on the main page. The count, eligibility rules and accessible fee
 explanation are unchanged. The final home tour step targets the existing
 start-route link; the dedicated FREE step still targets the strip on FREE.
 Focused generated-page assertions cover absence on main and exactly one
-accessible strip on FREE. Live qualification follows implementation.
+accessible strip on FREE. Feature2a1c2ab passes exact Pages49883876395 and
+five matching public files. Actual public390/dark and1280/light checks the
+46-card FREE shelf, keyboard disclosure, both affected tour steps and
+byte-identical seeded achievement records.
 
 ## December 17 unique Applied Skills artwork
 
