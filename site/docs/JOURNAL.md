@@ -28,6 +28,12 @@ and its evidence in provenance. Nothing here awards a skill, changes a
 retired credential or rewrites someone's saved achievements. Qualification
 and publication evidence follows only after those steps actually succeed.
 
+The historical layout check caught an assumption that issuer-reference
+selections could never change. Its narrow Applied Skills exception now
+requires the exact old shared record in replacement provenance, while other
+issuer selections remain protected. The focused artwork checks and actual
+built app already pass; that failure was not hidden as an artwork success.
+
 ## 2026-12-16 - Stop building the badges nobody can see
 
 The owner spotted the cost of the new relief before we had measured it:

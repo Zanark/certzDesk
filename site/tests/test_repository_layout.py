@@ -77,7 +77,13 @@ class RepositoryLayoutTests(unittest.TestCase):
         provenance = json.loads((ROOT / "site" / "badges" / "provenance.json").read_text("utf-8"))
         for identifier, record in previous.items():
             current = registry["badges"][identifier]
-            if record["kind"] == "study-fallback":
+            if record.get("reference_tier") == "applied-skills":
+                self.assertEqual(current["kind"], "study-fallback")
+                self.assertEqual(current["status"], "unresolved")
+                self.assertTrue(current["asset"].endswith("-study.png"))
+                details = provenance["assets"][current["asset"]]
+                self.assertEqual(details["replaces"]["registry"], record)
+            elif record["kind"] == "study-fallback":
                 self.assertEqual(current["kind"], record["kind"])
                 self.assertEqual(current["status"], record["status"])
                 self.assertTrue(current["asset"].endswith("-study.png"))
