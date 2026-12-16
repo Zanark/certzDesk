@@ -114,10 +114,11 @@
 
 /* A six-sided CSS scene: the lining, walls and hinged glazing occupy distinct planes. */
 .cabinet-showroom{--cabinet-ink:#e7edf5;--cabinet-muted:#a3b2c7;color:var(--cabinet-ink);margin:0 0 2rem;border:1px solid #8a9eb03d;border-radius:22px;background:#0d141e;box-shadow:0 24px 70px #030b2030,inset 0 1px #eff7ff22;overflow:hidden}
-.cabinet-toolbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 1.5rem 0;position:relative;z-index:2}
+.cabinet-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 1.5rem 0;position:relative;z-index:2}
 .cabinet-sr,.cabinet-pin-record{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap!important}
 .cabinet-recorded-control{display:flex;align-items:center;gap:.45rem;min-height:44px;margin-left:auto;white-space:nowrap;font-size:.75rem;color:#c5d2df}
 .cabinet-recorded-control input{width:18px;height:18px;accent-color:#a6cde9}
+.cabinet-single-view-control{margin-left:0}
 .cabinet-eyebrow{margin:0 0 .65rem;font:600 .62rem/1.5 Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#b1bfce}
 .cabinet-provider-label{display:flex;align-items:center;gap:1rem;font-size:.73rem;color:var(--cabinet-muted)}
 .cabinet-showroom select,.cabinet-showroom button:not(.cabinet-pin){min-height:44px;background:#172230;border:1px solid #8a9eb050;border-radius:8px;color:#e7edf5;padding:.6rem .9rem;font:inherit;cursor:pointer}
@@ -151,6 +152,9 @@
 .cabinet-velvet::after{content:"";position:absolute;inset:9% 7%;border-radius:40%;background:linear-gradient(123deg,transparent 12%,#ffffff0d 38%,transparent 60%);filter:blur(12px);pointer-events:none}
 .cabinet-pins{position:absolute;inset:var(--cabinet-pin-inset,29px);display:grid;grid-template-columns:repeat(var(--cabinet-columns,4),minmax(0,1fr));grid-template-rows:repeat(var(--cabinet-rows,2),minmax(0,1fr));gap:10px 15px;transform:translateZ(6px);transform-style:preserve-3d}
 .cabinet-pins-sparse{grid-template-columns:repeat(3,minmax(0,1fr));padding:0 6%}
+.cabinet-pins.cabinet-pins-dense{gap:3px}
+.cabinet-pins-dense .cabinet-pin{min-height:0;padding:1px;gap:1px;border-radius:4px}
+.cabinet-pins-dense .cabinet-pin-code{font-size:clamp(.24rem,.45vw,.4rem)}
 .cabinet-pin{min-width:0;min-height:44px;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;padding:4px;border:0;border-radius:12px;box-shadow:none;color:#f2f4f8;cursor:pointer;background:transparent;transform-style:preserve-3d;pointer-events:auto}
 .cabinet-pin:hover,.cabinet-pin[aria-pressed=true]{background:radial-gradient(ellipse,#ffffff18,transparent 75%)}
 .cabinet-badge-surface{display:block;position:relative;min-height:0;max-height:70%;width:82%;flex:1;filter:drop-shadow(1px 2px 0 #b0b8bf) drop-shadow(2px 5px 3px #000b);transform:translateZ(5px);transition:transform .2s ease-out;pointer-events:none}

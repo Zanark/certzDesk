@@ -1,5 +1,19 @@
 # Roadmap review record
 
+## December 17 single-view provider cases
+
+Single view is checked by default for all provider cases. It lays out the
+complete independently filtered pin set, hides pagination arrows and keeps
+the selected mode when switching providers. Dense grids adapt columns/rows
+to the available case interior; original provider capacities remain the
+pagination opt-out. Toggling resets the page and lets existing inspection
+logic retire selections no longer present in the tray.
+
+Recorded only, browser-local achievements, case mechanics and provenance
+remain independent. Focused browser assertions cover exact credential IDs
+for all providers, bounded pin geometry, empty recorded sets, opt-out paging,
+keyboard toggling and unchanged saved data.
+
 ## December 17 quiet showcase artwork
 
 Follow-up scope: the owner also explicitly rejects Shared reference captions.

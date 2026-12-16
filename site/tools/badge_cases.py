@@ -252,6 +252,8 @@ metal study model. Drag the badge or use Front, Back and Pause turn to inspect
 it. The reverse is an illustrative mounting, not issuer artwork.
 Its overview and recommended roadmap remain below the view.
 Uncheck “Recorded only” to preview the catalogue without recording achievements.
+Single view fits all badges matching that filter into one tray and is on by default for every provider.
+Turn it off for larger badges in paginated trays.
 Use the static cases below to manage your collection.</p>
 <p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
 Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
@@ -264,6 +266,7 @@ Fallback permission does not resolve issuer identity or rights. Shared-guide ill
 <header class="cabinet-toolbar">
 <label class="cabinet-provider-label"><span class="cabinet-sr">Provider case</span><select data-cabinet-provider>{options}</select></label>
 <label class="cabinet-recorded-control"><input type="checkbox" data-cabinet-earned checked> Recorded only</label>
+<label class="cabinet-recorded-control cabinet-single-view-control" title="Fit all badges matching Recorded only into one tray. Turn off for larger paginated badges."><input type="checkbox" data-cabinet-single-view checked> Single view</label>
 <button type="button" class="cabinet-lid-control" data-cabinet-lid aria-pressed="true">Open lid</button></header>
 <p class="cabinet-preview-note" data-cabinet-preview-note>Recorded on this browser · not issuer-verified.</p>
 <div class="cabinet-stage" data-cabinet-stage tabindex="0" role="group" aria-label="3D case view. Drag to orbit; arrow keys rotate; Home resets.">

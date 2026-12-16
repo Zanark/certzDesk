@@ -334,6 +334,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpOJy-A",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSLkaU",
       "last_verified_body_sha256": "159bf62327b3a33f65c98373c9d1f2566654793ad419eae23053ca84a9e870f7"
+    },
+    {
+      "id": "certz-37-single-view-badge-cases",
+      "path": "TODO/37_SINGLE_VIEW_BADGE_CASES.todo",
+      "issue_number": 36,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/36",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpO1D6w",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSMHaE",
+      "last_verified_body_sha256": "980f531cbf71a40f4e0b44da30a7f320959926d0c2cd53975ea8eaf8d0324eba"
     }
   ],
   "last_verified_on": "2026-12-16"

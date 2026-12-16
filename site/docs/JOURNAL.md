@@ -4,6 +4,20 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-17 - One tray instead of five
+
+The owner wants every provider's badges together, behind a toggle that starts
+enabled. Single view now expands the pin grid inside the same physical case
+instead of slicing it into pages. Pagination arrows disappear; switching it
+off restores the original tray capacity and starts on a valid first page.
+The choice follows provider changes without writing achievement storage.
+
+Recorded only remains an independent filter: unchecking it previews the
+provider's entire catalogue, never recording those badges as earned. Large
+catalogues use denser grids and smaller badge captions; original case shapes,
+opening mechanisms, inspection and camera controls remain. The optional
+paginated mode preserves the larger presentation.
+
 ## 2026-12-17 - Let the showcase show the badges
 
 The next screenshot also rejects Shared reference above the Azure shields.

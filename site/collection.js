@@ -516,14 +516,20 @@
         printed.loading = "eager";
         mark.append(printed);
       } else mark.textContent = provider.value;
-      pins.style.setProperty("--cabinet-columns", columns);
-      pins.style.setProperty("--cabinet-rows", rows);
       const allPins = Array.from(box.querySelectorAll("[data-pin-id]"));
       // Preview never changes the collection or represents these pins as earned.
       const shown = find("earned").checked ? allPins.filter(n => earned.has(n.dataset.pinId)) : allPins;
-      const pages = Math.max(1, Math.ceil(shown.length / pageSize));
+      const singleView = find("single-view").checked;
+      const dense = singleView && shown.length > pageSize;
+      const aspect = pins.clientHeight ? pins.clientWidth / pins.clientHeight : columns / rows;
+      const fittedColumns = dense ? Math.max(columns, Math.ceil(Math.sqrt(shown.length * aspect))) : columns;
+      const fittedRows = dense ? Math.max(rows, Math.ceil(shown.length / fittedColumns)) : rows;
+      pins.style.setProperty("--cabinet-columns", fittedColumns);
+      pins.style.setProperty("--cabinet-rows", fittedRows);
+      pins.classList.toggle("cabinet-pins-dense", dense);
+      const pages = singleView ? 1 : Math.max(1, Math.ceil(shown.length / pageSize));
       page = Math.max(0, Math.min(page, pages - 1));
-      const tray = shown.slice(page * pageSize, (page + 1) * pageSize);
+      const tray = singleView ? shown : shown.slice(page * pageSize, (page + 1) * pageSize);
       pins.replaceChildren();
       for (const [index, slot] of tray.entries()) {
         const button = doc.createElement("button");
@@ -573,7 +579,10 @@
       find("engraving").textContent = provider.value.toUpperCase();
       find("material").textContent = box.dataset.caseDesign;
       find("swatch").style.backgroundColor = getComputedStyle(model).getPropertyValue("--cabinet-velvet");
-      find("page").textContent = shown.length ? (page + 1) + " / " + pages : "0 badges";
+      find("page").textContent = singleView ? shown.length + (shown.length === 1 ? " badge" : " badges") :
+        shown.length ? (page + 1) + " / " + pages : "0 badges";
+      find("previous").hidden = singleView;
+      find("next").hidden = singleView;
       find("previous").disabled = page === 0;
       find("next").disabled = page >= pages - 1;
       find("preview-note").textContent = find("earned").checked ?
@@ -603,6 +612,7 @@
       paintCamera();
     });
     find("earned").addEventListener("change", () => { page = 0; draw(); });
+    find("single-view").addEventListener("change", () => { page = 0; draw(); });
     find("previous").addEventListener("click", () => { page--; draw(); });
     find("next").addEventListener("click", () => { page++; draw(); });
     function setLid(closed) {

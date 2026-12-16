@@ -17,6 +17,10 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-17: Add default-on Single view for all provider cases, retaining
+  independent Recorded only filtering and original pagination as an opt-out.
+  Adaptive grids fit the complete matching pin set inside each case without
+  writing achievement storage.
 - 2026-12-17: Follow-up explicitly includes Shared reference: remove both
   showcase label types and their derived 3D notes, retaining31shared
   provenance descriptions in Artwork source. Eleven renderer tests pass.

@@ -97,6 +97,9 @@ class CollectionTests(unittest.TestCase):
         self.assertIn('href="read/Azure/AZ900/README.html"', html)
         self.assertFalse(any("checked" in attrs for tag, attrs in tags if "data-award-toggle" in attrs))
         self.assertTrue(any("checked" in attrs for _, attrs in tags if "data-cabinet-earned" in attrs))
+        single_view = next(attrs for tag, attrs in tags if "data-cabinet-single-view" in attrs)
+        self.assertEqual(single_view["type"], "checkbox")
+        self.assertIn("checked", single_view)
         self.assertIn('data-collection-help', html)
         self.assertIn('data-collection-backup', html)
 

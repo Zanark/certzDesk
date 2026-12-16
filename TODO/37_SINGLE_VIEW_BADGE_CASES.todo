@@ -1,0 +1,25 @@
+certzDesk single-view badge cases
+
+Status: In progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/36
+Milestone: Default every provider case to one unpaginated tray
+Dependencies: Existing case geometry, independent Recorded only filter and safe inspection controls
+Purpose: Let the owner see a provider's matching badges together without advancing tray pages.
+
+Tasks:
+- Add an enabled-by-default Single view checkbox that applies across provider changes.
+- Fit all matching pins into the existing physical case with an adaptive grid.
+- Hide pagination arrows in Single view; restore the original larger paginated trays when switched off.
+- Preserve Recorded only, inspection, case mechanics and browser-local achievements.
+
+Acceptance criteria:
+- All provider cases start in Single view; changing provider retains the selected display mode.
+- With Recorded only off, every exact provider credential ID appears once in one tray.
+- Paginated opt-out restores capacity, next/previous navigation and a valid first page.
+- Dense grids remain inside each case on phone and desktop; saved records are unchanged.
+
+Completion evidence:
+- Pending focused rendering, storage and actual-browser qualification.
+
+Completion log:
+- 2026-12-17: Owner requests an enabled-by-default all-in-one display toggle for every provider case.

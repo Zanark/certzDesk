@@ -405,6 +405,86 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         context.close()
 
 
+def check_single_view_cases(testcase, browser, base, width, theme, output=None):
+    """Qualify single-tray identity coverage and geometry in every provider case."""
+    context = browser.new_context(viewport={"width": width, "height": 900},
+                                  color_scheme=theme, reduced_motion="reduce")
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+    try:
+        page.goto(urljoin(base, "collection.html"))
+        page.wait_for_function("()=>Boolean(window.CertzCollection)")
+        single = page.locator("[data-cabinet-single-view]")
+        recorded = page.locator("[data-cabinet-earned]")
+        provider = page.locator("[data-cabinet-provider]")
+        testcase.assertTrue(single.is_checked())
+        testcase.assertTrue(recorded.is_checked())
+        testcase.assertEqual(page.locator(".cabinet-pin").count(), 2)
+        raw = '{"schema_version":2,"earned":["microsoft-azure-fundamentals"]}'
+        page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+        page.reload()
+        page.wait_for_function("()=>Boolean(window.CertzCollection)")
+        testcase.assertTrue(single.is_checked())
+        testcase.assertEqual(page.locator(".cabinet-pin").count(), 1)
+        provider.select_option("GitHub")
+        testcase.assertEqual(page.locator(".cabinet-pin").count(), 0)
+        testcase.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "0 badges")
+        recorded.uncheck()
+        provider.select_option("Azure")
+        testcase.assertEqual(page.locator(".cabinet-pin").count(), 50)
+        testcase.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "50 badges")
+        testcase.assertTrue(page.locator("[data-cabinet-next]").is_hidden())
+        single.focus()
+        single.press("Space")
+        testcase.assertFalse(single.is_checked())
+        testcase.assertEqual(page.locator(".cabinet-pin").count(), 10)
+        testcase.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "1 / 5")
+        page.locator("[data-cabinet-next]").click()
+        testcase.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "2 / 5")
+        single.check()
+        testcase.assertEqual(page.locator(".cabinet-pin").count(), 50)
+        single.uncheck()
+        testcase.assertEqual(page.locator("[data-cabinet-page]").inner_text(), "1 / 5")
+        single.check()
+        providers = provider.locator("option").evaluate_all("ns=>ns.map(n=>n.value)")
+        counts = {}
+        for name in providers:
+            provider.select_option(name)
+            testcase.assertTrue(single.is_checked())
+            expected = page.locator("[data-case-provider]").evaluate_all(
+                "(ns,name)=>[...ns.find(n=>n.dataset.caseProvider===name)"
+                ".querySelectorAll('[data-pin-id]')].map(n=>n.dataset.pinId)", name)
+            actual = page.locator(".cabinet-pin").evaluate_all("ns=>ns.map(n=>n.dataset.cabinetPin)")
+            testcase.assertCountEqual(actual, expected, (width, name))
+            testcase.assertEqual(len(actual), len(set(actual)))
+            testcase.assertTrue(page.locator("[data-cabinet-previous]").is_hidden())
+            testcase.assertTrue(page.locator("[data-cabinet-next]").is_hidden())
+            testcase.assertTrue(page.locator("[data-cabinet-pins]").evaluate("""n=>
+                [...n.querySelectorAll('.cabinet-pin')].every(b=>
+                    b.offsetLeft>=0&&b.offsetTop>=0
+                    &&b.offsetLeft+b.offsetWidth<=n.clientWidth+1
+                    &&b.offsetTop+b.offsetHeight<=n.clientHeight+1
+                    &&b.querySelector('.cabinet-badge-surface').clientHeight>0)"""), (width, name))
+            testcase.assertTrue(page.evaluate("()=>document.documentElement.scrollWidth<=innerWidth+1"),
+                                (width, name))
+            if output and name in ("Azure", "Google"):
+                page.locator(".cabinet-badge-art").evaluate_all(
+                    "ns=>Promise.all(ns.map(n=>n.decode()))")
+                page.locator("[data-cabinet-stage]").screenshot(
+                    path=str(output / f"single-view-{name.lower()}-{width}-{theme}.jpg"), quality=88)
+            counts[name] = len(actual)
+        testcase.assertEqual(sum(counts.values()), 193)
+        testcase.assertEqual(page.locator(".artwork-reference-label,.artwork-fallback-label").count(), 0)
+        testcase.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+        testcase.assertFalse(errors, errors)
+        return {"width": width, "theme": theme, "provider_counts": counts,
+                "default_on": True, "pagination_opt_out": True, "records_unchanged": True}
+    finally:
+        context.close()
+
+
 def check_nvidia_case(testcase, browser, base, width, theme, motion, output=None):
     """Exercise the removable GPU shroud against a local or actual public build."""
     context = browser.new_context(viewport={"width": width, "height": 900},
@@ -1273,6 +1353,8 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
             for width, theme in ((1280, "dark"), (390, "light"), (320, "dark")):
+                evidence.append(check_single_view_cases(
+                    self, browser, f"http://127.0.0.1:{server.server_port}/", width, theme, output))
                 context = browser.new_context(viewport={"width": width, "height": 1000}, color_scheme=theme,
                                               reduced_motion="reduce")
                 page = context.new_page()
@@ -1314,6 +1396,10 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 if output:
                     showroom.screenshot(path=str(output / f"provider-cases-{width}-{theme}-recorded.png"))
                 page.locator("[data-cabinet-earned]").uncheck()
+                self.assertTrue(page.locator("[data-cabinet-single-view]").is_checked())
+                self.assertEqual(page.locator(".cabinet-pin").count(), 50)
+                self.assertTrue(page.locator("[data-cabinet-next]").is_hidden())
+                page.locator("[data-cabinet-single-view]").uncheck()
                 self.assertEqual(page.locator(".cabinet-pin").count(), 10)
                 self.assertIn("not earned", page.locator("[data-cabinet-preview-note]").inner_text())
                 if os.environ.get("QUIET_SCREENSHOTS"):
@@ -1793,6 +1879,7 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertTrue(viewer.is_hidden())
                 self.assertEqual(page.evaluate("document.activeElement.dataset.cabinetPin"), identity)
                 pin.click()
+                page.locator("[data-cabinet-single-view]").uncheck()
                 page.locator("[data-cabinet-next]").click()
                 self.assertTrue(viewer.is_hidden())
                 page.locator(".cabinet-pin").first.click()
