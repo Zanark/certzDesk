@@ -1,0 +1,25 @@
+certzDesk merged library and FREE information
+
+Status: In progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/38
+Milestone: Remove the FREE banner and consolidate its information
+Dependencies: Existing library help, FREE navigation and guided tour
+Purpose: Remove the redundant full-width FREE callout and its separate information button without losing its explanation.
+
+Tasks:
+- Remove the FREE banner entirely, including its link and separate information button.
+- Merge its full explanation into the existing lower library information panel.
+- Retain the hero FREE total, normal FREE navigation, filters and achievement behavior.
+- Point the guided FREE step at the remaining information control.
+
+Acceptance criteria:
+- No FREE callout banner or duplicate information button on either library page.
+- Existing library help contains FREE fee scope, runtime/subscription/future-price caveats and self-report disclaimer.
+- Help remains keyboard-accessible and readable on phone/desktop, with and without JavaScript.
+- The guided tour reaches its FREE step and continues without a missing target.
+
+Completion evidence:
+- Pending focused rendering and actual local/public browser qualification.
+
+Completion log:
+- 2026-12-17: Owner explicitly supersedes earlier banner placement: remove it completely and merge its information into the lower information button.

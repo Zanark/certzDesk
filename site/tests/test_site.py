@@ -235,9 +235,15 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn(candidate_reason, self.text())
         self.assertIn(candidate_reason, self.text("read/Example/partial-three/README.html"))
         self.assertNotIn("partial-one", self.text("free.html"))
-        self.assertNotIn('class="free-callout', self.text())
-        self.assertEqual(self.text("free.html").count('class="free-callout'), 1)
-        self.assertIn('aria-label="What does FREE include?"', self.text("free.html"))
+        for path in ("index.html", "free.html"):
+            page = self.text(path)
+            self.assertNotIn('class="free-callout', page)
+            self.assertNotIn("genuinely FREE credentials", page)
+            self.assertNotIn('aria-label="What does FREE include?"', page)
+            self.assertEqual(page.count('class="free-definition"'), 1)
+            self.assertIn("FREE means no mandatory assessment or issuance fee", page)
+            self.assertIn("Runtime, optional subscriptions and future prices are separate.", page)
+            self.assertIn("A collection tick is self-reported, not issuer verification.", page)
 
     def test_credential_types_are_visible_and_exploration_has_distinct_destinations(self):
         main = self.text()

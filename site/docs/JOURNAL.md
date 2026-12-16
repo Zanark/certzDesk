@@ -4,6 +4,20 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-17 - One information button, not another banner
+
+The next screenshot makes the intended simplification precise: the owner
+does not want the FREE banner at all, even on the FREE tab. Its explanation
+should move into the existing information button below it. This supersedes
+the earlier placement-only change rather than changing what FREE means.
+
+The banner and its separate information control are removed from generation.
+The existing library help now carries its complete explanation alongside
+credential types and navigation guidance. Hero totals, the FREE navigation
+link, filters and achievement behavior stay intact. The guided tour follows
+the remaining information button instead of looking for a deleted target.
+Actual keyboard, no-JavaScript and full-tour checks are pending.
+
 ## 2026-12-17 - The reverse stops being anonymous silver
 
 The owner wants the back of each badge to belong to its provider too: still

@@ -493,6 +493,86 @@ def check_single_view_cases(testcase, browser, base, width, theme, output=None):
         context.close()
 
 
+def check_merged_free_help(testcase, browser, base, width, theme, output=None):
+    """Keep FREE information in one accessible library panel, not a banner."""
+    evidence = {"width": width, "theme": theme, "modes": []}
+    for javascript in (True, False):
+        context = browser.new_context(viewport={"width": width, "height": 900},
+                                      color_scheme=theme, java_script_enabled=javascript,
+                                      reduced_motion="reduce")
+        page = context.new_page()
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+        try:
+            page.goto(urljoin(base, "free.html"))
+            if javascript:
+                page.wait_for_function("()=>Boolean(window.CertzCollection)")
+            raw = '{"schema_version":2,"earned":[]}'
+            page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+            page.reload()
+            if javascript:
+                page.wait_for_function("()=>Boolean(window.CertzCollection)")
+            testcase.assertEqual(page.locator(".free-callout,.free-mini").count(), 0)
+            testcase.assertEqual(page.locator(".section-heading summary").count(), 1)
+            free_count = page.locator("[data-card]").count()
+            testcase.assertGreater(free_count, 0)
+            testcase.assertEqual(page.locator(".studio-stats a[href='free.html'] strong").inner_text(),
+                                 str(free_count))
+            testcase.assertFalse(page.locator(".free-definition").is_visible())
+            if output and javascript:
+                page.screenshot(path=str(output / f"free-help-{width}-{theme}-closed.png"))
+            summary = page.locator(".library-help>summary")
+            summary.focus()
+            summary.press("Enter")
+            definition = page.locator(".library-help .free-definition")
+            definition.wait_for(state="visible")
+            for text in ("no mandatory assessment or issuance fee", "dated standing programme",
+                         "Runtime, optional subscriptions and future prices are separate",
+                         "self-reported, not issuer verification"):
+                testcase.assertIn(text, definition.inner_text())
+            testcase.assertTrue(page.locator("#credential-types").is_visible())
+            testcase.assertIn("View recommended roadmap", page.locator(".library-help").inner_text())
+            testcase.assertLessEqual(page.evaluate("()=>document.documentElement.scrollWidth"), width)
+            if javascript:
+                bounds = page.locator(".library-help .help-panel").bounding_box()
+                testcase.assertGreaterEqual(bounds["x"], 8)
+                testcase.assertLessEqual(bounds["x"] + bounds["width"], width - 8)
+                testcase.assertLessEqual(bounds["y"] + bounds["height"], 892)
+            if output and javascript:
+                page.screenshot(path=str(output / f"free-help-{width}-{theme}-open.png"))
+            summary.press("Enter")
+            testcase.assertFalse(definition.is_visible())
+            page.goto(urljoin(base, "index.html"))
+            if javascript:
+                page.wait_for_function("()=>Boolean(window.CertzCollection)")
+            testcase.assertEqual(page.locator(".free-callout").count(), 0)
+            summary = page.locator(".library-help>summary")
+            summary.focus()
+            summary.press("Enter")
+            testcase.assertTrue(page.locator(".free-definition").is_visible())
+            if javascript:
+                page.locator(".library-help [data-tour-open]").click()
+                for number in range(12):
+                    page.wait_for_function(
+                        "()=>document.querySelector('#tour-position')?.textContent.startsWith('%02d')" %
+                        (number + 1))
+                    if number == 3:
+                        testcase.assertTrue(page.url.split("?")[0].endswith("/free.html"))
+                        testcase.assertTrue(page.locator(".library-help>summary").evaluate(
+                            "n=>n.classList.contains('tour-highlight')"))
+                        page.locator(".free-definition").wait_for(state="visible")
+                    page.locator("[data-tour-next]").click()
+                testcase.assertFalse(page.locator(".guided-tour").evaluate("n=>n.open"))
+            testcase.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+            testcase.assertFalse(errors, errors)
+            evidence["modes"].append({"javascript": javascript, "keyboard_help": True,
+                                      "tour_steps": 12 if javascript else 0, "records_unchanged": True})
+        finally:
+            context.close()
+    return evidence
+
+
 def check_provider_metal_backs(testcase, browser, base, width, theme, output=None):
     """Compare actual case, reader and visibility-mounted compact reverse finishes."""
     context = browser.new_context(viewport={"width": width, "height": 1000},
@@ -1912,6 +1992,26 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertEqual(errors, [])
                 context.close()
             browser.close()
+
+    def test_free_banner_information_merges_into_library_help(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest("Optional local Playwright unavailable")
+        fixture, _, _, _ = build_ui_preview(self)
+        server = PreviewServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            try:
+                for width, theme in ((320, "dark"), (1280, "light")):
+                    check_merged_free_help(
+                        self, browser, f"http://127.0.0.1:{server.server_port}/", width, theme)
+            finally:
+                browser.close()
 
     def test_provider_tinted_reverses_across_case_library_and_readers(self):
         try:

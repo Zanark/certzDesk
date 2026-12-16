@@ -1,5 +1,15 @@
 # Roadmap review record
 
+## December 17 consolidated library information
+
+The owner explicitly supersedes the earlier FREE-strip placement: remove
+the banner completely and merge its information into the lower information
+button. Both library pages now keep the complete fee-scope, runtime,
+subscription, future-price and self-report explanations in their existing
+library help panel. The hero FREE total and normal navigation remain.
+The guided FREE step targets that remaining information control rather than
+the removed banner. Actual keyboard, fallback and tour qualification pending.
+
 ## December 17 provider-tinted metal reverses
 
 Every model receives its canonical provider identity through the existing
