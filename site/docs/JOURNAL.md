@@ -15,6 +15,14 @@ original illustration, unresolved issuer status and source; nothing becomes
 official merely because the display is quieter. Library and reader labels
 are outside this showcase-only correction.
 
+The first browser check tried to reveal the static pin through the wrong
+ancestor, then selected the first OpenAI badge, whose official artwork
+correctly did not contain the study-artwork explanation. Selecting a real
+study pin in the enhanced tray and opening Artwork source exercises the
+intended disclosure. Local and public phone/dark and desktop/light now
+confirm the clean tray, all 193 pins, retained provenance and unchanged saved
+achievements. Feature 621b460 passes exact Pages 49888041475.
+
 ## 2026-12-17 - The FREE strip belongs on its own shelf
 
 The owner points at the full-width FREE-credentials strip and asks to move

@@ -1,6 +1,6 @@
 certzDesk quiet badge showcase
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/35
 Milestone: Remove repeated study-artwork captions from the badge showcase
 Dependencies: Existing case renderer and per-pin provenance disclosure
@@ -17,7 +17,11 @@ Acceptance criteria:
 - Existing badges and browser-local achievements are preserved.
 
 Completion evidence:
-- Pending focused rendering and real-browser qualification.
+- Ten focused collection-rendering tests pass; exact committed release builds 911 files.
+- Feature 621b46055c1e4ec94913a731bfabcb7b2ffca94a passes Pages 49888041475.
+- Actual public 390/dark and 1280/light checks find zero study captions, 193 pins, 134 intact study provenance disclosures and 31 unchanged shared references.
+- Both actual 3D trays omit study-artwork notes; opening Artwork source still reveals the selected study illustration's explanation and link. Seeded saved achievements remain byte-identical.
 
 Completion log:
+- 2026-12-17: Delivered and publicly verified; badge images, names, source classifications and achievement records remain unchanged.
 - 2026-12-17: Owner explicitly requests no STUDY fallback text on the badge showcase, superseding the earlier quiet-caption treatment for this surface only.

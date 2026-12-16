@@ -8,8 +8,15 @@ acquire those notes either. Per-pin inspection provenance, image descriptions,
 source links and registry classifications remain unchanged. Shared-reference
 labels remain because this request identifies the study-fallback text.
 Library and reader captions are not changed. Ten focused collection
-rendering tests pass; real-browser release qualification is recorded below
-when completed.
+rendering tests pass. Feature 621b460 passes exact Pages 49888041475.
+Actual local and public 390/dark and 1280/light checks find zero captions,
+193 pins, 134 retained study disclosures and 31 shared references. A real
+study pin still exposes its explanation and source through Artwork source.
+Seeded saved achievements remain byte-identical and no console errors or
+horizontal overflow occur. The private harness initially opened the wrong
+static ancestor, then selected an official pin when checking study wording;
+checking an actual study pin through its enhanced inspector fixes those
+test assumptions without changing production behavior.
 
 ## December 17 FREE-strip placement
 

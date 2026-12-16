@@ -22,6 +22,9 @@ Completion log:
   Their 3D counterparts no longer derive a study-artwork note; per-pin
   provenance, source links, artwork and achievement records remain intact.
   Ten focused rendering tests pass.
+  Feature621b460 passes exact Pages49888041475; actual public390/dark
+  and1280/light verify193pins, zero study captions/3D notes, retained
+  Artwork source disclosure and byte-identical saved achievements.
 - 2026-12-17: FREE-count strip now renders only on the FREE tab, including
   its accessible fee explanation. Main navigation/counts remain unchanged.
   Final home tour step targets the existing start-route link; the FREE tour
