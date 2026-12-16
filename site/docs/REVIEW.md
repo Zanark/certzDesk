@@ -52,6 +52,19 @@ approval is inferred. A mistaken expectation that the new nonempty case
 would expose its lid control was corrected: those optional controls remain
 collapsed independently of the earned count. Publication is a separate gate.
 
+**Public delivery:** feature `86b9a2048af17c920a252852c3a1b512aa66e2e1`
+passes exact Pages `49851146587`, including its platform-applicable full
+gate. The frozen candidate also passes 22 site and four layout tests,
+the actual built-app/CSP/demo-state check, managed catalogue/artwork checks
+and its 893-file build. On the real website, fresh isolated 320/light,
+800/dark and 1280/dark profiles repeat the complete new interaction/record
+helper. Captions have measured 10.15-10.51px gaps; three activations reach
+about 9.6-9.7 playback rate before decaying, and idle returns to exactly 1.
+Twenty-one public runtime/reader files match 2,343,727 bytes. This completes
+workstreams 29/30 and only the earned-record part of 31. No selected badge
+image bytes changed in this UI release, and no new Applied Skills artwork
+or owner aesthetic acceptance is claimed.
+
 ## December 16 provider-reference correction and approximate budgets
 
 The owner rejected the earlier generated OpenAI/AWS visual direction.

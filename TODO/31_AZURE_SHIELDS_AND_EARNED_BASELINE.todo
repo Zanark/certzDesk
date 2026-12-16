@@ -24,8 +24,11 @@ Completion evidence:
 - Existing official Microsoft certification shields already use the requested tier family.
 - Earned baseline implemented with strict optional bootstrap validation and no automatic storage writes.
 - Twenty focused Node cases pass; isolated Edge320/light,800/dark,1280/dark preserves existing/empty/corrupt records and displays only the stated fresh pair.
-- Final committed/public qualification pending; artwork remains blocked independently.
+- Earned portion published as86b9a2048af17c920a252852c3a1b512aa66e2e1 through successful Pages49851146587.
+- Actual public320/light,800/dark,1280/dark starts only the stated pair without writes and preserves existing/cleared/corrupt records.
+- Artwork remains blocked independently; this workstream is not complete.
 
 Completion log:
+- 2026-12-16: Earned baseline publicly verified; no claim that the nineteen blocked Applied Skills replacements were generated or installed.
 - 2026-12-16: Owner supplies the blue Associate shield reference, states one/two/three stars and reports only AZ-900 and AI-901 as earned.
 - 2026-12-16: First six-image Applied Skills raster batch fails at the image-generation tool; selected assets remain unchanged.

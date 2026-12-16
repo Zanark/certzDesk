@@ -1,6 +1,6 @@
 certzDesk quiet library hierarchy and correctly sized badge art
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/28
 Milestone: Keep artwork and totals prominent while placing repeated guidance behind help
 Dependencies: Existing library cards and unchanged full artwork disclosures
@@ -24,8 +24,10 @@ Acceptance criteria:
 Completion evidence:
 - Actual isolated Edge320/light,800/dark,1280/dark verifies large right-side totals, correct AWS display boxes, captions8px/.5opacity with more than10px spacing, optional help and tour focus return.
 - Existing exploration/no-JavaScript, reader, identity, full-tour and physical-case regressions pass across targeted runs; a six-panel actual-browser capture sheet was visually reviewed.
-- Final committed/public qualification pending.
+- Feature86b9a2048af17c920a252852c3a1b512aa66e2e1 passes exact Pages49851146587.
+- Actual public320/light,800/dark,1280/dark repeats the layout/help/record checks;21runtime/reader files match2,343,727bytes.
 
 Completion log:
+- 2026-12-16: Published and verified against the actual website; the quiet layout and protected records pass independently of the still-blocked Applied Skills artwork.
 - 2026-12-16: Owner explicitly requests a much smaller, very dim fallback caption with more space below the badge.
 - 2026-12-16: Owner also requests a larger AWS Solutions Architect badge, larger right-side totals and the library explanation behind a tooltip/disclosure.

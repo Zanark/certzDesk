@@ -17,6 +17,14 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-16: Qualified86b9a20 passes22committed site/fourlayout tests,
+  actual built-app checks,893-file build and exact Pages49851146587.
+  Actual public320/light,800/dark,1280/dark repeats large right-side totals,
+  sized AWS art, quiet captions, help/tour focus, click/keyboard spin decay,
+  baseline settling, motion gates and existing/cleared/corrupt record
+  protection.21runtime/reader files match2,343,727bytes. Finite29/30complete;
+  workstream31earned baseline delivered but nineteen artwork replacements
+  still blocked. Prior26/27/28issues and Project items verified Closed/Done.
 - 2026-12-16: Quiet library, shared cumulative spin and validated AZ-900/AI-901
   starting self-report implemented. Twenty Node/eighteen rendering checks and
   six affected Edge methods pass across targeted runs. Actual three-width

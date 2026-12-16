@@ -40,6 +40,15 @@ image-generation tool. It supplied no detailed reason. No automatic retry,
 SVG replacement or invented Associate/Expert tier was used; those nineteen
 selected images remain unchanged and that workstream remains open.
 
+The functional changes are now live as `86b9a20`, through successful Pages
+`49851146587`. Real phone, tablet and desktop browser profiles repeat the
+same checks on the public website: repeated activations accelerate the
+turn, idle settles to normal, and clearing or retaining a previous record
+does exactly that. Twenty-one runtime and reader files match the committed
+build. The site's new interactions are delivered; the missing Applied
+Skills illustrations are still missing. One completed part does not turn a
+failed image request into a finished artwork pass.
+
 ## 2026-12-16 - The metal had forgotten whose badge it was
 
 The owner's comparison made the mistake plain. OpenAI's own blue-violet

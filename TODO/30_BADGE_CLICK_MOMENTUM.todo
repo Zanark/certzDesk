@@ -1,6 +1,6 @@
 certzDesk cumulative badge spin momentum
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/29
 Milestone: Repeated library/reader badge activations add smoothly decaying spin
 Dependencies: Shared metallic badge renderer and existing motion preferences
@@ -22,7 +22,9 @@ Acceptance criteria:
 Completion evidence:
 - Implemented shared metallic native buttons and phase-preserving playback-rate impulses.
 - Actual isolated Edge320/light,800/dark,1280/dark checks exercise pointer/Space/Enter acceleration, decay to exact baseline, offscreen pause/shimmer and reader activation without writing achievements.
-- Final committed/public qualification pending.
+- Feature86b9a2048af17c920a252852c3a1b512aa66e2e1 passes exact Pages49851146587.
+- Actual public320/light,800/dark,1280/dark repeats pointer/keyboard speed increases, decay/settling, pause/reduced motion, offscreen behavior and unchanged achievements;21runtime/reader files match2,343,727bytes.
 
 Completion log:
+- 2026-12-16: Published and verified on the actual website, including exact idle baseline and separate navigation/record preservation.
 - 2026-12-16: Owner explicitly requests cumulative click acceleration and gradual return to normal on main-page and roadmap badges.
