@@ -191,6 +191,37 @@ def build_ui_preview(testcase):
     return fixture, snapshot, report, preview_paths
 
 
+def check_raised_badge(testcase, spin, compact=False):
+    """Check resolved 3D geometry and contour-bound lighting, not just class names."""
+    model = spin.evaluate("""n=>{
+      const front=n.querySelector('.badge-front'), art=front.querySelector('img');
+      const matrix=e=>{const m=new DOMMatrix(getComputedStyle(e).transform);return {z:m.m43,scale:m.m11}};
+      return {
+        front:matrix(front),
+        edges:[...n.querySelectorAll('.badge-edge')].map(matrix),
+        shoulders:[...n.querySelectorAll('.badge-bevel')].map(matrix),
+        mask:getComputedStyle(front).maskImage,source:art.src,
+        lighting:getComputedStyle(front,'::before').backgroundImage,
+        lightingZ:getComputedStyle(front,'::before').zIndex,
+        clasps:n.querySelectorAll('.badge-clasp').length,
+        engraving:n.querySelectorAll('.badge-engraving').length
+      };
+    }""")
+    testcase.assertIn(model["source"], model["mask"])
+    testcase.assertIn("radial-gradient", model["lighting"])
+    testcase.assertGreater(int(model["lightingZ"]), 0)
+    testcase.assertEqual(len(model["edges"]), 3 if compact else 9)
+    testcase.assertEqual(len(model["shoulders"]), 2 if compact else 3)
+    previous = {"z": max(edge["z"] for edge in model["edges"]), "scale": 1}
+    for surface in [*model["shoulders"], model["front"]]:
+        testcase.assertGreater(surface["z"], previous["z"])
+        testcase.assertLess(surface["scale"], previous["scale"])
+        previous = surface
+    testcase.assertEqual(model["clasps"], 0 if compact else 2)
+    testcase.assertEqual(model["engraving"], 0 if compact else 1)
+    return model
+
+
 def check_library_refresh(testcase, browser, base, width, theme, output=None):
     """Exercise the same controls on an isolated local or public browser profile."""
     context = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=theme)
@@ -238,6 +269,11 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         card = page.locator("[data-card]:visible:has(.credential-fallback)").first
         button = card.locator("[data-spin-badge]")
         spin = button.locator(".library-badge-spin")
+        evidence["library_geometry"] = check_raised_badge(testcase, spin, compact=True)
+        testcase.assertTrue(page.locator(".library-badge-spin").evaluate_all("""ns=>ns.every(n=>
+          n.querySelectorAll('.badge-edge').length===3 &&
+          n.querySelectorAll('.badge-bevel').length===2 &&
+          !n.querySelector('.badge-clasp,.badge-engraving'))"""))
         button.scroll_into_view_if_needed()
         page.wait_for_function("n=>!n.disabled", arg=button.element_handle())
         model = spin.element_handle()
@@ -306,6 +342,7 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         page.goto(urljoin(base, route))
         reader = page.locator("[data-reader-badge] [data-spin-badge]").first
         reader_spin = reader.locator(".reader-badge-spin")
+        evidence["reader_geometry"] = check_raised_badge(testcase, reader_spin)
         reader.click()
         page.wait_for_function("()=>document.querySelector('.reader-badge-spin').getAnimations()[0].playbackRate>3")
         reader.focus()
@@ -317,6 +354,16 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         page.goto(urljoin(base, "collection.html"))
         testcase.assertEqual(set(page.locator("[data-pin-id].pin-earned").evaluate_all(
             "ns=>ns.map(n=>n.dataset.pinId)")), expected)
+        surface = page.locator(".cabinet-badge-surface").first
+        testcase.assertIn("radial-gradient", surface.evaluate(
+            "n=>getComputedStyle(n,'::before').backgroundImage"))
+        testcase.assertIn(surface.locator("img").evaluate("n=>n.src"), surface.evaluate(
+            "n=>getComputedStyle(n,'::before').maskImage"))
+        page.locator(".cabinet-pin").first.click()
+        inspected = page.locator(".badge-inspection .badge-spin")
+        inspected.wait_for(state="visible")
+        evidence["inspection_geometry"] = check_raised_badge(testcase, inspected)
+        page.locator("[data-cabinet-return]").click()
         page.locator("[data-collection-backup]>summary").click()
         page.once("dialog", lambda dialog: dialog.accept())
         page.locator('[data-collection-action="clear"]').click()
@@ -1419,7 +1466,7 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
-                self.assertEqual(page.locator(".cabinet-badge-surface").count(), 0)
+                self.assertEqual(page.locator(".cabinet-badge-surface").count(), 2)
                 page.locator("[data-cabinet-earned]").uncheck()
                 pin = page.locator(".cabinet-pin").first
                 surface = pin.locator(".cabinet-badge-surface")

@@ -199,17 +199,21 @@
 .badge-spin{transform:rotateX(-9deg) rotateY(var(--badge-y,-18deg));animation:badge-revolve 28s ease-in-out infinite}
 .badge-inspection[data-paused=true] .badge-spin{animation-play-state:paused}
 .badge-inspection[data-manual=true] .badge-spin{animation:none}
-.badge-face,.badge-edge{position:absolute;inset:0;mask:var(--badge-mask,none) center/contain no-repeat;background:linear-gradient(125deg,#d9e2e8,#707d8b 18%,#f7f0dd 32%,#8d9ba9 42%,#e0ebf4 57%,#53606c 78%,#b5c3cb);pointer-events:none}
+.badge-face,.badge-edge,.badge-bevel{position:absolute;inset:0;mask:var(--badge-mask,none) center/contain no-repeat;background:linear-gradient(125deg,#d9e2e8,#707d8b 18%,#f7f0dd 32%,#8d9ba9 42%,#e0ebf4 57%,#53606c 78%,#b5c3cb);pointer-events:none}
 .badge-edge{background:linear-gradient(100deg,#667786,#e6dcc0 30%,#33414e 55%,#c9d2d7 75%,#728594)}
+.badge-bevel{background:linear-gradient(145deg,#fff8e6 0%,#dcecf2 20%,#829aa9 38%,#e7edf0 49%,#677f90 66%,#304659 85%,#a7bac5)}
 .badge-face{backface-visibility:hidden}
-.badge-front{transform:translateZ(5px)}
+.badge-front{transform:translateZ(var(--badge-front-depth,8px)) scale(var(--badge-front-scale,.96))}
+.cabinet-badge-surface::before,.badge-front::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 30% 18%,#ffffff52,transparent 52%),radial-gradient(ellipse at 50% 35%,transparent 42%,#071b3652 100%),linear-gradient(150deg,#ffffff38,transparent 28% 68%,#03132940);pointer-events:none}
+.cabinet-badge-surface::before{mask:var(--badge-mask) center/contain no-repeat}
 .cabinet-badge-surface::after,.badge-face::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 37%,#b5e9ff18 44%,#fff9 49%,#fff5 51%,#bceaff20 56%,transparent 63%);background-size:280% 100%;background-position:100% 0;opacity:0;pointer-events:none}
+.cabinet-badge-surface::after,.badge-front::after{z-index:2}
 .cabinet-badge-surface::after{mask:var(--badge-mask) center/contain no-repeat}
 .motion-on .cabinet-badge-surface::after,.motion-on .badge-face::after{animation:badge-shimmer 11s ease-in-out infinite;animation-delay:var(--badge-shimmer-delay,0s);animation-play-state:var(--badge-play-state,running)}
 .badge-back::after{--badge-shimmer-delay:-3.2s}
 .badge-inspection[data-paused=true] .badge-face::after,.cabinet-inspecting .cabinet-badge-surface::after,.decorative-paused .cabinet-badge-surface::after,.decorative-paused .badge-face::after{animation-play-state:paused}
-.badge-face-art{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:contain;filter:drop-shadow(0 1px 1px #0008)}
-.badge-back{transform:rotateY(180deg) translateZ(5px);background:repeating-linear-gradient(2deg,#ffffff12 0 .6px,#00000008 .6px 1.4px),conic-gradient(from 25deg at 45% 45%,#75838d,#dce4e4 15%,#677581 30%,#c5ced0 48%,#647481 65%,#e7e4d8 80%,#788994);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:#374854;text-shadow:0 1px #ffffffa6,0 -1px #111a;border-radius:4px}
+.badge-face-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.badge-back{transform:rotateY(180deg) translateZ(var(--badge-back-depth,5px));background:repeating-linear-gradient(2deg,#ffffff12 0 .6px,#00000008 .6px 1.4px),conic-gradient(from 25deg at 45% 45%,#75838d,#dce4e4 15%,#677581 30%,#c5ced0 48%,#647481 65%,#e7e4d8 80%,#788994);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:#374854;text-shadow:0 1px #ffffffa6,0 -1px #111a;border-radius:4px}
 .badge-engraving{font:700 clamp(.55rem,1.3vw,.78rem)/1.4 system-ui,sans-serif;letter-spacing:.24em;margin-top:24%;max-width:70%}
 .badge-back-code{max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:600 .6rem/1.5 Consolas,monospace;letter-spacing:.08em}
 .badge-clasp{position:absolute;top:31%;left:33%;width:13%;height:13%;border-radius:50%;background:radial-gradient(circle at 36% 30%,#f5edd4 0 10%,#a6a99f 22%,#49535b 39%,#cdd1c5 46%,#68737b 62%,#d1d2bc 72%,#57636b 78%);box-shadow:1px 4px 3px #14212c80,inset 0 1px #fff9}

@@ -86,6 +86,19 @@ not a claim to match official issuer artwork.
 
 ## Metallic badge reflections
 
+All metallic models keep the selected image unchanged. Contour-masked,
+progressively inset shoulders taper up to a raised enamel face; stationary
+highlight and edge-shade gradients suggest a softly domed surface. This is
+CSS relief and lighting, not a curved 3D mesh or new issuer artwork. The same
+static face lighting follows the case pins' alpha contours and remains
+available when decorative motion is paused.
+
+Front-page cards use a minimal construction: three side slices, two bevel
+shoulders and a plain illustrative metal reverse with the credential code.
+Readers and enlarged inspection retain nine side slices, three shoulders
+and their fuller illustrative reverse. No additional image, rendering
+dependency or per-badge animation loop is needed for this relief.
+
 The visible 3D pins have staggered, alpha-clipped reflections; the lifted
 badge's enamel face and illustrative metal reverse share the same quiet
 11-second lighting cycle. Most of that cycle is still. The lighting is a

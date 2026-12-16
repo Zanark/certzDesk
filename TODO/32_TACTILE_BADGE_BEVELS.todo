@@ -1,0 +1,31 @@
+certzDesk tactile bevels and minimal library models
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/31
+Milestone: Image-preserving raised badges and lightweight front-page 3D
+Dependencies: Shared metallic renderer and motion/accessibility safeguards
+Purpose: Give every badge a rounded, touchable-looking surface without replacing issuer or study artwork.
+
+Tasks:
+- Add silhouette-masked tapering bevel layers and static convex face lighting.
+- Carry the raised lighting through case pins, readers and enlarged inspection.
+- Use fewer depth layers and an uncluttered illustrative reverse on library cards.
+- Preserve artwork bytes, labels, navigation, momentum and achievement records.
+- Qualify actual browser pixels and publish through the approved clone.
+
+Acceptance criteria:
+- Bevel shoulders taper inward toward the raised front, not a flat slab.
+- Front-page models are simpler than inspection models and retain click spin.
+- Lighting follows transparent source contours, including under reduced motion.
+- All source images and existing records remain unchanged.
+
+Completion evidence:
+- Twenty Node/four repository-layout checks and four targeted Edge methods pass.
+- Resolved face/shoulder transforms rise and taper; library models use five
+  contour slices versus twelve in full inspection, with no clasp/engraving.
+- Actual desktop/phone library and inspection pixels and phone case reviewed.
+- Momentum, shimmer, front/back/drag, sticky readers and stored records pass.
+- Committed/public qualification pending; agent review is not owner approval.
+
+Completion log:
+- 2026-12-16: Owner requested bulging beveled 3D and minimal front-page variants without image updates.

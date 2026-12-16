@@ -37,6 +37,7 @@ Tasks:
 - 29_QUIET_FALLBACK_LABELS.todo: quiet spaced captions, correctly sized AWS art, large right-side totals and optional library help.
 - 30_BADGE_CLICK_MOMENTUM.todo: cumulative click/keyboard spin speed with smooth decay and motion safeguards.
 - 31_AZURE_SHIELDS_AND_EARNED_BASELINE.todo: supplied tier/shield theme and only AZ-900/AI-901 in the fresh earned baseline; new Applied Skills generation currently blocked.
+- 32_TACTILE_BADGE_BEVELS.todo: image-preserving raised bevels, convex lighting and minimal front-page models.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

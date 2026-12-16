@@ -682,12 +682,21 @@
   function renderMetalBadge(spin, art, identifier) {
     spin.replaceChildren();
     spin.style.setProperty("--badge-mask", art ? "url(" + JSON.stringify(art.src) + ")" : "none");
-    for (let depth = -4; depth <= 4; depth++) {
+    const compact = spin.classList.contains("library-badge-spin");
+    const halfDepth = compact ? 2 : 4;
+    for (let depth = -halfDepth; depth <= halfDepth; depth += compact ? 2 : 1) {
       const edge = doc.createElement("span");
       edge.className = "badge-edge";
       edge.style.transform = "translateZ(" + depth + "px)";
       edge.setAttribute("aria-hidden", "true");
       spin.append(edge);
+    }
+    for (let step = 1; step <= (compact ? 2 : 3); step++) {
+      const bevel = doc.createElement("span");
+      bevel.className = "badge-bevel";
+      bevel.style.transform = "translateZ(" + (halfDepth + step) + "px) scale(" + (1 - step * .01) + ")";
+      bevel.setAttribute("aria-hidden", "true");
+      spin.append(bevel);
     }
     const front = doc.createElement("div"), back = doc.createElement("div");
     front.className = "badge-face badge-front";
@@ -700,19 +709,22 @@
       image.loading = "eager";
       front.append(image);
     } else front.textContent = "Artwork unavailable";
-    const engraving = doc.createElement("span");
-    engraving.className = "badge-engraving";
-    engraving.textContent = "CERTZDESK";
     const code = doc.createElement("span");
     code.className = "badge-back-code";
     code.textContent = identifier;
-    for (let index = 0; index < 2; index++) {
-      const clasp = doc.createElement("i");
-      clasp.className = "badge-clasp";
-      clasp.setAttribute("aria-hidden", "true");
-      back.append(clasp);
+    if (!compact) {
+      const engraving = doc.createElement("span");
+      engraving.className = "badge-engraving";
+      engraving.textContent = "CERTZDESK";
+      for (let index = 0; index < 2; index++) {
+        const clasp = doc.createElement("i");
+        clasp.className = "badge-clasp";
+        clasp.setAttribute("aria-hidden", "true");
+        back.append(clasp);
+      }
+      back.append(engraving);
     }
-    back.append(engraving, code);
+    back.append(code);
     spin.append(front, back);
   }
   const spinControls = new Map();

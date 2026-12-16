@@ -4,6 +4,30 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-16 - Give the picture a shoulder, not another replacement
+
+The owner wanted the 3D badges to feel almost touchable, but explicitly did
+not want another image update. The missing ingredient was the construction:
+the existing straight-sided stack needed a taper toward its face. Narrowing
+shoulders now catch the rim light, while a broad stationary highlight and
+edge shade suggest rounded enamel without repainting the original artwork.
+The same face lighting reaches the small pins in the case.
+
+The library needed less machinery, not a tiny copy of every inspection part.
+Its models now have fewer depth layers and a plain coded reverse, without
+the clasps and large engraving used in enlarged inspection. They still turn,
+accept repeated flicks and settle gently; playing with a badge still earns
+nothing. Readers and inspection keep the fuller construction.
+
+Actual phone and desktop captures showed the retained contours, bezels and
+printed design. Browser checks also verified the raised taper, separate
+moving reflection, keyboard controls, motion preferences and untouched
+records. The first test invocation collided with Python's built-in `site`
+module; discovery ran the intended suite instead. An older shimmer check
+still expected an empty showcase and was reconciled with the already-live
+AZ-900/AI-901 starting pair. Neither was a new production defect.
+Local qualification is not publication or the owner's visual approval.
+
 ## 2026-12-16 - Let the badge speak, and let the reader play
 
 The next screenshots were about attention, not another artwork replacement.

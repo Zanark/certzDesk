@@ -1,5 +1,34 @@
 # Roadmap review record
 
+## December 16 tactile bevels and minimal front-page models
+
+The owner requested a bulging, touchable-looking bevel without changing
+badge images, plus minimal 3D on the front page. The shared renderer now
+tapers contour-masked shoulders toward a raised, slightly smaller face.
+Static convex highlight/edge-shade gradients sit above the unchanged image;
+existing motion-controlled shimmer remains a separate layer. Case pins use
+the same contour-bound static lighting. This suggests rounded enamel relief;
+it is not a curved physical mesh or issuer-supplied 3D geometry.
+
+Library models use three side slices and two shoulders, with a quiet coded
+reverse and no clasps or large engraving. Readers and enlarged inspection
+retain nine side slices, three shoulders and the illustrative metal hardware.
+No new badge assets, graphics dependency, pointer tracker or animation loop
+were introduced. Original alpha contours, image layout, provenance labels,
+native controls and achievement/navigation boundaries remain intact.
+
+Local qualification passes twenty Node checks, four repository-layout checks
+and four targeted Edge methods. These cover three-width library/reader/
+inspection geometry, every instantiated library model's compact construction,
+actual shimmer pixel differences, front/back/drag controls, sticky readers,
+keyboard momentum/decay, pause/reduced motion and unchanged stored records.
+Resolved transform matrices establish that shoulders rise and taper inward,
+rather than testing class names alone. Actual desktop/phone library and
+inspection captures and phone case pixels were visually reviewed. This is
+agent qualification, not owner aesthetic acceptance. An old shimmer fixture
+was updated to expect the already-published two-record starting display.
+Committed/public qualification remains a separate gate.
+
 ## December 16 quiet library, click momentum and earned starting set
 
 The local implementation separates visual hierarchy from provenance: 8px,
