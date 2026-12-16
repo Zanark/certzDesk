@@ -160,7 +160,9 @@ def qualify_full_app(testcase, output):
                 page.locator('[data-case-provider="Azure"]').screenshot(
                     path=str(review / "final-official-tier-azure-case.png"))
                 page.evaluate("window.CertzCollection.setDemo(null)")
-                testcase.assertEqual(page.locator(".pin-earned").count(), 0)
+                testcase.assertEqual(set(page.locator(".pin-earned").evaluate_all(
+                    "ns=>ns.map(n=>n.dataset.pinId)")),
+                    {"microsoft-azure-fundamentals", "microsoft-azure-ai-fundamentals"})
                 testcase.assertEqual(page.evaluate("JSON.stringify(localStorage)"), before)
                 aws = page.locator('[data-case-provider="AWS"]')
                 aws.locator(".pin-slot").evaluate_all("ns=>ns.forEach(n=>n.classList.add('pin-earned'))")

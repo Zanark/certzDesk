@@ -1,6 +1,6 @@
 certzDesk approximate ranges for every deferred price
 
-Status: In Progress
+Status: Complete
 Issue: https://github.com/Zanark/certzDesk/issues/26
 Milestone: Make every previously deferred price usable for India budgeting
 Dependencies: Existing credential requirements and exact-ID catalogue; dated public cost references
@@ -22,8 +22,12 @@ Acceptance criteria:
 - Source guides and generated catalogue agree.
 
 Completion evidence:
-- Pending qualification of the committed candidate.
+- Published 553a892 through successful Pages 49833990675.
+- All 50 actual public budget cards show numerical India ranges; five include target-plus-one-prerequisite totals.
+- Fifteen catalogue and twenty-two committed-site tests pass; official null prices and credential classifications remain unchanged.
+- Public desktop/phone browsers preserve seeded achievement records, with no page/console errors or external requests.
 
 Completion log:
+- 2026-12-16: Actual public ranges, retired/non-bookable wording and required prerequisite totals verified. Estimates remain nonofficial planning reserves, not checkout guarantees.
 - 2026-12-16: Owner explicitly requires an approximate range for every Deferred pricing entry so budgeting is possible, superseding the earlier deferral.
 - 2026-12-16: First-party FAQ confirms regional/changeable pricing; retrieved Learn credential pages expose no numeric India fee. Secondary regional anchors support explicitly labelled planning reserves, not official quotes.

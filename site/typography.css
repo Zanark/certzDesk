@@ -19,7 +19,7 @@ strong, b, dt, .stats strong, .studio-stats strong { font-weight: 600; }
 @media(max-width:500px) {
   .badge, .credential-status { font-size: .65rem; }
   .studio-hero .hero-copy { font-size: 1rem; }
-  .studio-stats, .studio-stats strong { font-size: .8rem; }
+  .studio-stats { font-size: .8rem; }
   .free-mini>a { font-size: .85rem; }
   .section-heading .quiet-button { font-size: .75rem; }
   .filters .provider-shortcuts button { font-size: .75rem; }

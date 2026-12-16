@@ -26,7 +26,7 @@
   if (!root || !root.document) return;
   const doc = root.document;
   let earned = new Set(), demo = false, storageBroken = false, trustedState = false, ready = false;
-  let catalogueReady = false, knownIds = new Set();
+  let catalogueReady = false, knownIds = new Set(), startingEarned = new Set();
   let savedRaw = null, baselineKnown = false;
   let tourActive = false;
   let saving = false, locksBroken = false;
@@ -70,6 +70,14 @@
       return false;
     }
     knownIds = new Set(catalogue);
+    const starting = root.CertzCollectionStartingEarned === undefined ? [] : root.CertzCollectionStartingEarned;
+    if (!Array.isArray(starting) || starting.length > MAX_PINS ||
+        !starting.every(id => validId(id) && knownIds.has(id)) ||
+        new Set(starting).size !== starting.length) {
+      warn("Starting collection is invalid. Recording, import and clearing are disabled; saved records have not been changed.");
+      return false;
+    }
+    startingEarned = new Set(starting);
     catalogueReady = true;
     return true;
   }
@@ -116,7 +124,7 @@
         if (deltaId !== null) {
           if (!knownIds.has(deltaId) || !validId(deltaId)) throw new Error("Invalid achievement identifier.");
           if (current === null && root.localStorage.getItem(LEGACY_KEY) !== null) throw new Error("Ambiguous legacy records.");
-          updated = current === null ? new Set() : parseKnown(current);
+          updated = current === null ? new Set(startingEarned) : parseKnown(current);
           if (updated.has(deltaId) !== expectedMember) {
             load();
             warn("This credential changed in another page. Latest records were reloaded; your change was NOT saved. Review the current checkbox before retrying.");
@@ -176,7 +184,7 @@
         legacy = true;
         throw new Error("Ambiguous directory-based collection.");
       }
-      earned = raw === null ? new Set() : parseKnown(raw);
+      earned = raw === null ? new Set(startingEarned) : parseKnown(raw);
       storageBroken = false;
       trustedState = true;
       if (memoryWarning) clearWarning();
@@ -707,6 +715,75 @@
     back.append(engraving, code);
     spin.append(front, back);
   }
+  const spinControls = new Map();
+  const spinVisibility = root.IntersectionObserver ? new root.IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      const control = spinControls.get(entry.target);
+      control.visible = entry.isIntersecting;
+      control.sync();
+    });
+  }) : null;
+  function attachSpinMomentum(button, spin) {
+    let excess = 0, frame = 0, previous = 0;
+    const control = {visible: true, sync};
+    function enabled() {
+      return control.visible && !doc.hidden && doc.documentElement.classList.contains("motion-on");
+    }
+    function reset() {
+      root.cancelAnimationFrame(frame);
+      frame = 0;
+      excess = 0;
+      spin.getAnimations().forEach(animation => animation.updatePlaybackRate(1));
+    }
+    function sync() {
+      button.disabled = !enabled();
+      spin.style.animationPlayState = enabled() ? "" : "paused";
+      spin.style.setProperty("--badge-play-state", enabled() ? "running" : "paused");
+      if (!enabled()) reset();
+    }
+    function advance(now) {
+      if (!enabled() || !spin.isConnected) { reset(); return; }
+      excess *= Math.exp(-(now - previous) / 1800);
+      previous = now;
+      if (excess < .01) { reset(); return; }
+      spin.getAnimations().forEach(animation => animation.updatePlaybackRate(1 + excess));
+      frame = root.requestAnimationFrame(advance);
+    }
+    button.addEventListener("click", () => {
+      if (!enabled() || !spin.getAnimations().length) return;
+      excess += 3;
+      spin.getAnimations().forEach(animation => animation.updatePlaybackRate(1 + excess));
+      if (!frame) {
+        previous = root.performance.now();
+        frame = root.requestAnimationFrame(advance);
+      }
+    });
+    spinControls.set(button, control);
+    button.setAttribute("data-spin-badge", "");
+    button.title = "Click to spin faster";
+    sync();
+    if (spinVisibility) spinVisibility.observe(button);
+  }
+  function initLibraryBadges() {
+    all(".credential-card .sticker-stage").forEach(stage => {
+      const art = stage.querySelector("img");
+      if (!art || stage.tagName !== "A") return;
+      const card = stage.closest(".credential-card");
+      const button = doc.createElement("button"), spin = doc.createElement("span");
+      button.type = "button";
+      button.className = stage.className;
+      button.setAttribute("aria-label", "Spin badge: " + card.dataset.title);
+      spin.className = "badge-spin library-badge-spin";
+      renderMetalBadge(spin, art, card.dataset.code);
+      const front = spin.querySelector("img");
+      front.classList.add("credential-sticker");
+      front.loading = "lazy";
+      art.replaceWith(spin);
+      button.append(...stage.childNodes);
+      stage.replaceWith(button);
+      attachSpinMomentum(button, spin);
+    });
+  }
   function initReaderBadges() {
     all("[data-reader-badge]").forEach(figure => {
       const stage = figure.querySelector(".reader-badge-stage");
@@ -717,7 +794,13 @@
       renderMetalBadge(spin, art, figure.dataset.badgeCode);
       stage.querySelectorAll(".artwork-fallback-label,.artwork-reference-label").forEach(
         label => figure.querySelector("figcaption").append(label));
-      stage.replaceChildren(spin);
+      const button = doc.createElement("button");
+      button.type = "button";
+      button.className = stage.className;
+      button.setAttribute("aria-label", "Spin badge: " + figure.dataset.badgeCode);
+      button.append(spin);
+      stage.replaceWith(button);
+      attachSpinMomentum(button, spin);
     });
   }
   function init() {
@@ -725,7 +808,13 @@
     ready = true;
     render(false);
     initCabinet();
+    initLibraryBadges();
     initReaderBadges();
+    if (spinControls.size) {
+      const syncSpins = () => spinControls.forEach(control => control.sync());
+      new root.MutationObserver(syncSpins).observe(doc.documentElement, {attributes: true, attributeFilter: ["class"]});
+      doc.addEventListener("visibilitychange", syncSpins);
+    }
     if (!locksAvailable) warnLock("Web Locks cross-tab protection is unavailable in this browser or context. Recording, import and clearing are disabled rather than risking lost updates. Existing valid records can still be exported.");
     doc.addEventListener("change", async event => {
       const input = event.target;

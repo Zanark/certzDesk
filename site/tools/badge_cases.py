@@ -244,6 +244,7 @@ def render_collection(entries, artworks):
 <details class="collection-help" data-collection-help><summary aria-label="Collection help" title="Collection help"><span aria-hidden="true">?</span></summary>
 <div class="collection-help-content">
 <p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
+<p>A new browser starts with the site owner's self-reported AZ-900 and AI-901 only. Existing records and explicitly cleared collections are preserved. Clear the starting set if it is not your record before recording your own achievements.</p>
 <p>Drag the case to orbit freely, including over the top and underneath.
 Drag around its edge to roll; Shift-drag or right-drag to pan. Scroll to zoom.
 On touchscreens use one finger to orbit and two fingers to pan or pinch.

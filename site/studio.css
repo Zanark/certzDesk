@@ -95,12 +95,13 @@ a, button, summary { text-underline-offset: .22em; }
 [data-theme=dark] .moon { opacity: 1; }
 .preference-status { max-width: 1380px; margin: 1rem auto; padding: .8rem; border: 1px solid var(--accent); }
 .studio-main { max-width: 1320px; padding: 0 2.5%; }
-.studio-hero { display: block; padding: 3.2rem 0 2rem; background: none; }
+.studio-hero { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: 3.2rem 0 2rem; background: none; }
 .studio-hero h1 { font-size: clamp(2.2rem,4.2vw,3.8rem); margin: .8rem 0 .7rem; max-width: 760px; }
 .studio-hero .hero-copy { font-size: 1.05rem; margin: 0; }
 .eyebrow { font-size: .64rem; letter-spacing: .18em; }
-.studio-stats { display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: .72rem; color: var(--muted); margin-top: 1.3rem; }
-.studio-stats strong { color: var(--ink); font-size: .9rem; }
+.studio-hero>div:first-child { min-width: 0; }
+.studio-stats { display: flex; flex: 0 0 auto; justify-content: flex-end; gap: clamp(1.2rem,3vw,3rem); font-size: .72rem; color: var(--muted); text-align: center; }
+.studio-stats strong { display: block; color: var(--ink); font-size: clamp(2rem,4vw,3.8rem); font-weight: 500; line-height: 1.15; font-variant-numeric: tabular-nums; margin-bottom: .4rem; }
 .studio-stats a { text-decoration: none; }
 .free-mini { padding: .7rem 1rem; border-radius: 5px 12px 5px 5px; gap: .6rem; justify-content: space-between; }
 .free-mini>a { font-size: .85rem; text-decoration: none; white-space: normal; }
@@ -128,6 +129,9 @@ a, button, summary { text-underline-offset: .22em; }
 .section-heading h2 { font-size: 1.3rem; margin: 0; }
 .quiet-button { font-size: .75rem; text-decoration: none; }
 .section-heading .quiet-button { border: 0; box-shadow: none; background: none; padding-right: 0; }
+.library-help { margin-left: auto; }
+.library-help>summary { width: 44px; justify-content: center; border: 1px solid var(--line); border-radius: 50%; }
+.library-help .quiet-button { display: block; margin-top: .75rem; }
 .filters { border-radius: 6px 15px 6px 6px; padding: .75rem; gap: .6rem; margin-top: 1rem; align-items: end; }
 .filters .search-label { position: relative; min-width: 0; flex: 1 1 400px; }
 .credential-guide { color: var(--muted); font-size: .85rem; max-width: 85ch; line-height: 1.65; }
@@ -164,12 +168,21 @@ a, button, summary { text-underline-offset: .22em; }
 .always_free .badge { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
 .sticker-stage {
   display: grid; place-items: center; height: 144px; margin: .75rem 0 .5rem;
+  width: 100%; padding: 0; border: 0; box-shadow: none; perspective: 900px; cursor: pointer;
   border-radius: 50%; background: radial-gradient(ellipse, var(--glow), transparent 68%);
 }
 .credential-sticker {
-  max-width: 130px; max-height: 132px; width: auto; height: auto; object-fit: contain;
+  max-width: 130px; max-height: 132px; width: 130px; height: 132px; object-fit: contain;
   filter: drop-shadow(0 3px 0 #ffffff) drop-shadow(2px 0 0 #ffffff) drop-shadow(-2px 0 0 #ffffff) drop-shadow(0 -2px 0 #ffffff) drop-shadow(0 7px 6px #071a403b);
 }
+.credential-card .sticker-stage:has(.credential-fallback,.credential-reference) { height: 160px; text-decoration: none; }
+.credential-card :is(.credential-fallback,.credential-reference) { gap: .75rem; }
+.credential-card :is(.artwork-fallback-label,.artwork-reference-label) { font-size: .5rem; line-height: 1.4; font-weight: 400; color: var(--muted); opacity: .5; }
+.credential-card .library-badge-spin { display: block; flex: 0 0 auto; width: 130px; height: 132px; animation: none; }
+.library-badge-spin .credential-sticker { inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; filter: none; }
+.motion-on .library-badge-spin { animation: reader-badge-turn 36s linear infinite; }
+.decorative-paused .library-badge-spin { animation-play-state: paused; }
+.sticker-stage:disabled { cursor: default; }
 .card-identity { flex: 1; }
 .credential-code { display: inline-block; font: 700 .63rem Consolas,"Cascadia Mono",monospace; color: var(--accent); letter-spacing: .06em; }
 .credential-card h3 { font-size: .96rem; line-height: 1.35; letter-spacing: -.02em; margin: .35rem 0 .4rem; }
@@ -210,7 +223,8 @@ a, button, summary { text-underline-offset: .22em; }
 .reader-has-badge .reader-contents nav { max-height: min(28vh,240px); }
 .reader-badges { display: grid; grid-template-columns: repeat(auto-fit,minmax(80px,1fr)); gap: .5rem; margin: 1.4rem 0 1rem; }
 .reader-badge { min-width: 0; margin: 0; text-align: center; }
-.reader-badge-stage { position: relative; width: min(100%,26vh); aspect-ratio: 1; margin: auto; perspective: 900px; }
+.reader-badge-stage { display: block; position: relative; width: min(100%,26vh); aspect-ratio: 1; margin: auto; padding: 0; border: 0; background: none; box-shadow: none; perspective: 900px; cursor: pointer; }
+.reader-badge-stage:disabled { cursor: default; }
 .reader-badge-stage .credential-sticker { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; }
 .reader-badge-caption { margin-top: .5rem; font-size: .6rem; line-height: 1.4; color: var(--muted); }
 .reader-badge-caption:has(>.cabinet-sr:only-child) { margin: 0; }
@@ -219,6 +233,10 @@ a, button, summary { text-underline-offset: .22em; }
 .motion-on .reader-badge-spin { animation: reader-badge-turn 36s linear infinite; }
 .decorative-paused .reader-badge-spin { animation-play-state: paused; }
 @keyframes reader-badge-turn { from { transform: rotateX(-9deg) rotateY(-18deg); } to { transform: rotateX(-9deg) rotateY(342deg); } }
+@media (max-width: 1000px) {
+  .studio-hero { flex-wrap: wrap; }
+  .studio-stats { margin-left: auto; }
+}
 @media (max-width: 800px) {
   body:has(.reader-has-badge) { padding-bottom: 110px; }
   html:has(.reader-has-badge) { scroll-padding-bottom: 110px; }
@@ -357,8 +375,9 @@ footer>details>summary { min-height: 36px; display: flex; align-items: center; }
   .studio-hero { padding: 1.7rem 0 1.3rem; }
   .studio-hero h1 { font-size: 2.3rem; }
   .studio-hero .hero-copy { font-size: .9rem; }
-  .studio-stats { margin-top: 1rem; gap: .85rem; font-size: .64rem; }
-  .studio-stats strong { font-size: .78rem; }
+  .studio-hero { flex-direction: column; align-items: stretch; }
+  .studio-stats { justify-content: flex-end; gap: 1.5rem; font-size: .64rem; }
+  .studio-stats strong { font-size: 2rem; }
   .free-mini { padding: .5rem .7rem; flex-wrap: nowrap; }
   .free-mini>a { font-size: .73rem; }
   .free-mini .context-help { flex: 0 0 44px; }
@@ -381,7 +400,9 @@ footer>details>summary { min-height: 36px; display: flex; align-items: center; }
   .issuer-label { font-size: .67rem; }
   .badge { font-size: .53rem; }
   .sticker-stage { grid-area: sticker; height: 110px; margin: 0; }
-  .credential-sticker { max-width: 94px; max-height: 100px; }
+  .credential-card .sticker-stage:has(.credential-fallback,.credential-reference) { height: 130px; }
+  .credential-sticker { width: 94px; height: 100px; max-width: 94px; max-height: 100px; }
+  .credential-card .library-badge-spin { width: 94px; height: 100px; }
   .card-identity { grid-area: identity; }
   .credential-code { font-size: .62rem; }
   .credential-card h3 { font-size: .94rem; }

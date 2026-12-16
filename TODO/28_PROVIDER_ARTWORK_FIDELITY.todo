@@ -1,6 +1,6 @@
 certzDesk provider-reference artwork fidelity
 
-Status: In Progress
+Status: Complete
 Issue: https://github.com/Zanark/certzDesk/issues/25
 Milestone: Replace invented medal designs with recognizable provider/programme visual families
 Dependencies: Existing credential IDs, held references and reviewed generated PNGs
@@ -24,9 +24,16 @@ Acceptance criteria:
 - Issuer holds, genuine/shared artwork, credential inventory and recorded progress remain unchanged.
 
 Completion evidence:
-- Pending final crop review, integration and qualification.
+- All 121 native raster replacements reviewed and integrated; selected PNGs total 21,411,268 bytes.
+- OpenAI/AWS actual cards visibly follow supplied orbital-circle and outlined-hexagon families.
+- Published 553a892 through successful Pages 49833990675; 127 actual public/source files match 22,983,651 bytes.
+- All 193 case identities, 115 live generated cards, reader persistence, shimmer/reduced motion and unchanged disposable achievement records pass actual browsers.
+- Eighteen artwork/four layout regressions pass after restoring original UTF-8 historical metadata at both lineage levels; the release gate passes its platform-applicable 96-case suite.
+- Generated STUDY/RESEARCH art remains unofficial. Exact issuer designs and owner aesthetic acceptance are not newly claimed.
+- Removed 301 exact hash-verified disposable image files/103,501,302 bytes; retained selected PNGs, original references and compact review/provenance.
 
 Completion log:
+- 2026-12-16: First Pages run stops before deployment on historical label mojibake. Corrected original and copied predecessor metadata directly from immutable UTF-8 Git bytes, preserving strict lineage tests; successful release and public verification follow.
 - 2026-12-16: Owner rejects generated OpenAI/AWS designs for departing from supplied references.
 - 2026-12-16: Cached reference contact sheet confirms outline/layout mismatches across other families.
 - 2026-12-16: Programme marks and completion certificates are not treated as exact credential-badge references.

@@ -1,5 +1,57 @@
 # Roadmap review record
 
+## December 16 quiet library, click momentum and earned starting set
+
+The local implementation separates visual hierarchy from provenance: 8px,
+half-opacity fallback captions have measured gaps above 10px, while detailed
+artwork descriptions remain available. The unchanged 64x73 supplied AWS
+Associate image fills its 130x132 desktop or 94x100 phone containment box.
+Large totals are right-aligned, including after removing a conflicting later
+phone typography rule. Award-type/navigation guidance and the optional tour
+move into keyboard-accessible native help; no-JavaScript guidance remains.
+
+The shared metallic renderer now supplies progressively enhanced library
+and reader buttons. Actual Edge checks at 320/light, 800/dark and 1280/dark
+measure pointer/Space/Enter impulses increasing real animation rates from
+about 3.9 to 9.5-9.7, then decaying to 6.5-6.8 after 700ms; the desktop case
+waits for exactly baseline 1. The clock advances without phase reset.
+Global pause, live reduced motion, disabled activation, offscreen rotation
+and shimmer, reader activation, explicit navigation and unchanged stored
+achievements are separately exercised.
+
+Fresh defaults are exactly AZ-900 and AI-901 on their stable credential IDs.
+They are displayed without writing storage. Focused Node and actual browser
+cases preserve existing valid, explicitly empty, corrupt and legacy data;
+first absent-storage per-ID merges use the same starting set. The optional
+tour/help identifies these as the owner's starting self-report, not visitor
+data or issuer verification.
+
+Initial regression attempts caught the real mobile font override and three
+test assumptions: an unindexed exam-code query, a selector observing a
+different visible badge, and an invented existing-record test ID. Those are
+corrected rather than described as product fixes. Live media emulation also
+requires waiting for its actual change handler. One older combined layout
+case reported local connection refusals; a bounded larger fixture listen
+queue follows existing test prior art, not a claimed proven production fix.
+Final committed/public qualification is recorded below when completed.
+
+**Artwork boundary:** the request for Applied Skills shield PNGs failed at
+the image-generation tool without a detailed reason. No automatic retry or
+SVG substitute was attempted. Existing one-/two-/three-star certification
+references and all nineteen selected Applied Skills images remain unchanged.
+Workstream 31 is still open; qualifying its earned baseline does not close
+its blocked artwork portion.
+
+**Local qualification:** all six affected browser methods pass across the
+targeted runs: the new three-viewport interaction/record helper, exploration
+and no-JavaScript links, sticky readers, identity/hero geometry, disclosure/
+full-tour behavior and physical-case defaults. Twenty Node state/search
+checks and eighteen focused Python rendering checks pass. The six-panel
+actual-browser contact sheet was visually inspected; no owner aesthetic
+approval is inferred. A mistaken expectation that the new nonempty case
+would expose its lid control was corrected: those optional controls remain
+collapsed independently of the earned count. Publication is a separate gate.
+
 ## December 16 provider-reference correction and approximate budgets
 
 The owner rejected the earlier generated OpenAI/AWS visual direction.
@@ -52,6 +104,19 @@ four layout tests pass; the browser case passes unchanged in a 39.573-second
 isolated rerun. That does not establish the connection failure's cause.
 Public qualification remains a separate gate; no human aesthetic approval is
 inferred.
+
+**Public delivery:** corrected `553a892` passes exact Pages run
+`49833990675`, including the platform-applicable 96-case CI gate. Actual public
+desktop/dark and phone/light checks repeat the cases above without page/console
+errors or external requests; 127 runtime/source files match 22,983,651 bytes,
+including the refreshed README captures. Every generated card/tray image uses
+its selected content-derived version, not only an independent cache-busted
+probe. Achievements and all 49 held original references remain unchanged.
+After selected/public hash verification, 301 exact disposable crop copies,
+reviewed generation atlases and superseded alpha prototypes were removed,
+reclaiming 103,501,302 bytes. Final PNGs and compact review/provenance remain;
+disposed atlas hashes cannot recover source pixels. This closes finite
+workstreams 26-28, not worldwide credential coverage or issuer acquisition.
 
 ## December 16 realistic provider-themed raster study badges
 

@@ -26,6 +26,10 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
+class PreviewServer(ThreadingHTTPServer):
+    request_queue_size = 64
+
+
 def capture_provider_headers(page, output, width, theme):
     """Keep actual browser pixels; compose a labelled sheet without recolouring."""
     from PIL import Image, ImageDraw
@@ -187,6 +191,185 @@ def build_ui_preview(testcase):
     return fixture, snapshot, report, preview_paths
 
 
+def check_library_refresh(testcase, browser, base, width, theme, output=None):
+    """Exercise the same controls on an isolated local or public browser profile."""
+    context = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=theme)
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+    key = "certzdesk.collection.v2"
+    expected = {"microsoft-azure-fundamentals", "microsoft-azure-ai-fundamentals"}
+    evidence = {"width": width, "theme": theme}
+    try:
+        page.goto(urljoin(base, "index.html"))
+        page.wait_for_function("window.CertzCollection")
+        testcase.assertEqual(set(page.locator("[data-award-toggle]:checked").evaluate_all(
+            "ns=>ns.map(n=>n.dataset.awardToggle)")), expected)
+        testcase.assertIsNone(page.evaluate("key=>localStorage.getItem(key)", key))
+        hero = page.locator(".studio-hero").bounding_box()
+        stats = page.locator(".studio-stats").bounding_box()
+        testcase.assertAlmostEqual(stats["x"] + stats["width"], hero["x"] + hero["width"], delta=1)
+        testcase.assertGreaterEqual(page.locator(".studio-stats strong").first.evaluate(
+            "n=>parseFloat(getComputedStyle(n).fontSize)"), 32)
+        testcase.assertFalse(page.locator("#credential-types").is_visible())
+        summary = page.locator(".library-help>summary")
+        summary.click()
+        page.locator("#credential-types").wait_for(state="visible")
+        page.locator(".library-help [data-tour-open]").click()
+        testcase.assertTrue(page.locator(".guided-tour").evaluate("n=>n.open"))
+        testcase.assertFalse(page.locator(".library-help").evaluate("n=>n.open"))
+        testcase.assertEqual(page.locator(".library-help :popover-open").count(), 0)
+        page.locator("[data-tour-close]").first.click()
+        testcase.assertTrue(summary.evaluate("n=>document.activeElement===n"))
+
+        page.locator('input[name="q"]').fill("Solutions Architect Associate")
+        aws = page.locator('[data-card]:visible img[src*="aws-solutions-architect-associate-user-sheet"]')
+        aws.evaluate("n=>n.decode()")
+        testcase.assertEqual(aws.evaluate("n=>n.naturalWidth"), 64)
+        testcase.assertEqual(aws.evaluate("n=>parseFloat(getComputedStyle(n).width)"),
+                             94 if width <= 500 else 130)
+        if output:
+            page.evaluate("window.scrollTo(0,0)")
+            page.screenshot(path=str(output / f"library-aws-{width}-{theme}.jpg"),
+                            full_page=True, animations="disabled", quality=78)
+
+        page.goto(urljoin(base, "index.html?provider=OpenAI"))
+        card = page.locator("[data-card]:visible:has(.credential-fallback)").first
+        button = card.locator("[data-spin-badge]")
+        spin = button.locator(".library-badge-spin")
+        button.scroll_into_view_if_needed()
+        page.wait_for_function("n=>!n.disabled", arg=button.element_handle())
+        model = spin.element_handle()
+        label = card.locator(".artwork-fallback-label")
+        testcase.assertLessEqual(label.evaluate("n=>parseFloat(getComputedStyle(n).fontSize)"), 8)
+        testcase.assertLessEqual(label.evaluate("n=>parseFloat(getComputedStyle(n).opacity)"), .5)
+        gap = label.bounding_box()["y"] - (spin.bounding_box()["y"] + spin.bounding_box()["height"])
+        testcase.assertGreaterEqual(gap, 10)
+        before_url = page.url
+        clock = spin.evaluate("n=>n.getAnimations()[0].currentTime")
+        button.click()
+        page.wait_for_function("n=>n.getAnimations()[0]?.playbackRate>3", arg=model)
+        first = spin.evaluate("n=>n.getAnimations()[0].playbackRate")
+        button.focus()
+        page.keyboard.press("Space")
+        page.keyboard.press("Enter")
+        page.wait_for_function("([n,rate])=>n.getAnimations()[0]?.playbackRate>rate+3",
+                               arg=[model, first])
+        boosted = spin.evaluate("n=>n.getAnimations()[0].playbackRate")
+        testcase.assertGreaterEqual(spin.evaluate("n=>n.getAnimations()[0].currentTime"), clock)
+        page.wait_for_timeout(700)
+        decayed = spin.evaluate("n=>({rate:n.getAnimations()[0].playbackRate,time:n.getAnimations()[0].currentTime})")
+        testcase.assertGreater(decayed["rate"], 1)
+        testcase.assertLess(decayed["rate"], boosted)
+        testcase.assertGreater(decayed["time"] - clock, 1400)
+        testcase.assertEqual(page.url, before_url)
+        if width == 1280:
+            page.wait_for_function("n=>n.getAnimations()[0]?.playbackRate===1", arg=model, timeout=15000)
+        page.locator(".motion-toggle").click()
+        testcase.assertTrue(button.is_disabled())
+        testcase.assertEqual(spin.evaluate("n=>n.getAnimations().length"), 0)
+        button.evaluate("n=>n.click()")
+        testcase.assertEqual(spin.evaluate("n=>n.getAnimations().length"), 0)
+        page.locator(".motion-toggle").click()
+        page.emulate_media(reduced_motion="reduce")
+        page.wait_for_function("n=>n.disabled", arg=button.element_handle())
+        testcase.assertTrue(button.is_disabled())
+        testcase.assertEqual(spin.evaluate("n=>n.getAnimations().length"), 0)
+        page.emulate_media(reduced_motion="no-preference")
+        page.wait_for_function("n=>n.getAnimations()[0]?.playbackRate===1", arg=model)
+        if output:
+            card.screenshot(path=str(output / f"library-study-{width}-{theme}.jpg"),
+                            animations="disabled", quality=82)
+        testcase.assertIsNone(page.evaluate("key=>localStorage.getItem(key)", key))
+        evidence.update(first_rate=first, boosted_rate=boosted, decayed_rate=decayed["rate"],
+                        caption_gap=gap)
+
+        route = card.locator(".open-route").get_attribute("href")
+        page.goto(urljoin(base, "index.html"))
+        first_button = page.locator("[data-card] [data-spin-badge]").first
+        first_spin = first_button.locator(".library-badge-spin")
+        first_button.scroll_into_view_if_needed()
+        page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
+        first_button.click()
+        page.locator("footer").scroll_into_view_if_needed()
+        page.wait_for_function("n=>n.getAnimations()[0]?.playState==='paused'",
+                               arg=first_spin.element_handle())
+        paused_time = first_spin.evaluate("n=>n.getAnimations()[0].currentTime")
+        page.wait_for_timeout(120)
+        testcase.assertEqual(first_spin.evaluate("n=>n.getAnimations()[0].currentTime"), paused_time)
+        testcase.assertEqual(first_spin.locator(".badge-front").evaluate(
+            "n=>getComputedStyle(n,'::after').animationPlayState"), "paused")
+        first_button.scroll_into_view_if_needed()
+        page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
+        testcase.assertEqual(first_spin.evaluate("n=>n.getAnimations()[0].playbackRate"), 1)
+        page.goto(urljoin(base, route))
+        reader = page.locator("[data-reader-badge] [data-spin-badge]").first
+        reader_spin = reader.locator(".reader-badge-spin")
+        reader.click()
+        page.wait_for_function("()=>document.querySelector('.reader-badge-spin').getAnimations()[0].playbackRate>3")
+        reader.focus()
+        page.keyboard.press("Enter")
+        page.wait_for_function("()=>document.querySelector('.reader-badge-spin').getAnimations()[0].playbackRate>5")
+        testcase.assertIsNone(page.evaluate("key=>localStorage.getItem(key)", key))
+        testcase.assertTrue(page.locator(".reader-badge-caption .artwork-fallback-label").is_visible())
+
+        page.goto(urljoin(base, "collection.html"))
+        testcase.assertEqual(set(page.locator("[data-pin-id].pin-earned").evaluate_all(
+            "ns=>ns.map(n=>n.dataset.pinId)")), expected)
+        page.locator("[data-collection-backup]>summary").click()
+        page.once("dialog", lambda dialog: dialog.accept())
+        page.locator('[data-collection-action="clear"]').click()
+        page.wait_for_function("key=>JSON.parse(localStorage.getItem(key))?.earned.length===0", arg=key)
+        page.reload()
+        testcase.assertEqual(page.locator("[data-pin-id].pin-earned").count(), 0)
+        testcase.assertEqual(page.locator(".cabinet-pin").count(), 0)
+        raw = '{"schema_version":2,"earned":["aws-solutions-architect-associate"]}'
+        page.evaluate("([key,raw])=>localStorage.setItem(key,raw)", [key, raw])
+        page.reload()
+        testcase.assertEqual(page.locator("[data-pin-id].pin-earned").get_attribute("data-pin-id"),
+                             "aws-solutions-architect-associate")
+        testcase.assertEqual(page.evaluate("key=>localStorage.getItem(key)", key), raw)
+        page.evaluate("key=>localStorage.setItem(key,'protected-invalid-record')", key)
+        page.reload()
+        testcase.assertEqual(page.locator("[data-pin-id].pin-earned").count(), 0)
+        testcase.assertIn("corrupt", page.locator("[data-collection-warning]").inner_text())
+        testcase.assertEqual(page.evaluate("key=>localStorage.getItem(key)", key), "protected-invalid-record")
+        testcase.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth"))
+        testcase.assertFalse(errors, errors)
+        return evidence
+    finally:
+        context.close()
+
+
+@unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
+class LibraryRefreshBrowserTests(unittest.TestCase):
+    def test_quiet_layout_cumulative_spin_and_preserved_starting_records(self):
+        from playwright.sync_api import sync_playwright
+        fixture, _, _, _ = build_ui_preview(self)
+        server = PreviewServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        output = Path(os.environ["LIBRARY_SCREENSHOTS"]) if os.environ.get("LIBRARY_SCREENSHOTS") else None
+        if output:
+            output.mkdir(parents=True, exist_ok=True)
+        checks = []
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            try:
+                for width, theme in ((320, "light"), (800, "dark"), (1280, "dark")):
+                    with self.subTest(width=width, theme=theme):
+                        checks.append(check_library_refresh(
+                            self, browser, f"http://127.0.0.1:{server.server_port}/",
+                            width, theme, output))
+            finally:
+                browser.close()
+        if output:
+            (output / "checks.json").write_text(json.dumps(checks, indent=2) + "\n", encoding="utf-8")
+
+
 @unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
 class SiteIdentityBrowserTests(unittest.TestCase):
     def test_badge_identity_all_page_depths_themes_and_protected_records(self):
@@ -231,8 +414,11 @@ class SiteIdentityBrowserTests(unittest.TestCase):
                                 self.assertEqual(page.locator(".desk-route-preview").count(), 0)
                                 self.assertTrue(page.get_by_role("link", name="New here? Start from zero").is_visible())
                                 hero = page.locator(".studio-hero")
-                                self.assertAlmostEqual(hero.bounding_box()["width"],
-                                                       hero.locator(":scope > div").bounding_box()["width"], delta=1)
+                                self.assertEqual(hero.locator(":scope > div").count(), 2)
+                                hero_bounds = hero.bounding_box()
+                                stats = hero.locator(".studio-stats").bounding_box()
+                                self.assertAlmostEqual(stats["x"] + stats["width"],
+                                                       hero_bounds["x"] + hero_bounds["width"], delta=1)
                             brand = page.get_by_role("link", name="certzDesk home", exact=True)
                             self.assertTrue(brand.is_visible())
                             self.assertEqual(brand.text_content(), "certzDesk")
@@ -426,7 +612,8 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                     roadmap = card.locator(".open-route").get_attribute("href")
                     self.assertTrue(overview.endswith("/README.html"))
                     self.assertTrue(roadmap.endswith("/ROADMAP.html#visual-roadmap"))
-                    self.assertEqual(card.locator(".sticker-stage").get_attribute("href"), overview)
+                    self.assertEqual(card.locator(".sticker-stage").evaluate("n=>n.tagName"), "BUTTON")
+                    self.assertEqual(card.locator(".sticker-stage").get_attribute("type"), "button")
                     card.locator(".explore-credential").focus()
                     page.keyboard.press("Enter")
                     page.wait_for_url(url + "/" + overview)
@@ -505,10 +692,13 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
             page.goto(url)
             self.assertEqual(page.locator("[data-card]:visible").count(), 193)
             self.assertEqual(page.locator(".credential-kind:visible").count(), 193)
+            self.assertFalse(page.locator("#credential-types").is_visible())
+            page.locator(".library-help>summary").click()
             self.assertTrue(page.locator("#credential-types").is_visible())
             card = page.locator("[data-card]").first
             overview = card.locator(".explore-credential").get_attribute("href")
             roadmap = card.locator(".open-route").get_attribute("href")
+            self.assertEqual(card.locator(".sticker-stage").get_attribute("href"), overview)
             card.locator(".explore-credential").click()
             self.assertTrue(page.url.endswith(overview))
             self.assertTrue(page.locator(".credential-context").is_visible())
@@ -537,7 +727,7 @@ class SiteUIBrowserTests(unittest.TestCase):
         except ImportError:
             self.skipTest("Optional local Playwright unavailable")
         fixture, _snapshot, _report, _paths = build_ui_preview(self)
-        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        server = PreviewServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         self.addCleanup(server.server_close)
@@ -715,6 +905,7 @@ class SiteUIBrowserTests(unittest.TestCase):
                             if message.type == "error" else None)
                     page.goto(url)
                     baseline = page.evaluate("JSON.stringify({...localStorage})")
+                    page.locator(".library-help>summary").click()
                     page.locator("[data-tour-open]").first.click()
                     for number in range(12):
                         page.wait_for_function("()=>document.querySelector('#tour-position')?.textContent.startsWith('%02d')" %
@@ -903,8 +1094,10 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertTrue(help_panel.locator(".collection-help-content").is_hidden())
                 self.assertEqual(page.locator("[data-cabinet-provider]").input_value(), "Azure")
                 self.assertTrue(page.locator("[data-cabinet-earned]").is_checked())
-                self.assertEqual(page.locator(".cabinet-pin").count(), 0)
-                self.assertIn("No recorded badges", page.locator(".cabinet-empty").inner_text())
+                self.assertEqual(page.locator(".cabinet-pin").count(), 2)
+                self.assertEqual(set(page.locator("[data-pin-id].pin-earned").evaluate_all(
+                    "ns=>ns.map(n=>n.dataset.pinId)")),
+                    {"microsoft-azure-fundamentals", "microsoft-azure-ai-fundamentals"})
                 self.assertIsNone(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
                 self.assertTrue(page.locator("[data-cabinet-lid]").is_hidden())
                 if output:

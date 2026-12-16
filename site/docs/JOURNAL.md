@@ -4,6 +4,42 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-16 - Let the badge speak, and let the reader play
+
+The next screenshots were about attention, not another artwork replacement.
+The owner wanted the study caption to recede, the tiny supplied AWS badge to
+fill its allotted space, and the large library totals to sit on the right.
+The long explanation of credential types and navigation now belongs in
+optional help, together with the tour. Nothing about the distinction between
+a course badge and a professional certification has been removed.
+
+The AWS source was only 64 by 73 pixels. Its transparent margins were not the
+problem: the browser was displaying its small intrinsic size. Containing the
+same image in a consistent display box fixes that without inventing new art.
+A real phone check also caught a later typography rule quietly shrinking the
+new totals; changing the earlier layout rule alone had not been enough.
+
+The owner also wanted to flick the badges faster with repeated clicks.
+Library and roadmap models reuse the existing metallic construction, with
+native buttons for pointer, Enter and Space. Additional speed decays on the
+same animation clock rather than starting each turn again. This is play, not
+an achievement action. Explicit Explore and roadmap links still navigate;
+motion preferences, hidden pages and offscreen models remain separate gates.
+
+The only stated earned credentials were AZ-900 and AI-901. A fresh browser
+now starts from that labelled self-report without saving it automatically.
+Existing records, including an explicitly cleared set or a corrupt file,
+must not be replaced just to make the showcase look populated. The optional
+help explains whose starting record it is, rather than pretending it belongs
+to every visitor.
+
+The Azure artwork part has a different outcome. The existing certification
+shields already carry their one-, two- and three-star tier references. A real
+request for new, honestly labelled Applied Skills PNG shields failed at the
+image-generation tool. It supplied no detailed reason. No automatic retry,
+SVG replacement or invented Associate/Expert tier was used; those nineteen
+selected images remain unchanged and that workstream remains open.
+
 ## 2026-12-16 - The metal had forgotten whose badge it was
 
 The owner's comparison made the mistake plain. OpenAI's own blue-violet
@@ -47,6 +83,16 @@ replacement lineage as well as today's assets and found mangled em dashes in
 116 historical labels. A Windows text-decoding step had damaged the copied
 metadata, not the PNGs. Restoring those fields from the original UTF-8 Git
 bytes preserves the historical comparison rather than relaxing it.
+
+The corrected release `553a892` passes Pages `49833990675`. On the actual
+public website, OpenAI and AWS now use the intended visual families; the case
+still turns each exact badge, exposes its illustrative reverse and keeps it
+beside a long roadmap. All 193 case identities and 50 numerical budget cards
+were checked without changing a seeded achievement record. Public/source
+127 files match 22,983,651 bytes. Afterward, 301 verified temporary image
+files were removed, reclaiming 103,501,302 bytes while keeping all selected
+artwork, originals and compact evidence. Technical delivery is complete;
+the owner's aesthetic judgment remains theirs.
 
 ## 2026-12-16 - A price can be uncertain without being useless
 

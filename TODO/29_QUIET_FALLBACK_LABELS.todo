@@ -1,0 +1,31 @@
+certzDesk quiet library hierarchy and correctly sized badge art
+
+Status: In Progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/28
+Milestone: Keep artwork and totals prominent while placing repeated guidance behind help
+Dependencies: Existing library cards and unchanged full artwork disclosures
+Purpose: Address the owner's screenshot showing a bold underlined caption too close to the artwork.
+
+Tasks:
+- Separate the library fallback caption from its badge image.
+- Make that repeated caption very small, regular-weight and dim without an underline.
+- Retain full artwork provenance in card details, image descriptions and credential readers.
+- Fill the badge display box even when a supplied AWS source has small native dimensions.
+- Make hero totals large and right-aligned, with a responsive phone layout.
+- Move the verbose award-type/navigation guidance and tour launcher into accessible library help.
+- Verify desktop/phone light/dark geometry without changing artwork or achievements.
+
+Acceptance criteria:
+- The caption has visible breathing room and does not dominate the badge.
+- No clipping, overlap or horizontal overflow in narrow cards.
+- Detailed unofficial-artwork explanations remain legible and available.
+- Existing achievement data and selected image bytes remain unchanged.
+
+Completion evidence:
+- Actual isolated Edge320/light,800/dark,1280/dark verifies large right-side totals, correct AWS display boxes, captions8px/.5opacity with more than10px spacing, optional help and tour focus return.
+- Existing exploration/no-JavaScript, reader, identity, full-tour and physical-case regressions pass across targeted runs; a six-panel actual-browser capture sheet was visually reviewed.
+- Final committed/public qualification pending.
+
+Completion log:
+- 2026-12-16: Owner explicitly requests a much smaller, very dim fallback caption with more space below the badge.
+- 2026-12-16: Owner also requests a larger AWS Solutions Architect badge, larger right-side totals and the library explanation behind a tooltip/disclosure.

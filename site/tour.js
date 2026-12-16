@@ -32,8 +32,8 @@
         copy: "The recall checkpoint is deliberately not an exam-readiness score. If an explanation fails, return to that particular concept and try a smaller example. You do not have to restart the whole credential or collect every cloud's certification." },
       { page: "collection.html", selector: '[data-case-provider="Azure"]', demo: true, title: "Preview the Azure collection.",
         copy: "Every Azure achievement is selected in memory for this tutorial only. Cleared badge artwork fills its matching recess; unresolved artwork stays labelled rather than invented. The metal-and-velvet case cannot add, replace or verify a real achievement." },
-      { page: "collection.html", selector: "[data-collection-help]", open: true, title: "Your real case starts empty.",
-        copy: "The Azure preview has now gone. Outside the tutorial, tick Achieved only for a credential you earned. These are your self-reported local records, not issuer verification. Tutorial mode locks achievement changes, imports and clears." },
+      { page: "collection.html", selector: "[data-collection-help]", open: true, title: "Starting records are not verification.",
+        copy: "The Azure preview has now gone. A new browser starts with the site owner's self-reported AZ-900 and AI-901; existing or cleared records stay yours. Clear that starting set if it is not your record, then tick Achieved only for credentials you earned. Tutorial mode locks achievement changes, imports and clears." },
       { page: "collection.html", selector: "[data-collection-backup]", open: true, title: "Keep a portable backup.",
         copy: "Records stay in this browser on this site; another browser or clearing site data will not retain them. Export JSON regularly. Imports are validated and require confirmation. Real storage failures and concurrent-tab conflicts remain visible." },
       { page: "index.html", selector: ".theme-toggle", try: ".theme-toggle", title: "Make this desk comfortable.",
@@ -198,7 +198,16 @@
     }
     doc.querySelectorAll("[data-tour-open]").forEach(button => {
       button.hidden = false;
-      button.addEventListener("click", () => { trigger = button; go(0); });
+      button.addEventListener("click", () => {
+        const help = button.closest(".context-help");
+        trigger = help ? help.querySelector("summary") : button;
+        if (help) {
+          help.open = false;
+          const panel = button.closest("[popover]");
+          if (panel && panel.matches(":popover-open")) panel.hidePopover();
+        }
+        go(0);
+      });
     });
     dialog.querySelectorAll("[data-tour-close]").forEach(button => button.addEventListener("click", () => close()));
     next.addEventListener("click", () => go(index + 1));

@@ -119,6 +119,21 @@ Fallback and shared-reference labels remain visible in both themes; without
 JavaScript, the original static artwork and labels remain available. Generic
 documents and excluded research do not receive credential models.
 
+Library artwork and reader models are native spin buttons when JavaScript is
+available. Each pointer, Enter or Space activation adds momentum to the existing
+turn; the extra speed decays smoothly back to the 36-second baseline without
+restarting its phase. Explicit credential and roadmap links still navigate.
+Offscreen and hidden-document models pause, and reduced motion or the global
+pause disables decorative spin controls. None of these interactions records
+an achievement. Static artwork links remain usable without JavaScript.
+
+The fresh-browser collection starts with the owner's self-reported AZ-900 and
+AI-901, not an issuer verification or the visitor's personal record. Merely
+displaying these defaults does not write storage. Existing valid, explicitly
+cleared, malformed and legacy records are never silently replaced; use the
+collection's optional controls to clear the starting set for your own record.
+Library help contains award-type/navigation guidance and the optional tour.
+
 ![Actual desktop credential reader with a metallic badge on the left](docs/images/roadmap-metal-badge.png)
 
 Actual Edge rendering of the Claude101 study fallback, not issuer artwork or

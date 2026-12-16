@@ -619,7 +619,10 @@ def build(root=ROOT, ref="HEAD"):
             "collection.html", snapshot.commit, tour_example).encode()
         generated["assets/collection-data.js"] = (
             '"use strict";window.CertzCollectionCatalogue = Object.freeze('
-            + json.dumps(sorted(e["id"] for e in entries)) + ');\n').encode()
+            + json.dumps(sorted(e["id"] for e in entries)) + ');\n'
+            + 'window.CertzCollectionStartingEarned = Object.freeze('
+            + json.dumps(["microsoft-azure-fundamentals", "microsoft-azure-ai-fundamentals"])
+            + ');\n').encode()
         for asset in artwork_assets:
             generated["assets/badges/" + str(PurePosixPath(asset).relative_to("site/badges"))] = snapshot.read(asset)
         for name in SITE_ASSETS:

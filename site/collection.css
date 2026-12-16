@@ -205,7 +205,7 @@
 .badge-front{transform:translateZ(5px)}
 .cabinet-badge-surface::after,.badge-face::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 37%,#b5e9ff18 44%,#fff9 49%,#fff5 51%,#bceaff20 56%,transparent 63%);background-size:280% 100%;background-position:100% 0;opacity:0;pointer-events:none}
 .cabinet-badge-surface::after{mask:var(--badge-mask) center/contain no-repeat}
-.motion-on .cabinet-badge-surface::after,.motion-on .badge-face::after{animation:badge-shimmer 11s ease-in-out infinite;animation-delay:var(--badge-shimmer-delay,0s)}
+.motion-on .cabinet-badge-surface::after,.motion-on .badge-face::after{animation:badge-shimmer 11s ease-in-out infinite;animation-delay:var(--badge-shimmer-delay,0s);animation-play-state:var(--badge-play-state,running)}
 .badge-back::after{--badge-shimmer-delay:-3.2s}
 .badge-inspection[data-paused=true] .badge-face::after,.cabinet-inspecting .cabinet-badge-surface::after,.decorative-paused .cabinet-badge-surface::after,.decorative-paused .badge-face::after{animation-play-state:paused}
 .badge-face-art{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:contain;filter:drop-shadow(0 1px 1px #0008)}

@@ -1,6 +1,6 @@
 certzDesk clean badge backgrounds with intact metal bezels
 
-Status: In Progress
+Status: Complete
 Issue: https://github.com/Zanark/certzDesk/issues/27
 Milestone: Remove leftover white studio backdrops without cutting away badge rims
 Dependencies: Existing generated PNGs and hash-bound provenance; original pixels preserved in Git
@@ -25,9 +25,14 @@ Acceptance criteria:
 - Existing unofficial-artwork and issuer-disposition labels remain.
 
 Completion evidence:
-- Pending qualification of the committed candidate.
+- Published 553a892 through successful Pages 49833990675.
+- All 121 final PNGs have transparent corners, opaque enclosed faces and one connected foreground; existing 18 artwork tests pass.
+- Actual public desktop/dark and phone/light inspect front/back, advancing spin, silhouette-clipped shimmer and sticky raster readers.
+- Public/source 127 files match 22,983,651 bytes; selected badges and all 49 held originals are preserved.
+- Removed 301 exact hash-verified disposable generation/crop/prototype files, reclaiming 103,501,302 bytes.
 
 Completion log:
+- 2026-12-16: Final provider-style generations supersede the alpha-only set. Their new RGB and generation ancestry are recorded honestly; no alpha-only unchanged-RGB claim is attached to new artwork.
 - 2026-12-16: Owner reports white background remnants on generated badges.
 - 2026-12-16: Owner correctly rejects the first color-segmentation preview because it strips the AWS bezel. That preview was never installed as website artwork.
 - 2026-12-16: All 121 outer-contour candidates visually reviewed on four before/after contact sheets; the metal frame, lettering and internal whites remain. Proposed masks remove 192,884 exterior pixels, not RGB content.

@@ -73,6 +73,7 @@ function harness(initial = null, options = {}) {
   };
   main.append = () => {};
   const window = {document, CertzCollectionCatalogue:Object.hasOwn(options,"catalogue") ? options.catalogue : [AZ,GOOGLE],
+    CertzCollectionStartingEarned:options.starting,
     navigator:options.unsupported ? {} : {locks:options.locks || {
       request:async (name,settings,fn) => fn({name,mode:"exclusive"})}},
     AbortController,
@@ -109,6 +110,55 @@ test("empty default; explicit credential awards synchronize duplicate cards with
   assert.equal(h.gToggle.checked,false);
   assert.equal(h.azure.classList.contains("pin-earned"),true);
   assert.deepEqual(JSON.parse(h.stored), {schema_version:2,earned:[AZ]});
+});
+
+test("owner starting pair is read-only until a real change, and absent-storage changes preserve the other IDs", async () => {
+  const ai = "microsoft-azure-ai-fundamentals";
+  const options = {catalogue:[AZ,ai,GOOGLE], starting:[AZ,ai]};
+  const h = harness(null, options);
+  assert.equal(h.azToggle.checked,true);
+  assert.equal(h.gToggle.checked,false);
+  assert.equal(h.writes,0);
+  await h.listeners.click({target:h.node({"data-collection-action":"export"})});
+  assert.deepEqual(JSON.parse(h.blobs[0]).earned,[ai,AZ]);
+  h.gToggle.checked = true;
+  await h.listeners.change({target:h.gToggle});
+  assert.deepEqual(JSON.parse(h.stored).earned,[GOOGLE,ai,AZ]);
+  const remove = harness(null,options);
+  remove.azToggle.checked = false;
+  await remove.listeners.change({target:remove.azToggle});
+  assert.deepEqual(JSON.parse(remove.stored).earned,[ai]);
+});
+
+test("starting pair never overwrites existing, explicitly empty, corrupt or legacy records", async () => {
+  const ai = "microsoft-azure-ai-fundamentals";
+  const options = {catalogue:[AZ,ai,GOOGLE], starting:[AZ,ai]};
+  for (const raw of [json([]),json([GOOGLE]),"{broken"]) {
+    const h = harness(raw,options);
+    assert.equal(h.azToggle.checked,false);
+    assert.equal(h.gToggle.checked,raw === json([GOOGLE]));
+    assert.equal(h.stored,raw);
+    assert.equal(h.writes,0);
+  }
+  const legacy = harness(null,{...options,legacy:'{"schema_version":1,"earned":["Azure/AZ900"]}'});
+  assert.equal(legacy.azToggle.checked,false);
+  assert.equal(legacy.azToggle.disabled,true);
+  assert.equal(legacy.writes,0);
+  const cleared = harness(null,options);
+  await cleared.listeners.click({target:cleared.node({"data-collection-action":"clear"})});
+  assert.deepEqual(JSON.parse(cleared.stored).earned,[]);
+  cleared.windowListeners.pageshow({persisted:true});
+  assert.equal(cleared.azToggle.checked,false);
+});
+
+test("unknown, duplicate or malformed starting IDs disable writes without replacing real records", () => {
+  for (const starting of [["not-reviewed"],[AZ,AZ],null,{}]) {
+    const h = harness(json([GOOGLE]),{starting});
+    assert.equal(h.azToggle.disabled,true);
+    assert.match(h.warning.textContent,/Starting collection is invalid/);
+    assert.equal(h.stored,json([GOOGLE]));
+    assert.equal(h.writes,0);
+  }
 });
 
 test("shared-guide predecessor and successor are independent achievements", async () => {

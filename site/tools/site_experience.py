@@ -224,14 +224,16 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
 <section class="hero studio-hero" data-tour="welcome"><div><span class="eyebrow">CLOUD / AI / ARCHITECTURE</span>
 <h1>{hero_title}</h1><p class="hero-copy">{hero_copy}</p>
 <a class="start-route" href="{reader('certz/ARCHITECT_PATH.md')}#the-route-in-one-picture">New here? Start from zero <span aria-hidden="true">↗</span></a>
-<div class="studio-stats"><span><strong>{len(entries)}</strong> reviewed entries</span><span><strong>{len({e['roadmap'] for e in entries})}</strong> guides</span><a href="free.html"><strong>{free_count}</strong> FREE</a></div></div></section>
+</div><div class="studio-stats"><span><strong>{len(entries)}</strong> reviewed entries</span><span><strong>{len({e['roadmap'] for e in entries})}</strong> guides</span><a href="free.html"><strong>{free_count}</strong> FREE</a></div></section>
 <aside class="free-callout free-mini" data-tour="free"><a href="free.html"><span class="free-spark" aria-hidden="true">✦</span> {free_count} genuinely FREE credentials <span aria-hidden="true">↗</span></a>
 <details class="context-help"><summary aria-label="What does FREE include?" title="What FREE includes">i</summary><p>FREE means no mandatory assessment or issuance fee under the dated standing programme. Runtime, optional subscriptions and future prices are separate. A collection tick is self-reported, not issuer verification.</p></details></aside>
-<section class="library" aria-labelledby="library-title"><div class="section-heading"><h2 id="library-title">{'The free shelf' if free_only else 'Find your next route'}</h2><button class="quiet-button" type="button" data-tour-open hidden>Show me around ↗</button></div>
+<section class="library" aria-label="{'Free credential library' if free_only else 'Credential library'}"><div class="section-heading">
+<details class="context-help library-help"><summary aria-label="About this credential library" title="Library help">i</summary><div class="help-panel">
 <div class="credential-guide" id="credential-types"><p><strong>Not every credential is a professional certification.</strong>
 Professional certifications: {professional_count}. Other credential types: {len(selected) - professional_count}.
 Applied Skills assess a focused practical task; skill / digital badges, course certificates and exam-based knowledge certificates are separate award types, not equivalent professional certifications. Check each issuer's requirements.</p>
 <p><strong>Explore credential</strong> opens its overview. <strong>View recommended roadmap</strong> opens this site's suggested learning order, not an issuer requirement or guarantee of readiness.</p></div>
+<button class="quiet-button" type="button" data-tour-open hidden>Show me around ↗</button></div></details></div>
 <form class="filters" hidden role="search" aria-label="Filter credentials"><label class="search-label"><span>Search credentials</span><input type="search" name="q" placeholder="AZ-900, cloud architect, AI…" autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
 <label class="credential-type-filter">Credential type<select name="kind" aria-describedby="credential-types"><option value="">All credential types</option>{kind_options}</select></label>
 <details class="filter-disclosure"><summary>Filters <span aria-hidden="true">⌄</span></summary><div class="filter-fields">

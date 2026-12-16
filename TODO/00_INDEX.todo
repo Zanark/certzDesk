@@ -34,6 +34,9 @@ Tasks:
 - 26_APPROXIMATE_BUDGETS.todo: approximate India planning ranges for all previously deferred fees, with separate prerequisite totals.
 - 27_BADGE_BACKGROUND_EDGES.todo: remove studio-background remnants without losing metallic bezels, original colors or interior white detail.
 - 28_PROVIDER_ARTWORK_FIDELITY.todo: replace invented medal designs with reference-shaped raster artwork and explicitly distinguish unverified programme adaptations.
+- 29_QUIET_FALLBACK_LABELS.todo: quiet spaced captions, correctly sized AWS art, large right-side totals and optional library help.
+- 30_BADGE_CLICK_MOMENTUM.todo: cumulative click/keyboard spin speed with smooth decay and motion safeguards.
+- 31_AZURE_SHIELDS_AND_EARNED_BASELINE.todo: supplied tier/shield theme and only AZ-900/AI-901 in the fresh earned baseline; new Applied Skills generation currently blocked.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.
@@ -49,6 +52,10 @@ Completion evidence:
 - Private context, credentials and raw research sources are never mirrored.
 
 Completion log:
+- 2026-12-16: Workstreams26/27/28 complete: all50approximate budgets and121
+  reference-shaped transparent PNGs published as553a892 through successful
+  Pages49833990675. Actual public127files/22,983,651bytes match; achievement
+  state and all49held originals remain. Broad coverage/acquisition stays open.
 - 2026-12-15: Workstream23 published as6365a96:25targeted checks,873-file
   build and Pages49608916512 pass. Actual public reader models pass five
   desktop/phone/short-view cases, preserving provenance and recorded data.

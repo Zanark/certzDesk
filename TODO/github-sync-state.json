@@ -243,7 +243,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/26",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpIrKSg",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSGiSI",
-      "last_verified_body_sha256": "dd81922bb15c3d2c215f47128e3deaac5cb0e8a345187abb243c1ad443e884fe"
+      "last_verified_body_sha256": "311325b39fe9ff0dcbd5fdc161a958f71d5c72f4b5f479ed050001f3e3b389ab"
     },
     {
       "id": "certz-27-badge-background-edges",
@@ -252,7 +252,7 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/27",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpIrKwA",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSGiS8",
-      "last_verified_body_sha256": "d193fb5d3d704225d7a61446c8dc4a69ce17d6b17084b93e67d27923802899d9"
+      "last_verified_body_sha256": "fc9261e971c6868f2f7c391fb609bbd2b98fb9a98d68349491b0888a0af60d83"
     },
     {
       "id": "certz-28-provider-artwork-fidelity",
@@ -261,8 +261,35 @@
       "issue_url": "https://github.com/Zanark/certzDesk/issues/25",
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpIrKOQ",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSGiSM",
-      "last_verified_body_sha256": "4e2c7109a7748bb03cdf4fb7de3d678df0ea6dba915914fd38bf00a5e09fa306"
+      "last_verified_body_sha256": "34fe707a81be7d02d2231c02b901c5a20e568eceafbf07f31ae5523200f72c5c"
+    },
+    {
+      "id": "certz-29-quiet-library",
+      "path": "TODO/29_QUIET_FALLBACK_LABELS.todo",
+      "issue_number": 28,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/28",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpKJEMg",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSH78M",
+      "last_verified_body_sha256": "2a6f6f6ad3f47926440ec6de15a7aabfba094987fc15f7ef126d1116df8de6c4"
+    },
+    {
+      "id": "certz-30-badge-click-momentum",
+      "path": "TODO/30_BADGE_CLICK_MOMENTUM.todo",
+      "issue_number": 29,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/29",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpKJTow",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSH8HI",
+      "last_verified_body_sha256": "1fbe706a9ec9aa9673f30bd1985a792c7d4e80422d8d7e9e46ffd8d27efd1621"
+    },
+    {
+      "id": "certz-31-azure-shields-earned",
+      "path": "TODO/31_AZURE_SHIELDS_AND_EARNED_BASELINE.todo",
+      "issue_number": 30,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/30",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpKJjWQ",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSH8Ss",
+      "last_verified_body_sha256": "ba8056f66d55eb70cdbcd21244e413a6d4ca8361b7fc5209cb16317ad2952523"
     }
   ],
-  "last_verified_on": "2026-12-15"
+  "last_verified_on": "2026-12-16"
 }
