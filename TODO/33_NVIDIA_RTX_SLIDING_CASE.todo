@@ -1,6 +1,6 @@
 certzDesk NVIDIA RTX-inspired sliding case
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/32
 Milestone: Graphics-card shroud that detaches completely to the left
 Dependencies: Existing case camera, provider selection and badge inspection
@@ -26,7 +26,11 @@ Completion evidence:
   and unchanged records. Actual desktop/phone open/closed pixels reviewed.
 - A fractional-width browser assertion was corrected after measuring actual
   travel; no production endpoint fault was found.
-- Public qualification pending; no owner visual acceptance inferred.
+- Public42b61c17 passes exact Pages49868908862 and all four actual public
+  NVIDIA profiles. The combined library/case verification matches21files/
+  2,366,634bytes. No owner visual acceptance inferred.
 
 Completion log:
 - 2026-12-16: Owner requested an RTX4050-like NVIDIA case with its cover sliding fully off to the left.
+- 2026-12-16: Featureb106bdf and CSP-safe harness42b61c1 published and
+  verified; no credential images, awards or other provider mechanisms changed.

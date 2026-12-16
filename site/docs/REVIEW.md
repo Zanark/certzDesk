@@ -44,6 +44,12 @@ used dynamic evaluation while polling, blocked by the site's strict CSP.
 Explicit function predicates replace those waits; no unsafe-eval permission
 or production-code workaround was added. Public requalification follows.
 
+The resulting harness/documentation-only 42b61c17 passes exact Pages
+49868908862 with unchanged feature runtime. Fresh actual public 320/light,
+800/dark and 1280/dark library profiles and all four NVIDIA profiles pass.
+Twenty-one public runtime/reader files match 2,366,634 bytes. This establishes
+live delivery and behavior, not owner aesthetic approval or universal FPS.
+
 ## December 16 tactile bevels and minimal front-page models
 
 The owner requested a bulging, touchable-looking bevel without changing

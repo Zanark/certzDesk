@@ -1,6 +1,6 @@
 certzDesk lightweight library and clear artwork
 
-Status: In Progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/33
 Milestone: Viewport-bounded 3D models and unmasked original badge faces
 Dependencies: Existing minimal library models, visibility observer and spin controls
@@ -28,9 +28,15 @@ Completion evidence:
 - Actual320/light,800/dark,1280/dark library helpers pass geometry,
   remount/filter, click/keyboard spin, motion controls and record protection.
 - DPR2 before/after pixels reviewed; original art bytes remain unchanged.
-- Public qualification pending; no owner visual acceptance inferred.
+- Public42b61c17 passes exact Pages49868908862 and actual three-width
+  library qualification; combined library/case checks match21files/
+  2,366,634bytes across seven profiles. No owner visual acceptance inferred.
 
 Completion log:
 - 2026-12-16: Owner reported a laggy front page and blurry logos.
 - Confirmed all library models were built up front; CSS masks forced image
   requests independently of the images' lazy-loading attributes.
+- 2026-12-16: Featureb106bdf passes20Node/22site/4layout checks,
+  built-app/CSP/decode/storage and893-file build. Public qualification
+  caught string-expression polling in the new test harness;42b61c1 uses
+  explicit function predicates without weakening CSP. Live checks pass.

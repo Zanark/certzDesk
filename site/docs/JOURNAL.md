@@ -37,6 +37,12 @@ test wait asked the browser to evaluate a string while polling. The public
 site correctly blocks that under its content policy. The harness now passes
 functions instead; weakening the site's policy was neither needed nor done.
 
+The corrected release then passed all seven fresh public browser profiles:
+three for the library and four for the removable case. The exact Pages run
+49868908862 succeeded for 42b61c17, and 21 public runtime/reader files matched
+the committed build. The original artwork and the owner's achievement
+records remain unchanged.
+
 ## 2026-12-16 - A graphics card with something different under its cover
 
 The owner wanted the NVIDIA case to look like RTX 4050 hardware, then slide

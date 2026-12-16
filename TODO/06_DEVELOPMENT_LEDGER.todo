@@ -25,7 +25,14 @@ Completion log:
   requests to17. Three library profiles pass geometry, filter/remount,
   spin/motion, reader/inspection and record checks. Original art is unchanged;
   direct alpha fronts and quieter highlights preserve printed contrast.
-  Actual before/after and320px open-case captures reviewed. Publication pending.
+  Actual before/after and320px open-case captures reviewed. Frozenb106bdf
+  passes20Node/22site/4layout checks, real built-app/CSP/decode/storage
+  and893-file build. Public CSP exposed expression-style waits in the
+  qualification harness;42b61c17 fixes those without runtime/CSP changes.
+  Exact Pages49868908862 succeeds; seven actual public profiles pass and
+  21runtime/reader files match2,366,634bytes.
+  Issues32/33 are Closed and their actual Project items Done, with exact
+  description/state/membership/status readback and matching local hashes.
 - 2026-12-16: Workstream32 implements image-preserving raised bevel shoulders,
   convex static lighting and five-slice minimal library models, retaining
   twelve-slice full readers/inspection.20Node/4layout checks and four focused
