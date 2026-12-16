@@ -1,18 +1,19 @@
 certzDesk quiet badge showcase
 
-Status: Complete
+Status: In progress
 GitHub issue: https://github.com/Zanark/certzDesk/issues/35
-Milestone: Remove repeated study-artwork captions from the badge showcase
+Milestone: Remove repeated study-artwork and shared-reference captions from the badge showcase
 Dependencies: Existing case renderer and per-pin provenance disclosure
 Purpose: Keep the showcase visual without misrepresenting original study illustrations as issuer artwork.
 
 Tasks:
 - Remove the repeated STUDY fallback caption from showcase pins and their generated 3D counterparts.
 - Retain provenance in each pin's inspection details, original image descriptions and source registry.
-- Keep badge images, credential names, shared-reference disclosures and achievement records unchanged.
+- Follow-up: also remove shared-reference captions and derived 3D notes while retaining their provenance in Artwork source.
+- Keep badge images, credential names, artwork classifications and achievement records unchanged.
 
 Acceptance criteria:
-- Neither static showcase pins nor 3D study pins display the unwanted caption.
+- Neither static showcase pins nor 3D pins display study or shared-reference captions.
 - Inspection details still explain study artwork and link its source.
 - Existing badges and browser-local achievements are preserved.
 
@@ -23,5 +24,6 @@ Completion evidence:
 - Both actual 3D trays omit study-artwork notes; opening Artwork source still reveals the selected study illustration's explanation and link. Seeded saved achievements remain byte-identical.
 
 Completion log:
+- 2026-12-17: Owner's follow-up explicitly also rejects Shared reference text; extend this same showcase workstream without removing its inspection provenance.
 - 2026-12-17: Delivered and publicly verified; badge images, names, source classifications and achievement records remain unchanged.
 - 2026-12-17: Owner explicitly requests no STUDY fallback text on the badge showcase, superseding the earlier quiet-caption treatment for this surface only.

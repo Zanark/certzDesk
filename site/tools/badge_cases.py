@@ -217,14 +217,10 @@ def render_collection(entries, artworks):
                       'loading="lazy" decoding="async">'
                       f'<span class="pin-enamel">{visual}</span></span>' if art else
                       '<span class="pin-art-unavailable">Artwork unavailable</span>')
-            fallback_label = ""
-            if art and art.get("shared_reference"):
-                fallback_label = (f'<span class="artwork-reference-label">'
-                                  f'{escape(art.get("reference_label") or "Shared " + art["reference_tier"] + " tier reference")}</span>')
             slots.append(f'''<li class="pin-slot" data-pin-id="{escape(entry["id"])}" data-pin-directory="{escape(folder)}">
 <details class="pin-inspector"><summary class="pin-trigger" aria-label="Inspect {escape(label)} — {escape(entry["name"])}">
 {recess}
-<span class="{caption_class}">{escape(label)}</span>{fallback_label}<span class="pin-mark" aria-hidden="true">○</span></summary>
+<span class="{caption_class}">{escape(label)}</span><span class="pin-mark" aria-hidden="true">○</span></summary>
 <div class="pin-information"><a class="pin-title" href="read/{quote(folder, safe='/')}/README.html">{escape(entry["name"])}</a>
 <span class="pin-state">Empty slot</span>
 <span class="pin-credential-status">Reviewed credential status: {escape(str(entry.get("status", "unverified")))}</span>

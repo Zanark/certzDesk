@@ -17,6 +17,9 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-17: Follow-up explicitly includes Shared reference: remove both
+  showcase label types and their derived 3D notes, retaining31shared
+  provenance descriptions in Artwork source. Eleven renderer tests pass.
 - 2026-12-17: Owner supersedes the earlier dim-caption treatment for the
   showcase: remove repeated study-fallback labels entirely from case pins.
   Their 3D counterparts no longer derive a study-artwork note; per-pin

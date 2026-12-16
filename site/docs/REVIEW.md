@@ -2,11 +2,17 @@
 
 ## December 17 quiet showcase artwork
 
-The showcase no longer emits repeated study-fallback captions. Enhanced
+Follow-up scope: the owner also explicitly rejects Shared reference captions.
+The source pin no longer emits either artwork-note label, so enhanced trays
+also have neither note. Shared-tier descriptions and official source links
+remain in per-pin Artwork source disclosure. A focused regression covers
+absent shared-reference markup with retained credential code and provenance.
+
+Initial study-caption delivery: the showcase no longer emits repeated study-fallback captions. Enhanced
 3D pins derive artwork notes from that markup, so study pins no longer
 acquire those notes either. Per-pin inspection provenance, image descriptions,
 source links and registry classifications remain unchanged. Shared-reference
-labels remain because this request identifies the study-fallback text.
+labels remained at this first cutoff because the initial screenshot identified the study-fallback text.
 Library and reader captions are not changed. Ten focused collection
 rendering tests pass. Feature 621b460 passes exact Pages 49888041475.
 Actual local and public 390/dark and 1280/light checks find zero captions,

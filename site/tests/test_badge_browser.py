@@ -92,7 +92,9 @@ def qualify_full_app(testcase, output):
                 testcase.assertEqual(page.locator(".artwork-fallback-label").count(), 0)
                 testcase.assertEqual(page.locator(".pin-provenance").filter(
                     has_text="not issuer artwork or an issued award").count(), expected_fallbacks)
-                testcase.assertEqual(page.locator(".artwork-reference-label").count(), expected_shared)
+                testcase.assertEqual(page.locator(".artwork-reference-label").count(), 0)
+                testcase.assertEqual(page.locator(".pin-provenance").filter(
+                    has_text="Official Microsoft Learn shared").count(), expected_shared)
                 page.locator(".case-shell").evaluate_all("ns=>ns.forEach(n=>n.open=true)")
                 page.locator("img").evaluate_all(
                     "ns=>{ns.forEach(n=>n.loading='eager');return Promise.all(ns.map(n=>n.decode()))}")
@@ -241,8 +243,10 @@ class BadgeBrowserTests(unittest.TestCase):
             self.assertEqual(page.locator(".pin-provenance").filter(
                 has_text="not issuer artwork or an issued award").count(),
                 sum(record["kind"] == "study-fallback" for record in live_records))
-            self.assertEqual(page.locator(".artwork-reference-label").count(),
-                             sum(bool(record.get("shared_reference")) for record in live_records))
+            self.assertEqual(page.locator(".artwork-reference-label").count(), 0)
+            self.assertEqual(page.locator(".pin-provenance").filter(
+                has_text="Official Microsoft Learn shared").count(),
+                sum(bool(record.get("shared_reference")) for record in live_records))
             shape_page = context.new_page()
             shape_page.goto(f"http://127.0.0.1:{server.server_port}/index.html")
             checked = set()

@@ -6,6 +6,13 @@ Dates are recorded at day precision; no exact event time is inferred.
 
 ## 2026-12-17 - Let the showcase show the badges
 
+The next screenshot also rejects Shared reference above the Azure shields.
+The same showcase-only correction now removes that caption as well, including
+the 3D note derived from it. Its shared-tier binding and source remain in the
+pin's optional Artwork source disclosure; no badge image or classification
+changes. This extends the explicit request, rather than silently treating
+the original study-caption screenshot as permission to remove every label.
+
 The earlier request made study-artwork labels smaller and dimmer. The new
 screenshot makes the next decision explicit: the owner wants that repeated
 text gone from the badge showcase altogether. Removing the label from each

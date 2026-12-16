@@ -29,6 +29,21 @@ class Elements(HTMLParser):
 
 
 class CollectionTests(unittest.TestCase):
+    def test_shared_reference_has_no_showcase_caption_but_keeps_provenance(self):
+        record = {"kind": "issuer-art", "status": "verified",
+                  "asset": "site/badges/shared.svg",
+                  "label": "Official Microsoft Learn shared foundation reference; not a unique named badge.",
+                  "source_url": "https://learn.microsoft.com/shared.svg",
+                  "shared_reference": True, "reference_tier": "foundation",
+                  "reference_label": "Shared foundation tier reference"}
+        rendered = cases.render_collection([entry(exam="AZ-900")],
+                                           {"schema_version": 2, "badges": {"azure-az900": record}})
+        self.assertNotIn("artwork-reference-label", rendered)
+        self.assertNotIn("Shared foundation tier reference", rendered)
+        self.assertIn('class="pin-code">AZ-900</span>', rendered)
+        self.assertIn('class="pin-provenance">' + record["label"], rendered)
+        self.assertIn('href="https://learn.microsoft.com/shared.svg"', rendered)
+
     def test_applied_skills_captions_keep_distinctive_names_not_duplicate_award_types(self):
         row = entry("Azure/Applied-a-very-long-official-learning-route",
                     credential_kind="applied_skills", name="Microsoft Applied Skills: Exact learning route",
