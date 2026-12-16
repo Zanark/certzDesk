@@ -4,6 +4,20 @@ Real/supplied references, official shared tier illustrations and explicitly requ
 original study fallbacks never prove earning or issuer verification. Company logos
 remain separate; no substitute company marks are invented.
 
+## December 16 credential-coverage follow-up
+
+The current catalogue has **193 live entries: 78 issuer/supplied or explicitly
+shared references and 115 labelled STUDY fallbacks**. The complete registry
+retains 199 exact IDs, including six excluded research records. There are 173
+selected assets, including 19 company marks.
+
+Five newly researched Claude professional certifications have independent
+guides and original STUDY derivatives. These preserve the existing enamel
+geometry, with hash-bound `derived_from` provenance instead of claiming the
+new files existed in a historical commit. They are not issuer artwork or proof
+of earning. This closes a specific credential gap, not the incomplete Credly
+inventory described below.
+
 ## December 14 issuer refresh
 
 The 188 live entries now contain **28 named issuer/supplied references, 50 explicitly

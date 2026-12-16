@@ -139,6 +139,23 @@ CI requires Node.js (available on GitHub's Ubuntu runners); tests fail in CI if
 it is absent. Browser visual/accessibility acceptance is a separate review, not
 proved by generator tests.
 
+## Credential coverage maintenance
+
+Credential discovery and artwork selection are separate gates. The December 16
+Credly follow-up adds five source-backed Claude partner examinations; it does
+not make the catalogue exhaustive. See `docs\COVERAGE.md` for retained-listing
+scope, unknown children and the automated-collection permission boundary.
+
+New exact IDs must be added together to the provider manifest, individual guide
+trio, artwork registry and identity dispositions. Preserve the six existing
+research deferrals unless their actual closure criteria are satisfied. Generate
+the managed catalogue/flows and qualify a committed candidate, not dirty sources.
+
+Five new fallback images are **original wording derivatives** of the existing
+project enamel-v1 geometry, with a hash-bound `derived_from` receipt. Older
+fallbacks remain byte-identical historical restorations. Neither is issuer art;
+the visible STUDY/not-issued wording and unresolved issuer-rights labels remain.
+
 ## Publication boundary
 
 - Read only regular Git blobs at the resolved commit. Symlinks, submodules,

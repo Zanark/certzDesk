@@ -68,9 +68,13 @@ class RepositoryLayoutTests(unittest.TestCase):
                                  site.document_url(entry["roadmap"]))
                 rows.append(entry)
         previous = json.loads(original("data/badge-artwork.json"))["badges"]
-        self.assertEqual({e["id"] for e in rows}, set(previous))
+        additions = {"anthropic-claude-certified-" + suffix for suffix in (
+            "associate-foundations", "architect-foundations", "architect-professional",
+            "developer-foundations", "developer-professional")}
+        self.assertEqual({e["id"] for e in rows}, set(previous) | additions)
         registry = json.loads((ROOT / "site" / "data" / "badge-artwork.json").read_text("utf-8"))
-        self.assertEqual(registry["badges"], previous)
+        self.assertEqual(set(registry["badges"]), set(previous) | additions)
+        self.assertEqual({key: registry["badges"][key] for key in previous}, previous)
 
     def test_source_moves_do_not_change_public_reader_download_or_frozen_routes(self):
         for source, public in (

@@ -4,6 +4,44 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-16 - A picture search had hidden a catalogue gap
+
+The owner spotted badges on Credly that had no corresponding credential in the
+website. That was a different problem from missing artwork. The earlier scans
+had gathered issuer references, while the published library still admitted only
+its selected, individually researched routes.
+
+The correction began offline. Seventeen retained capture files contained 7,531
+observations and 6,773 distinct template IDs. Most had no exact source-URL link to
+a live route. It would have been easy to label that whole remainder "missing
+certifications," but the rows also contain courses, recognitions and old variants.
+A title or image is not a reviewed credential.
+
+Anthropic exposed a concrete omission: five professional Claude examinations,
+separate from the five free Academy completion badges already present. The
+programme and Pearson pages confirmed the distinction. Four July exam guides
+supplied their detailed blueprints, while Developer Professional initially
+appeared to lack a public guide in the Academy table. A targeted search found
+its November guide, including a different production-operations syllabus and
+an explicit USD 175 fee. Table omission had not meant credential absence.
+
+Another trap was the registration wrapper's `FREE` label. The programme and
+guides list paid examinations. The new routes retain those fees, partner-only
+access and 12-month maintenance rather than inheriting the free courses' rules.
+They also preserve a real policy discrepancy: older guides and the newer Pearson
+page describe different account and appointment-change instructions.
+
+Each of the five routes now has its own vocabulary, worked design, changed-
+condition retry, explained practice and spaced revision. Their metal display
+uses clearly labelled derivatives of the project's original STUDY geometry,
+not newly collected or supposedly licensed issuer badges.
+
+This is a closed missing family, not a finished worldwide audit. Sixty-nine
+technical child collections still lack completed receipts after the earlier
+Credly permission stop. No new automated Credly requests were made. Other
+captured candidates still need their own identity, availability and teaching
+review; raw research remains private and the coverage workstream stays open.
+
 ## 2026-12-15 - Keep the goal beside the lesson
 
 The owner circled the empty left side of the Claude101 reader. The badge

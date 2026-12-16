@@ -277,13 +277,67 @@ class SiteIdentityBrowserTests(unittest.TestCase):
 
 @unittest.skipUnless(EDGE.is_file(), "Optional Edge required")
 class CredentialExplorationBrowserTests(unittest.TestCase):
+    def test_claude_professional_family_is_distinct_paid_and_readable(self):
+        from playwright.sync_api import sync_playwright
+        fixture, snapshot, _, _ = build_ui_preview(self)
+        entries = [e for e in snapshot.json("certz/Anthropic/catalogue.json")["credentials"]
+                   if e["credential_kind"] == "professional_certification"]
+        self.assertEqual({e["exam"] for e in entries},
+                         {"CCAO-F", "CCAR-F", "CCAR-P", "CCDV-F", "CCDV-P"})
+        self.assertEqual(len({e["roadmap"] for e in entries}), 5)
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(QuietHandler, directory=str(fixture / "site" / "_site")))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        base = f"http://127.0.0.1:{server.server_port}/"
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(executable_path=str(EDGE), headless=True)
+            for width, theme in ((320, "light"), (1280, "dark")):
+                context = browser.new_context(viewport={"width": width, "height": 900},
+                                              color_scheme=theme)
+                page = context.new_page()
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.goto(base)
+                raw = json.dumps({"schema_version": 2, "earned": ["microsoft-azure-fundamentals"]})
+                page.evaluate("raw=>localStorage.setItem('certzdesk.collection.v2',raw)", raw)
+                page.select_option('select[name="kind"]', "professional_certification")
+                page.locator(".filter-disclosure>summary").click()
+                page.select_option('select[name="provider"]', "Anthropic")
+                cards = page.locator("[data-card]:visible")
+                self.assertEqual(cards.count(), 5)
+                self.assertEqual(page.locator('[data-card]:visible:not([data-cost="paid"])').count(), 0)
+                overviews = cards.locator(".explore-credential").evaluate_all("ns=>ns.map(n=>n.getAttribute('href'))")
+                self.assertEqual(len(set(overviews)), 5)
+                for entry in entries:
+                    route = "read/" + entry["roadmap"].removeprefix("certz/").removesuffix(".md") + ".html"
+                    self.assertIn(route, overviews)
+                    for filename in ("README", "ROADMAP", "SOURCES"):
+                        page.goto(base + route.replace("README.html", filename + ".html"))
+                        self.assertEqual(page.locator("[data-reader-badge]").get_attribute("data-credential-id"),
+                                         entry["id"])
+                        page.locator(".reader-badge-stage img").evaluate("n=>n.decode()")
+                        self.assertTrue(page.locator(".reader-badge-caption .artwork-fallback-label").is_visible())
+                        self.assertIn("partner", page.locator(".document").inner_text().lower())
+                        self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
+                        self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                page.goto(base + "free.html")
+                self.assertEqual(page.locator('[data-card][data-provider="Anthropic"][data-kind="professional_certification"]').count(), 0)
+                page.goto(base + "collection.html")
+                self.assertEqual(page.locator('[data-case-provider="Anthropic"] [data-pin-id]').count(), 10)
+                self.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
+                self.assertFalse(errors)
+                context.close()
+            browser.close()
+
     def test_exact_types_links_history_nojs_and_protected_storage(self):
         try:
             from playwright.sync_api import sync_playwright
         except ImportError:
             self.skipTest("Optional local Playwright unavailable")
         fixture, snapshot, report, preview_paths = build_ui_preview(self)
-        self.assertEqual(report["reviewed_entries"], 188)
+        self.assertEqual(report["reviewed_entries"], 193)
         output = ROOT / os.environ["UI_LOGO_SCREENSHOTS"] if os.environ.get("UI_LOGO_SCREENSHOTS") else None
         evidence = {"preview": "Actual built fixture: committed catalogue with current generator, UI and artwork overrides",
                     "catalogue_commit": snapshot.commit,
@@ -315,10 +369,10 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                     # Preserve a protected malformed collection while filtering/navigating.
                     page.evaluate("localStorage.setItem('certzdesk.collection.v2','protected-invalid-record')")
                     page.reload()
-                    self.assertEqual(page.locator("[data-card]:visible").count(), 188)
+                    self.assertEqual(page.locator("[data-card]:visible").count(), 193)
                     self.assertTrue(page.locator('select[name="kind"]').is_visible())
                     self.assertFalse(page.locator(".filter-disclosure").evaluate("n=>n.open"))
-                    self.assertEqual(page.locator(".credential-kind:visible").count(), 188)
+                    self.assertEqual(page.locator(".credential-kind:visible").count(), 193)
                     uniform = page.locator(".filters").evaluate("""form=>{
                       const fields=['input[name=q]','select[name=kind]','.filter-disclosure>summary','button[type=reset]']
                         .map(s=>{const b=form.querySelector(s).getBoundingClientRect();return {width:b.width,height:b.height,bottom:b.bottom}});
@@ -373,7 +427,7 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                     page.reload()
                     self.assertEqual(page.locator("[data-card]:visible").count(), skills_count)
                     page.locator('button[type="reset"]').click()
-                    page.wait_for_function("()=>document.querySelectorAll('[data-card]:not([hidden])').length===188")
+                    page.wait_for_function("()=>document.querySelectorAll('[data-card]:not([hidden])').length===193")
                     self.assertNotIn("kind=", page.url)
                     self.assertNotIn("provider=", page.url)
                     before = page.locator("html").get_attribute("data-theme")
@@ -435,8 +489,8 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
             context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
             page = context.new_page()
             page.goto(url)
-            self.assertEqual(page.locator("[data-card]:visible").count(), 188)
-            self.assertEqual(page.locator(".credential-kind:visible").count(), 188)
+            self.assertEqual(page.locator("[data-card]:visible").count(), 193)
+            self.assertEqual(page.locator(".credential-kind:visible").count(), 193)
             self.assertTrue(page.locator("#credential-types").is_visible())
             card = page.locator("[data-card]").first
             overview = card.locator(".explore-credential").get_attribute("href")
@@ -786,7 +840,7 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
         except ImportError:
             self.skipTest("Optional local Playwright unavailable")
         fixture, _, report, _ = build_ui_preview(self)
-        self.assertEqual(report["reviewed_entries"], 188)
+        self.assertEqual(report["reviewed_entries"], 193)
         server = ThreadingHTTPServer(("127.0.0.1", 0),
                                      partial(QuietHandler, directory=str(fixture / "site" / "_site")),
                                      bind_and_activate=False)
@@ -1027,7 +1081,7 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
             page = context.new_page()
             page.goto(f"http://127.0.0.1:{server.server_port}/collection.html")
             self.assertFalse(page.locator("[data-cabinet-showroom]").is_visible())
-            self.assertEqual(page.locator("[data-pin-id]").count(), 188)
+            self.assertEqual(page.locator("[data-pin-id]").count(), 193)
             browser.close()
         if output:
             (output / "cabinet-evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")

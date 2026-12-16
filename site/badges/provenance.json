@@ -25,13 +25,13 @@
     ]
   },
   "current_registry": {
-    "credential_ids": 194,
+    "credential_ids": 199,
     "real_or_supplied": 78,
-    "study_fallback_records": 116,
+    "study_fallback_records": 121,
     "provider_logos": 19,
     "issuer_statuses": {
       "no-badge": 0,
-      "unresolved": 116,
+      "unresolved": 121,
       "verified": 78
     }
   },
@@ -5389,6 +5389,201 @@
       },
       "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
       "source_sha256": "ef02ef1c4d14a1ba63b9c9d9458f04274a314a2915b0bff7198bba1b78d80b7c"
+    },
+    "site/badges/anthropic-claude-certified-associate-foundations-marker.svg": {
+      "directory": "Anthropic/ClaudeAssociateFoundations",
+      "credential_ids": [
+        "anthropic-claude-certified-associate-foundations"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-associate-foundations-marker.svg",
+      "reviewed_on": "2026-12-16",
+      "sha256": "d77737a45c4b6a2de2b39eb6d66d2cde97c0a4a97c8c53465382c26cfae728bb",
+      "bytes": 2442,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Original project enamel-v1 geometry/palette retained; study title/code wording changed. No issuer pixels or geometry used.",
+      "fallback_research": "Anthropic partner examinations",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "Anthropic",
+        "shape": "ceramic",
+        "motif": "compass",
+        "face_lines": [
+          "CCAO",
+          "F"
+        ],
+        "label_basis": "official-exam-code-as-study-label",
+        "source_fields": [
+          "name",
+          "exam",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_sha256": "d77737a45c4b6a2de2b39eb6d66d2cde97c0a4a97c8c53465382c26cfae728bb",
+      "derived_from": {
+        "asset": "site/badges/anthropic-claude101-marker.svg",
+        "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+        "sha256": "e0e0267c912d20b76fe8fd3a7e340d38766118e5541a0183950f26feffbf53c4"
+      }
+    },
+    "site/badges/anthropic-claude-certified-architect-foundations-marker.svg": {
+      "directory": "Anthropic/ClaudeArchitectFoundations",
+      "credential_ids": [
+        "anthropic-claude-certified-architect-foundations"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-foundations-marker.svg",
+      "reviewed_on": "2026-12-16",
+      "sha256": "5c8c1c64399a540a20c8b7d07126fa8668a2289e5c89f522b57d66221ef02aba",
+      "bytes": 2442,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Original project enamel-v1 geometry/palette retained; study title/code wording changed. No issuer pixels or geometry used.",
+      "fallback_research": "Anthropic partner examinations",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "Anthropic",
+        "shape": "ceramic",
+        "motif": "compass",
+        "face_lines": [
+          "CCAR",
+          "F"
+        ],
+        "label_basis": "official-exam-code-as-study-label",
+        "source_fields": [
+          "name",
+          "exam",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_sha256": "5c8c1c64399a540a20c8b7d07126fa8668a2289e5c89f522b57d66221ef02aba",
+      "derived_from": {
+        "asset": "site/badges/anthropic-claude101-marker.svg",
+        "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+        "sha256": "e0e0267c912d20b76fe8fd3a7e340d38766118e5541a0183950f26feffbf53c4"
+      }
+    },
+    "site/badges/anthropic-claude-certified-architect-professional-marker.svg": {
+      "directory": "Anthropic/ClaudeArchitectProfessional",
+      "credential_ids": [
+        "anthropic-claude-certified-architect-professional"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-professional-marker.svg",
+      "reviewed_on": "2026-12-16",
+      "sha256": "9d7e2b53eef436e7f6b40bcd9a80eaade3b21e7086de45e0a6473687269ad0d0",
+      "bytes": 2443,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Original project enamel-v1 geometry/palette retained; study title/code wording changed. No issuer pixels or geometry used.",
+      "fallback_research": "Anthropic partner examinations",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "Anthropic",
+        "shape": "ceramic",
+        "motif": "compass",
+        "face_lines": [
+          "CCAR",
+          "P"
+        ],
+        "label_basis": "official-exam-code-as-study-label",
+        "source_fields": [
+          "name",
+          "exam",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_sha256": "9d7e2b53eef436e7f6b40bcd9a80eaade3b21e7086de45e0a6473687269ad0d0",
+      "derived_from": {
+        "asset": "site/badges/anthropic-claude101-marker.svg",
+        "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+        "sha256": "e0e0267c912d20b76fe8fd3a7e340d38766118e5541a0183950f26feffbf53c4"
+      }
+    },
+    "site/badges/anthropic-claude-certified-developer-foundations-marker.svg": {
+      "directory": "Anthropic/ClaudeDeveloperFoundations",
+      "credential_ids": [
+        "anthropic-claude-certified-developer-foundations"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-foundations-marker.svg",
+      "reviewed_on": "2026-12-16",
+      "sha256": "dd1ced130a3e63f1e567e8cba8e6ae5ea1b71936b09e939e531a88019c8b74f6",
+      "bytes": 2442,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Original project enamel-v1 geometry/palette retained; study title/code wording changed. No issuer pixels or geometry used.",
+      "fallback_research": "Anthropic partner examinations",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "Anthropic",
+        "shape": "ceramic",
+        "motif": "compass",
+        "face_lines": [
+          "CCDV",
+          "F"
+        ],
+        "label_basis": "official-exam-code-as-study-label",
+        "source_fields": [
+          "name",
+          "exam",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_sha256": "dd1ced130a3e63f1e567e8cba8e6ae5ea1b71936b09e939e531a88019c8b74f6",
+      "derived_from": {
+        "asset": "site/badges/anthropic-claude101-marker.svg",
+        "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+        "sha256": "e0e0267c912d20b76fe8fd3a7e340d38766118e5541a0183950f26feffbf53c4"
+      }
+    },
+    "site/badges/anthropic-claude-certified-developer-professional-marker.svg": {
+      "directory": "Anthropic/ClaudeDeveloperProfessional",
+      "credential_ids": [
+        "anthropic-claude-certified-developer-professional"
+      ],
+      "admission": "admitted",
+      "kind": "study-fallback",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-professional-marker.svg",
+      "reviewed_on": "2026-12-16",
+      "sha256": "772045fb4b0a9bfdaf90fed4ed1d952fbb1346f48e35649813ecef07e8a14315",
+      "bytes": 2443,
+      "owner": "Original certzDesk geometric enamel study emblem; credential names belong to their respective owners",
+      "permission_basis": "Explicit user request on 2026-12-13 to reuse certzDesk's original STUDY/RESEARCH illustrations when credential artwork is unavailable. Original project geometry, not issuer artwork, issuer identity verification, or permission to redistribute issuer badges.",
+      "transformation": "Original project enamel-v1 geometry/palette retained; study title/code wording changed. No issuer pixels or geometry used.",
+      "fallback_research": "Anthropic partner examinations",
+      "original_design": {
+        "revision": "enamel-v1",
+        "provider_profile": "Anthropic",
+        "shape": "ceramic",
+        "motif": "compass",
+        "face_lines": [
+          "CCDV",
+          "P"
+        ],
+        "label_basis": "official-exam-code-as-study-label",
+        "source_fields": [
+          "name",
+          "exam",
+          "roadmap"
+        ],
+        "research": false
+      },
+      "source_sha256": "772045fb4b0a9bfdaf90fed4ed1d952fbb1346f48e35649813ecef07e8a14315",
+      "derived_from": {
+        "asset": "site/badges/anthropic-claude101-marker.svg",
+        "source_commit": "843fc628c846f03e79b17fcf5263c68954c06d2a",
+        "sha256": "e0e0267c912d20b76fe8fd3a7e340d38766118e5541a0183950f26feffbf53c4"
+      }
     }
   },
   "fallback_illustration_review": {
@@ -6490,5 +6685,21 @@
     ],
     "source_identity": "All 50 actual named credential pages independently fetched HTTP200.",
     "rights": "Public retrieval and user preference do not establish a general issuer-artwork licence; named-badge/rights research remains separate."
+  },
+  "credly_coverage_followup": {
+    "reviewed_on": "2026-12-16",
+    "new_credential_ids": [
+      "anthropic-claude-certified-associate-foundations",
+      "anthropic-claude-certified-architect-foundations",
+      "anthropic-claude-certified-architect-professional",
+      "anthropic-claude-certified-developer-foundations",
+      "anthropic-claude-certified-developer-professional"
+    ],
+    "new_credly_requests": 0,
+    "new_issuer_assets": 0,
+    "new_original_study_derivatives": 5,
+    "coverage_complete": false,
+    "uncompleted_technical_children": 69,
+    "limits": "Only this source-backed family is added. Retained listing links do not establish exhaustive identity, syllabus or current-availability review."
   }
 }

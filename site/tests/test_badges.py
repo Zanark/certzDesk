@@ -23,7 +23,7 @@ class BadgeRegistryTests(unittest.TestCase):
     def test_exact_id_coverage_and_explicit_fallbacks_preserve_issuer_dispositions(self):
         identifiers = {e["id"] for rows in self.grouped.values() for e in rows}
         self.assertEqual(set(self.registry["badges"]), identifiers)
-        self.assertEqual(len(identifiers), 194)
+        self.assertEqual(len(identifiers), 199)
         self.assertEqual(len(self.excluded), 6)
         badges.validate_registry(self.registry, self.grouped)
         for record in self.registry["badges"].values():
@@ -107,15 +107,28 @@ class BadgeRegistryTests(unittest.TestCase):
                 self.assertIn("not a unique named badge", record["label"])
                 self.assertEqual(details["source_sha256"], details["sha256"])
 
-    def test_study_fallbacks_reuse_exact_historical_blobs_with_explicit_id_scope(self):
+    def test_study_fallbacks_preserve_historical_or_declared_original_geometry(self):
         provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))
         for identifier, record in self.registry["badges"].items():
             if record["kind"] != "study-fallback":
                 continue
             details = provenance["assets"][record["asset"]]
+            origin = details.get("derived_from")
+            source_commit = origin["source_commit"] if origin else details["source_commit"]
+            source_asset = origin["asset"] if origin else record["asset"]
             original = badges.subprocess.check_output(
-                ["git", "-C", str(ROOT), "show", details["source_commit"] + ":" + record["asset"]])
-            self.assertEqual((ROOT / record["asset"]).read_bytes(), original)
+                ["git", "-C", str(ROOT), "show", source_commit + ":" + source_asset])
+            actual = (ROOT / record["asset"]).read_bytes()
+            if origin:
+                self.assertEqual(badges.sha256(original), origin["sha256"])
+                def geometry(data):
+                    return [(n.tag, n.attrib) for n in badges.validate_svg(data).iter()
+                            if n.tag.rsplit("}", 1)[-1] not in {"title", "desc", "text"}]
+                self.assertEqual(geometry(actual), geometry(original))
+                self.assertIn("STUDY", actual.decode())
+                self.assertIn("NOT ISSUED", actual.decode())
+            else:
+                self.assertEqual(actual, original)
             self.assertIn(identifier, details["credential_ids"])
         identifier = next(i for i, r in self.registry["badges"].items() if r["kind"] == "study-fallback")
         for changes in ({"status": "verified"}, {"issuer_artwork_label": ""}, {"kind": "issuer-art"}):

@@ -1,7 +1,7 @@
 {
-  "research_date": "2026-12-12",
-  "scope": "Anthropic — public, genuinely issued credentials relevant to cloud/AI architecture; free-first",
-  "limitations": "Five currently advertised completion badges. The live catalogue does not label these professional certifications or promise the historical certificate format. Paid Claude features and API/Claude Code use remain separate from free learning/award access. Public-source research only; no learner account, assessment, exam, paid lab or issuance transaction was executed. No-fee amounts are currency-neutral zero, encoded as USD for shared-catalogue compatibility only; not a sourced foreign-currency price or India checkout quote. This author performed no INR calculations.",
+  "research_date": "2026-12-16",
+  "scope": "Five free public Academy completion badges and five separate partner-only professional Claude examinations",
+  "limitations": "Five currently advertised completion badges. The live catalogue does not label these professional certifications or promise the historical certificate format. Paid Claude features and API/Claude Code use remain separate from free learning/award access. Public-source research only; no learner account, assessment, exam, paid lab or issuance transaction was executed. No-fee amounts are currency-neutral zero, encoded as USD for shared-catalogue compatibility only; not a sourced foreign-currency price or India checkout quote. This author performed no INR calculations. December16 addition: five separate partner-only professional exams use their own paid fees, dated blueprints, eligibility and 12-month maintenance; the public-course free/non-expiry policy above does not apply to them.",
   "credentials": [
     {
       "id": "anthropic-claude101",
@@ -161,6 +161,171 @@
         "https://academy.claude.com/courses",
         "https://academy.claude.com/help",
         "https://academy.claude.com/assets/v1/faq-content-bqyieier.js"
+      ]
+    },
+    {
+      "id": "anthropic-claude-certified-associate-foundations",
+      "name": "Claude Certified Associate - Foundations",
+      "provider": "Anthropic",
+      "exam": "CCAO-F",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Business workflow design, output validation and responsible adoption.",
+      "roadmap": "certz/Anthropic/ClaudeAssociateFoundations/README.md",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
+      "price": {
+        "amount": 99,
+        "currency": "USD",
+        "basis": "Published CCAO-F list fee for one exam attempt; not the free Skilljar registration container or an India checkout quote",
+        "source_url": "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "verified_on": "2026-12-16",
+        "tax_note": "India settlement, taxes, invoice and partner-tier discount not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "Anthropic Partner Network access is required by the programme; any access/membership costs were not independently established. Public preparation is described as free, not mandatory paid training. Optional subscriptions, metered API/cloud/lab spend and retake fees are separate. No account, booking, checkout or paid practice was executed.",
+      "waiver_summary": "No universal initial-exam waiver verified. Partner-tier discounts may apply; the registration shell's FREE label does not waive the published exam fee.",
+      "waiver_url": null,
+      "renewal_summary": "12-month validity. The guide provides a free non-proctored on-time renewal assessment; a lapse requires the full exam at the full fee. Significant content changes can require a full retake.",
+      "prerequisites_summary": "No mandatory course, prior certification or API experience; regular workplace use recommended. Partner programme eligibility is a separate access restriction.",
+      "verified_on": "2026-12-16",
+      "source_urls": [
+        "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
+        "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+        "https://www.pearsonvue.com/us/en/anthropic.html",
+        "https://www.credly.com/org/anthropic/badge/claude-certified-associate-foundations"
+      ]
+    },
+    {
+      "id": "anthropic-claude-certified-architect-foundations",
+      "name": "Claude Certified Architect - Foundations",
+      "provider": "Anthropic",
+      "exam": "CCAR-F",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Bounded agent architecture, MCP interfaces, coding workflows and provenance.",
+      "roadmap": "certz/Anthropic/ClaudeArchitectFoundations/README.md",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
+      "price": {
+        "amount": 125,
+        "currency": "USD",
+        "basis": "Published CCAR-F list fee for one exam attempt; not the free Skilljar registration container or an India checkout quote",
+        "source_url": "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "verified_on": "2026-12-16",
+        "tax_note": "India settlement, taxes, invoice and partner-tier discount not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "Anthropic Partner Network access is required by the programme; any access/membership costs were not independently established. Public preparation is described as free, not mandatory paid training. Optional subscriptions, metered API/cloud/lab spend and retake fees are separate. No account, booking, checkout or paid practice was executed.",
+      "waiver_summary": "No universal initial-exam waiver verified. Partner-tier discounts may apply; the registration shell's FREE label does not waive the published exam fee.",
+      "waiver_url": null,
+      "renewal_summary": "12-month validity. The guide provides a free non-proctored on-time renewal assessment; a lapse requires the full exam at the full fee. Significant content changes can require a full retake.",
+      "prerequisites_summary": "6+ months practical Claude/API/SDK/Code/MCP experience recommended; no prior credential stated as mandatory in the inspected guide. Partner programme eligibility is a separate access restriction.",
+      "verified_on": "2026-12-16",
+      "source_urls": [
+        "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
+        "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
+        "https://www.pearsonvue.com/us/en/anthropic.html",
+        "https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations"
+      ]
+    },
+    {
+      "id": "anthropic-claude-certified-architect-professional",
+      "name": "Claude Certified Architect - Professional",
+      "provider": "Anthropic",
+      "exam": "CCAR-P",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "End-to-end production design, retrieval, evaluation, governance and lifecycle.",
+      "roadmap": "certz/Anthropic/ClaudeArchitectProfessional/README.md",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification",
+      "price": {
+        "amount": 175,
+        "currency": "USD",
+        "basis": "Published CCAR-P list fee for one exam attempt; not the free Skilljar registration container or an India checkout quote",
+        "source_url": "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "verified_on": "2026-12-16",
+        "tax_note": "India settlement, taxes, invoice and partner-tier discount not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "Anthropic Partner Network access is required by the programme; any access/membership costs were not independently established. Public preparation is described as free, not mandatory paid training. Optional subscriptions, metered API/cloud/lab spend and retake fees are separate. No account, booking, checkout or paid practice was executed.",
+      "waiver_summary": "No universal initial-exam waiver verified. Partner-tier discounts may apply; the registration shell's FREE label does not waive the published exam fee.",
+      "waiver_url": null,
+      "renewal_summary": "12-month validity. The guide provides a free non-proctored on-time renewal assessment; a lapse requires the full exam at the full fee. Significant content changes can require a full retake.",
+      "prerequisites_summary": "No mandatory prior course/certification; 3+ years architecture/platform work and 6+ months production LLM experience recommended. Partner programme eligibility is a separate access restriction.",
+      "verified_on": "2026-12-16",
+      "source_urls": [
+        "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification",
+        "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
+        "https://www.pearsonvue.com/us/en/anthropic.html",
+        "https://www.credly.com/org/anthropic/badge/claude-certified-architect-professional"
+      ]
+    },
+    {
+      "id": "anthropic-claude-certified-developer-foundations",
+      "name": "Claude Certified Developer - Foundations",
+      "provider": "Anthropic",
+      "exam": "CCDV-F",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Application/API integration, tool construction, context, evaluation and security.",
+      "roadmap": "certz/Anthropic/ClaudeDeveloperFoundations/README.md",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
+      "price": {
+        "amount": 125,
+        "currency": "USD",
+        "basis": "Published CCDV-F list fee for one exam attempt; not the free Skilljar registration container or an India checkout quote",
+        "source_url": "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "verified_on": "2026-12-16",
+        "tax_note": "India settlement, taxes, invoice and partner-tier discount not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "Anthropic Partner Network access is required by the programme; any access/membership costs were not independently established. Public preparation is described as free, not mandatory paid training. Optional subscriptions, metered API/cloud/lab spend and retake fees are separate. No account, booking, checkout or paid practice was executed.",
+      "waiver_summary": "No universal initial-exam waiver verified. Partner-tier discounts may apply; the registration shell's FREE label does not waive the published exam fee.",
+      "waiver_url": null,
+      "renewal_summary": "12-month validity. The guide provides a free non-proctored on-time renewal assessment; a lapse requires the full exam at the full fee. Significant content changes can require a full retake.",
+      "prerequisites_summary": "No mandatory course/prior certification; 1-5 years software engineering, 6+ months LLM work and Python/TypeScript/API skills recommended. Partner programme eligibility is a separate access restriction.",
+      "verified_on": "2026-12-16",
+      "source_urls": [
+        "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
+        "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
+        "https://www.pearsonvue.com/us/en/anthropic.html",
+        "https://www.credly.com/org/anthropic/badge/claude-certified-developer-foundations"
+      ]
+    },
+    {
+      "id": "anthropic-claude-certified-developer-professional",
+      "name": "Claude Certified Developer - Professional",
+      "provider": "Anthropic",
+      "exam": "CCDV-P",
+      "credential_kind": "professional_certification",
+      "status": "active",
+      "architect_role": "Production reliability, observability, incident response, evaluation and agent fleets.",
+      "roadmap": "certz/Anthropic/ClaudeDeveloperProfessional/README.md",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+      "price": {
+        "amount": 175,
+        "currency": "USD",
+        "basis": "Published CCDV-P list fee for one exam attempt; not the free Skilljar registration container or an India checkout quote",
+        "source_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf",
+        "verified_on": "2026-12-16",
+        "tax_note": "India settlement, taxes, invoice and partner-tier discount not verified"
+      },
+      "free_status": "paid",
+      "additional_costs": "Anthropic Partner Network access is required by the programme; any access/membership costs were not independently established. Public preparation is described as free, not mandatory paid training. Optional subscriptions, metered API/cloud/lab spend and retake fees are separate. No account, booking, checkout or paid practice was executed.",
+      "waiver_summary": "No universal initial-exam waiver verified. Partner-tier discounts may apply; the registration shell's FREE label does not waive the published exam fee.",
+      "waiver_url": null,
+      "renewal_summary": "12-month validity. The guide provides a free non-proctored on-time renewal assessment; a lapse requires the full exam at the full fee. Significant content changes can require a full retake.",
+      "prerequisites_summary": "No mandatory prerequisite; Developer Foundations is recommended, not required. Intended for practitioners operating production tool-using agents. Partner programme eligibility is a separate access restriction.",
+      "verified_on": "2026-12-16",
+      "source_urls": [
+        "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+        "https://anthropic-partners.skilljar.com/page/partner-certifications",
+        "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf",
+        "https://www.pearsonvue.com/us/en/anthropic.html",
+        "https://www.credly.com/org/anthropic/badge/claude-certified-developer-professional"
       ]
     }
   ]

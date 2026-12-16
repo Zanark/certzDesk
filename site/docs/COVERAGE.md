@@ -4,7 +4,7 @@ This library serves a **cloud architect who can also design AI systems**.
 It is a researched selection, not an assertion that every possible worldwide
 credential has been found, remains available, or is worth buying.
 
-The [main catalogue](../../README.md) contains completed entries. The table below
+The [main catalogue](../../certz/catalogue/README.md) contains completed entries. The table below
 describes research lanes, not a promise that every named provider issues every
 kind of credential or that an in-progress roadmap is already reviewed.
 
@@ -18,6 +18,7 @@ kind of credential or that an in-progress roadmap is already reviewed.
 | Free learning credentials | Anthropic, Hugging Face, IBM SkillsBuild, Neo4j, Redis, Cisco, OpenAI Academy | Carefully labelled issued course certificates, badges, or certifications |
 | Requested Google-family breadth | Google Career, AI/cloud course certificates, Skillshop, Education and developer-programme availability | Adjacent career skills and explicitly optional marketing/education awards; not all are architecture prerequisites |
 | Availability checks | Announced, changing, or unverified programmes | Establish whether a public issued credential actually exists before recommending it |
+| Requested Credly coverage | Previously supplied issuers/collections and retained captures; professional and learning awards kept distinct | Close actual missing credential routes without equating badge artwork or a title match with reviewed coverage |
 
 ## What qualifies for an individual roadmap?
 
@@ -66,7 +67,9 @@ coverage limit, not a judgment that those routes are useless.
 Future additions should begin with a concrete architectural need or an
 explicitly requested supplementary family and the issuer's current catalogue,
 then receive the same roadmap, pricing,
-source-register, critic, and topic-naive review gates. Do not copy a fee from
+source-register and beginner-readable revision checks. The owner's later
+instruction stopped further critic/topic-naive agent loops; no new independent
+review is implied here. Do not copy a fee from
 another region or treat a similarly named replacement as the same syllabus.
 
 Azure pricing is the owner's explicit exception for this pass. It must remain
@@ -74,10 +77,10 @@ marked deferred, never silently estimated or labelled free.
 
 ## Catalogue scope and explicit deferrals
 
-At the December 13, 2026 cutoff, the catalogue contains 188
-credential/historical-exam entries in 188 distinct credential folders. It includes 46
+After the December 16, 2026 source-backed addition, the catalogue contains 193
+credential/historical-exam entries in 193 distinct credential folders. It includes 46
 standing-free assessment/issuance routes, three conditional routes,
-81 paid entries, eight unverified-price entries, and 50 Azure-family pricing-deferred
+86 paid entries, eight unverified-price entries, and 50 Azure-family pricing-deferred
 entries. An unverified price does not mean an unverified credential or a zero
 fee. Published review limits remain local to each source register.
 
@@ -86,7 +89,7 @@ Kafka credentials, Google Workspace Administrator and Google's institutional
 Cloud Engineering course certificate. Advanced Omnichannel is a sixth excluded
 research record, with its current award itself unverified. Their useful
 research remains public; exact release-list deferrals keep all six outside
-the188-entry catalogue count. The [research-gap register](RESEARCH_GAPS.md)
+the 193-entry catalogue count. The [research-gap register](RESEARCH_GAPS.md)
 distinguishes each closure condition. A passing schema, free price or useful
 paper example does not close an evidence gap.
 
@@ -112,6 +115,66 @@ The Google programme audit contains60 research records across six lanes;
 explicitly optional education and marketing awards, not57 mandatory steps
 toward architecture. Dynamic lab badges, private accreditations and every
 regional programme remain outside the exhaustive-coverage claim.
+
+## Credly coverage follow-up
+
+**2026-12-16: coverage is incomplete.** The owner identified missing credentials,
+not merely missing pictures. The original catalogue was a selected research
+library; an artwork scan did not admit every award found in issuer listings.
+
+An offline comparison of 17 retained technical-root and Google/AWS/Coursera
+capture files deduplicates 7,531 observations to 6,773 template IDs. After the five
+Claude additions, 55 template IDs have an exact source-URL link to a live entry,
+2 link only to partial guides and 6,716 remain unlinked. Those are **link states,
+not 6,773 certifications or 6,716 confirmed missing current certifications**.
+Unlinked rows include courses, partner recognitions, retired/version variants
+and awards whose type/current eligibility has not been reviewed. Conversely,
+a source link is not a new identity, syllabus or available-award review.
+
+The retained technical scope alone records 6,074 unique template IDs, 69 discovered
+child collections with no completed page receipts and an unresolved HashiCorp
+issuer location. A 404 is not an empty catalogue. Child-listing absence is
+unknown, not zero. Microsoft, Oracle and other issuers outside the 17 comparison
+files were not included in that numerical reconciliation. These dated snapshots
+do not establish today's platform-wide inventory.
+
+### A closed missing family, not a closed worldwide audit
+
+All five named Claude professional certifications in the retained Anthropic
+listing now have separate source-backed guides:
+
+- [Associate Foundations](../../certz/Anthropic/ClaudeAssociateFoundations/README.md)
+- [Architect Foundations](../../certz/Anthropic/ClaudeArchitectFoundations/README.md)
+- [Architect Professional](../../certz/Anthropic/ClaudeArchitectProfessional/README.md)
+- [Developer Foundations](../../certz/Anthropic/ClaudeDeveloperFoundations/README.md)
+- [Developer Professional](../../certz/Anthropic/ClaudeDeveloperProfessional/README.md)
+
+The official PDFs establish their distinct blueprints, paid fees, 12-month
+maintenance and recommended-versus-mandatory preparation. Current programme
+sources establish partner-only access and Credly issuance. Five separately
+labelled original STUDY designs preserve the existing metallic display without
+claiming issuer imagery, a licence to display it or an earned certification.
+
+### Remaining work and the collection boundary
+
+Retained titles also expose candidates such as CompTIA A+/Network+/CySA+,
+Cisco professional certifications, additional Linux Foundation certifications
+and Red Hat specialist awards. Those are a research queue, not newly verified
+current awards or blank roadmaps promoted into the reviewed library.
+The [workstream](https://github.com/Zanark/certzDesk/issues/23) remains open.
+
+[Credly's published terms](https://info.credly.com/website-terms-of-service)
+require prior written permission for automated collection. The earlier workers
+stopped when that restriction was discovered; this follow-up made no new
+automated Credly or image requests. Do not bypass it with another endpoint,
+browser, account or worker. Resume collection only with the applicable written
+permission or authorized offline exports. Independently permitted issuer
+directories and exam guides can still establish individual additions.
+
+Closure requires accounting for the requested issuer/collection identities,
+deduplicating versions with evidence, distinguishing award types and completing
+each route's actual source/teaching gates. Neither this partial reconciliation,
+new badges nor a passing build proves that every Credly credential is covered.
 
 The seven new 2027 guides do not duplicate the original 101 records, including
 the three partial guides. Availability and version scope remain separate from

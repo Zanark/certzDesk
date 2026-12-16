@@ -63,9 +63,9 @@ def qualify_full_app(testcase, output):
                     for entry in json.loads((output.parents[1] / manifest).read_text("utf-8"))["credentials"]
                     if entry["roadmap"].startswith("certz/Azure/") and entry["id"] not in excluded}
                 expected_azure = len(azure_entries)
-                testcase.assertEqual(len(registry["badges"]), 194)
+                testcase.assertEqual(len(registry["badges"]), 199)
                 testcase.assertEqual(len(excluded), 6)
-                testcase.assertEqual(len(live), 188)
+                testcase.assertEqual(len(live), 193)
                 testcase.assertEqual(set(page.evaluate("window.CertzCollectionCatalogue")), set(live))
                 testcase.assertEqual(cards.count(), len(live))
                 testcase.assertEqual(cards.evaluate_all("ns=>ns.filter(n=>!n.hidden).length"), len(live))
@@ -194,9 +194,9 @@ class BadgeBrowserTests(unittest.TestCase):
         entries = [entry for manifest in release["manifests"]
                    for entry in json.loads((ROOT / manifest).read_text("utf-8"))["credentials"]
                    if entry["id"] not in excluded]
-        self.assertEqual(len(registry["badges"]), 194)
+        self.assertEqual(len(registry["badges"]), 199)
         self.assertEqual(len(excluded), 6)
-        self.assertEqual(len(entries), 188)
+        self.assertEqual(len(entries), 193)
         html = cases.render_collection(entries, registry)
         css = (ROOT / "site" / "collection.css").read_text("utf-8")
         (fixture / "index.html").write_text(
@@ -230,8 +230,8 @@ class BadgeBrowserTests(unittest.TestCase):
                 "return Promise.race([Promise.all(nodes.map(n=>n.decode())),"
                 "new Promise((_,reject)=>setTimeout(()=>reject(Error('Image decode timeout')),15000))])}")
             self.assertFalse(errors)
-            self.assertEqual(page.locator(".pin-art").count(), 188)
-            self.assertEqual(page.locator(".pin-silhouette").count(), 188)
+            self.assertEqual(page.locator(".pin-art").count(), 193)
+            self.assertEqual(page.locator(".pin-silhouette").count(), 193)
             live_records = [registry["badges"][entry["id"]] for entry in entries]
             self.assertEqual(page.locator(".artwork-fallback-label").count(),
                              sum(record["kind"] == "study-fallback" for record in live_records))

@@ -217,6 +217,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABozY-bA",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhRyfQ0",
       "last_verified_body_sha256": "929803150b39d9e7b743c4b31bcfb51b13559492b876986fcd04f56bf0f298b2"
+    },
+    {
+      "id": "certz-24-credly-credential-coverage",
+      "path": "TODO/24_CREDLY_CREDENTIAL_COVERAGE.todo",
+      "issue_number": 23,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/23",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpFH4Bw",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSDLqc",
+      "last_verified_body_sha256": "96d86c9b1ede40b56cab6f1d7c704b8484d0d83cb0bca0d47920c37c4bef0d0d"
     }
   ],
   "last_verified_on": "2026-12-15"

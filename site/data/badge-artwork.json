@@ -1832,6 +1832,51 @@
       "reference_tier": "fundamentals",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
       "reference_label": "Shared fundamentals tier reference"
+    },
+    "anthropic-claude-certified-associate-foundations": {
+      "status": "unresolved",
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-claude-certified-associate-foundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-associate-foundations-marker.svg",
+      "label": "Original STUDY fallback illustration - not issuer artwork or proof of earning: Claude Certified Associate - Foundations",
+      "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
+      "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification"
+    },
+    "anthropic-claude-certified-architect-foundations": {
+      "status": "unresolved",
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-claude-certified-architect-foundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-foundations-marker.svg",
+      "label": "Original STUDY fallback illustration - not issuer artwork or proof of earning: Claude Certified Architect - Foundations",
+      "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
+      "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification"
+    },
+    "anthropic-claude-certified-architect-professional": {
+      "status": "unresolved",
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-claude-certified-architect-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-professional-marker.svg",
+      "label": "Original STUDY fallback illustration - not issuer artwork or proof of earning: Claude Certified Architect - Professional",
+      "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
+      "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification"
+    },
+    "anthropic-claude-certified-developer-foundations": {
+      "status": "unresolved",
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-claude-certified-developer-foundations-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-foundations-marker.svg",
+      "label": "Original STUDY fallback illustration - not issuer artwork or proof of earning: Claude Certified Developer - Foundations",
+      "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
+      "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification"
+    },
+    "anthropic-claude-certified-developer-professional": {
+      "status": "unresolved",
+      "kind": "study-fallback",
+      "asset": "site/badges/anthropic-claude-certified-developer-professional-marker.svg",
+      "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-professional-marker.svg",
+      "label": "Original STUDY fallback illustration - not issuer artwork or proof of earning: Claude Certified Developer - Professional",
+      "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
+      "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification"
     }
   },
   "providers": {
