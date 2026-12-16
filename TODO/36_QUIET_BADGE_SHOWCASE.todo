@@ -1,0 +1,23 @@
+certzDesk quiet badge showcase
+
+Status: In progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/35
+Milestone: Remove repeated study-artwork captions from the badge showcase
+Dependencies: Existing case renderer and per-pin provenance disclosure
+Purpose: Keep the showcase visual without misrepresenting original study illustrations as issuer artwork.
+
+Tasks:
+- Remove the repeated STUDY fallback caption from showcase pins and their generated 3D counterparts.
+- Retain provenance in each pin's inspection details, original image descriptions and source registry.
+- Keep badge images, credential names, shared-reference disclosures and achievement records unchanged.
+
+Acceptance criteria:
+- Neither static showcase pins nor 3D study pins display the unwanted caption.
+- Inspection details still explain study artwork and link its source.
+- Existing badges and browser-local achievements are preserved.
+
+Completion evidence:
+- Pending focused rendering and real-browser qualification.
+
+Completion log:
+- 2026-12-17: Owner explicitly requests no STUDY fallback text on the badge showcase, superseding the earlier quiet-caption treatment for this surface only.

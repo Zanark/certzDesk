@@ -89,7 +89,9 @@ def qualify_full_app(testcase, output):
                         &&b.top>=a.top+parseFloat(c.paddingTop)-1
                         &&b.bottom<=a.bottom-parseFloat(c.paddingBottom)+1;
                 }"""))
-                testcase.assertEqual(page.locator(".artwork-fallback-label").count(), expected_fallbacks)
+                testcase.assertEqual(page.locator(".artwork-fallback-label").count(), 0)
+                testcase.assertEqual(page.locator(".pin-provenance").filter(
+                    has_text="not issuer artwork or an issued award").count(), expected_fallbacks)
                 testcase.assertEqual(page.locator(".artwork-reference-label").count(), expected_shared)
                 page.locator(".case-shell").evaluate_all("ns=>ns.forEach(n=>n.open=true)")
                 page.locator("img").evaluate_all(
@@ -235,8 +237,10 @@ class BadgeBrowserTests(unittest.TestCase):
             self.assertEqual(page.locator(".pin-art").count(), 193)
             self.assertEqual(page.locator(".pin-silhouette").count(), 193)
             live_records = [registry["badges"][entry["id"]] for entry in entries]
-            self.assertEqual(page.locator(".artwork-fallback-label").count(),
-                             sum(record["kind"] == "study-fallback" for record in live_records))
+            self.assertEqual(page.locator(".artwork-fallback-label").count(), 0)
+            self.assertEqual(page.locator(".pin-provenance").filter(
+                has_text="not issuer artwork or an issued award").count(),
+                sum(record["kind"] == "study-fallback" for record in live_records))
             self.assertEqual(page.locator(".artwork-reference-label").count(),
                              sum(bool(record.get("shared_reference")) for record in live_records))
             shape_page = context.new_page()

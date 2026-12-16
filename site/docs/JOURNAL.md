@@ -4,6 +4,17 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-17 - Let the showcase show the badges
+
+The earlier request made study-artwork labels smaller and dimmer. The new
+screenshot makes the next decision explicit: the owner wants that repeated
+text gone from the badge showcase altogether. Removing the label from each
+source pin also stops the enhanced 3D tray from adding its own study-artwork
+note. Badge names and images remain intact. Opening a pin still explains its
+original illustration, unresolved issuer status and source; nothing becomes
+official merely because the display is quieter. Library and reader labels
+are outside this showcase-only correction.
+
 ## 2026-12-17 - The FREE strip belongs on its own shelf
 
 The owner points at the full-width FREE-credentials strip and asks to move

@@ -217,8 +217,7 @@ def render_collection(entries, artworks):
                       'loading="lazy" decoding="async">'
                       f'<span class="pin-enamel">{visual}</span></span>' if art else
                       '<span class="pin-art-unavailable">Artwork unavailable</span>')
-            fallback_label = ('<span class="artwork-fallback-label">STUDY fallback · not issuer art</span>'
-                              if art and art["kind"] == "study-fallback" else "")
+            fallback_label = ""
             if art and art.get("shared_reference"):
                 fallback_label = (f'<span class="artwork-reference-label">'
                                   f'{escape(art.get("reference_label") or "Shared " + art["reference_tier"] + " tier reference")}</span>')
@@ -261,7 +260,7 @@ Use the static cases below to manage your collection.</p>
 <p>Open a provider case, then activate a pin’s code to inspect its full credential name, source and achievement checkbox.
 Select “I earned this credential” only when you choose to record that specific achievement; credentials sharing a guide remain separate.
 This is your personal checklist, not an issuer record. Real/supplied artwork discloses its source and reuse scope.
-Where issuer artwork is unresolved, user-requested original STUDY fallback illustrations are visibly labelled, not issuer badges.
+Where issuer artwork is unresolved, each pin's inspection details identify the user-requested original study illustration and its source; these are not issuer badges.
 Fallback permission does not resolve issuer identity or rights. Shared-guide illustrations may retain an earlier edition's face alias.</p>
 <p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p>
 </div></details></header>

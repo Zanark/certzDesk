@@ -325,6 +325,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpNwClg",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSLO-U",
       "last_verified_body_sha256": "857eddfb015c585f86412e25af1280a6ec13146caf3b461ce397a729ab68e4ed"
+    },
+    {
+      "id": "certz-36-quiet-badge-showcase",
+      "path": "TODO/36_QUIET_BADGE_SHOWCASE.todo",
+      "issue_number": 35,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/35",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpOJy-A",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSLkaU",
+      "last_verified_body_sha256": "9b7f061f604ae069a280ae0994f35a35e079c1420558bdfcc056b8ca4e7cf1de"
     }
   ],
   "last_verified_on": "2026-12-16"

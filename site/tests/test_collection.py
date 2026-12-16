@@ -53,7 +53,10 @@ class CollectionTests(unittest.TestCase):
             "source_url": "https://github.com/Zanark/certzDesk/blob/843fc62/site/badges/azure-az900-marker.svg"}}}
         rendered = cases.render_collection([entry()], registry)
         self.assertEqual(rendered.count('src="assets/badges/azure-az900-marker.svg"'), 2)
-        self.assertIn("STUDY fallback · not issuer art", rendered)
+        self.assertNotIn("artwork-fallback-label", rendered)
+        self.assertNotIn("STUDY fallback · not issuer art", rendered)
+        self.assertIn('class="pin-provenance">User-requested original study fallback. '
+                      'User-requested original study fallback, not issuer artwork or an issued award.', rendered)
         self.assertIn("Issuer permission unresolved &lt;safe&gt;", rendered)
         self.assertNotIn("Official issuer", rendered)
         self.assertNotIn('class="pin-art-link"', rendered)

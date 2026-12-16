@@ -1,5 +1,16 @@
 # Roadmap review record
 
+## December 17 quiet showcase artwork
+
+The showcase no longer emits repeated study-fallback captions. Enhanced
+3D pins derive artwork notes from that markup, so study pins no longer
+acquire those notes either. Per-pin inspection provenance, image descriptions,
+source links and registry classifications remain unchanged. Shared-reference
+labels remain because this request identifies the study-fallback text.
+Library and reader captions are not changed. Ten focused collection
+rendering tests pass; real-browser release qualification is recorded below
+when completed.
+
 ## December 17 FREE-strip placement
 
 The screenshot's FREE-count strip now renders only on the FREE page, not

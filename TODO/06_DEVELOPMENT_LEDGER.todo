@@ -17,6 +17,11 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-17: Owner supersedes the earlier dim-caption treatment for the
+  showcase: remove repeated study-fallback labels entirely from case pins.
+  Their 3D counterparts no longer derive a study-artwork note; per-pin
+  provenance, source links, artwork and achievement records remain intact.
+  Ten focused rendering tests pass.
 - 2026-12-17: FREE-count strip now renders only on the FREE tab, including
   its accessible fee explanation. Main navigation/counts remain unchanged.
   Final home tour step targets the existing start-route link; the FREE tour
