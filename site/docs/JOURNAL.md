@@ -18,6 +18,12 @@ catalogues use denser grids and smaller badge captions; original case shapes,
 opening mechanisms, inspection and camera controls remain. The optional
 paginated mode preserves the larger presentation.
 
+The first all-provider fit check exposed shallow phone interiors where even
+the old tray capacity overflowed its button minimum height. Single view now
+uses compact pin spacing there too, not only when the badge count grows.
+The existing resize observer refits that grid without rebuilding pins or
+discarding the camera and selected badge.
+
 ## 2026-12-17 - Let the showcase show the badges
 
 The next screenshot also rejects Shared reference above the Azure shields.

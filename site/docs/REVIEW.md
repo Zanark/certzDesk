@@ -13,6 +13,10 @@ Recorded only, browser-local achievements, case mechanics and provenance
 remain independent. Focused browser assertions cover exact credential IDs
 for all providers, bounded pin geometry, empty recorded sets, opt-out paging,
 keyboard toggling and unchanged saved data.
+The all-provider phone check found shallow Hugging Face, AWS and Oracle
+interiors below the original pin minimum height. Compact single-view
+spacing also applies to shallow interiors, with responsive refitting through
+the existing observer rather than remounting pins during resizing.
 
 ## December 17 quiet showcase artwork
 

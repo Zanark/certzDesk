@@ -496,6 +496,17 @@
       pins.querySelectorAll("button").forEach(button => button.setAttribute("aria-pressed",
         String(button.dataset.cabinetPin === id)));
     }
+    function fitPins(box, count) {
+      const columns = Number(box.dataset.caseColumns), rows = Number(box.dataset.caseRows);
+      const dense = find("single-view").checked &&
+        (count > columns * rows || pins.clientHeight < rows * 44);
+      const aspect = pins.clientHeight ? pins.clientWidth / pins.clientHeight : columns / rows;
+      const fittedColumns = dense ? Math.max(columns, Math.ceil(Math.sqrt(count * aspect))) : columns;
+      const fittedRows = dense ? Math.max(rows, Math.ceil(count / fittedColumns)) : rows;
+      pins.style.setProperty("--cabinet-columns", fittedColumns);
+      pins.style.setProperty("--cabinet-rows", fittedRows);
+      pins.classList.toggle("cabinet-pins-dense", dense);
+    }
     function draw() {
       const box = currentBox();
       if (!box) return;
@@ -520,13 +531,7 @@
       // Preview never changes the collection or represents these pins as earned.
       const shown = find("earned").checked ? allPins.filter(n => earned.has(n.dataset.pinId)) : allPins;
       const singleView = find("single-view").checked;
-      const dense = singleView && shown.length > pageSize;
-      const aspect = pins.clientHeight ? pins.clientWidth / pins.clientHeight : columns / rows;
-      const fittedColumns = dense ? Math.max(columns, Math.ceil(Math.sqrt(shown.length * aspect))) : columns;
-      const fittedRows = dense ? Math.max(rows, Math.ceil(shown.length / fittedColumns)) : rows;
-      pins.style.setProperty("--cabinet-columns", fittedColumns);
-      pins.style.setProperty("--cabinet-rows", fittedRows);
-      pins.classList.toggle("cabinet-pins-dense", dense);
+      fitPins(box, shown.length);
       const pages = singleView ? 1 : Math.max(1, Math.ceil(shown.length / pageSize));
       page = Math.max(0, Math.min(page, pages - 1));
       const tray = singleView ? shown : shown.slice(page * pageSize, (page + 1) * pageSize);
@@ -727,7 +732,10 @@
       } else return;
       event.preventDefault();
     });
-    new root.ResizeObserver(() => paintCamera()).observe(stage);
+    new root.ResizeObserver(() => {
+      fitPins(currentBox(), pins.querySelectorAll(".cabinet-pin").length);
+      paintCamera();
+    }).observe(stage);
     const observer = new root.MutationObserver(draw);
     boxes.forEach(box => box.querySelectorAll("[data-pin-id]").forEach(slot =>
       observer.observe(slot, {attributes: true, attributeFilter: ["class"]})));

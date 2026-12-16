@@ -476,6 +476,14 @@ def check_single_view_cases(testcase, browser, base, width, theme, output=None):
                     path=str(output / f"single-view-{name.lower()}-{width}-{theme}.jpg"), quality=88)
             counts[name] = len(actual)
         testcase.assertEqual(sum(counts.values()), 193)
+        provider.select_option("Hugging Face")
+        for resized_width in (1280, 320):
+            page.set_viewport_size({"width": resized_width, "height": 900})
+            page.wait_for_function("""()=> {
+                const n=document.querySelector('[data-cabinet-pins]');
+                return [...n.querySelectorAll('.cabinet-pin')].every(b=>
+                    b.offsetTop+b.offsetHeight<=n.clientHeight+1);
+            }""")
         testcase.assertEqual(page.locator(".artwork-reference-label,.artwork-fallback-label").count(), 0)
         testcase.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)
         testcase.assertFalse(errors, errors)
