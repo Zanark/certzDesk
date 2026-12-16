@@ -2,7 +2,7 @@
   "research_date": "2026-12-13",
   "scope": "Exact English Learn product=Azure browse inventory: 25 certifications, 19 Applied Skills and 5 standalone exam evidence rows; preserved historical and Azure-adjacent records. AI-300 remains owned by 2027/catalogue.json.",
   "limitations": [
-    "All Azure and Fabric initial pricing, taxes, currency, mandatory prerequisite totals, waivers and discounts are deferred at the user's explicit request. Null prices are not zero prices.",
+    "Official current Azure regional fees remain unverified. Separate December 16 India budgeting ranges supersede the former monetary deferral; exact fees, eligibility, discounts and taxes are not asserted.",
     "No accounts, purchases, installs, trials, paid labs, exam bookings, live deployments or personal credential checks were performed.",
     "Active means supported by the current official credential presentation; regional appointments, capacity, model access and individual eligibility were not verified.",
     "Retired credential records describe historical routes, not newly earnable credentials. Already-earned credentials can remain valid until their individual expiry.",
@@ -28,14 +28,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial fee and optional training/lab costs deferred; no mandatory training or membership established.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Fundamentals certifications do not expire under current Microsoft policy.",
       "prerequisites_summary": "No prerequisite certification stated; relevant IT familiarity recommended, not an extra mandated exam.",
@@ -43,7 +43,19 @@
       "source_urls": [
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 4000,
+        "maximum": 6000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 3,691 for Fundamentals. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-administrator-associate",
@@ -58,14 +70,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial and optional practice/training costs deferred; no mandatory training or membership established.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "12-month associate renewal; free eligible online assessment during six months before expiry.",
       "prerequisites_summary": "No prerequisite credential stated. OS, networking, servers, virtualization and Azure administration tools experience recommended.",
@@ -73,7 +85,19 @@
       "source_urls": [
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-developer-associate-retired",
@@ -90,14 +114,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred; retired route is not newly bookable",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "No historical or current fee asserted."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No new retired credential purchase route asserted; successor initial costs deferred.",
-      "waiver_summary": "Azure waiver research deferred; historical promotions are not current offers.",
+      "additional_costs": "Retired route is not a new purchase plan. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Retired route is not a new earning or renewal plan; an existing earned credential can remain valid until its recorded expiry.",
       "prerequisites_summary": "Historical programming/Azure experience expectations are not a current booking plan.",
@@ -106,7 +130,19 @@
         "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
         "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "Historical same-family comparison only; retired route is not bookable. One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-devops-engineer-expert",
@@ -122,14 +158,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "One required qualifying associate credential is an additional initial dependency; all fees deferred.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Budget one additional qualifying Associate exam if not held: from scratch approximately INR 10,000-16,000 for two first attempts. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Credential, exam and renewal assessments retire February 1, 2027; do not assume normal annual renewal remains available after retirement.",
       "prerequisites_summary": "AZ-400 plus at least one of Azure Administrator Associate or Azure Developer Associate, as listed on the live page. Not both. No AI-200 substitution inferred.",
@@ -137,7 +173,24 @@
       "source_urls": [
         "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/",
         "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ],
+        "starting_total": {
+          "minimum": 10000,
+          "maximum": 16000,
+          "basis": "One attempt at the target exam plus one attempt for one qualifying Associate (not both alternatives), only if not already held. Alternatives are not additive; retakes and optional training/labs are extra."
+        }
+      }
     },
     {
       "id": "microsoft-azure-ai-engineer-associate-retired",
@@ -154,14 +207,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred; retired route is not newly bookable",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "No historical or current fee asserted."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No new retired credential purchase route asserted; successor costs deferred.",
-      "waiver_summary": "Azure waiver research deferred; expired beta promotions are not current offers.",
+      "additional_costs": "Retired route is not a new purchase plan. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "No new earning or renewal plan for retired AI-102; an existing earned credential can remain valid until its recorded expiry.",
       "prerequisites_summary": "Historical Azure/programming background is not a current credential requirement route.",
@@ -170,7 +223,19 @@
         "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
         "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "Historical same-family comparison only; retired route is not bookable. One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-solutions-architect-expert",
@@ -185,14 +250,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Azure Administrator Associate is a mandatory separate credential dependency; all initial/prerequisite prices deferred.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Budget one additional qualifying Associate exam if not held: from scratch approximately INR 10,000-16,000 for two first attempts. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Eligible annual expert renewal through free online assessment before expiry.",
       "prerequisites_summary": "Must earn Azure Administrator Associate certification plus pass AZ-305. Studying AZ-104 or passing a course is not that credential. Advanced operational experience recommended.",
@@ -201,7 +266,24 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ],
+        "starting_total": {
+          "minimum": 10000,
+          "maximum": 16000,
+          "basis": "One attempt at the target exam plus one attempt for Azure Administrator Associate, only if not already held. Alternatives are not additive; retakes and optional training/labs are extra."
+        }
+      }
     },
     {
       "id": "microsoft-cybersecurity-architect-expert",
@@ -216,14 +298,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "At least one qualifying associate credential is mandatory; all prerequisite/initial fees deferred.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Budget one additional qualifying Associate exam if not held: from scratch approximately INR 10,000-16,000 for two first attempts. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Eligible annual expert renewal through free online assessment before expiry.",
       "prerequisites_summary": "SC-100 plus at least one of Identity and Access Administrator Associate, Security Operations Analyst Associate, or Cloud and AI Security Engineer Associate. Three alternatives, not all three. No retired AZ-500 substitution assumed.",
@@ -232,7 +314,24 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ],
+        "starting_total": {
+          "minimum": 10000,
+          "maximum": 16000,
+          "basis": "One attempt at the target exam plus one attempt for one qualifying security Associate (not all alternatives), only if not already held. Alternatives are not additive; retakes and optional training/labs are extra."
+        }
+      }
     },
     {
       "id": "microsoft-azure-network-engineer-associate",
@@ -247,14 +346,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No other mandatory credential/training/membership stated; optional live network practice may incur costs, not quantified.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "12-month associate renewal; free eligible online assessment before expiry.",
       "prerequisites_summary": "No formal prerequisite credential stated. Azure compute/storage/network management and networking fundamentals recommended.",
@@ -263,7 +362,19 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-data-fundamentals",
@@ -278,14 +389,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No mandatory other credential/training/membership stated; optional live practice costs deferred.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Fundamentals certifications do not expire under current policy.",
       "prerequisites_summary": "No other credential required; familiarity with learning material recommended. DP-900 is not a mandatory prerequisite for role-based data certifications.",
@@ -294,7 +405,19 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 4000,
+        "maximum": 6000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 3,691 for Fundamentals. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-ai-fundamentals",
@@ -309,14 +432,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No other mandatory credential/training/membership stated; optional model/service practice costs deferred.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Expired beta offers are not current waivers.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Fundamentals certifications do not expire under current policy.",
       "prerequisites_summary": "No prerequisite credential stated. Python syntax/programming and Azure resource familiarity expected. Current AI-901 replaces the retired AI-900 exam route; AI-900 retired June 30, 2026.",
@@ -326,7 +449,19 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901",
         "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 4000,
+        "maximum": 6000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 3,691 for Fundamentals. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-fabric-analytics-engineer-associate",
@@ -341,14 +476,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure/Fabric pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No other mandatory credential/training/membership stated; optional Fabric capacity/licensing/practice costs deferred.",
-      "waiver_summary": "Azure/Fabric waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "12-month associate renewal; free eligible online assessment before expiry.",
       "prerequisites_summary": "No prerequisite credential stated. SQL/KQL/DAX, analytical assets and data modeling experience recommended.",
@@ -357,7 +492,19 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-fabric-data-engineer-associate",
@@ -372,14 +519,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure/Fabric pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No other mandatory credential/training/membership stated; optional Fabric capacity/licensing/practice costs deferred.",
-      "waiver_summary": "Azure/Fabric waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "General associate annual renewal via eligible free online assessment before expiry.",
       "prerequisites_summary": "No prerequisite credential stated. SQL/PySpark/KQL, loading patterns, architecture and orchestration proficiency recommended.",
@@ -388,7 +535,19 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700",
         "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-ai-cloud-developer-associate",
@@ -403,14 +562,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No other mandatory credential/training/membership stated; optional development/model-service practice costs deferred.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Not a claim that none exists.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "General associate annual renewal via eligible free online assessment before expiry.",
       "prerequisites_summary": "No separate prerequisite credential stated. Python, SDKs, Azure data/monitoring/messaging, vectors and containers proficiency expected; not automatic AZ-204 equivalence.",
@@ -419,7 +578,19 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-ai-apps-and-agents-developer-associate",
@@ -434,14 +605,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, India checkout and taxes intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No other mandatory credential/training/membership stated; optional model/service practice costs deferred.",
-      "waiver_summary": "Azure waiver research deferred; no current public waiver verified in this bounded pass. Expired beta offers are not current waivers.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "General associate annual renewal via eligible free online assessment before expiry.",
       "prerequisites_summary": "No separate prerequisite credential stated. Python app experience and AI/Azure familiarity expected; AI-102 retirement is not automatic successor award.",
@@ -450,7 +621,19 @@
         "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
         "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-security-compliance-and-identity-fundamentals",
@@ -465,14 +648,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -483,7 +666,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.security-compliance-and-identity-fundamentals"
+      "browse_uid": "certification.security-compliance-and-identity-fundamentals",
+      "budget_estimate": {
+        "minimum": 4000,
+        "maximum": 6000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 3,691 for Fundamentals. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-for-sap-workloads-specialty",
@@ -498,14 +693,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -516,7 +711,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "The fetched AZ-120 guide is headed **January 12, 2027**, a future-effective blueprint at this cutoff. This is an announced-objective learning map, not a claim that the January version is already delivered.",
-      "browse_uid": "certification.azure-for-sap-workloads-specialty"
+      "browse_uid": "certification.azure-for-sap-workloads-specialty",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-virtual-desktop-specialty",
@@ -531,14 +738,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -549,7 +756,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.azure-virtual-desktop-specialty"
+      "browse_uid": "certification.azure-virtual-desktop-specialty",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-sql-ai-developer-associate",
@@ -564,14 +783,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -582,7 +801,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.developing-ai-enabled-database-solutions"
+      "browse_uid": "certification.developing-ai-enabled-database-solutions",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-security-operations-analyst-associate",
@@ -597,14 +828,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -615,7 +846,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.security-operations-analyst"
+      "browse_uid": "certification.security-operations-analyst",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-windows-server-administrator-associate",
@@ -630,14 +873,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "The live credential is **Windows Server Administrator Associate**, using AZ-802. Do not invent AZ-800/AZ-801 as current requirements or treat the old hybrid title as a second award.",
@@ -648,7 +891,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.windows-server-hybrid-administrator"
+      "browse_uid": "certification.windows-server-hybrid-administrator",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-database-administrator-associate",
@@ -663,14 +918,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -681,7 +936,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.azure-database-administrator-associate"
+      "browse_uid": "certification.azure-database-administrator-associate",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-multi-agent-ai-solutions-expert",
@@ -696,14 +963,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Budget one additional qualifying Associate exam if not held: from scratch approximately INR 10,000-16,000 for two first attempts. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "The full award requires **Azure AI Apps and Agents Developer Associate** plus AI-500. Studying AI-103 is not earning that prerequisite.",
@@ -714,7 +981,24 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.multi-agent-ai-solutions-expert"
+      "browse_uid": "certification.multi-agent-ai-solutions-expert",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ],
+        "starting_total": {
+          "minimum": 10000,
+          "maximum": 16000,
+          "basis": "One attempt at the target exam plus one attempt for Azure AI Apps and Agents Developer Associate, only if not already held. Alternatives are not additive; retakes and optional training/labs are extra."
+        }
+      }
     },
     {
       "id": "microsoft-identity-and-access-administrator-associate",
@@ -729,14 +1013,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -747,7 +1031,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.identity-and-access-administrator"
+      "browse_uid": "certification.identity-and-access-administrator",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-cloud-and-ai-security-engineer-associate",
@@ -762,14 +1058,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -780,7 +1076,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.cloud-and-ai-security-engineer-associate"
+      "browse_uid": "certification.cloud-and-ai-security-engineer-associate",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-agentic-devops-engineer-expert",
@@ -795,14 +1103,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "The page presents AZ-401 and does not state a separate prerequisite certification. This is a **beta** route; the page says beta results are not immediate and a Practice Assessment is not currently available. Do not transfer AZ-400's prerequisite list.",
@@ -813,7 +1121,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.agentic-devops-engineer-expert"
+      "browse_uid": "certification.agentic-devops-engineer-expert",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-copilot-and-agent-administration-fundamentals",
@@ -828,14 +1148,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -846,7 +1166,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.copilot-and-agent-administration-fundamentals"
+      "browse_uid": "certification.copilot-and-agent-administration-fundamentals",
+      "budget_estimate": {
+        "minimum": 4000,
+        "maximum": 6000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 3,691 for Fundamentals. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-ai-agent-builder-associate",
@@ -861,14 +1193,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -879,7 +1211,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "The fetched AB-620 guide is headed **December 18, 2026**, future-effective at this cutoff. This map teaches that announced version; do not assume it matches an assessment taken before that date.",
-      "browse_uid": "certification.ai-agent-builder-associate"
+      "browse_uid": "certification.ai-agent-builder-associate",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-cosmos-db-ai-developer-associate",
@@ -894,14 +1238,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -912,7 +1256,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.azure-cosmos-db-developer-specialty"
+      "browse_uid": "certification.azure-cosmos-db-developer-specialty",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-azure-databricks-data-engineer-associate",
@@ -927,14 +1283,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Recheck current issuer expiration and renewal policy before a credential plan; no individual expiry verified.",
       "prerequisites_summary": "No mandatory prior certification is stated in the fetched credential page. Relevant practical background is recommended; review the overview before an exam plan.",
@@ -945,7 +1301,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "certification.implementing-data-engineering-solutions-using-azure-databricks"
+      "browse_uid": "certification.implementing-data-engineering-solutions-using-azure-databricks",
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks",
@@ -960,14 +1328,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -978,7 +1346,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.get-started-with-cloud-security-and-monitoring-tasks"
+      "browse_uid": "applied-skill.get-started-with-cloud-security-and-monitoring-tasks",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-build-a-generative-ai-chat-app",
@@ -993,14 +1373,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1011,7 +1391,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.build-a-generative-ai-chat-app"
+      "browse_uid": "applied-skill.build-a-generative-ai-chat-app",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps",
@@ -1026,14 +1418,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1044,7 +1436,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.deploy-cloud-native-apps-using-azure-container-apps"
+      "browse_uid": "applied-skill.deploy-cloud-native-apps-using-azure-container-apps",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-secure-ai-solutions-in-the-cloud",
@@ -1059,14 +1463,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1077,7 +1481,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.secure-ai-solutions-in-the-cloud"
+      "browse_uid": "applied-skill.secure-ai-solutions-in-the-cloud",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search",
@@ -1092,14 +1508,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Retired route is not a new purchase plan. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "No renewal or new earning plan for this explicitly retired assessment.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1110,7 +1526,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.implement-knowledge-mining-with-azure-ai-search"
+      "browse_uid": "applied-skill.implement-knowledge-mining-with-azure-ai-search",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Historical same-family comparison only; retired route is not bookable. Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
@@ -1125,14 +1553,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1143,7 +1571,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql"
+      "browse_uid": "applied-skill.build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-get-started-with-azure-management-tasks",
@@ -1158,14 +1598,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1176,7 +1616,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.get-started-with-azure-management-tasks"
+      "browse_uid": "applied-skill.get-started-with-azure-management-tasks",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
@@ -1191,14 +1643,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1209,7 +1661,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry"
+      "browse_uid": "applied-skill.integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
@@ -1224,14 +1688,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1242,7 +1706,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls"
+      "browse_uid": "applied-skill.secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking",
@@ -1257,14 +1733,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1275,7 +1751,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.configure-secure-workloads-use-azure-virtual-networking"
+      "browse_uid": "applied-skill.configure-secure-workloads-use-azure-virtual-networking",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql",
@@ -1290,14 +1778,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1308,7 +1796,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.configure-and-migrate-to-azure-database-for-postgresql"
+      "browse_uid": "applied-skill.configure-and-migrate-to-azure-database-for-postgresql",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-develop-an-agent-with-integrated-tools",
@@ -1323,14 +1823,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1341,7 +1841,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.develop-an-agent-with-integrated-tools"
+      "browse_uid": "applied-skill.develop-an-agent-with-integrated-tools",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-create-an-ai-agent",
@@ -1356,14 +1868,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Retired route is not a new purchase plan. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "No renewal or new earning plan for this explicitly retired assessment.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1374,7 +1886,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.create-an-ai-agent"
+      "browse_uid": "applied-skill.create-an-ai-agent",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Historical same-family comparison only; retired route is not bookable. Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage",
@@ -1389,14 +1913,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1407,7 +1931,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.secure-storage-azure-files-azure-blob-storage"
+      "browse_uid": "applied-skill.secure-storage-azure-files-azure-blob-storage",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-deploy-and-configure-azure-monitor",
@@ -1422,14 +1958,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1440,7 +1976,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.deploy-and-configure-azure-monitor"
+      "browse_uid": "applied-skill.deploy-and-configure-azure-monitor",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database",
@@ -1455,14 +2003,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1473,7 +2021,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.migrate-sql-workloads-azure-sql-database"
+      "browse_uid": "applied-skill.migrate-sql-workloads-azure-sql-database",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
@@ -1488,14 +2048,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1506,7 +2066,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.develop-data-driven-applications-by-using-microsoft-azure-sql-database"
+      "browse_uid": "applied-skill.develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry",
@@ -1521,14 +2093,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1539,7 +2111,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.get-started-developing-agents-in-microsoft-foundry"
+      "browse_uid": "applied-skill.get-started-developing-agents-in-microsoft-foundry",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     },
     {
       "id": "microsoft-applied-skills-implement-security-through-pipeline-using-devops",
@@ -1554,14 +2138,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Fees, taxes, waivers and checkout intentionally not researched."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "Initial, prerequisite and optional training/lab costs deferred; no accounts or purchases performed.",
-      "waiver_summary": "Azure waiver research deferred; no current free initial award or waiver inferred.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Applied Skills validity/renewal policy not independently researched in this inventory pass.",
       "prerequisites_summary": "Review the task-specific preparation expectations on the official page; no prerequisite certification inferred.",
@@ -1572,7 +2156,19 @@
         "https://learn.microsoft.com/en-us/credentials/browse/?products=azure"
       ],
       "objective_version_note": "Fetched measured-objective version; see local SOURCES for exact heading.",
-      "browse_uid": "applied-skill.implement-security-through-pipeline-using-devops"
+      "browse_uid": "applied-skill.implement-security-through-pipeline-using-devops",
+      "budget_estimate": {
+        "minimum": 0,
+        "maximum": 2000,
+        "currency": "INR",
+        "basis": "Expected zero assessment fee plus an optional practice allowance; India planning only.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Current independent cost reference describes Applied Skills as free; the fetched Microsoft process page does not quote a fee. INR 0-2,000 is an author-selected allowance for optional practice, not an asserted assessment charge or guaranteed cloud spending cap. Paper/self-paced preparation can cost zero; confirm the current assessment terms.",
+        "source_urls": [
+          "https://learncomputerstuff.dev/c/ms-applied-skills/",
+          "https://learn.microsoft.com/en-us/credentials/support/appliedskills-process-overview"
+        ]
+      }
     }
   ]
 }

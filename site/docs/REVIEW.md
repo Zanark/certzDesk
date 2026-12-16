@@ -1,5 +1,41 @@
 # Roadmap review record
 
+## December 16 provider-reference correction and approximate budgets
+
+The owner rejected the earlier generated OpenAI/AWS visual direction.
+All 121 fallback IDs have now been audited and replaced by new raster
+illustrations: reference outlines, typography and printed layout, with fine
+metal edges rather than invented topic sculptures. OpenAI uses the supplied
+blue/violet orbital family and AWS the supplied white/dark hexagon family.
+Each asset's `style_review.reference_basis` distinguishes retained credential
+samples, related programmes, course covers, completion documents and brand-only
+adaptations. None is claimed to be official issuer artwork or an exact match
+where no exact badge reference exists.
+
+All selected source sheets and three complete dark-background crop sheets
+were reviewed, followed by the twelve-image opacity correction subset.
+Unselected sheet cells with wrong credential titles were never mapped to IDs.
+Two image requests stopped at missing-reference preflight before generation;
+actual cached paths were resolved rather than fabricating references.
+Extraction initially exposed nominal-grid clipping, then eleven Education
+images with alpha capped at254 and diagonal-only fragments. Opaque native-RGB
+faces and explicit four-connectivity fix those assets; existing assertions
+remain intact. Final121PNGs occupy21,411,268bytes. The18artwork and15catalogue
+tests pass, with199IDs,193live/six excluded,78nonfallback records,19marks
+and all issuer-acquisition holds unchanged. Each replacement retains the
+superseded generation ancestry and a current twelve-character asset hash.
+
+All50previously deferred Azure-family prices now have independent India
+planning estimates. Official amounts remainnull; the five prerequisite
+totals use one target plus one prerequisite. Applied Skills0-2000is an
+optional practice allowance with an expected-zero assessment, not an asserted
+assessment charge or FREE reclassification. Numeric anchors and rounded
+reserve assumptions are distinguished from official regional checkout.
+The managed catalogue and offline artwork manifest checks pass.
+
+Committed-site and actual public browser/release evidence follows after
+qualification; no human aesthetic approval is inferred.
+
 ## December 16 realistic provider-themed raster study badges
 
 All 121 selected fallback illustrations now use unique transparent PNGs from

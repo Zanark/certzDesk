@@ -8,4 +8,10 @@ First action: write two sales rows, then define exactly what “revenue” inclu
 
 Use [DP700](../DP700/README.md) for ingestion/orchestration depth and [AZ305](../AZ305/README.md) for broader solution design. Neither course attendance nor a digital course badge awards this professional certification.
 
-**All Azure/Fabric pricing and waiver research is deferred at the user's request.** No exam amount, currency/tax estimate, free trial entitlement or free initial credential claim is supplied. Eligible associate renewal uses a free annual assessment before expiry. All work here can be done with synthetic paper tables: no accounts, installs, capacity, trial or purchase. Implementation readiness remains separate from conceptual practice; study pacing is evidence-led, not guaranteed.
+**Budgeting update (December 16, 2026):** the approximate range below supersedes the earlier price deferral. It does not authorize bookings, accounts, subscriptions or cloud resource changes.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/).

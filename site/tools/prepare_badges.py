@@ -179,6 +179,24 @@ def validate_study_design(asset, details):
             or dimensions[0] > box[2] - box[0] + 4
             or dimensions[1] > box[3] - box[1] + 4):
         raise ValueError("Generated fallback crop lies outside its source or was upscaled")
+    style = details.get("style_review")
+    if style is not None:
+        predecessor = details.get("supersedes", {}).get("provenance", {})
+        if (style.get("revision") != "reference-shaped-raster-v1"
+                or style.get("unofficial") is not True
+                or style.get("exact_issuer_artwork_claimed") is not False
+                or style.get("reference_basis") not in {
+                    "same-programme", "user-supplied-family", "cached-credential-family",
+                    "same-programme-with-labelled-adaptations",
+                    "programme-themed-adaptation-no-exact-badge-reference",
+                    "issuer-course-cover-not-badge",
+                    "provider-brand-adaptation-no-exact-badge-reference",
+                    "completion-certificate-not-standalone-badge"}
+                or predecessor.get("kind") != "study-fallback"
+                or not re.fullmatch(r"[0-9a-f]{64}", predecessor.get("sha256", ""))
+                or predecessor.get("sha256") == details.get("sha256")
+                or "alpha_cleanup" in details):
+            raise ValueError("Reference-style artwork must retain independent, unofficial generation lineage")
 
 
 def validate_registry(registry, grouped, root=ROOT, provenance=None):
@@ -222,6 +240,8 @@ def validate_registry(registry, grouped, root=ROOT, provenance=None):
         if not public_source(record.get("source_url")) and (provider or record["kind"] != "user-supplied"):
             raise ValueError("Credential-free public HTTPS source required")
         details = provenance.get("assets", {}).get(asset, {})
+        if record.get("asset_revision") and record["asset_revision"] != details.get("sha256", "")[:12]:
+            raise ValueError("Artwork cache revision differs from reviewed bytes")
         if record["kind"] == "study-fallback":
             validate_study_design(asset, details)
         if not details.get("permission_basis"):

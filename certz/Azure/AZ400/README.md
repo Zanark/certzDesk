@@ -31,3 +31,9 @@ AZ-401 adds AI-assisted workflows, MCP integration and agent-based operations; t
 3. [Shared start](../00_START_HERE.md) and [revision system](../REVISION_SYSTEM.md): common navigation and spaced revision.
 
 Choose **skills-first** by default. Choose a deadline-dependent credential attempt only if you already have the required background, can verify prerequisites and have genuine assessment/implementation evidence. No precise study duration, exam result, price, appointment availability or automatic transition is promised.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. **Starting without one qualifying Associate (not both alternatives): approximately INR 10,000-16,000** for the target plus one prerequisite exam. Do not add all prerequisite alternatives. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/).

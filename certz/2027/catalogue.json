@@ -5,7 +5,7 @@
     "NCP-AAI is learning-only pending booking and weight reconciliation.",
     "AB-100 maps announced January 11 2027 English objectives, not a separately recovered December version.",
     "AAISM maps current objectives through May 17 2027; replacement objectives require a future research pass.",
-    "Azure monetary pricing and initial-exam waiver research remain deferred."
+    "Official current Azure regional fees remain unverified. Separate December 16 India budgeting ranges supersede the former monetary deferral; exact fees, eligibility, discounts and taxes are not asserted."
   ],
   "credentials": [
     {
@@ -65,14 +65,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Initial exam, prerequisite credential total, native currency, taxes and India checkout intentionally deferred; null is not zero."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "AB-100 plus one qualifying Associate credential if not already held is the mandatory award dependency; all monetary amounts deferred. No mandatory training course, subscription or membership established. Optional product consumption/practice and paid retakes are separate.",
-      "waiver_summary": "Azure initial waiver/discount/scholarship research deferred; no standing free initial certification or verified full waiver asserted. Eligible-holder free renewal is a separate mechanism, not a fee waiver for AB-100 or its prerequisite.",
+      "additional_costs": "Budget one additional qualifying Associate exam if not held: from scratch approximately INR 10,000-16,000 for two first attempts. Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Annual role-based Expert renewal; free online assessment during the six months before expiry extends one year from existing expiry if passed in time. Keep prerequisite credential maintenance separate; no automatic prerequisite renewal inferred.",
       "prerequisites_summary": "AB-100 exam pass alone is insufficient: at least one of the 13 Associate alternatives currently listed on the credential page is required, including AI-300 or AI-103. Exact full list is in the route README. Exam page also lists MB-280/PL-200, absent from credential page: do not rely on those two without Microsoft confirmation. Advanced architecture experience is expected; personal transcript eligibility not verified.",
@@ -90,7 +90,24 @@
         "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/strategy",
         "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/center-of-excellence",
         "https://learn.microsoft.com/en-us/power-platform/well-architected/what-is-power-well-architected"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ],
+        "starting_total": {
+          "minimum": 10000,
+          "maximum": 16000,
+          "basis": "One attempt at the target exam plus one attempt for one of the qualifying Associate alternatives, only if not already held. Alternatives are not additive; retakes and optional training/labs are extra."
+        }
+      }
     },
     {
       "id": "microsoft-machine-learning-operations-engineer-associate",
@@ -105,14 +122,14 @@
       "price": {
         "amount": null,
         "currency": null,
-        "basis": "Azure pricing deferred at user request",
+        "basis": "Official current regional fee unverified; use the separate labelled budgeting estimate.",
         "source_url": null,
         "verified_on": null,
-        "tax_note": "Initial fee, native currency, taxes and India checkout intentionally deferred; null is not zero."
+        "tax_note": "No exact India checkout or tax rate verified. Budget estimates are planning allowances, not official prices."
       },
       "free_status": "azure_deferred",
-      "additional_costs": "No separate mandatory certification, paid course, membership or subscription identified in inspected credential/guide requirements. Exam/retake monetary amounts deferred; optional training, labs and service consumption are separate.",
-      "waiver_summary": "Azure initial waiver/discount/scholarship research deferred; no current public initial full waiver or free issued certification asserted. Free eligible renewal is not an initial fee waiver.",
+      "additional_costs": "Optional training, cloud/product usage and any paid retakes are additional; allowances are not spending caps. No mandatory training or membership established.",
+      "waiver_summary": "No discount or initial full waiver is assumed in the budget. Individual eligibility and current offers are unverified; eligible free renewal is separate from the initial award.",
       "waiver_url": null,
       "renewal_summary": "Annual role-based Associate renewal; pass free online assessment in six months before expiry to extend one year from existing expiry. Must pass before expiry.",
       "prerequisites_summary": "No separate prerequisite credential found. Expected data-science/Python experience, introductory DevOps, GitHub Actions/CLI, Azure Machine Learning, Foundry and Bicep/IaC. Active official award plus exam.AI-300 scheduling link verified; guessed mlops-engineer URL was 404, working official slug is recorded.",
@@ -127,7 +144,19 @@
         "https://learn.microsoft.com/en-us/azure/foundry/concepts/observability",
         "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-overview",
         "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/"
-      ]
+      ],
+      "budget_estimate": {
+        "minimum": 5000,
+        "maximum": 8000,
+        "currency": "INR",
+        "basis": "One exam attempt; India planning reserve, not a checkout quote.",
+        "estimated_on": "2026-12-16",
+        "rationale": "Secondary India reference checked December 15 reports INR 4,865 for role-based exams. Rounded-up planning bounds allow for checkout variation and possible taxes, without assuming a universal tax rate, discount or free retake. The exact current regional fee was not independently recovered from Microsoft checkout. New/beta and specialty routes use a same-tier analogy, not exact-exam price verification.",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "https://www.azureprep.com/blog/azure-certification-cost-2025"
+        ]
+      }
     },
     {
       "id": "nvidia-ncp-aai",

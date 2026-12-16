@@ -235,6 +235,33 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABpGzCug",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSEy_M",
       "last_verified_body_sha256": "fec077c506777ddbab9e0a15d48a6123000fc6cb1d9820d50f32f70312aa70ed"
+    },
+    {
+      "id": "certz-26-approximate-budgets",
+      "path": "TODO/26_APPROXIMATE_BUDGETS.todo",
+      "issue_number": 26,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/26",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpIrKSg",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSGiSI",
+      "last_verified_body_sha256": "dd81922bb15c3d2c215f47128e3deaac5cb0e8a345187abb243c1ad443e884fe"
+    },
+    {
+      "id": "certz-27-badge-background-edges",
+      "path": "TODO/27_BADGE_BACKGROUND_EDGES.todo",
+      "issue_number": 27,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/27",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpIrKwA",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSGiS8",
+      "last_verified_body_sha256": "d193fb5d3d704225d7a61446c8dc4a69ce17d6b17084b93e67d27923802899d9"
+    },
+    {
+      "id": "certz-28-provider-artwork-fidelity",
+      "path": "TODO/28_PROVIDER_ARTWORK_FIDELITY.todo",
+      "issue_number": 25,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/25",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABpIrKOQ",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhSGiSM",
+      "last_verified_body_sha256": "4e2c7109a7748bb03cdf4fb7de3d678df0ea6dba915914fd38bf00a5e09fa306"
     }
   ],
   "last_verified_on": "2026-12-15"

@@ -12,6 +12,12 @@ This route teaches infrastructure and cross-service decisions, not a universal â
 
 ## Cost and completion boundaries
 
-**All Azure pricing and fee-waiver research is explicitly deferred at the user's request.** No numerical fee, free-exam entitlement, tax estimate, or initial total is asserted. The required administrator credential is a separate initial-cost dependency. Eligible associate/expert renewal uses Microsoft's free online assessment before expiry; this does not make initial certification free.
+**Budgeting update (December 16, 2026):** the approximate range below supersedes the earlier price deferral. It does not authorize bookings, accounts, subscriptions or cloud resource changes.
 
 Plan several revisitable sessions per stage, not a guaranteed number of weeks. A complete paper portfolio demonstrates reasoning only. Credential award, current eligibility, live implementation skill and exam readiness require their own evidence. No account, paid lab or booking was created.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. **Starting without Azure Administrator Associate: approximately INR 10,000-16,000** for the target plus one prerequisite exam. Do not add all prerequisite alternatives. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/).

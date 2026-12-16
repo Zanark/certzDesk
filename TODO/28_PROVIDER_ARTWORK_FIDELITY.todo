@@ -1,0 +1,32 @@
+certzDesk provider-reference artwork fidelity
+
+Status: In Progress
+Issue: https://github.com/Zanark/certzDesk/issues/25
+Milestone: Replace invented medal designs with recognizable provider/programme visual families
+Dependencies: Existing credential IDs, held references and reviewed generated PNGs
+Purpose: Correct the reported OpenAI and AWS mismatch without disguising unofficial art as issuer-issued awards.
+
+Tasks:
+- Compare all generated fallbacks against retained credential, programme and document references.
+- Keep reference outline, palette, typography and visual hierarchy; do not substitute topic sculptures.
+- Generate actual raster replacements with visible STUDY or RESEARCH labels.
+- Distinguish exact credential references from programme, certificate and brand-only adaptations.
+- Preserve thin metal edges, enclosed white faces and complete transparent silhouettes.
+- Retain historical generation lineage and current cache revisions.
+- Qualify all selected crops, actual collection/readers and unchanged earning state.
+- Preserve originals and remove hash-verified disposable generation files.
+
+Acceptance criteria:
+- OpenAI API artwork follows the blue/violet circular orbital reference, not a cream sculpture.
+- AWS study artwork follows the supplied white/dark outlined hexagon family.
+- All 121 fallback IDs are audited; no new SVG replacement is introduced.
+- Unknown official designs remain explicitly unverified; adaptations are not claimed exact.
+- Issuer holds, genuine/shared artwork, credential inventory and recorded progress remain unchanged.
+
+Completion evidence:
+- Pending final crop review, integration and qualification.
+
+Completion log:
+- 2026-12-16: Owner rejects generated OpenAI/AWS designs for departing from supplied references.
+- 2026-12-16: Cached reference contact sheet confirms outline/layout mismatches across other families.
+- 2026-12-16: Programme marks and completion certificates are not treated as exact credential-badge references.

@@ -43,7 +43,9 @@ The library now has **50 credential folders**: 48 catalogue records here and
 two existing supplement records (AI-300 and AB-100). This includes historical
 and Azure-adjacent extras, not 50 current Azure exams to earn. Current AI-200
 and AI-103 have unique folders; their retired predecessors retain old links.
-Azure fee research remains deferred for this edition.
+All 50 previously price-deferred entries now include approximate India
+planning ranges; see [the pricing method](../../site/docs/PRICING.md#approximate-india-planning-ranges).
+These estimates are not official fee quotes.
 
 **Exact record counts:** `certz/Azure/catalogue.json` contains **48** records
 (29 professional-certification records and 19 Applied Skills).
@@ -75,7 +77,8 @@ carry its short revision notes into the next folder.
 
 The [2027 report](../2027/README.md) compares the new AI-300/AB-100 choices with
 non-Azure alternatives. New records live in its [supplement manifest](../2027/catalogue.json);
-Azure monetary prices and initial-exam waiver research remain deferred.
+Their approximate budgeting ranges are included too; exact regional checkout,
+personal discounts and initial-exam waivers remain unverified.
 
 ## Additional Azure-facet certifications
 
@@ -117,7 +120,8 @@ Two still-returned assessment pages explicitly say **retired**:
 [knowledge mining](Applied-implement-knowledge-mining-with-azure-ai-search/README.md)
 and [create an AI agent](Applied-create-an-ai-agent/README.md). Their guides
 are historical learning, not current earning plans. No lab was launched,
-duration inferred, account created or resource changed. Pricing is deferred.
+duration inferred, account created or resource changed. Planning allowances
+are separate from official assessment prices and do not change retirement.
 
 ## Choose a learning route, not a row of exams
 

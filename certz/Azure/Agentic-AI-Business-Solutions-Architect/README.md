@@ -32,7 +32,7 @@ These are **alternatives, not 13 compulsory exams**. Exam codes here label the a
 
 ## Costs and renewal
 
-**Azure initial prices, native currencies, India prices, taxes, discounts and waiver research remain intentionally deferred by the user.** Null means deferred, not zero. Budget must eventually include AB-100 **plus one qualifying Associate credential if not already held**, and any paid retakes. No mandatory training course, subscription or membership is established by the inspected award requirements; optional learning/lab/product costs are separate. No generally available initial full waiver is asserted.
+**Budgeting update (December 16, 2026):** the approximate range below supersedes the earlier price deferral. It does not authorize bookings, accounts, subscriptions or cloud resource changes.
 
 Current Microsoft role-based Expert renewal is **annual**, with a **free online assessment during the six months before expiry**; pass before expiry to extend one year from the existing expiry. This is a standing eligible-holder renewal mechanism, **not free initial certification**. Keep the prerequisite credential's own validity/maintenance visible; an Expert renewal does not automatically renew it. [B1, B4](SOURCES.md#official-source-register)
 
@@ -42,4 +42,10 @@ The official 2027-target blueprint suits enterprise/business-application archite
 
 ## Evidence boundary
 
-No live tenant, cloud account, purchase, install, exam booking, product trial or practical deployment is needed or performed. All records and numeric costs inside the roadmap are fictional teaching inputs, not Azure fee quotes. The future update, prerequisite discrepancy, untested practical skills and deferred costs remain visible rather than being hidden behind a completed checklist.
+No live tenant, cloud account, purchase, install, exam booking, product trial or practical deployment is needed or performed. All records and numeric costs inside the roadmap are fictional teaching inputs, not Azure fee quotes. The future update, prerequisite discrepancy, untested practical skills and estimated costs remain visible rather than being hidden behind a completed checklist.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. **Starting without one of the qualifying Associate alternatives: approximately INR 10,000-16,000** for the target plus one prerequisite exam. Do not add all prerequisite alternatives. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/).

@@ -41,6 +41,66 @@ class CurrencyTests(unittest.TestCase):
         )
         self.assertEqual((original, converted), ("Public fee unverified", "Not estimated"))
 
+    def budget_entry(self):
+        entry = self.example_entry()
+        entry["free_status"] = "azure_deferred"
+        entry["price"]["amount"] = None
+        entry["budget_estimate"] = {
+            "minimum": 5000, "maximum": 8000, "currency": "INR",
+            "basis": "One first exam attempt; India planning only.",
+            "rationale": "Explicit family-based planning reserve, not an official quote.",
+            "estimated_on": "2026-12-16",
+            "source_urls": ["https://example.com/budget-evidence"],
+            "starting_total": {
+                "minimum": 10000, "maximum": 16000,
+                "basis": "Target plus one required credential, only if not held.",
+            },
+        }
+        return entry
+
+    def test_budget_ranges_render_without_becoming_verified_or_free_fees(self):
+        entry = self.budget_entry()
+        CATALOG.validate_budget_estimate(entry, self.rates)
+        self.assertEqual(CATALOG.fee_cells(entry, self.rates),
+                         ("Budget estimate", "~INR 5,000-8,000"))
+        rendered = CATALOG.render([entry], {
+            "observed_on": "2026-12-11", "units_per_eur": self.rates})
+        for phrase in ("~INR 5,000-8,000", "~INR 10,000-16,000",
+                       "not an official price", "only if not held"):
+            self.assertIn(phrase, rendered)
+        self.assertNotIn("**FREE**", rendered)
+        self.assertIsNone(entry["price"]["amount"])
+
+    def test_invalid_budget_bounds_and_missing_evidence_fail_explicitly(self):
+        import copy
+        for patch in (
+            {"minimum": True}, {"minimum": -1}, {"maximum": "NaN"},
+            {"minimum": 9000}, {"maximum": None}, {"source_urls": []},
+            {"estimated_on": ""}, {"currency": "JPY"},
+            {"starting_total": {"minimum": 1, "maximum": 2, "basis": "Invalid total"}},
+        ):
+            entry = copy.deepcopy(self.budget_entry())
+            entry["budget_estimate"].update(patch)
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                CATALOG.validate_budget_estimate(entry, self.rates)
+
+    def test_every_formerly_deferred_price_has_an_explicit_planning_range(self):
+        release = json.loads((CATALOG.ROOT / "site/data/catalogue-release.json").read_text())
+        entries = [
+            entry for manifest in release["manifests"]
+            for entry in json.loads((CATALOG.ROOT / manifest).read_text(encoding="utf-8-sig"))["credentials"]
+            if entry["free_status"] == "azure_deferred"
+        ]
+        self.assertEqual(len(entries), 50)
+        for entry in entries:
+            with self.subTest(credential=entry["id"]):
+                CATALOG.validate_budget_estimate(entry, self.rates)
+                self.assertIn("budget_estimate", entry)
+                self.assertIsNone(entry["price"]["amount"])
+                self.assertNotIn("Deferred", CATALOG.fee_cells(entry, self.rates)[0])
+                guide = (CATALOG.ROOT / entry["roadmap"]).read_text(encoding="utf-8-sig")
+                self.assertEqual(guide.count("## Approximate planning budget"), 1)
+
     def example_entry(self):
         return {
             "id": "fictional-example",

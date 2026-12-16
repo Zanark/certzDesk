@@ -8,6 +8,12 @@ First action, no account: write “classify a message,” “generate a reply,�
 
 Handoffs: current **AI-103** implementation is already taught in [AI102](../AI102/README.md); current **AI-200** back-end engineering is already taught in [AZ204](../AZ204/README.md). Use those canonical routes rather than duplicating their credentials under new folders. This foundation is helpful, not a compulsory exam prerequisite for them.
 
-**All Azure pricing and fee-waiver research is deferred at the user's request.** No exam amount, currency/tax estimate, voucher entitlement, model-credit promise or free initial certification claim is made. Fundamentals credentials do not expire under current policy.
+**Budgeting update (December 16, 2026):** the approximate range below supersedes the earlier price deferral. It does not authorize bookings, accounts, subscriptions or cloud resource changes.
 
 Paper/mock work is available for every stage without accounts, installs, trials or model calls. It does **not** satisfy the live implementation experience expected by the current blueprint. Study at an evidence-led pace; neither reading completion nor a course achievement badge awards certification or guarantees a pass.
+
+## Approximate planning budget
+
+**INR 4,000-6,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/).

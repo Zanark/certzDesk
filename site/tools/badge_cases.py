@@ -186,7 +186,9 @@ def render_collection(entries, artworks):
             caption_class = "pin-code pin-code-name" if applied_skills else "pin-code"
             if art:
                 asset_url = "assets/badges/" + art["asset"].split("/")[-1]
-                visual = (f'<img class="pin-art" src="assets/badges/{escape(art["asset"].split("/")[-1])}" '
+                if art.get("asset_revision"):
+                    asset_url += "?v=" + art["asset_revision"]
+                visual = (f'<img class="pin-art" src="{escape(asset_url)}" '
                           f'alt="{escape(str(art.get("label") or entry["name"]))}" loading="lazy" decoding="async">')
                 kind = art["kind"]
                 description = escape(str(art.get("label") or entry["name"])) + ". " + {

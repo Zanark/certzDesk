@@ -6,7 +6,7 @@ from io import BytesIO
 import json
 from pathlib import Path
 import unittest
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
 SPEC = importlib.util.spec_from_file_location("prepare_badges", ROOT / "site" / "tools" / "prepare_badges.py")
@@ -197,6 +197,57 @@ class BadgeRegistryTests(unittest.TestCase):
                 self.assertEqual(row["decision"], "not-displayed-pending-visual-and-reuse-review")
                 self.assertEqual(record["kind"], "study-fallback")
             self.assertNotEqual(row["image_url"], row["previous_image_url"])
+
+    def test_reference_replacements_keep_lineage_and_alpha_only_cleanup_stays_independent(self):
+        provenance = json.loads(badges.PROVENANCE.read_text("utf-8"))["assets"]
+        checked = 0
+        for identifier, record in self.registry["badges"].items():
+            if record["kind"] != "study-fallback":
+                continue
+            with self.subTest(credential=identifier):
+                details = provenance[record["asset"]]
+                self.assertEqual(record["asset_revision"], details["sha256"][:12])
+                style = details.get("style_review")
+                if style:
+                    self.assertNotIn("alpha_cleanup", details)
+                    predecessor = details["supersedes"]["provenance"]
+                    self.assertEqual(predecessor["kind"], "study-fallback")
+                    self.assertNotEqual(details["sha256"], predecessor["sha256"])
+                    self.assertNotEqual(details["generation"]["atlas_sha256"],
+                                        predecessor["generation"]["atlas_sha256"])
+                    self.assertEqual(predecessor["replaces"], details["replaces"])
+                    self.assertTrue(style["unofficial"])
+                    self.assertFalse(style["exact_issuer_artwork_claimed"])
+                    for changes in ({"unofficial": False}, {"exact_issuer_artwork_claimed": True},
+                                    {"reference_basis": "verified-official-badge"}):
+                        altered = copy.deepcopy(details)
+                        altered["style_review"].update(changes)
+                        with self.assertRaises(ValueError):
+                            badges.validate_study_design(record["asset"], altered)
+                    checked += 1
+                    continue
+                cleanup = details["alpha_cleanup"]
+                self.assertEqual(cleanup["revision"], "outer-metal-contour-v1")
+                source = badges.subprocess.check_output([
+                    "git", "-C", str(ROOT), "show",
+                    cleanup["source_commit"] + ":" + cleanup["source_asset"]])
+                self.assertEqual(badges.sha256(source), cleanup["source_sha256"])
+                original = Image.open(BytesIO(source)).convert("RGBA")
+                current = Image.open(ROOT / record["asset"]).convert("RGBA")
+                self.assertEqual(current.size, original.size)
+                self.assertIsNone(ImageChops.difference(
+                    current.convert("RGB"), original.convert("RGB")).getbbox())
+                old_alpha, new_alpha = original.getchannel("A"), current.getchannel("A")
+                self.assertIsNone(ImageChops.subtract(new_alpha, old_alpha).getbbox())
+                old_pixels = sum(old_alpha.histogram()[1:])
+                new_pixels = sum(new_alpha.histogram()[1:])
+                self.assertEqual(old_pixels-new_pixels, cleanup["removed_pixels"])
+                self.assertEqual(new_pixels, cleanup["retained_pixels"])
+                self.assertGreaterEqual(new_pixels / old_pixels, .85)
+                if identifier.startswith(("aws-", "google-cloud-", "ibm-", "nvidia-")):
+                    self.assertGreater(new_pixels / old_pixels, .99, "Outer metal bezel was lost")
+                checked += 1
+        self.assertEqual(checked, 121)
 
     def test_applied_skills_reference_does_not_clear_objective_source_conflicts(self):
         ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))

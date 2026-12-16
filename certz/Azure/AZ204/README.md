@@ -37,3 +37,9 @@ The route assumes **no previous programming, cloud, HTTP or Git knowledge**. It 
 Keep a small evidence portfolio: a request/response example, tested application logic, hosting decision, storage model, permission table, duplicate-message test, incident explanation and AI retrieval evaluation. Mark every objective **not started / can explain / can simulate / implemented / can troubleshoot**. Paper simulation is useful learning evidence, **not proof that you can deploy the real service**.
 
 There is no promised number of weeks, guaranteed exam result, personal eligibility judgment or quoted exam price. A learner progresses by the gates, revisits forgotten prerequisites, and only then considers an assessment.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** Historical same-family comparison only; retired route is not bookable. One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-204).

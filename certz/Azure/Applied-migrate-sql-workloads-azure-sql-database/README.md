@@ -17,4 +17,10 @@
 
 The ordered task checks are paper/public-document exercises. They develop task reasoning but do not reproduce the interactive lab or establish hands-on proficiency. Before any separately authorized lab, re-read its instructions, scope, recording policy and relaunch restriction on the issuer page. Where the page leaves a duration blank, this guide does not invent one.
 
-**Pricing remains deferred**, including this Azure subset. No accounts, subscriptions, cloud CLI, resources, purchases or assessment launches performed.
+**Budgeting update (December 16, 2026):** the approximate range below supersedes the earlier price deferral. It does not authorize bookings, accounts, subscriptions or cloud resource changes.
+
+## Approximate planning budget
+
+**INR 0-2,000 (approximate; India).** Expected zero assessment fee plus an optional practice allowance; India planning only. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://learncomputerstuff.dev/c/ms-applied-skills/). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/applied-skills/migrate-sql-workloads-azure-sql-database/).

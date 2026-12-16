@@ -47,3 +47,9 @@ Read [ROADMAP.md](ROADMAP.md) in order. Each milestone has explanation, an examp
 This is an original **Markdown teaching slice**, not a full rendered textbook, official Microsoft course, exam dump, or guarantee of passing. It covers every current study-guide objective through the [explicit map](SOURCES.md#objective-map), while official linked modules provide further depth. Fictional examples and illustrative prices are labelled. Paper practice is the default; optional portal **inspection only** is clearly separated. No account, deployment, Azure CLI execution, installation, or cloud validation was performed while authoring.
 
 For administration next, use [AZ-104](../AZ104/README.md), but first pass its re-entry checks even if you hold AZ-900. For other certification roadmaps, return through the [hub](../README.md) and carry your retrieval notes using the [shared revision system](../REVISION_SYSTEM.md).
+
+## Approximate planning budget
+
+**INR 4,000-6,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/).

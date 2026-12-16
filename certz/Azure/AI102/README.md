@@ -53,3 +53,9 @@ Text alternative: **cloud and Python → grounded AI → guarded agents and mult
 - The current credential page links the updated Practice Assessment on **AI Skills Navigator**. Do not use a historical AI-102 assessment as the current AI-103 readiness standard.
 
 This slice is original Markdown teaching and planning, not a PDF, book export, exam dump, or executed Azure lab.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** Historical same-family comparison only; retired route is not bookable. One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102).

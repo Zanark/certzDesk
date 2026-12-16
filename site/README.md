@@ -64,8 +64,8 @@ trademark clearance. The temporary reviewer was stopped after this logo step.
 
 All 121 selected study/research illustrations are now individually generated
 photorealistic PNGs: 115 live study badges and six excluded research entries.
-They follow each provider's visual family with distinct topic sculptures,
-metal, enamel and readable short labels. They are original AI-generated
+They retain reference-shaped outlines, printed layout, palette and typography,
+with restrained metal edges rather than invented topic sculptures. They are original AI-generated
 collectibles, not official issuer badge images or proof of earning.
 
 The registry retains unresolved issuer dispositions and all existing genuine,
@@ -76,6 +76,13 @@ grid spacing drifts. No SVG study fallback is selected; historical sources
 remain available for provenance. PNGs preserve native resolution and use
 lossless optimization. Reviewed generation intermediates are removed after
 the individual images and their hashes are verified.
+
+Reference quality is explicit in each asset's `style_review`: a credential
+sample, a related programme, a course cover and a company-brand adaptation
+are not equivalent evidence. OpenAI follows the supplied blue/violet orbital
+family; AWS follows the supplied white/dark hexagon family. Where no exact
+badge reference is available, the illustration remains a labelled adaptation,
+not a claim to match official issuer artwork.
 
 ## Metallic badge reflections
 

@@ -1,0 +1,33 @@
+certzDesk clean badge backgrounds with intact metal bezels
+
+Status: In Progress
+Issue: https://github.com/Zanark/certzDesk/issues/27
+Milestone: Remove leftover white studio backdrops without cutting away badge rims
+Dependencies: Existing generated PNGs and hash-bound provenance; original pixels preserved in Git
+Purpose: Correct the reported white halo while retaining the collectible metal construction.
+
+Tasks:
+- Inspect the reported Anthropic edges against native PNGs.
+- Reject color segmentation that removes bezels or lettering.
+- Follow closed outer-metal contours and preserve all original RGB pixels.
+- Review every one of the 121 before/after masks on dark backgrounds.
+- Preserve genuine/shared/supplied artwork, credential IDs and earning state.
+- Hash-bind corrections and cache revisions across cards, cases and readers.
+- Qualify alpha regressions and actual desktop/phone rendering.
+- Remove disposable candidate images after exact final hashes are verified.
+
+Acceptance criteria:
+- Reported white studio padding is transparent, not recolored or hidden by CSS.
+- Metallic bezels and enclosed white artwork/labels remain intact.
+- Alpha-only cleanup preserves native resolution/RGB and never expands alpha.
+- Separately generated provider-style replacements retain their own honest generation ancestry, not a false RGB-unchanged claim.
+- No new neighboring fragments, silhouette holes or lost provider identity.
+- Existing unofficial-artwork and issuer-disposition labels remain.
+
+Completion evidence:
+- Pending qualification of the committed candidate.
+
+Completion log:
+- 2026-12-16: Owner reports white background remnants on generated badges.
+- 2026-12-16: Owner correctly rejects the first color-segmentation preview because it strips the AWS bezel. That preview was never installed as website artwork.
+- 2026-12-16: All 121 outer-contour candidates visually reviewed on four before/after contact sheets; the metal frame, lettering and internal whites remain. Proposed masks remove 192,884 exterior pixels, not RGB content.

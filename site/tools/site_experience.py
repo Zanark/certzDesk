@@ -54,6 +54,8 @@ def badge(entry, artworks, prefix=""):
             or "\\" in asset or any(p.startswith(".") for p in path.parts)):
         raise ValueError(f"Unsafe badge asset: {asset}")
     url = prefix + "assets/badges/" + str(path.relative_to("site/badges"))
+    if record.get("asset_revision"):
+        url += "?v=" + record["asset_revision"]
     labels = {"issuer-art": "Official issuer artwork", "user-supplied": "User-supplied badge artwork",
               "study-fallback": "User-requested fallback illustration — not issuer artwork"}
     if record["kind"] not in labels:
@@ -96,6 +98,7 @@ def award_control(entry):
 def card(entry, catalogue, rates, artworks, provider_key, partial=False):
     original, converted = catalogue.fee_cells(entry, rates)
     price = entry.get("price") or {}
+    budget = entry.get("budget_estimate")
     category = entry["free_status"]
     status = entry["status"]
     cost_label = ("EXCLUDED RESEARCH" if partial else "FREE" if category == "always_free"
@@ -103,15 +106,25 @@ def card(entry, catalogue, rates, artworks, provider_key, partial=False):
     fields = (
         ("Why this route", entry["architect_role"]),
         ("Award type", KIND_LABELS[entry["credential_kind"]]),
-        ("Fee basis", price.get("basis") or "Not verified / deferred"),
+        ("Fee basis", budget["basis"] if budget else price.get("basis") or "Not verified / deferred"),
         ("Mandatory extras & runtime", entry["additional_costs"]),
         ("Eligibility, fees & waiver conditions", entry["waiver_summary"]),
         ("Prerequisites", entry["prerequisites_summary"]),
         ("Renewal", entry["renewal_summary"]),
         ("Credential evidence", entry["verified_on"]),
-        ("Fee evidence", price.get("verified_on") or "not verified / deferred"),
+        ("Fee evidence", price.get("verified_on") or "Official checkout fee not verified"),
     )
     details = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in fields)
+    if budget:
+        details += (f'<dt>Budget assumptions ({esc(budget["estimated_on"])})</dt>'
+                    f'<dd>{esc(budget["rationale"])} Estimates are not official prices.</dd>')
+        if budget.get("starting_total"):
+            total = catalogue.budget_range(budget, rates, budget["starting_total"])
+            details += (f'<dt>Starting without the prerequisite</dt><dd>{esc(total)}. '
+                        f'{esc(budget["starting_total"]["basis"])}</dd>')
+        details += '<dt>Budget evidence</dt><dd>' + " · ".join(
+            f'<a href="{esc(url)}">Source {n + 1} ↗</a>'
+            for n, url in enumerate(budget["source_urls"])) + '</dd>'
     record = artworks["badges"][entry["id"]]
     art_label = ("Issuer artwork" if record["kind"] == "issuer-art" else
                  "User-supplied artwork" if record["kind"] == "user-supplied" else
@@ -142,6 +155,13 @@ def card(entry, catalogue, rates, artworks, provider_key, partial=False):
     fee_basis = price.get("basis") or "Fee basis not verified / deferred"
     if category == "always_free":
         fee_basis = "Assessment + issued award. Optional product/runtime costs are separate."
+    elif budget:
+        fee_basis = budget["basis"] + " Not an official price."
+        if budget.get("starting_total"):
+            fee_basis += (" From scratch incl. one prerequisite: "
+                          + catalogue.budget_range(budget, rates, budget["starting_total"]) + ".")
+        if status == "retired":
+            fee_basis = "Historical comparison only - not bookable. " + fee_basis
     elif category == "azure_deferred":
         original, converted = "Deferred pricing", "INR not estimated"
         fee_basis = "Price not provided here; check the issuer. Not assumed free."

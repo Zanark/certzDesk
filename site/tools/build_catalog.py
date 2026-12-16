@@ -24,7 +24,7 @@ GROUPS = {
     "conditional": "Conditional routes and fee-waiver opportunities",
     "paid": "Paid credentials",
     "unverified": "Unverified public prices",
-    "azure_deferred": "Azure - pricing deferred",
+    "azure_deferred": "Approximate budgets",
 }
 STATUSES = {"active", "beta", "retiring", "retired", "unverified"}
 
@@ -59,6 +59,50 @@ def official_url(value, label):
         raise ValueError(f"{label} needs a credential-free HTTPS source URL")
 
 
+def validate_budget_estimate(entry, rates):
+    estimate = entry.get("budget_estimate")
+    if estimate is None:
+        return
+    identifier = entry["id"]
+    if entry["free_status"] not in {"azure_deferred", "unverified"}:
+        raise ValueError(f"{identifier}: budget estimate cannot replace a verified fee")
+    if (entry.get("price") or {}).get("amount") is not None:
+        raise ValueError(f"{identifier}: budget estimate requires an unverified official fee")
+    if not isinstance(estimate, dict):
+        raise ValueError(f"{identifier}: budget estimate must be an object")
+    for field in ("basis", "rationale", "estimated_on"):
+        if not isinstance(estimate.get(field), str) or not estimate[field].strip():
+            raise ValueError(f"{identifier}: budget estimate needs {field}")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", estimate["estimated_on"]):
+        raise ValueError(f"{identifier}: budget estimate needs a dated assumption")
+    sources = estimate.get("source_urls")
+    if not isinstance(sources, list) or not sources:
+        raise ValueError(f"{identifier}: budget estimate needs evidence sources")
+    for source in sources:
+        official_url(source, f"{identifier} budget evidence")
+    currency = estimate.get("currency")
+    if not isinstance(currency, str):
+        raise ValueError(f"{identifier}: budget estimate needs currency")
+    for bounds in (estimate, *([estimate["starting_total"]] if "starting_total" in estimate else [])):
+        if not isinstance(bounds, dict) or not bounds.get("basis"):
+            raise ValueError(f"{identifier}: budget range needs a basis")
+        lower, upper = amount(bounds.get("minimum")), amount(bounds.get("maximum"))
+        if lower > upper:
+            raise ValueError(f"{identifier}: budget range minimum exceeds maximum")
+        inr_estimate(lower, currency, rates)
+        inr_estimate(upper, currency, rates)
+        if bounds is not estimate and (lower < amount(estimate["minimum"])
+                                      or upper < amount(estimate["maximum"])):
+            raise ValueError(f"{identifier}: starting total cannot undercut its exam range")
+
+
+def budget_range(estimate, rates, bounds=None):
+    bounds = estimate if bounds is None else bounds
+    lower = inr_estimate(bounds["minimum"], estimate["currency"], rates)
+    upper = inr_estimate(bounds["maximum"], estimate["currency"], rates)
+    return f"~INR {lower:,.0f}-{upper:,.0f}"
+
+
 def validate_entry(entry, root, rates):
     identifier = entry["id"]
     if entry["credential_kind"] not in KINDS:
@@ -84,6 +128,7 @@ def validate_entry(entry, root, rates):
     price = entry.get("price")
     value = price.get("amount") if isinstance(price, dict) else None
     category = entry["free_status"]
+    validate_budget_estimate(entry, rates)
     if category == "azure_deferred":
         if value is not None:
             raise ValueError(f"{identifier}: deferred Azure price must not be numeric")
@@ -154,6 +199,8 @@ def fee_cells(entry, rates):
     category = entry["free_status"]
     price = entry.get("price") or {}
     value = price.get("amount")
+    if entry.get("budget_estimate") and value is None:
+        return "Budget estimate", budget_range(entry["budget_estimate"], rates)
     if category == "azure_deferred":
         return "Deferred", "Deferred"
     if value is None:
@@ -204,11 +251,18 @@ def render(entries, fx, base_path="."):
             detail += " Additional costs: " + cell(entry["additional_costs"])
             detail += " Renewal: " + cell(entry["renewal_summary"])
             detail += " Prerequisites: " + cell(entry["prerequisites_summary"])
-            basis = price.get("basis") or (
+            budget = entry.get("budget_estimate")
+            basis = budget["basis"] if budget else price.get("basis") or (
                 "Azure cost research deferred"
                 if category == "azure_deferred"
                 else "Fee basis not verified"
             )
+            if budget:
+                basis += f" Estimate dated {budget['estimated_on']}; not an official price."
+                if budget.get("starting_total"):
+                    basis += (" Starting without the required credential: "
+                              + budget_range(budget, rates, budget["starting_total"])
+                              + "; " + budget["starting_total"]["basis"])
             out.append(
                 f"| {label}<br>{cell(entry['provider'])}; {kind}; {state} | {original}; "
                 f"{cell(basis)} | "

@@ -8,4 +8,10 @@ First action: on paper draw `laptop → DNS lookup → destination address → a
 
 Use this route for network implementation depth beneath [AZ305](../AZ305/README.md). Security strategy belongs in [SC100](../SC100/README.md). Completion is not an expert architect credential.
 
-**All Azure pricing and fee-waiver research is deferred at the user's request.** No exam price, regional/tax estimate, voucher entitlement or free initial credential claim is supplied. Eligible annual associate renewal uses a free online assessment before expiry. The paper option requires no accounts, installs, gateways, trials or subscriptions; deployment experience remains unverified. Pace by demonstrated packet-path reasoning, not a promised number of weeks.
+**Budgeting update (December 16, 2026):** the approximate range below supersedes the earlier price deferral. It does not authorize bookings, accounts, subscriptions or cloud resource changes.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/).

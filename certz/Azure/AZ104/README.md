@@ -32,3 +32,9 @@ Use the [82-objective map](SOURCES.md#objective-map) for lookup and final gap ch
 **What completion means:** you can explain and simulate each operation, predict its impact, and identify the observation that would confirm or disprove success. It does not mean you have deployed Azure resources, tested recovery, acquired practical experience with every tool, passed an exam, or earned a credential. Before administering real systems, obtain separately authorized, supervised practice.
 
 **Format/scope contract:** original Markdown teaching material and a public first-party source register, cutoff 2026-12-12. No full PDF, private material, cloud actions, installation, account creation, publishing, or exam booking. Other roadmaps are reached through the [hub](../README.md); revisit [AZ-900's conceptual explanations](../AZ900/ROADMAP.md) whenever the re-entry checks uncover forgotten foundations.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/).

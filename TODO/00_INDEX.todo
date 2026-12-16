@@ -31,6 +31,9 @@ Tasks:
 - 23_ROADMAP_METAL_BADGE.todo: completed persistent left-side metallic credential models while reading.
 - 24_CREDLY_CREDENTIAL_COVERAGE.todo: retained-listing reconciliation, missing credential routes and explicit unscanned scope.
 - 25_REALISTIC_STUDY_BADGES.todo: realistic AI-generated provider-themed PNGs for every study fallback, with verified intermediate cleanup.
+- 26_APPROXIMATE_BUDGETS.todo: approximate India planning ranges for all previously deferred fees, with separate prerequisite totals.
+- 27_BADGE_BACKGROUND_EDGES.todo: remove studio-background remnants without losing metallic bezels, original colors or interior white detail.
+- 28_PROVIDER_ARTWORK_FIDELITY.todo: replace invented medal designs with reference-shaped raster artwork and explicitly distinguish unverified programme adaptations.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

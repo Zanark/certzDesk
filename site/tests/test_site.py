@@ -111,6 +111,17 @@ class WebsiteTests(unittest.TestCase):
                           "source_url": "https://example.org/price"},
             }
             cls.entries.append(entry)
+            if identifier == "azure":
+                entry["price"]["amount"] = None
+                entry["budget_estimate"] = {
+                    "minimum": 5000, "maximum": 8000, "currency": "INR",
+                    "basis": "One exam attempt; India planning only.",
+                    "estimated_on": "2026-12-16",
+                    "rationale": "Family-based assumption, not an official quote.",
+                    "source_urls": ["https://example.org/budget-evidence"],
+                    "starting_total": {"minimum": 10000, "maximum": 16000,
+                                       "basis": "Target plus one prerequisite only if not held."},
+                }
             for name in site.SOURCE_FILES:
                 cls.write(f"certz/Example/{identifier}/{name}",
                           f"# {identifier.title()} {name}\n\n## Start here\n\n"
@@ -362,8 +373,10 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn("~INR 1,849", rendered)
         for phrase in ("per month subscription", "Mandatory prerequisite USD 50",
                        "Eligibility is not guaranteed.", "Public fee unverified",
-                       "Deferred", "retiring", "retired", "2026-12-11"):
+                       "~INR 5,000-8,000", "~INR 10,000-16,000",
+                       "Not an official price", "retiring", "retired", "2026-12-11"):
             self.assertIn(phrase, rendered)
+        self.assertNotIn("Deferred pricing", rendered)
         self.assertNotIn("Unknown Award", self.text("free.html"))
         self.assertNotIn("Waiver Award", self.text("free.html"))
 

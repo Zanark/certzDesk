@@ -14,4 +14,10 @@ Start without an account: list one fictional business asset, who needs it, what 
 
 Architecture handoffs: [AZ305](../AZ305/README.md) for whole-system design, [AZ700](../AZ700/README.md) for packet paths, [AI-103 canonical route](../AI102/README.md) for AI implementation. Security design does not replace application engineering.
 
-**All Azure pricing, taxes, initial prerequisite fees and waiver research are deferred at the user's request.** No numerical fee or free initial certification claim is made. Annual eligible expert renewal uses Microsoft's free online assessment before expiry. Study in repeatable sessions with evidence gates; there is no guaranteed duration, pass, job or personal eligibility judgment.
+**Budgeting update (December 16, 2026):** the approximate range below supersedes the earlier price deferral. It does not authorize bookings, accounts, subscriptions or cloud resource changes.
+
+## Approximate planning budget
+
+**INR 5,000-8,000 (approximate; India).** One exam attempt; India planning reserve, not a checkout quote. Estimate prepared **2026-12-16**, not an official issuer price. **Starting without one qualifying security Associate (not all alternatives): approximately INR 10,000-16,000** for the target plus one prerequisite exam. Do not add all prerequisite alternatives. Paid retakes, optional training and actual cloud/product use are separate. No discount, personal eligibility or tax-inclusive checkout total is guaranteed.
+
+[Assumptions, source dates and limits](../../../site/docs/PRICING.md#approximate-india-planning-ranges) apply. [Budget reference](https://www.azureprep.com/blog/azure-certification-cost-2025). [Issuer requirements](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/).

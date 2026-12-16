@@ -4,6 +4,61 @@ Newest entries first. This story covers the December 12-14, 2026 library and web
 work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2026-12-16 - The metal had forgotten whose badge it was
+
+The owner's comparison made the mistake plain. OpenAI's own blue-violet
+orbital badge sat beside our cream, green and sculpted interpretation. AWS
+had suffered the same treatment: keeping a brand color had not preserved its
+badge design. The earlier image release was technically delivered, but this
+feedback rejected its visual direction.
+
+The retained references confirmed that this was not an isolated pair.
+Cisco's layered-wave cards, IBM's pink SkillsBuild rectangles and Google's
+different Cloud, Career and learning families had all been replaced by an
+overly consistent metallic house style. The correction keeps their outlines,
+printed layout, typography and visual hierarchy. The metal is now a fine edge
+and the website's existing lighting, not a substitute for provider identity.
+All 121 generated fallbacks have new raster illustrations; genuine, supplied
+and shared artwork stays untouched.
+
+Not every source is a genuine badge sample. A Hugging Face completion
+certificate is a document, an Academy course cover is programme evidence,
+and several programmes still have no exact standalone badge reference.
+Those illustrations remain explicitly labelled adaptations. No generation,
+similarity judgment or STUDY label establishes issuer permission or earning.
+
+The background correction taught a related lesson. A first color-based mask
+removed pale studio padding but also stripped the AWS bezel; the owner caught
+that in the preview, before it was installed. Whole outer contours retain
+the rims and enclosed white faces instead. Generated sheets still drift
+across nominal grid boundaries, so extraction follows complete silhouettes.
+An eleven-image Education sheet also exposed incomplete opacity and tiny
+diagonal fragments. The original assertions caught both; opaque faces and
+explicit four-connected extraction corrected the assets, not the tests.
+
+The reviewed 121 native-resolution PNGs now total 21,411,268 bytes, smaller
+than the preceding set. Provenance separates new generations from the
+superseded alpha-only cleanup rather than claiming their RGB never changed.
+Final site/publication evidence is recorded separately in the review record;
+these agent checks do not imply the owner's aesthetic acceptance.
+
+## 2026-12-16 - A price can be uncertain without being useless
+
+"Deferred pricing" protected the catalogue from pretending to know a regional
+checkout price, but it gave the owner nothing to budget with. The correction
+adds separate approximate India planning ranges to all 50 affected records,
+their cards and overviews. Official price fields remain null.
+
+The reserves are INR 4,000-6,000 for Fundamentals and INR 5,000-8,000 for
+role-based attempts. Five prerequisite-dependent awards also show
+INR 10,000-16,000 from scratch: one target plus one prerequisite, not all
+alternative prerequisites added together. Applied Skills has an expected-zero
+assessment plus an optional INR 0-2,000 practice allowance; that is not an
+invented assessment fee or a new independently verified FREE classification.
+The [pricing notes](PRICING.md#approximate-india-planning-ranges) distinguish
+official regional-policy evidence, secondary numerical anchors, author-selected
+rounding and unverified checkout/taxes. Retired routes remain non-bookable.
+
 ## 2026-12-16 - Make the badge look like something worth collecting
 
 The owner was direct: another vector emblem was not the answer. The website's
