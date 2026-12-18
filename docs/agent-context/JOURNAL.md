@@ -15,6 +15,18 @@ both continuation instructions and what remains outside public recovery.
 Publication and actual fresh-clone results belong in workstream40, not an
 assumed success statement here.
 
+The first genuine cold drill found two environment assumptions hidden by the
+warm development machine: its deep session-folder clone exceeded Windows
+MAX_PATH in the real-corpus fixture, and five Edge tests imported Playwright
+without a missing-package skip. The site-only manifest was insufficient for
+the complete local suite. Recovery instructions now require a short checkout
+and reuse the existing pinned report/development manifest. No product assertion,
+browser skip or operating-system setting was weakened to make the drill pass.
+The first archive check also caught Windows CRLF source bytes differing from
+normalized Git blobs. Rebuilding the archive from canonical LF Markdown makes
+its members match remotely retrieved committed documents, not a local-only
+serialization. The initial failed receipt remains part of the private drill.
+
 ## December 17 - Less foreground text, more deliberate controls
 
 The owner first moved the FREE strip to FREE, then explicitly rejected the

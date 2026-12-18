@@ -67,6 +67,12 @@ the older independent clearances.
 
 ## State and verification gotchas
 
+- Cold Windows reconstruction needs a short checkout path: the real-corpus
+  rehearsal adds nested directories and can exceed MAX_PATH under a deep host
+  session folder. The full local suite also needs the existing report dependency
+  manifest (Playwright/PyMuPDF) when Edge is present; not every missing-Playwright
+  import is guarded by a skip. Do not rely on a warm global Python environment.
+
 - Achievement key `certzdesk.collection.v2`, schema_version2, uses credential
   IDs. Fresh owner self-report baseline is AZ-900/AI-901, displayed without
   writes until a real mutation; never replace existing/empty/corrupt/legacy data.

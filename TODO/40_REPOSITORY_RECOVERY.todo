@@ -24,8 +24,11 @@ Acceptance criteria:
 Completion evidence:
 - Initial metadata inventory completes without errors or link boundaries.
 - Public recovery edition and remote-only restore are being prepared; publication is not yet complete.
+- Initial public handoff077ce92 passes exact Pages50325335395; the first cold drill exposes reconstruction fixes still being qualified.
 - No private protected remote backup has been designated for held originals/private history.
 
 Completion log:
 - 2026-12-18: Owner requests public-safe preservation and a single compact context backup before planned local deletion; no questions and no automatic deletion.
 - 2026-12-18: Remote main437a0019 verified;49held source-art originals remain unpublished under their existing permission boundaries.
+- 2026-12-18: Initial deep-path Windows clone exceeds MAX_PATH in a corpus fixture and five Edge tests lack Playwright. Correct the recipe to a short clone path and existing pinned report/development dependencies.
+- 2026-12-18: Archive verification catches CRLF working bytes versus canonical LF Git blobs; rebuild canonical members, retaining the failed evidence rather than weakening equality.

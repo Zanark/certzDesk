@@ -13,12 +13,18 @@ Its source files stay readable without extraction or special installed skills.
 
 ## 2. Reconstruct the environment
 
-Install Git, Python 3.12 and Node.js. The hosted workflow uses Python3.12;
+Install Git, Python 3.12 or 3.13 and Node.js. The hosted workflow uses Python3.12;
 Python packages are pinned in `site/tools/requirements-site.txt`.
 No external database, secret, paid API, machine-local helper or JavaScript
 package installation is needed for the static build/core tests.
 
-In PowerShell, from a parent directory of your choice:
+On Windows, choose a **short checkout path** such as `C:\dev\certzDesk`.
+Deep session/user-profile paths can exceed MAX_PATH in the real-corpus test's
+temporary nested source tree. No registry/global long-path change is required.
+For the complete local Windows suite, install Microsoft Edge normally; tests
+use `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe`.
+
+In PowerShell, from a short parent directory of your choice:
 
 ```powershell
 git clone https://github.com/Zanark/certzDesk.git
@@ -26,6 +32,7 @@ Set-Location certzDesk
 git log -1 --format="%H %s"
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --no-cache-dir -r site\tools\requirements-site.txt
+.\.venv\Scripts\python.exe -m pip install --no-cache-dir -r site\tools\requirements-report.txt
 .\.venv\Scripts\python.exe -m unittest discover -s site\tests -v
 .\.venv\Scripts\python.exe site\tools\build_catalog.py --check
 .\.venv\Scripts\python.exe site\tools\prepare_badges.py --check
@@ -35,8 +42,12 @@ python -m venv .venv
 ```
 
 Open `http://127.0.0.1:8000/`. Stop your server with Ctrl+C.
-Browser-specific tests require optional Playwright and its documented browser;
-missing optional browser coverage is a skip, not a browser qualification.
+The existing report dependency manifest also pins Playwright1.61 and PyMuPDF.
+It is needed for the complete local suite above: some browser tests skip when
+Playwright is missing, but others import it directly when Edge is present.
+Do not assume the whole suite skips safely. It adds development/test tools,
+not website runtime dependencies. Non-Windows/absent-Edge browser skips are not
+browser qualification; use the documented Windows environment for that coverage.
 Node-backed tests require the actual `node` executable. Full history is mandatory
 for historical artwork lineage; do not use `--depth 1`.
 

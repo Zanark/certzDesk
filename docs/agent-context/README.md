@@ -5,7 +5,8 @@ authored on December 18, 2026. It is not the private store or a chat transcript.
 
 Read **RESUME -> STATE -> MEMORY -> JOURNAL**. The first explains reconstruction,
 the second current work, the third constraints, and the last why things changed.
-`CONTEXT-BACKUP.zip` contains these five documents, byte-for-byte; no code or
+`CONTEXT-BACKUP.zip` contains these five documents as their exact LF-normalized
+Git blob bytes (a Windows text checkout can use CRLF); no code or
 artwork is duplicated inside it. The rest of the full Git clone supplies those.
 
 Maintain these sources when significant decisions change; regenerate the ZIP
