@@ -1301,7 +1301,8 @@ class SiteUIBrowserTests(unittest.TestCase):
                     bounds = page.locator("[popover]:popover-open").bounding_box()
                     self.assertGreaterEqual(bounds["y"], 11)
                     self.assertLessEqual(bounds["y"] + bounds["height"], 469)
-                    page.locator("h1").click()
+                    # The expanded help can cover h1; the measured gutter stays outside.
+                    page.mouse.click(4, 4)
                     page.wait_for_function("()=>document.querySelectorAll('[popover]:popover-open').length===0")
                     self.assertEqual(page.locator("[popover]:popover-open").count(), 0)
                     page.set_viewport_size({"width": width, "height": 900})
@@ -1365,7 +1366,7 @@ class SiteUIBrowserTests(unittest.TestCase):
                 page = context.new_page()
                 page.goto(url)
                 page.locator(".context-help summary").first.click()
-                panel = page.locator(".context-help").first.locator(":scope > p")
+                panel = page.locator(".context-help").first.locator(":scope > .help-panel")
                 self.assertTrue(panel.is_visible())
                 self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
                 self.assertEqual(page.locator("[data-card]").count(), page.locator("[data-card]:visible").count())
@@ -1376,7 +1377,7 @@ class SiteUIBrowserTests(unittest.TestCase):
                 page = context.new_page()
                 page.goto(url)
                 page.locator(".context-help summary").first.click()
-                self.assertTrue(page.locator(".context-help").first.locator(":scope > p").is_visible())
+                self.assertTrue(page.locator(".context-help").first.locator(":scope > .help-panel").is_visible())
                 self.assertEqual(page.locator(".help-enhanced").count(), 0)
                 self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
                 evidence["checks"].append({"width": 320, "popoverSupport": False, "help": "in-flow"})
@@ -1391,7 +1392,7 @@ class SiteUIBrowserTests(unittest.TestCase):
                     page.goto(url)
                     baseline = page.evaluate("JSON.stringify({...localStorage})")
                     page.locator(".library-help>summary").click()
-                    page.locator("[data-tour-open]").first.click()
+                    page.locator(".library-help [data-tour-open]").click()
                     for number in range(12):
                         page.wait_for_function("()=>document.querySelector('#tour-position')?.textContent.startsWith('%02d')" %
                                                (number + 1))
