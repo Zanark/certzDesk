@@ -27,6 +27,26 @@ normalized Git blobs. Rebuilding the archive from canonical LF Markdown makes
 its members match remotely retrieved committed documents, not a local-only
 serialization. The initial failed receipt remains part of the private drill.
 
+The corrected cold environment then exercised102 cases in940seconds:101passed,
+but an older UI scenario still clicked a heading beneath the enlarged help and
+expected direct paragraphs that had become a help-panel. Following the scenario
+farther also found its header tutorial control covered by that same native
+popover. The repair follows real accessible targets: click the measured outside
+gutter, inspect the actual panel and launch through its visible tutorial button.
+The complete corrected scenario passes six size/theme profiles, both fallback
+paths and both phone tutorials without forced clicks or weakened assertions.
+The initial failed full run remains a failure, not a fictional green receipt.
+The repair is published as f57a6ea; its entire scenario then passes again from
+the independently fetched remote source, not a copied local harness.
+
+The remote-only generators and committed911-file build pass. Bounded HTTP smoke
+checks193library/46FREE records, cases and an actual AZ900 roadmap; the fresh
+guide also supports explaining the help target, offscreen model disposal and
+open permission-limited research. The public project can continue. That earned
+result is narrower than permission to remove every local byte:49 held artwork
+originals and raw private history/context still lack approved independent
+preservation. No deletion or accepted loss is inferred.
+
 ## December 17 - Less foreground text, more deliberate controls
 
 The owner first moved the FREE strip to FREE, then explicitly rejected the

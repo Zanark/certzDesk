@@ -88,8 +88,20 @@ pushing, watch the exact resulting Actions run and verify actual remote bytes.
 
 ## 5. Restore proof and limits
 
-Workstream40 records the actual remote-only clone, isolated dependencies,
-build/test/smoke and continuation results. Until those checks are recorded, this
-document is a procedure, not proof. Even successful public-only reconstruction
-does not preserve unpublished private originals or resume the native old chat.
-No directory deletion is authorized or performed by these instructions.
+On December18 a separate full HTTPS clone of source9db61c9 independently
+verified all1183 public Git blobs and the archive's five canonical members.
+Fresh pinned dependencies, generator checks, the committed911-file build,
+HTTP library/FREE/cases/AZ900-roadmap and the continuation exercise succeeded.
+The complete102-case cold run produced101passes and one stale legacy help test.
+That scenario used old paragraph selectors and tried clicking controls covered
+by the enlarged native popover. Its corrected entire scenario passes using the
+actual help-panel, verified outside gutter and visible in-help tutorial control;
+no force-click, product assertion or OS-setting workaround was used.
+The corrected scenario is independently fetched and passed at sourcef57a6ea,
+not copied from the old working checkout into the restore.
+The original failed run is retained, not relabelled as a full green run.
+
+Workstream40/issue39 records the public recovery and still-open private-original
+boundary. Even successful public reconstruction does not preserve unpublished
+originals or resume the native old chat. No loss is accepted and no directory
+deletion is authorized or performed by these instructions.

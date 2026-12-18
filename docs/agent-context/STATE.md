@@ -38,6 +38,20 @@ This edition and its single archive address public project recovery only.
 Workstream40 tracks inventory, publication and independent restore evidence.
 Read its actual current status; do not infer deletion readiness from this file.
 
+The public handoff is published. A separate full HTTPS clone of source9db61c9,
+with a new isolated environment and uncached pinned dependency restoration,
+matches all1183 public source blobs and the canonical five-document archive.
+Catalogue/artwork/flow checks, committed911-file build, HTTP193/46 library/FREE,
+cases and an actual AZ900 roadmap pass, as does the continuation exercise.
+Its full102-case run has101passes and one outdated disclosure scenario; the
+corrected entire scenario subsequently passes six size/theme profiles,
+both fallbacks and phone tours. This is not a claim that the initial full run
+was green. Application behavior is unchanged by the harness correction.
+
+Whole-checkout preservation is still BLOCKED.49 held originals, raw private
+context/history and unreviewed private fixtures do not have an authorized
+independent recovery route. No loss has been accepted or deletion performed.
+
 Unrelated workstreams09 and24 remain incomplete: issuer-art identity/permission
 gaps and broader credential coverage. Retained listing reconciliation found
 6,773 unique template IDs, not that many missing professional certifications.

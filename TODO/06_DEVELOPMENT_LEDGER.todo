@@ -17,6 +17,13 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-18: Independent remote-only clone verifies1183 public blobs and
+  canonical five-member backup. Cold generators,911-file build,193/46 HTTP
+  smoke and continuation pass. Full102-case run yields101passes and one
+  stale merged-help regression; corrected complete scenario passes using
+  actual accessible controls, without application changes or forced clicks.
+  Public recovery succeeds; required private-original preservation remains
+  blocked and no checkout deletion is authorized.
 - 2026-12-18: Author reviewed public recovery context and a single compact
   archive, discoverable through contributor startup. Preserve private context,
   held artwork and private history outside public staging; whole-checkout
