@@ -7,6 +7,7 @@
   · <a href="https://zanark.github.io/certzDesk/collection.html">Explore the cases</a>
   · <a href="certz/catalogue/README.md">Certification catalogue &amp; learning guides</a>
   · <a href="site/README.md">Build &amp; maintain</a>
+  · <a href="docs/agent-context/RESUME.md">Resume the project</a>
 </p>
 
 [![The light desktop library](site/docs/images/gym-badge-brand-desktop.png)](https://zanark.github.io/certzDesk/)

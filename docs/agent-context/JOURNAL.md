@@ -1,0 +1,81 @@
+# Compact project story
+
+Newest first. This is a public-safe synthesis, not the complete private journal.
+For detailed already-public implementation history, read `site/docs/JOURNAL.md`
+and `site/docs/REVIEW.md`; numbered TODOs retain bounded delivery evidence.
+
+## December 18, 2026 - Preserve the ability to continue
+
+The owner plans to remove the local checkout and requests everything important
+that can safely go to GitHub, including a single small consolidated context
+backup. The audit separates released public material from held source-art
+originals, private evidence/history and rebuildable output. A redacted summary
+cannot be a byte-exact private backup. The recovery edition therefore records
+both continuation instructions and what remains outside public recovery.
+Publication and actual fresh-clone results belong in workstream40, not an
+assumed success statement here.
+
+## December 17 - Less foreground text, more deliberate controls
+
+The owner first moved the FREE strip to FREE, then explicitly rejected the
+strip altogether. Its information moved into existing library help instead
+of being discarded. Targeting the summary during the tour unexpectedly opened
+a native popover over Next; targeting the closed container repaired the flow.
+Real transition waits fixed a test race. An isolated HTTP503 had no proven cause.
+
+The showcase lost repeated STUDY and Shared reference captions without losing
+inspectable provenance. A default-on Single view now fits each provider's whole
+tray while keeping Recorded only independent. Actual shallow phone interiors
+needed tighter grids. Provider-coloured metallic reverses then gained canonical
+grouping on library, reader and showcase, not just one surface.
+
+## December 16-17 - Tactile art without making the library expensive
+
+The owner wanted raised, touchable-feeling models and minimal front-page relief,
+then reported lag and blur. Alpha-bound bevel lighting preserved image bytes.
+An initial always-mounted approach retained unnecessary planes and animations;
+visibility-bounded construction releases them offscreen instead of merely
+pausing. Tiny supplied source rasters remain limited by their native pixels.
+
+NVIDIA's original hardware-inspired cover now slides completely left, with
+closed-tray pins inert. Fractional CSS geometry invalidated a rounded test
+prediction. Public CSP exposed eval-style polling in a new test; function
+predicates corrected the harness without weakening policy.
+
+Provider reference fidelity replaced generic generated medals. Complete
+silhouette extraction beat equal-cell slicing; four-connectivity and true
+opaque alpha fixed fragments/transparent faces. Nineteen Applied Skills later
+received distinct original PNGs; an earlier generation failure was not silently
+retried or relabelled as success. Disposed generation sheets are not recoverable
+from their retained hashes; selected final artwork is preserved.
+
+## December 15-16 - Stable identity and honest coverage
+
+Source reorganization moved content to certz and support to site without changing
+public URLs or credential IDs. A frozen report required a separate link-only
+maintenance copy, not a fictional new research edition.
+
+Five Claude professional partner exam guides were added after exact issuer
+research distinguished paid exams from FREE registration containers. A listing
+anti-join is a candidate queue, not proof of missing certifications. Automated
+Credly collection stopped at its permission boundary; unfinished children and
+unresolved artwork remain explicitly open.
+
+The front README became an image-first showcase; its detailed catalogue moved
+to a separate reader. Clear front glass, full camera freedom, lifted metallic
+inspection and persistent roadmap-side badges followed owner corrections.
+
+## December 12-14 - Build routes a beginner can actually follow
+
+The library began with five Azure folders, correcting AI012 to AI102, and grew
+through source-backed provider batches. Beginner reviews exposed missing fixtures,
+unexplained concepts and impossible tasks; repairs added worked examples and
+revision. Visual roadmaps became actual vertical flows rather than prose-only
+contents lists. The owner later stopped further critic/newcomer loops for speed;
+direct qualification is not retroactive independent clearance.
+
+The glass studio's first implementations exposed conflated folder/credential IDs,
+lost concurrent achievements, offscreen mobile tour controls and Windows artwork
+byte changes. Stable IDs, exclusive Web Locks, viewport-clamped coaching and
+binary attributes repaired those failures. Technical passing evidence never
+established learner mastery or universal human acceptance.

@@ -1,0 +1,31 @@
+certzDesk public recovery and retirement audit
+
+Status: In progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/39
+Milestone: Preserve approved public continuity and prove independent reconstruction
+Dependencies: Existing released public source, provenance and current GitHub identity
+Purpose: Let a fresh full clone continue the public project while identifying every private-original deletion blocker.
+
+Tasks:
+- Inventory tracked, untracked, ignored, nested, Git-only and external required state.
+- Author a compact public-safe four-file context edition and resume guide.
+- Consolidate those documents in one small archive and expose contributor startup.
+- Publish only reviewed explicit paths without private root/history or held assets.
+- Reconstruct the project from a separate remote-only clone and isolated dependencies.
+- Record remaining non-public recovery boundaries rather than promise lossless deletion.
+
+Acceptance criteria:
+- Public handoff preserves current requirements, decisions, failures, open work and build/continuation commands.
+- Single context archive contains exactly the five public documents, without credentials or raw private history.
+- Fresh clone discovers the handoff and passes documented bounded reconstruction checks.
+- Source/art/history privacy and permission holds remain intact.
+- Whole-checkout readiness is blocked if any required original lacks an authorized independent recovery route.
+
+Completion evidence:
+- Initial metadata inventory completes without errors or link boundaries.
+- Public recovery edition and remote-only restore are being prepared; publication is not yet complete.
+- No private protected remote backup has been designated for held originals/private history.
+
+Completion log:
+- 2026-12-18: Owner requests public-safe preservation and a single compact context backup before planned local deletion; no questions and no automatic deletion.
+- 2026-12-18: Remote main437a0019 verified;49held source-art originals remain unpublished under their existing permission boundaries.
