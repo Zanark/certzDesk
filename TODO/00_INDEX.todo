@@ -45,7 +45,7 @@ Tasks:
 - 37_SINGLE_VIEW_BADGE_CASES.todo: completed default single-tray provider views with optional original pagination and independent achievement filtering.
 - 38_PROVIDER_METAL_BADGE_BACKS.todo: completed distinct provider-tinted metallic reverses across showcase, reader and compact library models.
 - 39_MERGED_LIBRARY_FREE_HELP.todo: completed FREE-banner removal and explanation consolidation in the remaining library information panel.
-- 40_REPOSITORY_RECOVERY.todo: public-safe context backup, independent clone reconstruction and explicit private-original deletion blockers.
+- 40_REPOSITORY_RECOVERY.todo: completed public-safe context recovery and independently restored full ordinary-file private backup outside the checkout; keep that separate local archive.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

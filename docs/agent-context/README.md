@@ -24,9 +24,14 @@ historical artwork required by tests.
 Private originals are **not** preserved by this edition: unpublished artwork
 held for rights review, raw research/evidence, private checkpoint/fixture history,
 private context/social history and host-native chat state remain separate.
-There is no owner-approved protected remote backup for these originals in this
-handoff. Therefore this is **public-project recovery, not whole-checkout
-preservation or permission to delete the checkout**.
+After the owner reaffirmed actual folder deletion, a separate access-restricted
+local snapshot outside the checkout and native session folder was independently
+restored and every ordinary file reread by SHA-256. It preserves those local
+originals without public redistribution. **Keep that separate private backup:
+GitHub alone does not contain it.** Its private README/verification receipt
+documents full-file restoration. Same-drive backup protects against folder
+deletion, not loss of the computer/drive; it is not an off-device backup or a
+Windows ACL/alternate-data-stream restoration. No deletion is performed here.
 
 Browser achievements are stored in the user's browser profile, not Git.
 A clone does not restore that profile. Use the existing collection export/import

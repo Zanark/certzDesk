@@ -101,7 +101,11 @@ The corrected scenario is independently fetched and passed at sourcef57a6ea,
 not copied from the old working checkout into the restore.
 The original failed run is retained, not relabelled as a full green run.
 
-Workstream40/issue39 records the public recovery and still-open private-original
-boundary. Even successful public reconstruction does not preserve unpublished
-originals or resume the native old chat. No loss is accepted and no directory
-deletion is authorized or performed by these instructions.
+Workstream40/issue39 records public recovery and the separately verified local
+ordinary-file backup. The latter is outside the checkout/native session folder,
+not on GitHub: keep it to recover held originals and private context/Git history.
+Use its included standard-library Python restore helper and private verification
+receipt. The public clone alone does not contain those files. That same-drive
+backup protects folder deletion, not computer/drive failure; external native
+chat/browser state and Windows ACL/ADS restoration are not claimed.
+No loss is accepted and no directory deletion is performed by these instructions.

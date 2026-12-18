@@ -47,6 +47,17 @@ result is narrower than permission to remove every local byte:49 held artwork
 originals and raw private history/context still lack approved independent
 preservation. No deletion or accepted loss is inferred.
 
+The owner then reaffirmed that the actual folder would be deleted. Rather than
+expose held or private material publicly, a separate local snapshot outside both
+the checkout and native chat storage captured every ordinary file, including
+hidden/ignored contents and private Git-only state. Repeated content is stored
+once. The19531-file snapshot was independently restored, and every resulting
+file reread by SHA-256. That resolves the missing-original recovery route for
+folder contents, not machine loss or native-session identity. The private
+archive must be kept separately; the public clone deliberately does not contain
+it. Final handoff writes are reconciled into the same versioned local archive.
+No source folder is deleted and no held artwork is publicly redistributed.
+
 ## December 17 - Less foreground text, more deliberate controls
 
 The owner first moved the FREE strip to FREE, then explicitly rejected the

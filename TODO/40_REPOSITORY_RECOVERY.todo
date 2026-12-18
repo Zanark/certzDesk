@@ -1,6 +1,6 @@
 certzDesk public recovery and retirement audit
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/39
 Milestone: Preserve approved public continuity and prove independent reconstruction
 Dependencies: Existing released public source, provenance and current GitHub identity
@@ -25,11 +25,12 @@ Completion evidence:
 - Initial metadata inventory completes without errors or link boundaries.
 - Five reviewed continuity documents and one compact ZIP are published; root AGENTS discovers RESUME.
 - Initial public handoff077ce92 passes exact Pages50325335395; the first cold drill exposes reconstruction fixes still being qualified.
-- No private protected remote backup has been designated for held originals/private history.
+- No private material was uploaded. After the owner reaffirmed imminent folder deletion, a separate local private backup outside the checkout preserves the originals.
 - Corrected short-path full HTTPS clone independently matches all1183 public source blobs and every canonical ZIP member.
 - Cold102-case run:101 pass, one legacy UI scenario fails on obsolete help selectors/covered click targets. Its corrected full scenario passes without forced actions or weakened assertions.
 - Cold pinned generators and committed911-file build pass; actual HTTP library193/FREE46/cases/AZ900-roadmap and source-backed continuation rehearsal pass. Owned smoke server stopped.
-- Whole-checkout readiness remains BLOCKED:49 held originals, raw private context/history and unreviewed private/fixture state lack an approved independent backup route. Do not delete the checkout.
+- Full local ordinary-file snapshot:19531 files/691142031 logical bytes, including49 held originals, raw owned context, hidden/ignored files, private Git objects/refs/reflogs and nested fixtures. Every restored file is independently reread and SHA-256 verified; zero capture-time late writes.
+- Deduplicated private archive is outside both checkout and native session storage, protected by a current-account/SYSTEM ACL. Keep it: GitHub alone intentionally excludes these originals. This protects folder deletion, not loss of the machine/drive; Windows ACLs/ADS and external native/browser state are outside the file-content claim.
 
 Completion log:
 - 2026-12-18: Owner requests public-safe preservation and a single compact context backup before planned local deletion; no questions and no automatic deletion.
@@ -38,3 +39,4 @@ Completion log:
 - 2026-12-18: Archive verification catches CRLF working bytes versus canonical LF Git blobs; rebuild canonical members, retaining the failed evidence rather than weakening equality.
 - 2026-12-18: Complete cold suite exposes stale legacy disclosure assumptions after the merged-help feature. Use the measured outside gutter, actual help-panel and visible in-help tutorial button; corrected scenario covers six size/theme profiles, no-JS/unsupported-popover fallbacks and both phone tutorials.
 - 2026-12-18: Independently reconstruct public source and rehearse continuation. Keep this encompassing preservation task Open/In Progress because successful public recovery cannot restore omitted originals.
+- 2026-12-18: Owner reaffirms actual folder deletion. Independently restore and reread the entire local private snapshot outside the checkout, without uploading held/private content or activating old hooks/sessions. The earlier missing-original route is now resolved for ordinary folder files; reconcile final handoff writes into the same local archive. No loss is accepted and no source folder is deleted.

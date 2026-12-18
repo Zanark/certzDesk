@@ -17,6 +17,12 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2026-12-18: Owner reaffirms deleting the actual folder. Resolve the private-
+  original hold through a separate access-restricted local backup, not public
+  exposure:19531 ordinary files independently restored and reread by SHA-256.
+  Preserve hidden/ignored content and private Git-only state too. Public clone
+  and private backup are distinct recovery routes; same-drive protection is
+  against folder deletion, not machine loss. No deletion performed.
 - 2026-12-18: Independent remote-only clone verifies1183 public blobs and
   canonical five-member backup. Cold generators,911-file build,193/46 HTTP
   smoke and continuation pass. Full102-case run yields101passes and one

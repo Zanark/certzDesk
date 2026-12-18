@@ -48,9 +48,14 @@ corrected entire scenario subsequently passes six size/theme profiles,
 both fallbacks and phone tours. This is not a claim that the initial full run
 was green. Application behavior is unchanged by the harness correction.
 
-Whole-checkout preservation is still BLOCKED.49 held originals, raw private
-context/history and unreviewed private fixtures do not have an authorized
-independent recovery route. No loss has been accepted or deletion performed.
+The owner's later reaffirmation of actual folder deletion led to a separate
+access-restricted local backup outside the checkout and native session folder.
+Its full19531-file snapshot was independently restored and reread by SHA-256,
+including49 held originals, raw owned context and private Git/fixture files.
+Workstream40 is complete for public recovery plus ordinary-file folder backup.
+**Keep that separate private archive; it is not on GitHub.** This does not claim
+off-device protection, Windows ACL/ADS recovery or native chat/browser recovery.
+No loss has been accepted or deletion performed.
 
 Unrelated workstreams09 and24 remain incomplete: issuer-art identity/permission
 gaps and broader credential coverage. Retained listing reconciliation found
