@@ -50,12 +50,25 @@ was green. Application behavior is unchanged by the harness correction.
 
 The owner's later reaffirmation of actual folder deletion led to a separate
 access-restricted local backup outside the checkout and native session folder.
-Its full19531-file snapshot was independently restored and reread by SHA-256,
+Its final19566-file snapshot was independently restored and reread by SHA-256,
 including49 held originals, raw owned context and private Git/fixture files.
 Workstream40 is complete for public recovery plus ordinary-file folder backup.
 **Keep that separate private archive; it is not on GitHub.** This does not claim
 off-device protection, Windows ACL/ADS recovery or native chat/browser recovery.
 No loss has been accepted or deletion performed.
+
+The owner subsequently included the independent restore clone and original
+recovery directory in the planned deletion set. The complete private recovery
+package is now copied into the explicitly designated durable project home,
+outside all three deletion paths; every copied payload matches its SHA-256.
+The final archive preserves691,295,631logical bytes in283,802,091archive bytes.
+A fresh no-follow inventory after the expanded deletion request finds no
+changed files or directory membership since the independently restored snapshot.
+A separate full-history public checkout also exists in that durable home.
+Reproducible verification-restore directories need not be duplicated.
+The private package remains local, not on GitHub; keep the designated home.
+Receipt paths describing the old locations are historical evidence, not
+instructions to depend on a directory the owner intends to delete.
 
 Unrelated workstreams09 and24 remain incomplete: issuer-art identity/permission
 gaps and broader credential coverage. Retained listing reconciliation found

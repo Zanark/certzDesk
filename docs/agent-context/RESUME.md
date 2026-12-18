@@ -109,3 +109,14 @@ receipt. The public clone alone does not contain those files. That same-drive
 backup protects folder deletion, not computer/drive failure; external native
 chat/browser state and Windows ACL/ADS restoration are not claimed.
 No loss is accepted and no directory deletion is performed by these instructions.
+
+The final private manifest preserves19,566ordinary files/691,295,631logical
+bytes. When the owner also designated the independent clone and original
+backup directory for deletion, the complete recovery package was copied and
+hash-verified in the separately designated durable project home, outside all
+three paths. A fresh source inventory found no changes since the proven
+snapshot, and a full-history public checkout was recreated in that home.
+Use that package's current-location receipt and README, not historical
+absolute paths embedded in older proof. Its canonical context overlay contains
+only late owned updates; full private restoration requires the archived
+foundation as well. This public GitHub edition deliberately remains narrower.

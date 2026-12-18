@@ -93,6 +93,13 @@ the older independent clearances.
 
 ## Publication and tracking
 
+Backup placement must exclude the union of every path the owner plans to
+delete, including an earlier backup or restore directory. A verified old
+location is not a permanent recovery route. Copy required payloads, verify
+their hashes, retain historical receipts unchanged and provide an explicit
+current-location receipt. Rebuildable restore copies are not unique originals.
+Do not equate private local retention with uploading everything to GitHub.
+
 Numbered finite TODOs retain all eight sections and one issue/Project item,
 with exact backlinks and verified state/body hashes. Index/ledger are not
 feature issues. Do not overwrite conflicting remote human edits.

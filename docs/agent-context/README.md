@@ -33,6 +33,16 @@ documents full-file restoration. Same-drive backup protects against folder
 deletion, not loss of the computer/drive; it is not an off-device backup or a
 Windows ACL/alternate-data-stream restoration. No deletion is performed here.
 
+The final private snapshot preserves19,566ordinary files, and its complete
+recovery package was later hash-verified in the owner's designated durable
+project home, outside the original checkout, independent restore clone and
+original backup directory, all three of which the owner plans to delete.
+That retained package includes the private archive, restore helper, canonical
+context overlay and receipts. Recreated verification copies are disposable
+only because the archived payload has already been independently restored.
+Private retention and public GitHub publication are different destinations:
+this repository still does not contain private originals or private Git history.
+
 Browser achievements are stored in the user's browser profile, not Git.
 A clone does not restore that profile. Use the existing collection export/import
 UI to carry an actual record; never infer or manufacture achievements.

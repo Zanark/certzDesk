@@ -4,6 +4,28 @@ Newest first. This is a public-safe synthesis, not the complete private journal.
 For detailed already-public implementation history, read `site/docs/JOURNAL.md`
 and `site/docs/REVIEW.md`; numbered TODOs retain bounded delivery evidence.
 
+## December 18, 2026 - The backup must outlive the entire deletion set
+
+The owner later names three deletion targets: the original checkout, the
+independent public restore clone and the original private recovery directory.
+A backup in that last directory would no longer protect the project.
+The complete recovery package is therefore copied into the previously
+designated durable project home, outside all three paths. Every payload is
+reread by SHA-256, including the283,802,091-byte private archive. The duplicate
+verification-restore trees are reproducible from that independently tested
+archive, rather than irreplaceable originals that need another full copy.
+
+The final private manifest covers19,566ordinary files/691,295,631logical bytes.
+A fresh no-follow inventory after the expanded deletion request finds no
+new or changed source files or directories. A full-history public checkout
+also now exists outside the deletion set, alongside the retained private
+context. Current-location guidance supersedes historical absolute paths
+without changing the original verification receipts.
+
+The public handoff is updated and published; the private package stays local.
+This does not turn held artwork or raw private Git/context history into
+publicly redistributable material. No source directory is deleted by the agent.
+
 ## December 18, 2026 - Preserve the ability to continue
 
 The owner plans to remove the local checkout and requests everything important
