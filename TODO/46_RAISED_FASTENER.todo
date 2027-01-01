@@ -43,6 +43,13 @@ Completion evidence:
   390px and from 25.5 to 41.0 at 1280px against 92f973a. The matching flat
   version measured 42.7 and 34.3. The first paint and load measurements
   varied; the narrow first paint was 52 ms later than 92f973a.
+- A slower live visit to d56760d led to a second 18-visit comparison.
+  Holding new models until scrolling stopped improved the first-scroll
+  medians over d56760d and the flat baseline in both layouts. Load times
+  fell between those baselines. Some cold desktop frames were still slow
+  when previews resumed. See the separate comparison in site/docs/REVIEW.md.
+- The browser checks exercise immediate activation during the waiting
+  period, automatic resumption, offscreen release and preserved records.
 
 Completion log:
 - 2027-01-01: The owner reports that the raised SVG still looks printed and requests actual three-dimensional hardware.
@@ -53,3 +60,5 @@ Completion log:
 - 2027-01-02: Pages 53186798920 published 92f973a. A slower first live
   scroll led to a fresh-process comparison and preview-only back-face
   culling. Confirmed the rear previews and the solid Side view separately.
+- 2027-01-02: Pages 53195540907 published d56760d. Added one shared 150 ms
+  scroll-settle timer for entering library cards only, not a timer per badge.

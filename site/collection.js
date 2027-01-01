@@ -920,8 +920,8 @@
       excess = 0;
       spin.getAnimations().forEach(animation => animation.updatePlaybackRate(1));
     }
-    function sync() {
-      if (showModel) showModel(control.visible && !doc.hidden);
+    function sync(immediate = false) {
+      if (showModel) showModel(control.visible && !doc.hidden, immediate);
       const active = enabled();
       button.disabled = !active;
       if (spin.isConnected) {
@@ -939,7 +939,9 @@
       frame = root.requestAnimationFrame(advance);
     }
     button.addEventListener("click", () => {
-      if (!enabled() || !spin.getAnimations().length) return;
+      if (!enabled()) return;
+      if (!spin.isConnected && showModel) sync(true);
+      if (!spin.getAnimations().length) return;
       excess += 3;
       spin.getAnimations().forEach(animation => animation.updatePlaybackRate(1 + excess));
       if (!frame) {
@@ -955,13 +957,32 @@
   }
   function initLibraryBadges() {
     if (!spinVisibility) return;
-    all(".credential-card .sticker-stage").forEach(stage => {
+    const stages = all(".credential-card .sticker-stage");
+    if (!stages.length) return;
+    const waiting = new Set();
+    let settle = 0;
+    function resumePreviews() {
+      settle = 0;
+      for (const button of waiting) spinControls.get(button).sync();
+      waiting.clear();
+    }
+    // Keep the original image while passing through a row. A click never waits.
+    root.addEventListener("scroll", () => {
+      root.clearTimeout(settle);
+      settle = root.setTimeout(resumePreviews, 150);
+    }, {passive: true});
+    stages.forEach(stage => {
       const art = stage.querySelector("img");
       if (!art || stage.tagName !== "A") return;
       const card = stage.closest(".credential-card");
       const spin = doc.createElement("span");
       spin.className = "badge-spin library-badge-spin";
-      function showModel(visible) {
+      function showModel(visible, immediate) {
+        if (visible && !spin.isConnected && settle && !immediate) {
+          waiting.add(button);
+          return;
+        }
+        if (!visible || immediate) waiting.delete(button);
         if (visible === spin.isConnected) return;
         if (visible) {
           renderMetalBadge(spin, art, card.dataset.code, card.dataset.provider, card.dataset.studyMetal);

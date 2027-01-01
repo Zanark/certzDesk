@@ -74,6 +74,31 @@ first paint was 52 ms later than the raised version, even though median
 load was effectively unchanged. Individual frames still varied. A near-60
 idle result is not a first-scroll or physical-device guarantee.
 
+### Moving past a row without constructing its models
+
+One of six fresh-process visits to the deployed `d56760d` Home page fell
+to 4.9 callbacks/s during the first desktop scroll. No inspection mesh
+was mounted. This is a real slow sample; the single observation does not
+identify its cause. Removing all 3D library previews from a diagnostic
+copy improved scrolling but would have removed a feature.
+
+Instead, keep the original lazy image on a newly visible card until the
+page has been still for 150 ms. A single timer serves the library. Cards
+that leave the viewport are removed from the waiting set, existing visible
+models keep their phase, and an activation bypasses the wait. Readers and
+case inspection do not use this queue.
+
+Another 18 local fresh-process visits compared that approach with the
+same two earlier commits, in rotating order. Median first-scroll rates
+were 45.6 (desktop) and 25.0 (phone width), against 37.7 and 20.5 for
+`d56760d` and 31.1 and 24.7 for the flat version. Median load was 2.02 s
+and 1.09 s, compared with 1.97 s and 1.02 s for `d56760d` and 2.10 s
+and 1.21 s for the flat version. Compare within this run, not across runs.
+The new script does not wait to load the images or the page. Deferral
+does move work to the pause: in two desktop samples there was a roughly
+284 ms gap after scrolling. Staggering the mounts in a separate trial did
+not eliminate it. These tests do not establish hitch-free rendering.
+
 ## December 17 consolidated library information
 
 The owner explicitly supersedes the earlier FREE-strip placement: remove

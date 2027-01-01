@@ -17,6 +17,10 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2027-01-02: Preview culling d56760d shipped in Pages 53195540907.
+  The public assets matched, but a fresh desktop scroll still stalled.
+  Workstream 46 now avoids building previews for rows that pass out of
+  view during a scroll. Selecting a badge bypasses the short wait.
 - 2027-01-02: Pages 53186798920 published b4fe2f4 and 92f973a. The 161
   checked public files matched, including all 140 study badges. First-scroll
   testing in newly launched browsers then exposed work behind front-facing

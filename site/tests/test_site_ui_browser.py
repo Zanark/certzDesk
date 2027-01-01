@@ -358,6 +358,23 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         page.wait_for_function("n=>!n.isConnected && !n.childNodes.length", arg=previous_model)
         testcase.assertEqual(previous_model.evaluate("n=>n.getAnimations().length"), 0)
         testcase.assertEqual(first_button.locator("img.credential-sticker").count(), 1)
+        # Activate in the same turn that the viewport observer enables a newly visible button.
+        passing = page.locator("[data-card] [data-spin-badge]").nth(20)
+        passing.evaluate("""button=>{
+          const observer=new MutationObserver(()=>{
+            if (button.disabled) return;
+            observer.disconnect();
+            const still=button.querySelector('img.credential-sticker') && !button.querySelector('.library-badge-spin');
+            button.click();
+            button.dataset.activation=still && button.querySelector('.library-badge-spin') ? 'immediate' : 'failed';
+          });
+          observer.observe(button,{attributes:true,attributeFilter:['disabled']});
+          button.scrollIntoView({block:'center'});
+        }""")
+        page.wait_for_function("button=>!!button.dataset.activation", arg=passing.element_handle())
+        testcase.assertEqual(passing.get_attribute("data-activation"), "immediate")
+        page.wait_for_function("n=>n.getAnimations()[0]?.playbackRate>1",
+                               arg=passing.locator(".library-badge-spin").element_handle())
         first_button.scroll_into_view_if_needed()
         page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
         testcase.assertEqual(first_spin.evaluate("n=>n.getAnimations()[0].playbackRate"), 1)

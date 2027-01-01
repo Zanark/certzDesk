@@ -19,6 +19,12 @@ browser not to draw the backs of the preview pieces did. The needle and
 hook still appear when the badge turns over, and the full model still
 stands clear of the metal in Side view.
 
+That was only part of the fix. One visit to the public desk still stalled
+on the first trip through the rows. Why build a rotating model for a badge
+that will be gone before it can turn? New cards now show the original image
+as they pass. When you stop, the ones still on screen start turning. A
+click or key press on a passing badge takes priority over that wait.
+
 ## 2027-01-02 - Turn the badge sideways
 
 The owner saw the new hook and still called it printed. Turning it sideways

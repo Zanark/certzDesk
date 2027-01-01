@@ -174,6 +174,10 @@ still opens its provider case. Front, Back and Side work with reduced motion.
 Static study trays show their faces without needing an achievement.
 
 Library relief is instantiated only while its button intersects the viewport.
+During a scroll, newly visible cards keep their original image. After 150 ms
+without another scroll event, only those still in view mount their previews.
+Activating a waiting badge by click, Enter or Space mounts it immediately.
+This delay does not apply to the initial page, readers or case inspection.
 Leaving the viewport, filtering a card out or hiding the tab releases those
 planes and restores the original lazy image; returning rebuilds a normal-speed
 model. One shared observer controls this lifecycle. Browsers without that
