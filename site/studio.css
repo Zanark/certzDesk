@@ -76,7 +76,7 @@ a, button, summary { text-underline-offset: .22em; }
 .brand { font-size: 1.25rem; letter-spacing: -.05em; }
 .brand-mark { border-radius: 4px 10px 4px 4px; background: #1768da; color: white; }
 .site-header>nav { gap: .25rem; margin-right: .55rem; }
-.site-header nav a { border-radius: 5px; padding: .55rem .8rem; font-size: .8rem; }
+.site-header nav a { border-radius: 5px; padding: .55rem .7rem; font-size: .8rem; }
 .site-header nav a[aria-current] {
   color: var(--ink); background: var(--glass-clear);
   box-shadow: inset 0 1px var(--rim), 0 2px var(--accent);
@@ -132,6 +132,8 @@ a, button, summary { text-underline-offset: .22em; }
 .library-help { margin-left: auto; }
 .library-help>summary { width: 44px; justify-content: center; border: 1px solid var(--line); border-radius: 50%; }
 .library-help .quiet-button { display: block; margin-top: .75rem; }
+.shelf-links { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin: 0; font-size: .84rem; }
+.shelf-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .filters { border-radius: 6px 15px 6px 6px; padding: .75rem; gap: .6rem; margin-top: 1rem; align-items: end; }
 .filters .search-label { position: relative; min-width: 0; flex: 1 1 400px; }
 .credential-guide { color: var(--muted); font-size: .85rem; max-width: 85ch; line-height: 1.65; }
@@ -362,8 +364,8 @@ footer>details>summary { min-height: 36px; display: flex; align-items: center; }
   .card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .site-header { flex-wrap: wrap; padding: .6rem .8rem; }
   .site-header>.brand { margin-right: auto; }
-  .site-header>nav { order: 3; flex: 1 1 100%; margin-left: 0; justify-content: space-between; margin-right: 0; }
-  .site-header nav a { font-size: .75rem; padding: .5rem .65rem; }
+  .site-header>nav { order: 3; flex: 1 1 100%; margin-inline: 0; justify-content: space-between; }
+  .site-header nav a { font-size: .75rem; padding: .5rem .65rem; min-height: 44px; display: grid; place-items: center; text-align: center; }
   .studio-hero { padding-top: 2.2rem; }
   .filter-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .reader { display: block; }
@@ -374,6 +376,8 @@ footer>details>summary { min-height: 36px; display: flex; align-items: center; }
   .reader-award { margin: 0; flex: 1 1 100%; }
 }
 @media (max-width: 500px) {
+  .site-header>nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .site-header nav a { line-height: 1.18; padding-inline: .25rem; }
   .studio-main { padding: 0 4%; }
   .studio-hero { padding: 1.7rem 0 1.3rem; }
   .studio-hero h1 { font-size: 2.3rem; }

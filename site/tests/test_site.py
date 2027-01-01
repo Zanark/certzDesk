@@ -187,6 +187,11 @@ class WebsiteTests(unittest.TestCase):
                 "verified_date": "2026-12-12",
             }],
         }))
+        cls.write(site.course_badges.DATA_PATH, json.dumps({
+            "schema_version": 1,
+            "providers": {"Example": ["example", "shield", "folio", "#c5e0ff", "#435c89", "#212a44", "Example folio"]},
+            "badges": {"fde-fixture": ["FIXTURE", "M6 13h36v23H6z M12 30l7-9 7 5 10-9"]},
+        }))
         cls.write("README.md", """# Library
 
 ## Read next
@@ -239,12 +244,17 @@ class WebsiteTests(unittest.TestCase):
         self.assertEqual(self.report["reviewed_entries"], 6)
         self.assertEqual(self.report["free_entries"], 1)
         self.assertEqual(self.report["partial_entries"], 3)
-        main, free = Links(), Links()
+        main, certifications, free = Links(), Links(), Links()
         main.feed(self.text())
+        certifications.feed(self.text("certifications.html"))
         free.feed(self.text("free.html"))
         self.assertEqual(len(main.cards), 6)
-        self.assertEqual(len(free.cards), 1)
-        self.assertEqual(free.cards[0]["data-cost"], "always_free")
+        self.assertIn("data-course-library-card", self.text())
+        self.assertEqual(len(certifications.cards), 5)
+        self.assertTrue(all(card["data-kind"] == "professional_certification" for card in certifications.cards))
+        self.assertFalse(free.cards)  # The fixture's only standing-free entry is a digital badge.
+        self.assertIn("No standing-free professional certifications are listed.", self.text("free.html"))
+        self.assertIn('href="index.html?cost=always_free#badge-library"', self.text("free.html"))
         self.assertIn("Excluded research · outside reviewed catalogue (3)", self.text())
         self.assertIn("Excluded research · outside reviewed catalogue.", self.text("read/Example/partial-one/README.html"))
         candidate_reason = "Unverified award candidate; issuance evidence not cleared."
@@ -603,8 +613,10 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         flow_data = fixture / Path(site.flows.DATA_PATH)
         flow_data.parent.mkdir(exist_ok=True)
         flow_data.write_bytes((ROOT / Path(site.flows.DATA_PATH)).read_bytes())
-        fde_data = fixture / Path(site.fde.DATA_PATH)
-        fde_data.write_bytes((ROOT / Path(site.fde.DATA_PATH)).read_bytes())
+        for path in (site.fde.DATA_PATH, site.course_badges.DATA_PATH, *site.course_badges.BRAND_ASSETS):
+            target = fixture / Path(path)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes((ROOT / Path(path)).read_bytes())
         command(fixture, "init", "-q")
         command(fixture, "config", "user.name", "Offline corpus fixture")
         command(fixture, "config", "user.email", "fixture@example.invalid")
@@ -614,6 +626,9 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         report = site.build(fixture, "HEAD")
         self.assertEqual(report["reviewed_entries"], len(entries))
         self.assertEqual(report["free_entries"], sum(e["free_status"] == "always_free" for e in entries))
+        self.assertEqual(report["free_certifications"], 6)
+        self.assertEqual(report["professional_certifications"], 116)
+        self.assertEqual(report["home_badges"], len(entries) + report["fde_resources"])
         self.assertEqual(report["partial_entries"], len(partial))
         self.assertTrue(all(not p.startswith(".agent-context/") for p in report["input_paths"]))
         output = fixture / "site" / "_site"

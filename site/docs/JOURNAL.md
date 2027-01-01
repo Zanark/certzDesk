@@ -5,6 +5,38 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-01 - One front door, two kinds of badge
+
+The research page had put its subject in the navigation. The owner wanted the
+thing a visitor was looking for: Courses. They also wanted the courses to feel
+part of the same collection, with a different enamel pin for each resource.
+Home became the shared shelf. The two certification tabs answer narrower
+questions: which entries are professional certifications, and which of those
+do not charge for assessment or issuance?
+
+That distinction changed the Free shelf. The old 46-entry total includes
+zero-fee knowledge certificates, digital badges and course certificates.
+Six of those entries are professional certifications. The other zero-fee
+entries are still in Home's filter, not quietly renamed as certifications.
+Likewise, an exam with free preparation still belongs on the paid side of the
+assessment decision.
+
+The course artwork takes its variety from the subject, not a random color
+shuffle: a join diagram for relational databases, branching lines for review,
+and a trace on the OpenTelemetry pin. Provider families share a cut and finish,
+while every resource gets its own drawing. freeCodeCamp's brand guidance ruled
+out stamping its glyph inside a new shape. Its official mark stays separate.
+The first six campfire pins shared a fairly uniform finish, and a tiny label
+near the rim was crowded. The owner asked for better art and less lettering.
+The new set gives each pin a different inlay and a larger drawing, with one
+short word set inside the lower face. The full title stays on the card.
+
+The same tray can hold either kind of artwork, but the Course cases never
+load an achievement collection or present an earn control. They let a visitor
+turn over a badge and follow it back to the course without changing a record.
+The eight-stage route and its recall checkpoints remain available after the
+catalogue changes names.
+
 ## 2027-01-01 - Courses are not another tray of earned badges
 
 The owner asks for deep research into online courses and certifications in India

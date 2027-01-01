@@ -10,16 +10,35 @@ import functools
 import http.server
 import threading
 import unittest
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location("fde", ROOT / "site" / "tools" / "fde_resources.py")
 fde = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(fde)
+spec = importlib.util.spec_from_file_location("course_badges", ROOT / "site" / "tools" / "course_badges.py")
+badges = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(badges)
+
+
+class QuietSiteHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *_args):
+        pass
+
+
+class PreviewServer(http.server.ThreadingHTTPServer):
+    request_queue_size = 64
+
+    def handle_error(self, request, client_address):
+        import sys
+        if not isinstance(sys.exception(), (ConnectionAbortedError, ConnectionResetError, BrokenPipeError)):
+            super().handle_error(request, client_address)
 
 
 class FdeTests(unittest.TestCase):
     def setUp(self):
         self.model = json.loads((ROOT / fde.DATA_PATH).read_text())
+        self.artwork = json.loads((ROOT / badges.DATA_PATH).read_text(encoding="utf-8"))
 
     def test_real_catalogue_and_route(self):
         records = fde.validate(self.model)
@@ -61,13 +80,50 @@ class FdeTests(unittest.TestCase):
     def test_escape_and_independent_costs(self):
         resource = copy.deepcopy(self.model["resources"][0])
         resource.update(title='<script>bad</script>', learning_cost="free", credential_cost="paid")
-        html = fde.card(resource)
+        designs = badges.prepare(self.artwork, fde.validate(self.model), "test")
+        html = fde.card(resource, designs[resource["id"]])
         self.assertNotIn("<script>", html)
         self.assertIn("&lt;script&gt;", html)
         self.assertIn("Free learning", html)
         self.assertIn("Paid certificate / exam", html)
         self.assertIn('data-fde-card', html)
         self.assertNotIn('data-card ', html)
+        self.assertNotIn('data-award-toggle', html)
+        self.assertIn('assets/course-badges/' + resource["id"] + ".svg", html)
+
+    def test_artwork_covers_every_resource_and_keeps_marks_outside_badges(self):
+        resources = fde.validate(self.model)
+        art = badges.prepare(self.artwork, resources, "test")
+        outputs = badges.assets(resources, art)
+        images = [content for path, content in outputs.items() if path.endswith(".svg")]
+        self.assertEqual(len(images), len(resources))
+        self.assertEqual(len({badge.path for badge in art.values()}), len(resources))
+        self.assertEqual(len({b.provider for b in art.values()}), 38)
+        for item in resources:
+            data = outputs[badges.ASSET_DIR + item["id"] + ".svg"]
+            svg = ET.fromstring(data)
+            self.assertEqual(svg.attrib["viewBox"], "0 0 160 160")
+            self.assertNotIn(b"fcc-glyph", data)
+            self.assertNotIn(b"<script", data)
+            labels = [node.text for node in svg if node.tag.endswith("}text")]
+            if item["provider"] == "freeCodeCamp":
+                self.assertEqual(labels, [art[item["id"]].label])
+                self.assertRegex(labels[0], r"^[A-Z]{2,6}$")
+            else:
+                self.assertIn("STUDY", labels)
+        self.assertIn("fcc-glyph.svg", badges.provider_identity("freeCodeCamp"))
+        self.assertFalse(badges.provider_identity("Harvard University"))
+        for kind in ("missing", "duplicate", "injection"):
+            altered = copy.deepcopy(self.artwork)
+            first, second = list(altered["badges"])[:2]
+            if kind == "missing":
+                del altered["badges"][first]
+            elif kind == "duplicate":
+                altered["badges"][first][1] = altered["badges"][second][1]
+            else:
+                altered["badges"][first][1] = 'M0 0" onload="bad()'
+            with self.subTest(kind=kind), self.assertRaises(ValueError):
+                badges.prepare(altered, resources, "test")
 
     def test_node_combined_filters(self):
         module = json.dumps(str(ROOT / "site" / "fde.js"))
@@ -93,9 +149,9 @@ class FdeBrowserTests(unittest.TestCase):
         directory = Path(os.environ["FDE_SITE_ROOT"])
         model = json.loads((directory / "fde-resources.json").read_text())
         count = len(model["resources"])
-        server = http.server.ThreadingHTTPServer(
+        server = PreviewServer(
             ("127.0.0.1", 0),
-            functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(directory)),
+            functools.partial(QuietSiteHandler, directory=str(directory)),
         )
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
@@ -110,7 +166,7 @@ class FdeBrowserTests(unittest.TestCase):
                     errors = []
                     page = context.new_page()
                     page.on("pageerror", lambda error: errors.append(str(error)))
-                    page.goto(url + "/fde.html")
+                    page.goto(url + "/courses.html")
                     page.wait_for_selector("#fde-filters", state="visible")
                     self.assertEqual(count, page.locator("[data-fde-card]:visible").count())
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width + 1)
@@ -131,7 +187,7 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertTrue(page.locator("#fde-cs50-python").is_visible())
                     self.assertEqual(count, page.locator("[data-fde-card]:visible").count())
                     if os.environ.get("FDE_SCREENSHOT_DIR"):
-                        page.goto(url + "/fde.html")
+                        page.goto(url + "/courses.html")
                         page.screenshot(path=str(Path(os.environ["FDE_SCREENSHOT_DIR"]) / f"fde-{width}-{theme}.png"))
                     context.close()
             context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
@@ -142,5 +198,98 @@ class FdeBrowserTests(unittest.TestCase):
             self.assertEqual(count, page.locator('[data-fde-card] a[rel="noreferrer"]').count() // 2)
             page.locator("[data-fde-card] summary").first.click()
             self.assertTrue(page.locator("[data-fde-card] details").first.evaluate("(el) => el.open"))
+            context.close()
+            browser.close()
+
+    def test_browse_and_inspect_study_badges_without_touching_achievements(self):
+        from playwright.sync_api import sync_playwright
+        directory = Path(os.environ["FDE_SITE_ROOT"])
+        report = json.loads((directory / ".site-build.json").read_text(encoding="utf-8"))
+        handler = functools.partial(QuietSiteHandler, directory=str(directory))
+        server = PreviewServer(("127.0.0.1", 0), handler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        base = f"http://127.0.0.1:{server.server_port}/"
+        with sync_playwright() as p:
+            browser = p.chromium.launch(channel="msedge", headless=True)
+            for width, theme in [(320, "dark"), (1280, "light")]:
+                with self.subTest(width=width, theme=theme):
+                    context = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=theme,
+                                                  reduced_motion="reduce")
+                    page = context.new_page()
+                    errors = []
+                    page.on("pageerror", lambda error: errors.append(str(error)))
+                    page.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+                    page.goto(base)
+                    nav = page.get_by_role("navigation", name="Main navigation")
+                    self.assertEqual(nav.get_by_role("link").all_text_contents()[:4],
+                                     ["Home", "Certifications", "Free Certifications", "Courses"])
+                    self.assertEqual(report["home_badges"], page.locator(
+                        "[data-card]:visible, [data-course-library-card]:visible").count())
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+                    page.locator('[name="kind"]').select_option("course_resource")
+                    self.assertEqual(0, page.locator("[data-card]:visible").count())
+                    self.assertEqual(report["fde_resources"], page.locator("[data-course-library-card]:visible").count())
+                    self.assertEqual(0, page.locator("[data-course-library-card] [data-award-toggle]").count())
+                    nav.get_by_role("link", name="Certifications", exact=True).click()
+                    self.assertEqual(report["professional_certifications"], page.locator("[data-card]").count())
+                    self.assertEqual(0, page.locator('[data-card]:not([data-kind="professional_certification"])').count())
+                    nav.get_by_role("link", name="Free Certifications", exact=True).click()
+                    self.assertEqual(report["free_certifications"], page.locator("[data-card]").count())
+                    self.assertEqual(0, page.locator('[data-card]:not([data-cost="always_free"][data-kind="professional_certification"])').count())
+                    raw = '{"schema_version":2,"earned":["microsoft-azure-fundamentals"]}'
+                    page.evaluate("raw => localStorage.setItem('certzdesk.collection.v2', raw)", raw)
+                    nav.get_by_role("link", name="Courses", exact=True).click()
+                    self.assertEqual(0, page.locator("[data-award-toggle]").count())
+                    fcc = page.locator("#fde-fcc-web-design")
+                    fcc.scroll_into_view_if_needed()
+                    page.wait_for_function("img => img.complete && img.naturalWidth > 0",
+                                           arg=fcc.locator("img").element_handle(), timeout=12000)
+                    fcc.locator(".course-sticker").click()
+                    page.wait_for_url(base + "course-cases.html#course-case-fcc")
+                    self.assertEqual(0, page.locator("[data-award-toggle], [data-pin-id], [data-cabinet-earned]").count())
+                    self.assertEqual(report["course_provider_cases"], page.locator("[data-case-provider]").count())
+                    self.assertEqual(report["fde_resources"], page.locator("[data-course-pin]").count())
+                    self.assertEqual("freeCodeCamp", page.locator("[data-cabinet-provider]").input_value())
+                    self.assertTrue(page.locator("[data-cabinet-single-view]").is_checked())
+                    self.assertEqual(6, page.locator(".cabinet-pin").count())
+                    self.assertFalse(page.locator("[data-cabinet-next]").is_visible())
+                    page.locator("#course-case-fcc [data-study-showroom]").click()
+                    page.locator('[data-cabinet-pin="fde-fcc-web-design"]').click()
+                    page.locator("[data-cabinet-back]").click()
+                    self.assertEqual("fcc", page.locator("[data-cabinet-spin]").get_attribute("data-study-metal"))
+                    self.assertIn("not an award", page.locator(".cabinet-inspector-state").inner_text())
+                    self.assertEqual(raw, page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                    page.locator("[data-cabinet-return]").click()
+                    page.locator("[data-cabinet-inspector]").get_by_role("link", name="Course details").click()
+                    page.wait_for_url(base + "courses.html#fde-fcc-web-design")
+                    self.assertTrue(fcc.is_visible())
+                    self.assertFalse(errors, errors)
+                    context.close()
+            page = browser.new_page()
+            for name in sorted((directory / "assets" / "course-badges").glob("fde-fcc-*.svg")):
+                page.goto(base + "assets/course-badges/" + name.name)
+                self.assertTrue(page.evaluate("""() => {
+                    const text = document.querySelectorAll('svg text');
+                    const rim = document.querySelector('#enamel-face path');
+                    if (text.length !== 1 || !rim) return false;
+                    const {x, y, width, height} = text[0].getBBox();
+                    const inverse = rim.getCTM().inverse(), pad = 3;
+                    return [[x-pad,y-pad], [x+width+pad,y-pad],
+                            [x-pad,y+height+pad], [x+width+pad,y+height+pad]]
+                        .every(([a,b]) => rim.isPointInFill(new DOMPoint(a,b).matrixTransform(inverse)));
+                }"""), name.name)
+            page.close()
+            context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
+            page = context.new_page()
+            page.goto(base + "course-cases.html#course-case-fcc")
+            panel = page.locator('#course-case-fcc')
+            self.assertTrue(panel.is_visible())
+            self.assertEqual(6, panel.locator("[data-course-pin]:visible").count())
+            self.assertFalse(page.locator("[data-cabinet-showroom]").is_visible())
+            self.assertFalse(page.locator("[data-study-showroom]").first.is_visible())
+            self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
             context.close()
             browser.close()

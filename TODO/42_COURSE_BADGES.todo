@@ -1,0 +1,32 @@
+certzDesk course badges and library shelves
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/41
+Milestone: Browse study badges beside credentials, with separate certification shelves
+Dependencies: Reviewed FDE resource catalogue (41), committed-snapshot builder, existing 3D badge cabinet
+Purpose: Make it easy to browse everything on Home without mistaking a course badge or free learning for an earned professional certification.
+
+Tasks:
+- Rename the FDE entry point to Courses while keeping existing resource and revision links usable.
+- Show all released credential and course entries on Home; separate professional and standing-free professional certifications.
+- Design individual original study artwork and provider cases for every reviewed course resource.
+- Preserve course evidence, the eight-stage revision route and the existing credential and achievement registry.
+- Qualify the exact candidate for the existing GitHub Pages pipeline; verify hosted delivery separately.
+
+Acceptance criteria:
+- Home shows both libraries; Certifications contains professional certifications only; Free Certifications excludes course certificates, free lessons, unverified fees and conditional waivers.
+- Every one of the 81 resources has distinct topic artwork and a provider case, with original study art distinguished from provider identity or issued awards.
+- Course cases offer a default single tray, inspection, a provider link and a no-JavaScript fallback, without reading or changing achieved records.
+- Previously published course URLs, credential readers, pricing, record storage and legacy artwork are preserved.
+- Validate the mobile layout, actual navigation, filters and artwork; report hosted deployment separately from local qualifications.
+
+Completion evidence:
+- Home joins 193 released credential entries with 81 distinct study badges. Certifications lists 116 professional awards; Free Certifications lists 6 with standing-free assessment and issuance. The broader zero-fee list and all credential records remain unchanged.
+- Course cases cover all 38 provider groups. Study pins use separate IDs and read-only 3D and static views.
+- All 23 site tests and nine course tests pass, including actual Edge at 320, 390 and 1280 pixels, no-JavaScript course links and case navigation, and unchanged achievement storage.
+- Visually checked the complete 81-artwork set and the revised six freeCodeCamp faces. Browser geometry confirms that every freeCodeCamp face has one short label, entirely inside the enamel with a margin.
+- Managed catalogue, existing badge provenance, 199 roadmaps and a committed-snapshot build of 1,003 files pass. This is local qualification; hosted delivery and owner acceptance are separate.
+
+Completion log:
+- 2027-01-01: The owner requests a combined Home shelf, dedicated search/navigation for certifications and courses, individual course badges and provider cases, and authorizes deployment.
+- 2027-01-01: The owner requests a stronger freeCodeCamp design and minimal, contained text. The six redesigned pins keep the full title outside the image and use individual colors and topic drawings within one campfire family.

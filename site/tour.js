@@ -17,13 +17,13 @@
     const example = doc.body.dataset.tourExample;
     const steps = [
       { page: "index.html", selector: '[data-tour="welcome"]', title: "A desk, not a wall of text.",
-        copy: "Explore a credential, follow its visual roadmap, then record what you actually earn. Secondary explanations stay in expandable notes. Nothing here automatically enrols you or declares a credential earned." },
+        copy: "Home shows course and credential badges together. Certifications shows professional awards, while Courses has learning resources and study badges. Only record credentials you actually earn." },
       { page: "index.html", selector: 'input[name="q"]', try: 'input[name="q"]', title: "Find the exact credential.",
         copy: "Try AZ900, AZ-900 or AZ 900: punctuation should not get in your way. Search also understands provider names, topics and roles. Ctrl/Cmd K returns to this box." },
       { page: "index.html", selector: ".filter-disclosure", open: true, try: 'select[name="provider"]', title: "Make the shelf smaller.",
-        copy: "Use the visible Credential type selector to separate professional certifications from Applied Skills, badges and certificates. Combine it with provider, cost and status here. Every match stays visible; Reset restores the full shelf. Explore credential opens an overview; View recommended roadmap opens our suggested learning order." },
-      { page: "free.html", selector: ".library-help", title: "FREE gets its own shelf.",
-        copy: "These routes have standing-free assessment and issuance under their dated evidence. Free lessons with paid awards, conditional waivers and cloud-runtime charges are different. This library information button also explains what FREE includes. Read it or a card's conditions before choosing." },
+        copy: "Use Badge type to separate professional certifications, courses and other awards. Combine it with provider, cost and status. Reset restores the full shelf. Explore credential opens an overview; View recommended roadmap opens our suggested learning order." },
+      { page: "free.html", selector: ".library-help", title: "Free Certifications gets its own shelf.",
+        copy: "These professional certifications have standing-free assessment and issuance under their dated evidence. Free lessons, other awards and conditional waivers are not the same. Read this information button or a card's conditions before choosing." },
       { page: example, selector: ".flow-node", try: ".flow-node a", title: "Start at the top. Follow the arrows.",
         copy: "This is a real published roadmap, not a sample drawing. A linked step opens its actual lesson. The numbers are guide reading order, not exam prerequisites. Trace the route adds a short directional animation; the pause control stops decorative motion." },
       { page: example, selector: ".lesson>summary", try: ".lesson>summary", title: "One lesson at a time.",

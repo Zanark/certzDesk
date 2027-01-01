@@ -379,6 +379,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABuskxuA",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhXDZrE",
       "last_verified_body_sha256": "03d32fc464cfdb098272d3a589ef7a66c267e77ae43a51fd295c32fd6cddec25"
+    },
+    {
+      "id": "certz-42-course-badges",
+      "path": "TODO/42_COURSE_BADGES.todo",
+      "issue_number": 41,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/41",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABuu8Bvw",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXFUuk",
+      "last_verified_body_sha256": "6c7ae8cb3ad52bb02deaa8d8573cc47a4a698583ef791feb7390e1ee0ccfc773"
     }
   ],
   "last_verified_on": "2026-12-16"

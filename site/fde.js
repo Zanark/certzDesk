@@ -35,7 +35,7 @@
       form.reset();
       update();
     }
-  });
+  }, true);
   form.hidden = false;
   update();
 })(typeof window !== "undefined" ? window : globalThis);

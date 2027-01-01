@@ -2,6 +2,7 @@
 
 import html
 from html.parser import HTMLParser
+from itertools import zip_longest
 from pathlib import PurePosixPath
 import re
 import textwrap
@@ -187,29 +188,51 @@ aria-label="Explore credential: {esc(entry['name'])}">{badge(entry, artworks)}</
 {'' if partial else award_control(entry)}</div></article>"""
 
 
-def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=False):
-    selected = [e for e in entries if e["free_status"] == "always_free"] if free_only else entries
-    free_count = sum(e["free_status"] == "always_free" for e in entries)
-    providers = sorted({provider_key(e) for e in selected})
+def certification_shelves(entries):
+    professional = [entry for entry in entries if entry["credential_kind"] == "professional_certification"]
+    free = [entry for entry in professional if entry["free_status"] == "always_free"
+            and entry["status"] in {"active", "retiring"}]
+    return professional, free
+
+
+def library(entries, partial, catalogue, fx, artworks, provider_key, shelf, course_cards=()):
+    professional, free = certification_shelves(entries)
+    home = shelf == "home"
+    selected = {"home": entries, "certifications": professional, "free": free}[shelf]
+    providers = sorted({provider_key(e) for e in selected} | {item["provider"] for item, _ in course_cards})
+
     def options(values):
         return "".join(f'<option value="{esc(k)}">{esc(v)}</option>' for k, v in values)
+
     provider_options = options((p, p) for p in providers)
     kind_options = options((k, v) for k, v in KIND_LABELS.items()
                            if any(e["credential_kind"] == k for e in selected))
+    if course_cards:
+        kind_options += options((("course_resource", "Courses & study resources"),))
     professional_count = sum(e["credential_kind"] == "professional_certification" for e in selected)
-    cost_options = options((k, v) for k, v in catalogue.GROUPS.items()
+    cost_options = options((k, "No credential fee" if k == "always_free" else v) for k, v in catalogue.GROUPS.items()
                            if any(e["free_status"] == k for e in selected))
+    if course_cards:
+        cost_options += options(("course-" + k, v) for k, v in (
+            ("free", "Free course learning"), ("limited-free", "Limited free course access"),
+            ("paid", "Paid course learning"), ("unknown", "Course learning price unverified"))
+            if any(item["learning_cost"] == k for item, _ in course_cards))
     states = sorted({e["status"] for e in selected})
     status_options = options((s, s.replace("_", " ").title()) for s in states)
-    cards = "".join(card(e, catalogue, fx["units_per_eur"], artworks, provider_key)
-                    for e in sorted(selected, key=lambda e: (
-                        list(catalogue.GROUPS).index(e["free_status"]),
-                        provider_key(e), e["name"])))
+    selected = sorted(selected, key=lambda e: (
+        list(catalogue.GROUPS).index(e["free_status"]), provider_key(e), e["name"]))
+    cards = []
+    for is_free in (True, False):
+        credential_html = (card(e, catalogue, fx["units_per_eur"], artworks, provider_key)
+                           for e in selected if (e["free_status"] == "always_free") == is_free)
+        course_html = (rendered for item, rendered in course_cards if (item["learning_cost"] == "free") == is_free)
+        for credential, course in zip_longest(credential_html, course_html, fillvalue=""):
+            cards.extend((credential, course))
     chips = "".join(f'<button type="button" data-provider-shortcut="{esc(p)}">{esc(p)}</button>'
-                    for p in ("Azure", "AWS", "Google", "IBM SkillsBuild", "Cisco", "Oracle")
+                    for p in ("Azure", "AWS", "Google", "Oracle", "freeCodeCamp", "Harvard University")
                     if p in providers)
     excluded = ""
-    if partial and not free_only:
+    if partial and home:
         excluded = (
             '<details class="partial-section"><summary><span>Research shelf</span>'
             f'<span>{len(partial)} excluded guides · not reviewed awards +</span></summary>'
@@ -219,34 +242,49 @@ def library(entries, partial, catalogue, fx, artworks, provider_key, free_only=F
             '<div class="card-grid">' + "".join(
                 card(e, catalogue, fx["units_per_eur"], artworks, provider_key, True)
                 for e in partial) + '</div></details>')
-    hero_title = "Good skills. Zero award fees." if free_only else "Your credential desk."
-    hero_copy = "Standing-free assessment + issuance. Not trials or promised scholarships." if free_only else "Find a credential. Follow its path. Keep what you earn."
+    hero_title, hero_copy = {
+        "home": ("Your learning desk.", "Browse every credential and course badge. Pick a skill, then find a way to practise it."),
+        "certifications": ("Certifications", "Professional certifications only. Compare the assessment, check the fee and find a roadmap."),
+        "free": ("Free Certifications", "Professional certifications with no mandatory assessment or issuance fee. Free training for a paid exam is not included."),
+    }[shelf]
+    total = len(selected) + len(course_cards)
+    noun = "badges" if home else "certifications"
+    counts = (f'<span><strong>{total}</strong> badges</span>'
+              f'<a href="courses.html"><strong>{len(course_cards)}</strong> courses</a>' if home else
+              f'<span><strong>{len(professional)}</strong> certifications</span>' if shelf == "certifications" else "")
+    counts += f'<a href="free.html"><strong>{len(free)}</strong> free certifications</a>'
+    other_free = ('<p class="shelf-links"><a href="index.html?cost=always_free#badge-library">Other zero-fee credentials</a>'
+                  '<a href="courses.html">Find free-to-study courses</a></p>' if shelf == "free" else "")
+    empty = ("No standing-free professional certifications are listed." if not total else
+             "No matches. Try an exam code, a course topic, or reset the filters.")
     return f"""<main id="main" class="studio-main">
-<section class="hero studio-hero" data-tour="welcome"><div><span class="eyebrow">CLOUD / AI / ARCHITECTURE</span>
+<section class="hero studio-hero" data-tour="welcome"><div><span class="eyebrow">CERTZDESK / LIBRARY</span>
 <h1>{hero_title}</h1><p class="hero-copy">{hero_copy}</p>
 <a class="start-route" href="{reader('certz/ARCHITECT_PATH.md')}#the-route-in-one-picture">New here? Start from zero <span aria-hidden="true">↗</span></a>
-</div><div class="studio-stats"><span><strong>{len(entries)}</strong> reviewed entries</span><span><strong>{len({e['roadmap'] for e in entries})}</strong> guides</span><a href="free.html"><strong>{free_count}</strong> FREE</a></div></section>
-<section class="library" aria-label="{'Free credential library' if free_only else 'Credential library'}"><div class="section-heading">
+</div><div class="studio-stats">{counts}</div></section>
+<section id="badge-library" class="library" aria-label="{esc(hero_title)} badge library"><div class="section-heading">
+{other_free}
 <details class="context-help library-help"><summary aria-label="About this credential library" title="Library help">i</summary><div class="help-panel">
 <p class="free-definition"><strong>What FREE includes.</strong> FREE means no mandatory assessment or issuance fee under the dated standing programme. Runtime, optional subscriptions and future prices are separate. A collection tick is self-reported, not issuer verification.</p>
 <div class="credential-guide" id="credential-types"><p><strong>Not every credential is a professional certification.</strong>
 Professional certifications: {professional_count}. Other credential types: {len(selected) - professional_count}.
 Applied Skills assess a focused practical task; skill / digital badges, course certificates and exam-based knowledge certificates are separate award types, not equivalent professional certifications. Check each issuer's requirements.</p>
+<p>Course study badges identify resources. They do not appear in your earned records.</p>
 <p><strong>Explore credential</strong> opens its overview. <strong>View recommended roadmap</strong> opens this site's suggested learning order, not an issuer requirement or guarantee of readiness.</p></div>
 <button class="quiet-button" type="button" data-tour-open hidden>Show me around ↗</button></div></details></div>
-<form class="filters" hidden role="search" aria-label="Filter credentials"><label class="search-label"><span>Search credentials</span><input type="search" name="q" placeholder="AZ-900, cloud architect, AI…" autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
-<label class="credential-type-filter">Credential type<select name="kind" aria-describedby="credential-types"><option value="">All credential types</option>{kind_options}</select></label>
+<form class="filters" hidden data-library-filters role="search" aria-label="Filter {noun}"><label class="search-label"><span>Search {noun}</span><input type="search" name="q" placeholder="AZ-900, cloud architect, AI…" autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
+<label class="credential-type-filter">Badge type<select name="kind" aria-describedby="credential-types"><option value="">All badge types</option>{kind_options}</select></label>
 <details class="filter-disclosure"><summary>Filters <span aria-hidden="true">⌄</span></summary><div class="filter-fields">
 <label>Provider<select name="provider"><option value="">All providers</option>{provider_options}</select></label>
 <label>Cost<select name="cost"><option value="">All listed costs</option>{cost_options}</select></label>
 <label>Status<select name="status"><option value="">All statuses</option>{status_options}</select></label>
 <label>Order<select name="sort"><option value="">Free first</option><option value="name">Name A–Z</option><option value="provider">Provider</option></select></label></div></details><button type="reset">Reset</button>
 <div class="provider-shortcuts" aria-label="Quick provider filters"><button type="button" data-provider-shortcut="">All</button>{chips}</div></form>
-<div class="library-meta"><p class="results" role="status" aria-live="polite" aria-atomic="true">{len(selected)} credentials shown</p>
+<div class="library-meta"><p class="results" data-result-noun="{noun}" role="status" aria-live="polite" aria-atomic="true">{total} {noun} shown</p>
 <details class="context-help"><summary>Price & evidence notes</summary><div class="help-panel"><p>INR estimates reuse the catalogue's Decimal rules and <a href="{esc(fx['source_url'])}">{esc(fx['observed_on'])} ECB snapshot</a>. A subscription amount is not a programme total. Retired, beta and unverified labels are not booking advice.</p><a href="{reader('site/docs/PRICING.md')}">Full pricing method ↗</a></div></details></div>
 <noscript><p class="notice">All entries below are readable without JavaScript. Browser Find searches this page; the FREE link opens its dedicated shelf. Collection recording and the guided tour need JavaScript.</p></noscript>
-<p class="empty" hidden>No matches. Try an exam code, a broader search, or reset the filters.</p>
-<div class="card-grid">{cards}</div></section>{excluded}</main>"""
+<p class="empty"{' hidden' if total else ''}>{empty}</p>
+<div class="card-grid">{''.join(cards)}</div></section>{excluded}</main>"""
 
 
 def concept_diagrams(content, native_overview=False):

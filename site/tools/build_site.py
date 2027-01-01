@@ -38,6 +38,9 @@ ARTWORK_SPEC.loader.exec_module(artwork)
 FDE_SPEC = importlib.util.spec_from_file_location("fde_resources", ROOT / "site" / "tools" / "fde_resources.py")
 fde = importlib.util.module_from_spec(FDE_SPEC)
 FDE_SPEC.loader.exec_module(fde)
+COURSE_SPEC = importlib.util.spec_from_file_location("course_badges", ROOT / "site" / "tools" / "course_badges.py")
+course_badges = importlib.util.module_from_spec(COURSE_SPEC)
+COURSE_SPEC.loader.exec_module(course_badges)
 PUBLIC_DOCS = (
     "README.md", "certz/catalogue/README.md", "certz/ARCHITECT_PATH.md", "certz/Azure/00_START_HERE.md",
     "certz/Azure/REVISION_SYSTEM.md", "certz/FreeLearning/GAPS.md",
@@ -308,19 +311,23 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
     prefix = posixpath.relpath(".", posixpath.dirname(current) or ".")
     prefix = "" if prefix == "." else prefix + "/"
     nav = (
-        ("index.html", "Explore"), ("free.html", "FREE credentials"),
-        ("fde.html", "FDE resources"),
+        ("index.html", "Home"), ("certifications.html", "Certifications"),
+        ("free.html", "Free Certifications"), ("courses.html", "Courses"),
         (document_url("certz/ARCHITECT_PATH.md"), "Roadmaps"),
         ("collection.html", "Badge cases"),
     )
+    active = {"fde.html": "courses.html", "course-cases.html": "collection.html"}.get(current, current)
+    current_link = "location" if current == "course-cases.html" else "page"
     links = "".join(f'<a href="{prefix}{url}"'
-                    f'{" aria-current=page" if current == url else ""}>{label}</a>'
+                    f'{" aria-current=" + current_link if active == url else ""}>{label}</a>'
                     for url, label in nav)
-    fde_assets = (
-        f'<link rel="stylesheet" href="{prefix}assets/fde.css?v={commit[:12]}">'
-        f'<script src="{prefix}assets/fde.js?v={commit[:12]}" defer></script>'
-        if current == "fde.html" else ""
-    )
+    course_assets = ""
+    if current in {"index.html", "courses.html", "fde.html", "course-cases.html"}:
+        course_assets += (f'<link rel="stylesheet" href="{prefix}assets/fde.css?v={commit[:12]}">'
+                          f'<link rel="stylesheet" href="{prefix}{course_badges.STYLESHEET}?v={commit[:12]}">')
+    if current in {"courses.html", "fde.html"}:
+        course_assets += f'<script src="{prefix}assets/fde.js?v={commit[:12]}" defer></script>'
+    alias = '<link rel="canonical" href="courses.html">' if current == "fde.html" else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -333,11 +340,11 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <link rel="stylesheet" href="{prefix}assets/studio.css?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/collection.css?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/typography.css">
-{fde_assets}
-<script src="{prefix}assets/site.js" defer></script>
+{alias}{course_assets}
+<script src="{prefix}assets/site.js?v={commit[:12]}" defer></script>
 <script src="{prefix}assets/collection-data.js" defer></script>
 <script src="{prefix}assets/collection.js?v={commit[:12]}" defer></script>
-<script src="{prefix}assets/tour.js" defer></script></head>
+<script src="{prefix}assets/tour.js?v={commit[:12]}" defer></script></head>
 <body data-root="{prefix}" data-tour-example="{escape(tour_example)}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="{prefix}index.html" aria-label="certzDesk home" title="certzDesk - learn, earn, collect"><img class="brand-mark" src="{prefix}assets/brand.svg?v={commit[:12]}" alt="" width="42" height="42">certz<span>Desk</span></a>
@@ -362,13 +369,6 @@ Keep an exported collection backup; clearing browser data removes local records.
 Badge art identifies a route, not a credential issued by this site. Original study markers are labelled in each card's details.</p></details>
 <p>Committed snapshot <code>{commit[:12]}</code> · Evidence dates belong to the sources, not this build.</p></footer>
 </body></html>"""
-
-
-def library(entries, partial, catalogue, fx, commit, artworks, tour_example, free_only=False):
-    current = "free.html" if free_only else "index.html"
-    body = experience.library(entries, partial, catalogue, fx, artworks, cases.provider_key, free_only)
-    return shell("FREE issued credentials" if free_only else "Cloud & AI learning library",
-                 body, current, commit, tour_example)
 
 
 def load_artwork(snapshot, entries):
@@ -490,6 +490,10 @@ def build(root=ROOT, ref="HEAD"):
         flow_model = snapshot.json(flows.DATA_PATH)
         fde_model = snapshot.json(fde.DATA_PATH)
         fde_entries = fde.validate(fde_model)
+        if {item["id"] for item in fde_entries} & {e["id"] for e in entries + partial}:
+            raise ValueError("Course study badge IDs must not be credential IDs")
+        study_art = course_badges.prepare(snapshot.json(course_badges.DATA_PATH), fde_entries, snapshot.commit[:12])
+        certifications, free_certifications = experience.certification_shelves(entries)
         documents, frozen, downloads = publication_paths(snapshot, required, entries, partial)
         snapshot.preload(documents | frozen | downloads | {"site/" + n for n in SITE_ASSETS})
         routes = {p: document_url(p) for p in documents}
@@ -623,15 +627,29 @@ def build(root=ROOT, ref="HEAD"):
 <article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{credential_context}{warning}{content}
 <p class="source-note">Source: <code>{escape(path)}</code> at <code>{snapshot.commit[:12]}</code>. Links without a destination point outside this publication's explicit scope or to an unavailable anchor.</p></article></main>"""
             generated[routes[path]] = shell(title, body, routes[path], snapshot.commit, tour_example).encode()
-        for free_only in (False, True):
-            generated["free.html" if free_only else "index.html"] = library(
-                entries, partial, catalogue, fx, snapshot.commit, artworks, tour_example, free_only).encode()
+        course_cards = [(item, fde.library_card(item, study_art[item["id"]])) for item in fde_entries]
+        for path, title, shelf in (
+            ("index.html", "Learning desk", "home"),
+            ("certifications.html", "Certifications", "certifications"),
+            ("free.html", "Free Certifications", "free"),
+        ):
+            body = experience.library(entries, partial, catalogue, fx, artworks, cases.provider_key,
+                                      shelf, course_cards if shelf == "home" else ())
+            generated[path] = shell(title, body, path, snapshot.commit, tour_example).encode()
         generated["collection.html"] = shell(
             "Your badge cases", cases.render_collection(entries, artworks),
             "collection.html", snapshot.commit, tour_example).encode()
-        generated["fde.html"] = shell(
-            "Forward deployed engineer resources", fde.render(fde_model),
-            "fde.html", snapshot.commit, tour_example).encode()
+        generated["course-cases.html"] = shell(
+            "Course badge cases", cases.render_course_collection(
+                fde_entries, study_art, course_badges.FORMS, course_badges.provider_identity),
+            "course-cases.html", snapshot.commit, tour_example).encode()
+        course_body = fde.render(fde_model, fde_entries, study_art)
+        for path in ("courses.html", "fde.html"):
+            generated[path] = shell("Courses", course_body, path, snapshot.commit, tour_example).encode()
+        generated.update(course_badges.assets(fde_entries, study_art))
+        if any(item["provider"] == "freeCodeCamp" for item in fde_entries):
+            for path, target in course_badges.BRAND_ASSETS.items():
+                generated[target] = snapshot.read(path)
         generated["fde-resources.json"] = snapshot.read(fde.DATA_PATH)
         generated["assets/collection-data.js"] = (
             '"use strict";window.CertzCollectionCatalogue = Object.freeze('
@@ -681,6 +699,10 @@ def build(root=ROOT, ref="HEAD"):
             "reviewed_entries": len(entries),
             "reviewed_guides": len({e["roadmap"] for e in entries}),
             "free_entries": sum(e["free_status"] == "always_free" for e in entries),
+            "professional_certifications": len(certifications),
+            "free_certifications": len(free_certifications),
+            "home_badges": len(entries) + len(fde_entries),
+            "course_provider_cases": len({item["provider"] for item in fde_entries}),
             "fde_resources": len(fde_entries),
             "fde_free_learning": sum(e["learning_cost"] == "free" for e in fde_entries),
             "partial_entries": len(partial),

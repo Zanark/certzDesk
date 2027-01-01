@@ -1,17 +1,34 @@
 # certzDesk static website
 
-## Forward deployed engineering resources
+## Home, certifications and courses
 
-`fde.html` is a separate course/reference/certification discovery page, reached
-through the shared **FDE resources** navigation. Its maintained source is
-`site\data\fde-resources.json`; the public download is `fde-resources.json`.
+Home shows the released credential library alongside every course study badge.
+**Certifications** shows `professional_certification` entries only; **Free
+Certifications** (`free.html`) further requires standing-free assessment and
+issuance and an available programme. The broader zero-fee credential list
+remains reachable through Home's Cost filter.
+
+**Courses** (`courses.html`) shows all 81 reviewed FDE learning resources from
+`site\data\fde-resources.json`. This includes learning paths, provider libraries,
+references and exam-prep entries as labelled. `fde.html` still opens the same
+catalogue and existing section anchors; the public download stays
+`fde-resources.json`.
 `site\docs\FDE_RESEARCH.md` records research scope, official evidence, India
 access caveats, pricing distinctions, exclusions and update rules.
 
 The page prioritizes free learning, independently filters credential cost and
 provides eight practical stages with recall/revision. Provider catalogues count
-as single discovery entries. Course discovery does not admit new credentials
-to the badge registry, change the FREE count or save achievement records.
+as single discovery entries. Course art is an original study illustration, not
+an award issued by the provider. The read-only **Course cases** at
+`course-cases.html` share the 3D viewer with Credential cases, not the achievement
+registry. Each provider has an authored palette and case material. Single view
+shows all of that case's pins by default; static cases work without JavaScript.
+
+Add a reviewed resource's short badge name and unique artwork path to
+`site\data\course-artwork.json`. Validate it with the same snapshot as the
+resource catalogue. `site\tools\course_badges.py` emits local SVGs and the case
+palettes; `site\badges\README.md` explains art provenance and the provider mark
+boundary. Course records do not change the credential fee counts or saved awards.
 `site\tools\fde_resources.py` validates and renders the data; `site\fde.js`
 filters only local HTML. All records remain readable without JavaScript.
 

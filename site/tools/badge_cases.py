@@ -232,13 +232,50 @@ def render_collection(entries, artworks):
 <span class="case-count" data-case-count>0 / {len(slots)}</span><span class="case-latch" aria-hidden="true">Open / close</span></summary>
 <div class="case-interior"><details class="case-identity-source"><summary>About this case identity</summary><p>{identity_note}</p></details>
 <p class="case-completion" role="status"></p><ul class="case-cushion">{''.join(slots)}</ul></div></details>''')
-    options = "".join(f'<option value="{escape(n)}">{escape(n)}</option>' for n in groups)
-    return f'''<main id="main" class="collection-main">
-<header class="collection-intro">
-<h1 class="cabinet-sr">Your badge cases</h1>
-<p class="collection-total" data-collection-total>0 / {len(seen)} pins recorded</p>
-<details class="collection-help" data-collection-help><summary aria-label="Collection help" title="Collection help"><span aria-hidden="true">?</span></summary>
-<div class="collection-help-content">
+    return collection_page(cases, groups, len(seen))
+
+
+def render_course_collection(resources, art, forms, identity):
+    groups = defaultdict(list)
+    for item in resources:
+        groups[item["provider"]].append(item)
+    providers = sorted(groups, key=lambda name: (name != "freeCodeCamp", name.casefold()))
+    cases = []
+    for name in providers:
+        slots = []
+        for item in sorted(groups[name], key=lambda item: item["title"].casefold()):
+            badge = art[item["id"]]
+            asset = escape(badge.url)
+            title = escape(item["title"])
+            slots.append(f'''<li class="pin-slot" data-course-pin="{escape(item["id"])}">
+<details class="pin-inspector"><summary class="pin-trigger" aria-label="Inspect {title} study badge">
+<span class="pin-recess"><img class="pin-silhouette" src="{asset}" alt="" aria-hidden="true" loading="lazy" decoding="async">
+<span class="pin-enamel"><img class="pin-art" src="{asset}" alt="" loading="lazy" decoding="async"></span></span>
+<span class="pin-code">{escape(badge.label)}</span></summary>
+<div class="pin-information"><a class="pin-title" href="courses.html#{escape(item["id"])}">{title}</a>
+<p class="pin-provenance">Original CertzDesk study artwork. Not a provider badge or proof of completion.</p>
+<a class="pin-study-source" href="{escape(item["source_url"])}" rel="noreferrer">Visit the provider</a></div></details></li>''')
+        profile = art[groups[name][0]["id"]].provider
+        opening, columns, rows, tilt, _ = forms[profile.form]
+        cases.append(f'''<details class="case-shell case-course-{profile.key}" data-case-provider="{escape(name)}" data-case-form="{profile.form}" data-case-opening="{opening}" data-case-columns="{columns}" data-case-rows="{rows}" data-case-tilt="{tilt}" data-case-design="{escape(profile.design)}" data-study-metal="{profile.key}">
+<summary class="case-lid"><span class="case-heading"><span class="case-provider">{escape(name)}</span>
+<span class="course-case-design">{escape(profile.design)}</span></span>
+<span class="case-count">{len(slots)} {'badge' if len(slots) == 1 else 'badges'}</span><span class="case-latch" aria-hidden="true">Open / close</span></summary>
+<div class="case-interior" id="course-case-{profile.key}"><button type="button" class="course-showroom-link" data-study-showroom hidden>View in 3D <span aria-hidden="true">↑</span></button>
+<details class="case-identity-source"><summary>About this case</summary>
+<p>{escape(profile.design)}. The provider name identifies the resources, not the maker of these badges.</p>{identity(name)}</details>
+<ul class="case-cushion">{''.join(slots)}</ul></div></details>''')
+    return collection_page(cases, providers, len(resources), study=True)
+
+
+def collection_page(cases, providers, count, study=False):
+    options = "".join(f'<option value="{escape(n)}">{escape(n)}</option>' for n in providers)
+    title = "Course badge cases" if study else "Your badge cases"
+    help_copy = ('''<p>These are study badges, not achievements. Pick a provider and select a badge to
+inspect its front and reverse. Single view fits all that provider's badges in one tray.
+Turn it off for larger, paginated badges. Course links open the catalogue and its provider evidence.</p>
+<p>Drag the case to orbit, scroll to zoom, or use Case controls. The cases below work without JavaScript.</p>'''
+                 if study else '''
 <p class="collection-disclaimer">Self-reported on this browser, not issuer-verified. Pins do not certify exam completion. No accounts, uploads or remote verification services.</p>
 <p>A new browser starts with the site owner's self-reported AZ-900 and AI-901 only. Existing records and explicitly cleared collections are preserved. Clear the starting set if it is not your record before recording your own achievements.</p>
 <p>Drag the case to orbit freely, including over the top and underneath.
@@ -260,15 +297,40 @@ Select “I earned this credential” only when you choose to record that specif
 This is your personal checklist, not an issuer record. Real/supplied artwork discloses its source and reuse scope.
 Where issuer artwork is unresolved, each pin's inspection details identify the user-requested original study illustration and its source; these are not issuer badges.
 Fallback permission does not resolve issuer identity or rights. Shared-guide illustrations may retain an earlier edition's face alias.</p>
-<p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p>
-</div></details></header>
+<p>The Azure tutorial uses memory only: “Tutorial demo — not earned”. Escape or Exit demo restores your real collection without saving demo pins.</p>''')
+    total = (f'<p class="collection-total">{count} study badges · {len(providers)} providers</p>' if study else
+             f'<p class="collection-total" data-collection-total>0 / {count} pins recorded</p>')
+    recorded_control = ('' if study else '<label class="cabinet-recorded-control"><input type="checkbox" '
+                        'data-cabinet-earned checked> Recorded only</label>')
+    single_view_help = ("Fit all course badges into one tray." if study else
+                        "Fit all badges matching Recorded only into one tray.")
+    records_tools = ('' if study else '''
+<details class="collection-backup" data-collection-backup><summary>Backup and local data</summary>
+<div class="collection-backup-controls"><button type="button" data-collection-action="export">Export JSON</button>
+<label class="collection-import">Import JSON <input type="file" accept=".json,application/json" data-collection-import></label>
+<button type="button" data-collection-action="clear">Clear local achievements</button></div>
+<p>Recording requires browser Web Locks to serialize edits across current-version tabs. Reload older editing tabs after an update.
+If protection is unavailable or blocked, mutations remain disabled; valid records can still be read and exported.</p>
+<p>Export saves a portable JSON file to your device. Import replaces your collection after confirmation. Stored only in this browser; export before clearing browser data.</p></details>''')
+    records_status = ('' if study else '''
+<p class="collection-warning" data-collection-warning role="alert" hidden></p>
+<p class="collection-demo" data-collection-demo role="status" hidden>Tutorial demo — not earned <button type="button" data-collection-action="exit-demo">Exit demo</button></p>
+<p class="collection-readonly" data-collection-lock role="status" hidden>Tutorial is read-only. Your real collection will not be changed by tour controls.</p>''')
+    noscript = ("Open any provider case below to browse its study badges." if study else
+                "JavaScript is required to record achievements. All cases remain browsable; nothing has been recorded.")
+    return f'''<main id="main" class="collection-main{' course-collection' if study else ''}" data-collection-mode="{'study' if study else 'credential'}">
+<header class="collection-intro"><h1 class="{'' if study else 'cabinet-sr'}">{title}</h1>
+{total}<details class="collection-help" data-collection-help><summary aria-label="Collection help" title="Collection help"><span aria-hidden="true">?</span></summary>
+<div class="collection-help-content">{help_copy}</div></details></header>
+<nav class="case-mode-nav" aria-label="Badge case collections"><a href="collection.html" {'aria-current="page"' if not study else ''}>Credential cases</a>
+<a href="course-cases.html" {'aria-current="page"' if study else ''}>Course cases</a></nav>
 <section class="cabinet-showroom cabinet-closed" data-cabinet-showroom aria-label="Interactive three-dimensional badge case" hidden>
 <header class="cabinet-toolbar">
 <label class="cabinet-provider-label"><span class="cabinet-sr">Provider case</span><select data-cabinet-provider>{options}</select></label>
-<label class="cabinet-recorded-control"><input type="checkbox" data-cabinet-earned checked> Recorded only</label>
-<label class="cabinet-recorded-control cabinet-single-view-control" title="Fit all badges matching Recorded only into one tray. Turn off for larger paginated badges."><input type="checkbox" data-cabinet-single-view checked> Single view</label>
+{recorded_control}
+<label class="cabinet-recorded-control cabinet-single-view-control" title="{single_view_help} Turn off for larger paginated badges."><input type="checkbox" data-cabinet-single-view checked> Single view</label>
 <button type="button" class="cabinet-lid-control" data-cabinet-lid aria-pressed="true">Open lid</button></header>
-<p class="cabinet-preview-note" data-cabinet-preview-note>Recorded on this browser · not issuer-verified.</p>
+<p class="cabinet-preview-note" data-cabinet-preview-note>{'Study badges · not awards.' if study else 'Recorded on this browser · not issuer-verified.'}</p>
 <div class="cabinet-stage" data-cabinet-stage tabindex="0" role="group" aria-label="3D case view. Drag to orbit; arrow keys rotate; Home resets.">
 <div class="cabinet-spotlight" aria-hidden="true"></div>
 <div class="cabinet-orbit" data-cabinet-orbit>
@@ -307,22 +369,13 @@ Fallback permission does not resolve issuer identity or rights. Shared-guide ill
 </div>
 <section class="cabinet-inspector" data-cabinet-inspector aria-label="Selected badge" hidden></section>
 </section>
-<h2 class="collection-records-heading cabinet-sr">All provider cases</h2>
-<p class="collection-warning" data-collection-warning role="alert" hidden></p>
-<p class="collection-demo" data-collection-demo role="status" hidden>Tutorial demo — not earned <button type="button" data-collection-action="exit-demo">Exit demo</button></p>
-<p class="collection-readonly" data-collection-lock role="status" hidden>Tutorial is read-only. Your real collection will not be changed by tour controls.</p>
-<section class="collection-tools" aria-label="Find your pins">
-<label>Find a pin <input type="search" data-collection-search maxlength="160" placeholder="Credential or provider"></label>
+<h2 class="collection-records-heading cabinet-sr">All provider cases</h2>{records_status}
+<section class="collection-tools" aria-label="Find your pins"{' hidden' if study else ''}>
+<label>Find a pin <input type="search" data-collection-search maxlength="160" placeholder="{'Course or provider' if study else 'Credential or provider'}"></label>
 <label>Provider <select data-collection-filter><option value="">All providers</option>{options}</select></label>
-<details class="collection-backup" data-collection-backup><summary>Backup and local data</summary>
-<div class="collection-backup-controls"><button type="button" data-collection-action="export">Export JSON</button>
-<label class="collection-import">Import JSON <input type="file" accept=".json,application/json" data-collection-import></label>
-<button type="button" data-collection-action="clear">Clear local achievements</button></div>
-<p>Recording requires browser Web Locks to serialize edits across current-version tabs. Reload older editing tabs after an update.
-If protection is unavailable or blocked, mutations remain disabled; valid records can still be read and exported.</p>
-<p>Export saves a portable JSON file to your device. Import replaces your collection after confirmation. Stored only in this browser; export before clearing browser data.</p></details></section>
+{records_tools}</section>
 <p class="collection-status" data-collection-status role="status"></p>
-<noscript><p class="collection-warning">JavaScript is required to record achievements. All cases remain browsable; nothing has been recorded.</p></noscript>
+<noscript><p class="collection-warning">{noscript}</p></noscript>
 <section class="collection-cases" aria-label="Provider enamel-pin cases">{''.join(cases)}</section>
 <p class="collection-empty" data-collection-empty hidden>No pins match this search.</p>
 </main>'''

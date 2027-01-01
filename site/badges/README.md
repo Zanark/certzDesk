@@ -340,3 +340,23 @@ remain independent. None is admitted merely because a source URL changed.
 Validation is offline and checks exact-ID coverage, safe local files, hashes and
 documented reuse scope. It does not contact issuers, certify achievements,
 purchase assets or establish missing permissions.
+## Original course study artwork
+
+The separate course set uses an authored silhouette and metal/enamel palette
+per provider family, plus a short label and individually drawn topic glyph per
+resource. `site/data/course-artwork.json` holds the editable designs. The site
+builder generates the same SVG front for Home, Courses, and the course cases;
+the case uses the provider palette for its brushed-metal reverse. These SVGs
+do not belong to the issued credential artwork registry and never count as
+earned records.
+
+freeCodeCamp's badges use original campfire-shaped enamel, with a different
+inlay color and topic motif for each of the six courses. The face carries one
+short word; the card carries the complete title and study-art disclosure.
+Its unmodified white provider glyph is shown separately inside
+the case's About panel, not stamped onto the pins or fitted into a new logo
+shape. See the [official style guide](https://design-style-guide.freecodecamp.org/),
+the [supplied glyph](https://design-style-guide.freecodecamp.org/downloads/fcc_primary_small.svg)
+and the [current mark guidance](https://design.freecodecamp.org/handbook/#brand).
+The [source license](https://design.freecodecamp.org/license.txt) accompanies
+the local copy and the build. No freeCodeCamp endorsement or issuance is implied.

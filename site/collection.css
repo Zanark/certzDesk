@@ -3,6 +3,9 @@
 .collection-intro{padding:.35rem 0 .75rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;position:relative;z-index:3}
 .collection-eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--collection-blue)}
 .collection-intro h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:-.05em;margin:0}
+.case-mode-nav{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.75rem}
+.case-mode-nav a{min-height:44px;display:inline-flex;align-items:center;padding:.5rem .85rem;border:1px solid var(--line);border-radius:5px;text-decoration:none;font-size:.83rem;color:var(--ink)}
+.case-mode-nav a[aria-current]{background:var(--glass-clear);box-shadow:0 2px var(--accent)}
 .collection-intro>p{max-width:700px}.collection-disclaimer,.collection-storage-note{font-size:.82rem;color:var(--muted,#526477)}
 .collection-total{font-weight:800;color:var(--collection-blue)}
 .collection-tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:end;border:1px solid var(--line,#bdcede);border-radius:1rem;background:var(--panel,#fff);padding:1rem}

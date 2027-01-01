@@ -272,9 +272,9 @@
     summary.setAttribute("aria-expanded", String(help.open));
   });
 
-  const form = doc.querySelector(".filters");
+  const form = doc.querySelector("[data-library-filters]");
   if (!form) return;
-  const cards = Array.from(doc.querySelectorAll("[data-card]"));
+  const cards = Array.from(doc.querySelectorAll("[data-card], [data-course-library-card]"));
   const originalIndex = new Map(cards.map((card, index) => [card, index]));
   const grid = cards.length ? cards[0].parentElement : doc.querySelector(".card-grid");
   const status = doc.querySelector(".results");
@@ -301,7 +301,7 @@
     if (signature === lastFilters) return;
     lastFilters = signature;
     const exactCode = Boolean(normalise(filters.q)) &&
-      cards.some(card => (card.dataset.exam || /\d/.test(card.dataset.code)) &&
+      cards.some(card => card.hasAttribute("data-card") && (card.dataset.exam || /\d/.test(card.dataset.code)) &&
         normalise(card.dataset.code) === normalise(filters.q));
     const filtered = cards.filter(card => matches(card.dataset, filters, exactCode));
     filtered.sort((a, b) => {
@@ -316,7 +316,7 @@
       grid.appendChild(card);
       card.hidden = false;
     });
-    status.textContent = `${filtered.length} of ${cards.length} credentials matched`;
+    status.textContent = `${filtered.length} of ${cards.length} ${status.dataset.resultNoun} matched`;
     empty.hidden = filtered.length !== 0;
     doc.querySelectorAll("[data-provider-shortcut]").forEach(button => {
       button.setAttribute("aria-pressed", String(button.dataset.providerShortcut === (filters.provider || "")));

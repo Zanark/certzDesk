@@ -25,6 +25,9 @@
   if (typeof module !== "undefined" && module.exports) module.exports = {validate, parse, serialize, validId, KEY, LEGACY_KEY};
   if (!root || !root.document) return;
   const doc = root.document;
+  const study = Boolean(doc.querySelector('[data-collection-mode="study"]'));
+  const casePin = study ? "[data-course-pin]" : "[data-pin-id]";
+  const pinId = slot => study ? slot.dataset.coursePin : slot.dataset.pinId;
   let earned = new Set(), demo = false, storageBroken = false, trustedState = false, ready = false;
   let catalogueReady = false, knownIds = new Set(), startingEarned = new Set();
   let savedRaw = null, baselineKnown = false;
@@ -262,7 +265,7 @@
     let visible = 0;
     all("[data-case-provider]").forEach(box => {
       let matches = 0;
-      Array.from(box.querySelectorAll("[data-pin-id]")).forEach(slot => {
+      Array.from(box.querySelectorAll(casePin)).forEach(slot => {
         const found = (!provider || provider === box.getAttribute("data-case-provider")) &&
           (box.getAttribute("data-case-provider") + " " + slot.textContent).toLowerCase().includes(query);
         slot.hidden = !found;
@@ -307,6 +310,7 @@
     const find = name => showroom.querySelector("[data-cabinet-" + name + "]");
     const provider = find("provider"), model = find("case"), pins = find("pins");
     const inspector = find("inspector"), stage = find("stage"), turn = find("turn"), tilt = find("tilt");
+    const recordedOnly = find("earned");
     const orbit = showroom.querySelector(".cabinet-orbit"), roll = find("roll"), zoom = find("zoom");
     const inspection = find("inspection"), spin = find("spin"), rotation = find("rotation");
     const motion = root.matchMedia("(prefers-reduced-motion: reduce)");
@@ -396,8 +400,9 @@
       find("auto").setAttribute("aria-pressed", "true");
     }
     function liftBadge(slot) {
-      renderMetalBadge(spin, slot.querySelector(".pin-art"), slot.dataset.pinDirectory.split("/").pop(),
-        currentBox().dataset.caseProvider);
+      const box = currentBox();
+      const code = study ? slot.querySelector(".pin-code").textContent : slot.dataset.pinDirectory.split("/").pop();
+      renderMetalBadge(spin, slot.querySelector(".pin-art"), code, box.dataset.caseProvider, box.dataset.studyMetal);
       find("inspection-name").textContent = slot.querySelector(".pin-code").textContent;
       delete inspection.dataset.manual;
       inspection.dataset.paused = String(motion.matches);
@@ -461,7 +466,7 @@
     }
     function inspect(id, lift = false) {
       const box = currentBox();
-      const slot = box && Array.from(box.querySelectorAll("[data-pin-id]")).find(n => n.dataset.pinId === id);
+      const slot = box && Array.from(box.querySelectorAll(casePin)).find(node => pinId(node) === id);
       if (!slot) return;
       selectedId = id;
       inspector.replaceChildren();
@@ -469,7 +474,8 @@
       heading.append(link);
       const state = doc.createElement("p");
       state.className = "cabinet-inspector-state";
-      state.textContent = earned.has(id) ? "Recorded · self-reported" : "Catalogue preview · not earned";
+      state.textContent = study ? "Original study badge · not an award" :
+        earned.has(id) ? "Recorded · self-reported" : "Catalogue preview · not earned";
       const source = slot.querySelector(".pin-provenance").cloneNode(true);
       source.removeAttribute("class");
       const provenance = doc.createElement("details"), sourceSummary = doc.createElement("summary");
@@ -477,20 +483,26 @@
       provenance.append(sourceSummary, source);
       const actions = doc.createElement("div");
       actions.className = "cabinet-inspector-actions";
-      const roadmap = doc.createElement("a");
-      roadmap.href = link.getAttribute("href").replace(/README\.html$/, "ROADMAP.html");
-      roadmap.textContent = "View recommended roadmap";
-      const manage = doc.createElement("button");
-      manage.type = "button";
-      manage.textContent = "Manage this achievement";
-      manage.addEventListener("click", () => {
-        stopInspection();
-        box.open = true;
-        slot.querySelector(".pin-inspector").open = true;
-        slot.scrollIntoView({block: "center", behavior: "auto"});
-        slot.querySelector(".pin-trigger").focus({preventScroll: true});
-      });
-      actions.append(roadmap, manage);
+      if (study) {
+        const details = link.cloneNode();
+        details.textContent = "Course details";
+        actions.append(details, slot.querySelector(".pin-study-source").cloneNode(true));
+      } else {
+        const roadmap = doc.createElement("a");
+        roadmap.href = link.getAttribute("href").replace(/README\.html$/, "ROADMAP.html");
+        roadmap.textContent = "View recommended roadmap";
+        const manage = doc.createElement("button");
+        manage.type = "button";
+        manage.textContent = "Manage this achievement";
+        manage.addEventListener("click", () => {
+          stopInspection();
+          box.open = true;
+          slot.querySelector(".pin-inspector").open = true;
+          slot.scrollIntoView({block: "center", behavior: "auto"});
+          slot.querySelector(".pin-trigger").focus({preventScroll: true});
+        });
+        actions.append(roadmap, manage);
+      }
       inspector.append(heading, state, actions, provenance);
       inspector.hidden = false;
       if (lift) liftBadge(slot);
@@ -528,9 +540,9 @@
         printed.loading = "eager";
         mark.append(printed);
       } else mark.textContent = provider.value;
-      const allPins = Array.from(box.querySelectorAll("[data-pin-id]"));
+      const allPins = Array.from(box.querySelectorAll(casePin));
       // Preview never changes the collection or represents these pins as earned.
-      const shown = find("earned").checked ? allPins.filter(n => earned.has(n.dataset.pinId)) : allPins;
+      const shown = recordedOnly?.checked ? allPins.filter(slot => earned.has(pinId(slot))) : allPins;
       const singleView = find("single-view").checked;
       fitPins(box, shown.length);
       const pages = singleView ? 1 : Math.max(1, Math.ceil(shown.length / pageSize));
@@ -538,13 +550,14 @@
       const tray = singleView ? shown : shown.slice(page * pageSize, (page + 1) * pageSize);
       pins.replaceChildren();
       for (const [index, slot] of tray.entries()) {
+        const id = pinId(slot);
         const button = doc.createElement("button");
         button.type = "button";
         button.className = "cabinet-pin";
-        button.dataset.cabinetPin = slot.dataset.pinId;
+        button.dataset.cabinetPin = id;
         button.setAttribute("aria-label", slot.querySelector(".pin-trigger").getAttribute("aria-label"));
-        button.setAttribute("aria-pressed", String(selectedId === slot.dataset.pinId));
-        button.classList.toggle("cabinet-pin-earned", earned.has(slot.dataset.pinId));
+        button.setAttribute("aria-pressed", String(selectedId === id));
+        button.classList.toggle("cabinet-pin-earned", !study && earned.has(id));
         const image = slot.querySelector(".pin-art");
         if (image) {
           const art = image.cloneNode();
@@ -562,7 +575,7 @@
         code.textContent = slot.querySelector(".pin-code").textContent;
         const record = doc.createElement("span");
         record.className = "cabinet-pin-record";
-        record.textContent = earned.has(slot.dataset.pinId) ? "Recorded" : "Preview · not earned";
+        record.textContent = earned.has(id) ? "Recorded" : "Preview · not earned";
         const disclosure = slot.querySelector(".artwork-fallback-label,.artwork-reference-label");
         if (disclosure) {
           button.title = disclosure.textContent;
@@ -572,8 +585,9 @@
           note.textContent = disclosure.classList.contains("artwork-fallback-label") ? "STUDY artwork" : "Shared reference";
           button.append(note);
         }
-        button.append(code, record);
-        button.addEventListener("click", () => inspect(slot.dataset.pinId, true));
+        button.append(code);
+        if (!study) button.append(record);
+        button.addEventListener("click", () => inspect(id, true));
         pins.append(button);
       }
       if (!tray.length) {
@@ -591,15 +605,15 @@
       find("next").hidden = singleView;
       find("previous").disabled = page === 0;
       find("next").disabled = page >= pages - 1;
-      find("preview-note").textContent = find("earned").checked ?
+      find("preview-note").textContent = study ? "Study badges · not awards." : recordedOnly.checked ?
         "Recorded on this browser · not issuer-verified." :
         "Catalogue preview · not earned.";
-      if (selectedId && tray.some(slot => slot.dataset.pinId === selectedId)) inspect(selectedId);
+      if (selectedId && tray.some(slot => pinId(slot) === selectedId)) inspect(selectedId);
       else { stopInspection(); inspector.hidden = true; selectedId = null; }
     }
-    const recordedBox = boxes.find(box => Array.from(box.querySelectorAll("[data-pin-id]"))
-      .some(slot => earned.has(slot.dataset.pinId)));
-    provider.value = (recordedBox || boxes[0]).dataset.caseProvider;
+    const initialBox = study ? boxes.find(box => "#course-case-" + box.dataset.studyMetal === root.location.hash) :
+      boxes.find(box => Array.from(box.querySelectorAll(casePin)).some(slot => earned.has(pinId(slot))));
+    provider.value = (initialBox || boxes[0]).dataset.caseProvider;
     function resetCamera() {
       turn.value = "-12";
       tilt.value = "24";
@@ -617,7 +631,7 @@
       draw();
       paintCamera();
     });
-    find("earned").addEventListener("change", () => { page = 0; draw(); });
+    recordedOnly?.addEventListener("change", () => { page = 0; draw(); });
     find("single-view").addEventListener("change", () => { page = 0; draw(); });
     find("previous").addEventListener("click", () => { page--; draw(); });
     find("next").addEventListener("click", () => { page++; draw(); });
@@ -628,6 +642,21 @@
       paintCamera();
     }
     find("lid").addEventListener("click", () => setLid(!showroom.classList.contains("cabinet-closed")));
+    if (study) {
+      boxes.forEach(box => {
+        const button = box.querySelector("[data-study-showroom]");
+        button.hidden = false;
+        button.addEventListener("click", () => {
+          if (provider.value !== box.dataset.caseProvider) {
+            provider.value = box.dataset.caseProvider;
+            provider.dispatchEvent(new root.Event("change"));
+          }
+          setLid(false);
+          showroom.scrollIntoView({block: "start"});
+          stage.focus({preventScroll: true});
+        });
+      });
+    }
     const cover = find("gpu-cover"), lid = cover.parentElement;
     let coverDrag = null;
     function cancelCoverDrag() {
@@ -737,17 +766,20 @@
       fitPins(currentBox(), pins.querySelectorAll(".cabinet-pin").length);
       paintCamera();
     }).observe(stage);
-    const observer = new root.MutationObserver(draw);
-    boxes.forEach(box => box.querySelectorAll("[data-pin-id]").forEach(slot =>
-      observer.observe(slot, {attributes: true, attributeFilter: ["class"]})));
+    if (!study) {
+      const observer = new root.MutationObserver(draw);
+      boxes.forEach(box => box.querySelectorAll(casePin).forEach(slot =>
+        observer.observe(slot, {attributes: true, attributeFilter: ["class"]})));
+    }
     showroom.hidden = false;
     resetCamera();
     draw();
     paintCamera();
   }
-  function renderMetalBadge(spin, art, identifier, provider) {
+  function renderMetalBadge(spin, art, identifier, provider, studyMetal) {
     spin.replaceChildren();
     spin.dataset.badgeProvider = provider;
+    if (studyMetal) spin.dataset.studyMetal = studyMetal;
     spin.style.setProperty("--badge-mask", art ? "url(" + JSON.stringify(art.src) + ")" : "none");
     const compact = spin.classList.contains("library-badge-spin");
     const halfDepth = compact ? 2 : 4;
@@ -860,7 +892,7 @@
       attachSpinMomentum(button, spin, visible => {
         if (visible === spin.isConnected) return;
         if (visible) {
-          renderMetalBadge(spin, art, card.dataset.code, card.dataset.provider);
+          renderMetalBadge(spin, art, card.dataset.code, card.dataset.provider, card.dataset.studyMetal);
           spin.querySelector("img").classList.add("credential-sticker");
           art.replaceWith(spin);
         } else {
@@ -890,9 +922,12 @@
     });
   }
   function init() {
-    if (hydrateCatalogue()) load();
-    ready = true;
-    render(false);
+    const hasRecords = Boolean(doc.querySelector("[data-award-toggle], [data-collection-action]"));
+    if (hasRecords) {
+      if (hydrateCatalogue()) load();
+      ready = true;
+      render(false);
+    }
     initCabinet();
     initLibraryBadges();
     initReaderBadges();
@@ -901,6 +936,10 @@
       new root.MutationObserver(syncSpins).observe(doc.documentElement, {attributes: true, attributeFilter: ["class"]});
       doc.addEventListener("visibilitychange", syncSpins);
     }
+    doc.addEventListener("input", event => { if (event.target.matches("[data-collection-search]")) filter(); });
+    doc.addEventListener("change", event => { if (event.target.matches("[data-collection-filter]")) filter(); });
+    if (study) doc.querySelector(".collection-tools").hidden = false;
+    if (!hasRecords) return;
     if (!locksAvailable) warnLock("Web Locks cross-tab protection is unavailable in this browser or context. Recording, import and clearing are disabled rather than risking lost updates. Existing valid records can still be exported.");
     doc.addEventListener("change", async event => {
       const input = event.target;
@@ -924,7 +963,6 @@
         render(saved);
         if (saved) status("Saved on this browser — self-reported, not issuer-verified.");
       }
-      if (input.matches("[data-collection-filter]")) filter();
       if (input.matches("[data-collection-import]")) {
         const file = input.files && input.files[0];
         if (!file) return;
@@ -950,7 +988,6 @@
         } finally { input.value = ""; }
       }
     });
-    doc.addEventListener("input", event => { if (event.target.matches("[data-collection-search]")) filter(); });
     doc.addEventListener("click", async event => {
       const button = event.target.closest("[data-collection-action]");
       if (!button) return;

@@ -2,7 +2,7 @@
 
 Research cutoff: **2027-01-01**. This is a maintained discovery snapshot, not a
 claim that every online course, country or exam appointment has been checked.
-The website's separate FDE page contains **81 resources across 38 provider
+The website's Courses shelf contains **81 resources across 38 provider
 labels**, including **72 free-learning entries**. Provider catalogues count as
 one entry, not as hundreds of individually verified courses. Exact records,
 official source/cost links and caveats are in `site/data/fde-resources.json`.
@@ -25,6 +25,21 @@ Official role evidence:
 The role describes discovery, technical scoping, system design, full-stack
 implementation, rollout, adoption and evaluation feedback. Its particular
 experience requirements are not universal admission requirements.
+
+## Choose the shelf by what you want to do
+
+Home includes both credentials and course resources. For example, an AWS exam
+can have free preparation and a paid assessment. Its prep belongs on Courses;
+the professional award belongs under Certifications, not Free Certifications.
+Conversely, a no-fee course completion certificate still isn't a professional
+certification. Use Courses' learning-cost filter for study access and its
+certificate/exam filter for any assessment charge. Read the dated evidence
+before choosing either.
+
+Course pins are visual bookmarks back to the material. The published course
+IDs join to an explicit design register, never to the credential IDs accepted
+by the achievement tracker. Think of inspecting a pin like reading a textbook's
+cover: it helps you find the right lesson; it makes no claim that you finished it.
 
 ## Five research lenses
 
