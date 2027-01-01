@@ -6,7 +6,7 @@ from io import BytesIO
 import json
 from pathlib import Path
 import unittest
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parents[2]
 SPEC = importlib.util.spec_from_file_location("prepare_badges", ROOT / "site" / "tools" / "prepare_badges.py")
@@ -176,7 +176,9 @@ class BadgeRegistryTests(unittest.TestCase):
                 continue
             with self.subTest(identifier=identifier):
                 details = provenance["assets"][record["asset"]]
-                self.assertEqual(details["original_design"]["revision"], "photoreal-png-v1")
+                revision = ("azure-study-png-v2" if identifier.startswith("microsoft-applied-skills-")
+                            else "photoreal-png-v1")
+                self.assertEqual(details["original_design"]["revision"], revision)
                 self.assertEqual(details["original_design"]["research"], identifier in self.excluded)
                 self.assertNotIn(details["sha256"], hashes)
                 hashes.add(details["sha256"])
@@ -212,6 +214,71 @@ class BadgeRegistryTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         badges.validate_study_design(record["asset"], altered)
         self.assertEqual(len(hashes), 140)
+
+    def test_applied_shields_preserve_the_previous_rasters_and_shared_reference(self):
+        assets = json.loads(badges.PROVENANCE.read_text("utf-8"))["assets"]
+        snapshots = {}
+        for asset, details in assets.items():
+            if "applied_skills_design_review" not in details:
+                continue
+            with self.subTest(asset=asset):
+                badges.validate_study_design(asset, details)
+                prior = details["supersedes"]
+                commit = prior["source_commit"]
+                if commit not in snapshots:
+                    snapshots[commit] = json.loads(badges.subprocess.check_output(
+                        ["git", "-C", str(ROOT), "show", commit + ":site/badges/provenance.json"]))["assets"]
+                old = snapshots[commit][asset]
+                self.assertEqual(prior["sha256"], old["sha256"])
+                self.assertEqual(prior["generation"], old["generation"])
+                self.assertEqual(details["replaces"], old["replaces"])
+                self.assertEqual(details["credential_ids"], old["credential_ids"])
+                for key in ("unofficial", "certification_stars"):
+                    altered = copy.deepcopy(details)
+                    review = altered["applied_skills_design_review"]
+                    review[key] = not review[key]
+                    with self.assertRaises(ValueError):
+                        badges.validate_study_design(asset, altered)
+
+    def test_applied_shields_have_one_symmetric_die_and_distinct_inset_titles_and_emblems(self):
+        # Compare ink to the unlettered die. No local authoring fonts are needed on CI.
+        source = ROOT / "site" / "tools" / "render_azure_study.py"
+        spec = importlib.util.spec_from_file_location("azure_study", source)
+        art = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(art)
+        blank = art.finish(*art.blank())
+        alpha = blank.getchannel("A")
+        self.assertIsNone(ImageChops.difference(alpha, ImageOps.mirror(alpha)).getbbox())
+        base = blank.convert("RGB")
+        top, bottom = art.PLATE_TOP, art.PLATE_TOP + art.PLATE_HEIGHT
+        title_box = (0, top, blank.width, bottom)
+        icon_box = (0, bottom, blank.width, blank.height)
+        plate = art.inset(art.ribbon(top, art.PLATE_HEIGHT), 33).resize(blank.size, Image.Resampling.NEAREST)
+        shield = art.inset(art.shield(), 34).resize(blank.size, Image.Resampling.NEAREST)
+        assets = json.loads(badges.PROVENANCE.read_text("utf-8"))["assets"]
+        renderer_hash = badges.sha256(source.read_text("utf-8").encode())
+        headers, titles, icons = set(), set(), set()
+        for topic, (title, symbol) in art.TOPICS.items():
+            asset = f"site/badges/azure-applied-{topic}-study.png"
+            with self.subTest(topic=topic), Image.open(ROOT / asset) as face:
+                self.assertEqual(assets[asset]["source_sha256"], renderer_hash)
+                review = assets[asset]["applied_skills_design_review"]
+                self.assertEqual((review["topic_label"], review["distinctive_icon"]), (title, symbol))
+                self.assertEqual(face.size, blank.size)
+                self.assertIsNone(ImageChops.difference(face.getchannel("A"), alpha).getbbox())
+                headers.add(badges.sha256(face.crop((0, 0, face.width, top)).tobytes()))
+                ink = ImageChops.difference(face.convert("RGB"), base).convert("L")
+                ink = ink.point(lambda v: 255 if v > 60 else 0)
+                for zone, mask, seen in ((title_box, plate, titles), (icon_box, shield, icons)):
+                    mark = ink.crop(zone)
+                    self.assertIsNone(ImageChops.subtract(mark, mask.crop(zone)).getbbox())
+                    self.assertIsNotNone(mark.getbbox())
+                    digest = badges.sha256(mark.tobytes())
+                    self.assertNotIn(digest, seen)
+                    seen.add(digest)
+                self.assertGreaterEqual(ink.crop(icon_box).getbbox()[1], 20)
+        self.assertEqual(len(headers), 1)
+        self.assertEqual(len(icons), 19)
 
     def test_unreviewed_google_listing_rasters_remain_separate_from_runtime(self):
         ledger = json.loads((ROOT / "site" / "badges" / "credential-dispositions.json").read_text("utf-8"))

@@ -27958,48 +27958,30 @@
         "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-cloud-guard-study.png",
-      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-      "sha256": "19f98908c22620e44ac1157229d4357392a9f9a0c0f9302a99ef9fb3d2d37c8e",
-      "bytes": 212213,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "6ef91c7cf0cc7cd9a3a31bfa2320ced4ac44c91c79818f1ebd3d7cbae9d09b74",
+      "bytes": 106038,
       "dimensions": [
-        373,
-        436
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-1",
-        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          98,
-          59,
-          467,
-          491
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "cloud-guard",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28049,11 +28031,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Cloud Guard",
-        "distinctive_icon": "cloud, shield and monitoring pulse",
+        "topic_label": "SECURITY",
+        "distinctive_icon": "Cloud with a checked shield",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-cloud-guard-study.png",
+        "sha256": "19f98908c22620e44ac1157229d4357392a9f9a0c0f9302a99ef9fb3d2d37c8e",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-1",
+          "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            98,
+            59,
+            467,
+            491
+          ]
+        }
       }
     },
     "site/badges/azure-applied-foundry-chat-study.png": {
@@ -28062,48 +28072,30 @@
         "microsoft-applied-skills-build-a-generative-ai-chat-app"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-foundry-chat-study.png",
-      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-      "sha256": "74d784aaee4b47beded55c9aede6f96133cff661a143df0e5832d37231a2c54c",
-      "bytes": 209269,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "1693986835715f08e07e6f4352315feadb480204ef6ae2aad4616b08261e1e5b",
+      "bytes": 99250,
       "dimensions": [
-        375,
-        436
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-1",
-        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          582,
-          59,
-          953,
-          491
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "foundry-chat",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28153,11 +28145,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Foundry Chat",
-        "distinctive_icon": "overlapping conversation bubbles and AI sparkle",
+        "topic_label": "AI CHAT",
+        "distinctive_icon": "Overlapping dialogue panels",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-foundry-chat-study.png",
+        "sha256": "74d784aaee4b47beded55c9aede6f96133cff661a143df0e5832d37231a2c54c",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-1",
+          "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            582,
+            59,
+            953,
+            491
+          ]
+        }
       }
     },
     "site/badges/azure-applied-container-apps-study.png": {
@@ -28166,48 +28186,30 @@
         "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-container-apps-study.png",
-      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-      "sha256": "34d6062dd750d732076518f9c8bb2ae48a5b32b9dd22d9088f1565a9a5f0b282",
-      "bytes": 224168,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "7b70e4a3fd3af4b9ce786e7fa9c2aaa09f80dead088f29e58b33c3f995f219c2",
+      "bytes": 108761,
       "dimensions": [
-        373,
-        436
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-1",
-        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          1070,
-          59,
-          1439,
-          491
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "container-apps",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28257,11 +28259,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Container Apps",
-        "distinctive_icon": "three connected software cubes",
+        "topic_label": "CONTAINERS",
+        "distinctive_icon": "Three interlocking isometric containers",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-container-apps-study.png",
+        "sha256": "34d6062dd750d732076518f9c8bb2ae48a5b32b9dd22d9088f1565a9a5f0b282",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-1",
+          "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            1070,
+            59,
+            1439,
+            491
+          ]
+        }
       }
     },
     "site/badges/azure-applied-secure-ai-study.png": {
@@ -28270,48 +28300,30 @@
         "microsoft-applied-skills-secure-ai-solutions-in-the-cloud"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-ai-study.png",
-      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-      "sha256": "77340157294d185553e835e9c57e8d51487b3d676e6ba97e7d2c77a1c0db6501",
-      "bytes": 210438,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "2e1c8c17224de14650d93a15b32b11efb1a387973f50bbd0edf03312db426a4e",
+      "bytes": 105672,
       "dimensions": [
-        373,
-        438
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-1",
-        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          98,
-          535,
-          467,
-          969
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "secure-ai",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28361,11 +28373,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Secure AI",
-        "distinctive_icon": "shield containing a locked microchip",
+        "topic_label": "SECURE AI",
+        "distinctive_icon": "Processor with a keyhole",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-secure-ai-study.png",
+        "sha256": "77340157294d185553e835e9c57e8d51487b3d676e6ba97e7d2c77a1c0db6501",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-1",
+          "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            98,
+            535,
+            467,
+            969
+          ]
+        }
       }
     },
     "site/badges/azure-applied-ai-search-study.png": {
@@ -28374,48 +28414,30 @@
         "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-ai-search-study.png",
-      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-      "sha256": "7fa5020649be037369d5165c03c18cf7b3b745f8836f8460926673df83d494ac",
-      "bytes": 205309,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "8a7175e2c5f47dd255ef0908b09eb15875e4a5e94a96115a5b1d96f78cdf63d9",
+      "bytes": 106353,
       "dimensions": [
-        375,
-        438
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-1",
-        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          582,
-          535,
-          953,
-          969
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "ai-search",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28465,11 +28487,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "AI Search",
-        "distinctive_icon": "magnifier over indexed documents",
+        "topic_label": "AI SEARCH",
+        "distinctive_icon": "Search lens over indexed lines",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-ai-search-study.png",
+        "sha256": "7fa5020649be037369d5165c03c18cf7b3b745f8836f8460926673df83d494ac",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-1",
+          "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            582,
+            535,
+            953,
+            969
+          ]
+        }
       }
     },
     "site/badges/azure-applied-postgres-ai-study.png": {
@@ -28478,48 +28528,30 @@
         "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-postgres-ai-study.png",
-      "source_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-      "sha256": "5bbf6e56a3a37954229a767923556389877a2966796838b1bd6cf9d0607d4e72",
-      "bytes": 214141,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "2cea031931daf40959c377c0b9d4eba7765d80b0eb3bb7a18c98396e38ef1dfb",
+      "bytes": 110539,
       "dimensions": [
-        373,
-        439
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-1",
-        "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          1070,
-          535,
-          1439,
-          970
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "postgres-ai",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28569,11 +28601,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Postgres AI",
-        "distinctive_icon": "elephant, database and AI circuitry",
+        "topic_label": "POSTGRES AI",
+        "distinctive_icon": "Folded elephant ears and circuit terminals",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-postgres-ai-study.png",
+        "sha256": "5bbf6e56a3a37954229a767923556389877a2966796838b1bd6cf9d0607d4e72",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-1",
+          "atlas_sha256": "e4b28ced5aae1a2346695d1818d32369d5ef018869f5555f62ef025f269daa08",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            1070,
+            535,
+            1439,
+            970
+          ]
+        }
       }
     },
     "site/badges/azure-applied-azure-ops-study.png": {
@@ -28582,48 +28642,30 @@
         "microsoft-applied-skills-get-started-with-azure-management-tasks"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-azure-ops-study.png",
-      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-      "sha256": "c49139ff7b8578f357a2dc8078f7f06a85b47a3881fe50248656697b86e0708e",
-      "bytes": 185657,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "c82c3159600bb27fa05e98a5098b233c44f3be1733c721a1cc66362308200063",
+      "bytes": 106387,
       "dimensions": [
-        390,
-        437
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-2",
-        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          86,
-          47,
-          472,
-          480
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "azure-ops",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28673,11 +28715,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Azure Ops",
-        "distinctive_icon": "cloud, adjustment sliders and spanner",
+        "topic_label": "CLOUD OPS",
+        "distinctive_icon": "Cloud with adjustable controls",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-azure-ops-study.png",
+        "sha256": "c49139ff7b8578f357a2dc8078f7f06a85b47a3881fe50248656697b86e0708e",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-2",
+          "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            86,
+            47,
+            472,
+            480
+          ]
+        }
       }
     },
     "site/badges/azure-applied-mcp-tools-study.png": {
@@ -28686,48 +28756,30 @@
         "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-mcp-tools-study.png",
-      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-      "sha256": "ec5a06e2e0dd841bd321933198a109f2cfeffd834dca54a6247974e6e23aea81",
-      "bytes": 186729,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "70b84c653aba2cd6b70b129b5852f7809703362ab8fe4d91b389fff2815cf3f9",
+      "bytes": 106268,
       "dimensions": [
-        386,
-        438
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-2",
-        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          577,
-          47,
-          959,
-          481
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "mcp-tools",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28777,11 +28829,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "MCP Tools",
-        "distinctive_icon": "hexagonal hub with three plugs",
+        "topic_label": "MCP TOOLS",
+        "distinctive_icon": "Three connectors on a hexagonal hub",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-mcp-tools-study.png",
+        "sha256": "ec5a06e2e0dd841bd321933198a109f2cfeffd834dca54a6247974e6e23aea81",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-2",
+          "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            577,
+            47,
+            959,
+            481
+          ]
+        }
       }
     },
     "site/badges/azure-applied-defender-controls-study.png": {
@@ -28790,48 +28870,30 @@
         "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-defender-controls-study.png",
-      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-      "sha256": "5a8c1cabf9f64dd93db9ea0107ee7513db51a9ea87262ec5af1f0a0b86ed7f14",
-      "bytes": 196129,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "91831b5cc1a266edd2168994fd04e766b00c0c9b1ad5265dc2b3b513a94317ab",
+      "bytes": 103657,
       "dimensions": [
-        391,
-        438
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-2",
-        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          1062,
-          47,
-          1449,
-          481
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "defender-controls",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28881,11 +28943,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Defender Controls",
-        "distinctive_icon": "shield and compliance checklist",
+        "topic_label": "DEFENDER",
+        "distinctive_icon": "Faceted shield with an inset compliance check",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-defender-controls-study.png",
+        "sha256": "5a8c1cabf9f64dd93db9ea0107ee7513db51a9ea87262ec5af1f0a0b86ed7f14",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-2",
+          "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            1062,
+            47,
+            1449,
+            481
+          ]
+        }
       }
     },
     "site/badges/azure-applied-secure-network-study.png": {
@@ -28894,48 +28984,30 @@
         "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-network-study.png",
-      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-      "sha256": "4f2a30b66fe12fce3b90c1bd7f4f52ad6c1bb4f5e53a4d64daa8d8f0469fc731",
-      "bytes": 199324,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "6bf22f3b0b9c165511ab3c3d1d3dc5d0045095d997dfaaaace8fc906fdd087d7",
+      "bytes": 107786,
       "dimensions": [
-        393,
-        441
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-2",
-        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          85,
-          534,
-          474,
-          971
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "secure-network",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -28985,11 +29057,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Secure Network",
-        "distinctive_icon": "network triangle and padlock",
+        "topic_label": "NETWORK",
+        "distinctive_icon": "Three endpoints protecting a central lock",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-secure-network-study.png",
+        "sha256": "4f2a30b66fe12fce3b90c1bd7f4f52ad6c1bb4f5e53a4d64daa8d8f0469fc731",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-2",
+          "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            85,
+            534,
+            474,
+            971
+          ]
+        }
       }
     },
     "site/badges/azure-applied-postgres-migrate-study.png": {
@@ -28998,48 +29098,30 @@
         "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-postgres-migrate-study.png",
-      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-      "sha256": "0d60455ef3bd5314a2d2510b280589fc66fe9bbba65c153c536d49b81e9ab944",
-      "bytes": 210060,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "1195feb8c9f840e4c78beb87e47af9cdc4bc8475d7b313eabada3d47cdc90df4",
+      "bytes": 105995,
       "dimensions": [
-        387,
-        441
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-2",
-        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          577,
-          534,
-          960,
-          971
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "postgres-migrate",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29089,11 +29171,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Postgres Migrate",
-        "distinctive_icon": "elephant and two databases linked by migration arrow",
+        "topic_label": "PG MIGRATE",
+        "distinctive_icon": "Database stack with a rightward transfer arrow",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-postgres-migrate-study.png",
+        "sha256": "0d60455ef3bd5314a2d2510b280589fc66fe9bbba65c153c536d49b81e9ab944",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-2",
+          "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            577,
+            534,
+            960,
+            971
+          ]
+        }
       }
     },
     "site/badges/azure-applied-agent-tools-study.png": {
@@ -29102,48 +29212,30 @@
         "microsoft-applied-skills-develop-an-agent-with-integrated-tools"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-agent-tools-study.png",
-      "source_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-      "sha256": "eabee3869bef87a4a30772efa84c98fd8020d0aa766be25e0305835e8478dc9d",
-      "bytes": 194892,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "c301d7dcb6eb14e7dce0cc5dbbfc9816db1b224536f008945169ea970f58a32b",
+      "bytes": 105466,
       "dimensions": [
-        391,
-        442
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-2",
-        "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          1062,
-          534,
-          1449,
-          972
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "agent-tools",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29193,11 +29285,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Agent Tools",
-        "distinctive_icon": "robot with spanner and plug",
+        "topic_label": "AGENT TOOLS",
+        "distinctive_icon": "Open wrench and hex nut",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-agent-tools-study.png",
+        "sha256": "eabee3869bef87a4a30772efa84c98fd8020d0aa766be25e0305835e8478dc9d",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-2",
+          "atlas_sha256": "4c8110afe094f0d98ac087dd0900ecc3615fd94af5c4bb448ee867335b37ff4f",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            1062,
+            534,
+            1449,
+            972
+          ]
+        }
       }
     },
     "site/badges/azure-applied-create-agent-study.png": {
@@ -29206,48 +29326,30 @@
         "microsoft-applied-skills-create-an-ai-agent"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-create-agent-study.png",
-      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-      "sha256": "53da01970fc94f781c5fbeb5dada6fe7998a2f437393c5182a2c17a8a442b014",
-      "bytes": 186191,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "3b718a3debcef5c02910be6e41c0502a1d7665ae4158582c08e232d197ccd8d8",
+      "bytes": 102622,
       "dimensions": [
-        380,
-        444
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-3",
-        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          83,
-          52,
-          459,
-          492
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "create-agent",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29297,11 +29399,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Create Agent",
-        "distinctive_icon": "robot head with large creation plus",
+        "topic_label": "AI AGENT",
+        "distinctive_icon": "Agent visor and antenna",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-create-agent-study.png",
+        "sha256": "53da01970fc94f781c5fbeb5dada6fe7998a2f437393c5182a2c17a8a442b014",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-3",
+          "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            83,
+            52,
+            459,
+            492
+          ]
+        }
       }
     },
     "site/badges/azure-applied-secure-storage-study.png": {
@@ -29310,48 +29440,30 @@
         "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-storage-study.png",
-      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-      "sha256": "c1f4b26ba4e4b3e5f51fd773860cf00d88b1130044a7d86893100a59e1b4a1ea",
-      "bytes": 198319,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "79ce3019a16d21b712478d7b692f40230f5fbb2acb342b3915ec42639c7a2cc0",
+      "bytes": 102114,
       "dimensions": [
-        396,
-        447
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-3",
-        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          572,
-          51,
-          964,
-          494
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "secure-storage",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29401,11 +29513,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Secure Storage",
-        "distinctive_icon": "folder, database and padlock",
+        "topic_label": "STORAGE",
+        "distinctive_icon": "File folder with a padlock",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-secure-storage-study.png",
+        "sha256": "c1f4b26ba4e4b3e5f51fd773860cf00d88b1130044a7d86893100a59e1b4a1ea",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-3",
+          "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            572,
+            51,
+            964,
+            494
+          ]
+        }
       }
     },
     "site/badges/azure-applied-azure-monitor-study.png": {
@@ -29414,48 +29554,30 @@
         "microsoft-applied-skills-deploy-and-configure-azure-monitor"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-azure-monitor-study.png",
-      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-      "sha256": "1d67b7725a80cb9c0ccc46521f55c41f1313955b62dbae006a032f8b722350d7",
-      "bytes": 188845,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "3282c7d203e034873ce6624cda8ea277a11576169ab24b819309a9a27eed95de",
+      "bytes": 102945,
       "dimensions": [
-        382,
-        445
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-3",
-        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          1076,
-          51,
-          1454,
-          492
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "azure-monitor",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29505,11 +29627,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Azure Monitor",
-        "distinctive_icon": "telemetry display and alert bell",
+        "topic_label": "MONITOR",
+        "distinctive_icon": "Live pulse crossing a display",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-azure-monitor-study.png",
+        "sha256": "1d67b7725a80cb9c0ccc46521f55c41f1313955b62dbae006a032f8b722350d7",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-3",
+          "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            1076,
+            51,
+            1454,
+            492
+          ]
+        }
       }
     },
     "site/badges/azure-applied-sql-migrate-study.png": {
@@ -29518,48 +29668,30 @@
         "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-sql-migrate-study.png",
-      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-      "sha256": "9af2df998563ca4a5d903c2001f176d903b5777c1208c0bf23c30750c0388253",
-      "bytes": 190859,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "23ce0ea6fe4c939b40530a395b4327a08713610c43dc5cce8ff095bcd983f5c3",
+      "bytes": 106732,
       "dimensions": [
-        380,
-        442
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-3",
-        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          82,
-          533,
-          458,
-          971
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "sql-migrate",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29609,11 +29741,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "SQL Migrate",
-        "distinctive_icon": "two databases, migration arrow and destination cog",
+        "topic_label": "SQL MIGRATE",
+        "distinctive_icon": "Database with an upward migration path",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-sql-migrate-study.png",
+        "sha256": "9af2df998563ca4a5d903c2001f176d903b5777c1208c0bf23c30750c0388253",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-3",
+          "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            82,
+            533,
+            458,
+            971
+          ]
+        }
       }
     },
     "site/badges/azure-applied-sql-apps-study.png": {
@@ -29622,48 +29782,30 @@
         "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-sql-apps-study.png",
-      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-      "sha256": "7b6082a28e9edb415d52525ac220aa3c39720c40bfd2baa213a932fef2e1f18c",
-      "bytes": 187482,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "02b90f4d4cd2d95f15fdd4a6efbf5c1c3548d29b4adbe2e205bfbb88fed340ea",
+      "bytes": 104325,
       "dimensions": [
-        393,
-        443
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-3",
-        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          573,
-          532,
-          962,
-          971
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "sql-apps",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29713,11 +29855,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "SQL Apps",
-        "distinctive_icon": "application window, bar chart and database",
+        "topic_label": "SQL APPS",
+        "distinctive_icon": "App window with a database",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-sql-apps-study.png",
+        "sha256": "7b6082a28e9edb415d52525ac220aa3c39720c40bfd2baa213a932fef2e1f18c",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-3",
+          "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            573,
+            532,
+            962,
+            971
+          ]
+        }
       }
     },
     "site/badges/azure-applied-foundry-start-study.png": {
@@ -29726,48 +29896,30 @@
         "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-foundry-start-study.png",
-      "source_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-      "sha256": "298abfec37d0e6113f6a21006a88d6400fd4a9027ee41cf7bd5d205effcb909e",
-      "bytes": 195334,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "c219b0b1f622b45782518aa3b7bae8d8707ec73fd9df9c8654133ac4940e7dac",
+      "bytes": 102808,
       "dimensions": [
-        381,
-        444
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-3",
-        "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          1076,
-          532,
-          1453,
-          972
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "foundry-start",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29817,11 +29969,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Foundry Start",
-        "distinctive_icon": "robot, starting flag and compass",
+        "topic_label": "FOUNDRY",
+        "distinctive_icon": "Ascending launch vehicle",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-foundry-start-study.png",
+        "sha256": "298abfec37d0e6113f6a21006a88d6400fd4a9027ee41cf7bd5d205effcb909e",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-3",
+          "atlas_sha256": "b2e7da104756f7871b456ed9d4a201c13f9aac15b755510e8cf7e476902466dd",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            1076,
+            532,
+            1453,
+            972
+          ]
+        }
       }
     },
     "site/badges/azure-applied-secure-devops-study.png": {
@@ -29830,48 +30010,30 @@
         "microsoft-applied-skills-implement-security-through-pipeline-using-devops"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit renewed user request on 2026-12-17 to replace every shared Microsoft Applied Skills badge with a unique original raster study illustration. Not issuer-issued artwork, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Original project artwork for the requested Azure study set, not an issuer image, a certification tier or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-devops-study.png",
-      "source_sha256": "ef438045aa792b1de4e0d65977006722c0b503e35e49d0ea17c11526317906c5",
-      "sha256": "5a80c11f951456df27da46719f07f9c470093b451caa9a2029274429d9eee60e",
-      "bytes": 1007083,
+      "source_sha256": "29d9f5033a146af622b303f08c6a6f1d0324f18468db10f0561ebe2eaec6ced0",
+      "sha256": "bb60627a1ff4249b0e31bf12e8564ed698bfc8876fccac6cbce847c7089d1163",
+      "bytes": 107819,
       "dimensions": [
-        769,
-        1035
+        432,
+        456
       ],
-      "reviewed_on": "2026-12-17",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-shields-light-and-dark",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "azure-study-png-v2",
         "provider_profile": "Azure Applied Skills",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "azure-applied-skills-4",
-        "atlas_sha256": "ef438045aa792b1de4e0d65977006722c0b503e35e49d0ea17c11526317906c5",
-        "source_dimensions": [
-          1024,
-          1536
-        ],
-        "grid": [
-          1,
-          1
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          129,
-          271,
-          894,
-          1302
-        ]
+        "tool": "site/tools/render_azure_study.py",
+        "topic": "secure-devops",
+        "supersampling": 4
       },
-      "transformation": "Complete outer silhouette extracted from generated raster at native resolution. Opaque face and enclosed whites retained; two transparent edge pixels added; lossless PNG optimization; no upscaling or badge redrawing.",
+      "transformation": "Drawn at 4x with a common metal edge, separate curved title and inset symbol. Local Segoe UI Bold and Regular rasterized into the PNG. Source hash covers the LF-normalized renderer.",
       "replaces": {
         "asset": "site/badges/microsoft-applied-skills-learn.svg",
         "source_commit": "28feb2c0bcdf68ce55956617ef94636cd1c3a586",
@@ -29921,11 +30083,39 @@
         }
       },
       "applied_skills_design_review": {
-        "topic_label": "Secure DevOps",
-        "distinctive_icon": "three-stage code, protected pipeline and checkmark",
+        "topic_label": "DEVOPS",
+        "distinctive_icon": "Continuous delivery loop with a keyhole",
         "unofficial": true,
         "certification_stars": false,
-        "method": "Reviewed source sheet, exact topic mapping and native transparent crop on both dark and light backgrounds."
+        "method": "Compared the topic, type and margins on a light/dark contact sheet at inspection and tray sizes."
+      },
+      "supersedes": {
+        "source_commit": "20a4c23bfec90bc8617400ccdf28d064fe980226",
+        "asset": "site/badges/azure-applied-secure-devops-study.png",
+        "sha256": "5a80c11f951456df27da46719f07f9c470093b451caa9a2029274429d9eee60e",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "azure-applied-skills-4",
+          "atlas_sha256": "ef438045aa792b1de4e0d65977006722c0b503e35e49d0ea17c11526317906c5",
+          "source_dimensions": [
+            1024,
+            1536
+          ],
+          "grid": [
+            1,
+            1
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            129,
+            271,
+            894,
+            1302
+          ]
+        }
       }
     }
   },

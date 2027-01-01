@@ -207,6 +207,37 @@ assert(matches(r, {q:"", provider:"", category:""}));
 
 @unittest.skipUnless(os.environ.get("FDE_SITE_ROOT"), "Set FDE_SITE_ROOT for an exact generated site")
 class FdeBrowserTests(unittest.TestCase):
+    def check_fcc_silhouettes(self, page):
+        # Compare the light enamel with the unmodified 712 x 484 mark, not the bounding box
+        # of the rim and nameplate. The mark fits at 1:5, starting at (8.8, 8.5).
+        scores = page.locator('[data-fde-card][data-study-metal="fcc"] img').evaluate_all("""async pins => {
+            const glyph = new Image();
+            glyph.src = 'assets/course-badges/fcc-glyph.svg';
+            await glyph.decode();
+            const w = glyph.naturalWidth, h = glyph.naturalHeight;
+            const ctx = new OffscreenCanvas(w, h).getContext('2d', {willReadFrequently:true});
+            ctx.drawImage(glyph, 0, 0);
+            const reference = ctx.getImageData(0, 0, w, h).data, scores = [];
+            for (const pin of pins) {
+                pin.loading = 'eager';
+                await pin.decode();
+                ctx.clearRect(0, 0, w, h);
+                ctx.drawImage(pin, -44, -42.5, 800, 800);
+                const face = ctx.getImageData(0, 0, w, h).data;
+                let intersection = 0, union = 0;
+                for (let i = 0; i < face.length; i += 4) {
+                    const white = face[i+3] >= 128 && Math.min(face[i], face[i+1], face[i+2]) >= 150;
+                    const expected = reference[i+3] >= 128;
+                    if (expected && white) intersection++;
+                    if (expected || white) union++;
+                }
+                scores.push(intersection / union);
+            }
+            return scores;
+        }""")
+        self.assertEqual(len(scores), 6)
+        self.assertGreater(min(scores), .85, scores)
+
     def test_actual_edge_filters_mobile_themes_and_no_javascript(self):
         from playwright.sync_api import sync_playwright
         directory = Path(os.environ["FDE_SITE_ROOT"])
@@ -390,6 +421,18 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertEqual("fcc", page.locator("[data-cabinet-spin]").get_attribute("data-study-metal"))
                     self.assertEqual(1, page.locator("[data-cabinet-spin] > .badge-fastener").count())
                     self.assertEqual("WEB", page.locator("[data-cabinet-spin] .badge-back-code").inner_text())
+                    self.assertTrue(page.locator("[data-cabinet-spin]").evaluate("""async spin => {
+                        const image = spin.querySelector('.badge-face-art');
+                        await image.decode();
+                        const ctx = new OffscreenCanvas(160, 160).getContext('2d');
+                        ctx.drawImage(image, 0, 0, 160, 160);
+                        const scale = 160 / Math.min(spin.clientWidth, spin.clientHeight);
+                        const y = n => 80 + (parseFloat(getComputedStyle(n).top) - spin.clientHeight/2) * scale;
+                        const mount = y(spin.querySelector('.pin-hinge'));
+                        const stamp = y(spin.querySelector('.badge-back-code'));
+                        const solid = (x, y) => ctx.getImageData(x, y, 1, 1).data[3] === 255;
+                        return stamp > mount && [48, 80, 108].every(x => solid(x, mount) && solid(x, stamp));
+                    }"""), "The pin and its engraving need solid metal, not open flame cutouts")
                     self.assertIn("not an award", page.locator(".cabinet-inspector-state").inner_text())
                     page.locator("[data-cabinet-side]").click()
                     side = page.locator("[data-cabinet-spin]")
@@ -408,6 +451,7 @@ class FdeBrowserTests(unittest.TestCase):
                     context.close()
             page = browser.new_page(viewport={"width": 1280, "height": 900})
             page.goto(base + "courses.html")
+            self.check_fcc_silhouettes(page)
             linked = page.locator("#fde-fcc-web-design .course-sticker")
             linked.scroll_into_view_if_needed()
             self.assertEqual(0, page.locator(".library-badge-spin").count())

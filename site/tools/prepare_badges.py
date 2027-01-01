@@ -149,6 +149,32 @@ def expected_registry(grouped, excluded):
     return json.loads(REGISTRY.read_text("utf-8")), {}
 
 
+def validate_azure_shield(asset, details):
+    """Individual renders supersede the atlas crops, not the shared issuer reference."""
+    match = re.fullmatch(r"site/badges/azure-applied-([a-z0-9-]+)-study\.png", asset)
+    ids = details.get("credential_ids")
+    if (not match or not isinstance(ids, list) or len(ids) != 1
+            or not isinstance(ids[0], str) or not ids[0].startswith("microsoft-applied-skills-")):
+        raise ValueError("Azure study shield requires one Applied Skill")
+    expected = {"tool": "site/tools/render_azure_study.py", "topic": match[1], "supersampling": 4}
+    review = details.get("applied_skills_design_review", {})
+    if (details.get("generation") != expected or details.get("dimensions") != [432, 456]
+            or not re.fullmatch(r"[0-9a-f]{64}", details.get("source_sha256", ""))
+            or details.get("visual_review") != "reviewed-study-shields-light-and-dark"
+            or review.get("unofficial") is not True or review.get("certification_stars") is not False
+            or not review.get("topic_label") or not review.get("distinctive_icon")):
+        raise ValueError("Azure study shield requires a reviewed render and a non-tier topic")
+    previous = details.get("supersedes", {})
+    original = details.get("replaces", {}).get("registry", {})
+    if (previous.get("asset") != asset or previous.get("generation", {}).get("tool") != "image_generation"
+            or not re.fullmatch(r"[0-9a-f]{40}", previous.get("source_commit", ""))
+            or not re.fullmatch(r"[0-9a-f]{64}", previous.get("sha256", ""))
+            or previous.get("sha256") == details.get("sha256")
+            or original.get("reference_tier") != "applied-skills"
+            or original.get("shared_reference") is not True):
+        raise ValueError("Azure study shield requires its earlier raster and issuer reference")
+
+
 def validate_study_design(asset, details):
     revision = details.get("original_design", {}).get("revision")
     if details.get("kind") != "study-fallback":
@@ -157,6 +183,8 @@ def validate_study_design(asset, details):
         if not asset.endswith("-marker.svg") or details.get("source_sha256") != details.get("sha256"):
             raise ValueError("Historical fallback must retain its original SVG bytes")
         return
+    if revision == "azure-study-png-v2":
+        return validate_azure_shield(asset, details)
     generation = details.get("generation", {})
     if (revision != "photoreal-png-v1" or not asset.endswith("-study.png")
             or generation.get("tool") != "image_generation"

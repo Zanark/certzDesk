@@ -17,6 +17,11 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2027-01-02: Workstreams 47 and 48 separate short names from the artwork.
+  The nineteen Azure study PNGs share one rim and use Segoe UI lettering;
+  the six freeCodeCamp pins have an open flame and full-height parentheses.
+  All 25 actual inspector views appear in site/docs/images/study-pin-faces.jpg.
+  The earlier 20a4c23 release was verified through Pages 53199021991.
 - 2027-01-02: Preview culling d56760d shipped in Pages 53195540907.
   The public assets matched, but a fresh desktop scroll still stalled.
   Workstream 46 now avoids building previews for rows that pass out of

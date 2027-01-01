@@ -1,5 +1,39 @@
 # Roadmap review record
 
+## January 2, 2027 - Reading the pin at two sizes
+
+The Azure change is limited to 19 Applied Skills PNGs. The Expert SVG
+contains paths, not a named font. Seven candidate faces were compared per
+text role against the rendered letters. Segoe UI Bold was the closest
+shape match for the heading and ribbon; Regular with 0.2 em tracking was
+closest for the smaller capitals. Long titles use smaller type, not narrower
+letters. This is a visual match, not a claim about Microsoft's source files.
+
+Compared the ink with the blank shield. All 19 masks are identical and
+left/right symmetric. Title ink stays inside the curved plate; the emblems
+clear both the plate and the inward-sloping bezel. The Storage folder came
+closest to the edge in the first Segoe pass. Fitting against the actual
+curve raised its minimum clearance from about 10 to 21 source pixels.
+These are measurements on the 432 x 456 masters, not CSS pixels.
+
+The freeCodeCamp check compares the rendered light enamel to the standalone
+glyph, excluding the nameplate. It checks overlap rather than outer width:
+a solid medallion could have the same bounds but lose the openings.
+The six labels fit with at least three drawing units of extra clearance.
+The case keeps the clasp and stamp on the solid nameplate.
+
+Local Edge exercised all 25 pins at 1280/light and 390/dark, including
+Home, all 19 roadmap readers, the course cards, both trays, Front, Back,
+Side and return. The saved collection stayed unchanged. The 50-pin Azure
+tray is for finding a pin, not reading full titles at phone size. Open a
+pin to inspect it. These were emulated viewports, not human acceptance.
+
+Against `20a4c23`, the 19 PNGs fell from 4,602,442 to 2,001,537 bytes.
+The six course images fell from 20,702 to 14,216 bytes. Those are asset
+totals, not initial transfers or a timing guarantee. No runtime font, script
+or extra image request is required. The other 134 course images and all
+31 Azure certification references are unchanged.
+
 ## January 2, 2027 - A raised pin without a shelf full of meshes
 
 The earlier reverse at `4511f8e` used one illustrated plane. The owner

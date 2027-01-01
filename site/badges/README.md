@@ -4,6 +4,22 @@ Real/supplied references, official shared tier illustrations and explicitly requ
 original study fallbacks never prove earning or issuer verification. Company logos
 remain separate; no substitute company marks are invented.
 
+## January 2, 2027 - Azure study faces
+
+The 19 Applied Skills now use individually rendered `azure-study-png-v2`
+masters, not new crops of the previous sheet. Each has the same transparent
+432 x 456 shield. The heading and curved title use Segoe UI Bold; the
+spaced `STUDY` line uses Segoe UI Regular. These were visual matches to the
+letter outlines in the official Expert reference, not font metadata recovered
+from that SVG. The complete credential name stays outside the drawing.
+
+`source_sha256` identifies the LF-normalized `site/tools/render_azure_study.py`
+source. `sha256` identifies the final PNG. Under `supersedes`, the earlier
+PNG path, Git revision, hash and sheet coordinates identify the version that
+was replaced. `replaces` still holds the original shared Learn reference.
+Neither artwork revision changes the credential, issuer status or saved record.
+The 31 Azure certification references are unchanged.
+
 ## December 17 unique Applied Skills selection
 
 All nineteen Microsoft Applied Skills now use distinct blue-enamel, silver-bezel
@@ -367,12 +383,14 @@ lecture slides and a plotting grid distinguish the independent local-model,
 Full Stack Deep Learning and Made With ML material. The front and back use
 the same short topic label, not the full course title.
 
-freeCodeCamp's badges use original campfire-shaped enamel, with a different
-inlay color and topic motif for each of the six courses. The face carries one
-short word; the card carries the complete title and study-art disclosure.
-Its unmodified white provider glyph is shown separately inside
-the case's About panel, not stamped onto the pins or fitted into a new logo
-shape. See the [official style guide](https://design-style-guide.freecodecamp.org/),
+The six freeCodeCamp pins follow the supplied parenthesized flame silhouette.
+The two tall curves and hollow flame are cut into the profile, not printed
+inside another badge. Each subject has a colored inlay and one short word
+on a separate navy plate. The plate also carries the raised clasp and stamp
+on its reverse. The card carries the complete title and study-art disclosure.
+The original white provider glyph remains unmodified in the case's About
+panel, separate from the course illustrations. See the
+[official style guide](https://design-style-guide.freecodecamp.org/),
 the [supplied glyph](https://design-style-guide.freecodecamp.org/downloads/fcc_primary_small.svg)
 and the [current mark guidance](https://design.freecodecamp.org/handbook/#brand).
 The [source license](https://design.freecodecamp.org/license.txt) accompanies

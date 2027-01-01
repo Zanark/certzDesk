@@ -91,6 +91,9 @@
 .course-collection .case-cushion { border-color: var(--case-metal); }
 .course-showroom-link { color: #eef4fa; background: #1b2b3d; border-color: #8c9fb4; margin: .15rem 0 .3rem; min-height: 44px; }
 .course-collection .cabinet-pin:focus-visible { outline-color: #e3eaf7; }
+/* On the open flame, the nameplate is the only solid seat for the clasp and stamp. */
+.badge-spin[data-study-metal="fcc"] { --pin-offset: -27cqmin; }
+.badge-spin[data-study-metal="fcc"] .badge-back-code { top: calc(50% + 38.5cqmin); }
 .course-brand-mark { margin: .65rem 0; }
 .course-brand-mark > div { display: grid; place-items: center; width: fit-content; padding: 50px; background: #0a0a23; }
 .course-brand-mark img { display: block; width: 64px; height: auto; }

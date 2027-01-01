@@ -112,15 +112,14 @@ trademark clearance. The temporary reviewer was stopped after this logo step.
 
 ## Realistic study artwork
 
-All 140 selected study/research illustrations are individually generated
-PNG collectibles: 134 live study badges and six excluded research entries.
-The existing provider adaptations retain reference-shaped outlines, printed layout, palette and typography,
-with restrained metal edges rather than invented topic sculptures. They are original AI-generated
-collectibles, not official issuer badge images or proof of earning.
+The credential registry has 140 original study/research PNGs: 134 live study
+badges and six excluded research entries. These are not official issuer badge
+images or proof of earning. The course catalogue has a separate artwork pipeline.
 
 The registry retains unresolved issuer dispositions and existing genuine,
-supplied and remaining shared references. Provenance binds each PNG to its generated
-sheet hash, complete silhouette crop and previous historical artwork record.
+supplied and remaining shared references. For the 121 sheet-based illustrations,
+provenance binds each PNG to its generated sheet hash, complete silhouette crop
+and previous historical artwork record.
 Connected silhouettes avoid clipping or neighboring fragments when generated
 grid spacing drifts. No SVG study fallback is selected; historical sources
 remain available for provenance. PNGs preserve native resolution and use
@@ -134,16 +133,30 @@ family; AWS follows the supplied white/dark hexagon family. Where no exact
 badge reference is available, the illustration remains a labelled adaptation,
 not a claim to match official issuer artwork.
 
-All nineteen Microsoft Applied Skills now have individual blue-enamel,
-silver-bezel study shields with unique topic icons and short names. These are
-original illustrations, not official Microsoft badge designs or professional
-certification tiers; they have no certification stars. Full credential names
-remain in the library, readers and collection. Transparent silhouettes retain
-white interior details and the complete metal edge. Their individual
-`applied_skills_design_review` records explain the icon/topic mapping.
-The earlier shared Microsoft Learn SVG and its provenance remain historical
-evidence, but that shared image is no longer selected for any Applied Skill.
-Credential status, learning content, prices and earned records are unchanged.
+### Azure study shields and freeCodeCamp course pins
+
+![The 25 updated study faces in the actual case inspector](docs/images/study-pin-faces.jpg)
+
+*January 2, 2027: crops from the desktop Edge inspector. The 19 Azure faces
+share one outline but not one icon. Each of the six freeCodeCamp pins keeps
+its own subject icon and short name below the open flame.*
+
+For Azure, keep the full Applied Skill title in the library, reader and
+collection. The short name sits on a curved white plate, separate from the
+symbol. `STUDY` and an individual emblem distinguish the illustration from
+Microsoft certification tiers; do not add certification stars.
+
+To draw a candidate on Windows with Pillow and the system Segoe UI Regular
+and Bold faces, run `python site\tools\render_azure_study.py <new-directory>`.
+This is an offline authoring tool, **not** a build step. Review all 19 faces
+at small and inspection sizes before promoting PNGs. Keep the existing asset
+paths, refresh the first 12 SHA-256 digits in `asset_revision`, and update
+the [artwork history and review](badges/README.md) with the selected pixels.
+The website and Linux build do not need the authoring fonts.
+
+For freeCodeCamp, `course_badges.campfire_svg` draws the two parentheses,
+open flame and nameplate. Use the solid plate for the reverse stamp and
+mounts too. Moving them to the center would put the clasp over a cutout.
 
 ## Metallic badge reflections
 

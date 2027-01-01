@@ -424,6 +424,24 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABuyINTg",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhXIGsI",
       "last_verified_body_sha256": "2c2f4805f2bc5aebf9e1b75fd21440887e0e8ef802650ef24a3973c170860657"
+    },
+    {
+      "id": "certz-47-azure-study-faces",
+      "path": "TODO/47_AZURE_STUDY_FACES.todo",
+      "issue_number": 46,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/46",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABu1GjeQ",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXKqME",
+      "last_verified_body_sha256": "d9100950e5a0bacad2c4270b05c2e239843f22c8443b45b428283cbfccb27af1"
+    },
+    {
+      "id": "certz-48-freecodecamp-silhouettes",
+      "path": "TODO/48_FREECODECAMP_SILHOUETTES.todo",
+      "issue_number": 47,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/47",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABu1VW7g",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXK3Oo",
+      "last_verified_body_sha256": "25eff834d41d868e2163affd14caa8b4ea02c865ecb17259badfe3fb8a92e9cf"
     }
   ],
   "last_verified_on": "2026-12-16"

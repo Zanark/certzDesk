@@ -25,7 +25,7 @@ def provider_identity(name, profile):
     return reference + f'''<figure class="course-brand-mark">
 <div><img src="{ASSET_DIR}fcc-glyph.svg" width="64" height="44" alt="freeCodeCamp glyph" loading="lazy"></div>
 <figcaption>Official provider mark, shown separately under the <a href="{BRAND_GUIDE}">brand guidelines</a>.
-CertzDesk's campfire silhouettes are original illustrations, not official marks or awards.
+The parentheses and open flame inspired the shape of these course pins. The pins are not official marks or awards.
 <a href="{ASSET_DIR}LICENSE-freecodecamp.txt">Design source license</a>.</figcaption></figure>'''
 
 def gear_outline():
@@ -40,7 +40,15 @@ def gear_outline():
 SHAPES = {
     "arch": "M16 140V60Q16 18 80 8Q144 18 144 60V140H130L80 148L30 140Z",
     "blueprint": "M14 28H35V15H125V28H146V134H123V144H37V134H14Z",
-    "campfire": "M82 6C109 25 97 43 112 51Q122 52 124 33C138 48 149 72 148 96Q147 133 109 147H51Q11 134 12 96C12 72 21 56 40 38Q36 57 51 54C67 46 77 23 82 6Z",
+    "campfire": (
+        "M34 10C28 10 10 30 10 56Q10 83 25 98C30 104 34 106 36 103C39 100 35 97 34 96"
+        "Q17 80 17 56Q17 33 33 18C36 15 40 10 34 10Z"
+        "M75 15C77 30 66 46 60 54C41 81 68 98 68 98C61 90 61 80 70 66Q77 56 81 48"
+        "C87 60 79 70 85 76Q88 80 96 79C101 85 94 95 91 98C109 85 111 65 99 51"
+        "Q94 60 92 58C88 57 104 38 75 15Z"
+        "M126 10C132 10 150 30 150 56Q150 83 135 98C130 104 126 106 124 103C121 100 125 97 126 96"
+        "Q143 80 143 56Q143 33 127 18C124 15 120 10 126 10Z"
+    ),
     "cargo": "M22 18H138V27H147V113L128 139H32L13 113V27H22Z",
     "cloud": "M30 129C-2 124 0 82 15 72C7 45 26 24 51 28C63 3 104 1 116 28C140 24 154 48 145 69C166 91 150 130 128 129Q113 151 80 143Q47 151 30 129Z",
     "corner": "M16 17H134L145 28V116H135V142H30L16 128Z",
@@ -182,46 +190,35 @@ def prepare(model, resources, revision):
 
 
 def campfire_svg(item, badge):
-    outline, accent = SHAPES["campfire"], badge.accent
-    inner = "translate(80 82) scale(.91) translate(-80 -82)"
+    accent = badge.accent
+    plate = "M38 111H122A18 18 0 0 1 140 129V133A18 18 0 0 1 122 151H38A18 18 0 0 1 20 133V129A18 18 0 0 1 38 111Z"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
 <title>{escape(item["title"])} - original CertzDesk study badge</title>
 <defs>
-  <linearGradient id="rim" x2=".76" y2="1">
-    <stop stop-color="#f8f6ea"/><stop offset=".26" stop-color="{accent}"/>
-    <stop offset=".43" stop-color="#5a617d"/><stop offset=".59" stop-color="#e7eaf0"/>
-    <stop offset=".78" stop-color="{accent}"/><stop offset="1" stop-color="#45445b"/>
+  <path id="flame" d="{SHAPES["campfire"]}"/>
+  <linearGradient id="rim" x2=".4" y2="1">
+    <stop stop-color="#fff"/><stop offset=".3" stop-color="{accent}"/>
+    <stop offset=".6" stop-color="#e2edf6"/><stop offset="1" stop-color="{accent}"/>
   </linearGradient>
-  <radialGradient id="enamel" cx=".44" cy=".32" r=".74">
-    <stop stop-color="#343452"/><stop offset=".58" stop-color="#1b1b32"/><stop offset="1" stop-color="#0a0a23"/>
-  </radialGradient>
-  <radialGradient id="wash" cx=".5" cy=".47" r=".63">
-    <stop stop-color="{accent}" stop-opacity=".32"/><stop offset="1" stop-color="{accent}" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="foil" x2="0" y2="1">
-    <stop stop-color="#fff8e8"/><stop offset=".8" stop-color="{accent}"/>
+  <linearGradient id="porcelain" x2=".15" y2="1">
+    <stop stop-color="#f8faff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#bfd0e1"/>
   </linearGradient>
-  <clipPath id="enamel-face"><path d="{outline}" transform="{inner}"/></clipPath>
+  <linearGradient id="enamel" x2="0" y2="1">
+    <stop stop-color="#343452"/><stop offset="1" stop-color="#0a0a23"/>
+  </linearGradient>
+  <clipPath id="enamel-face"><path d="{plate}"/></clipPath>
 </defs>
-<path d="{outline}" transform="translate(0 3)" fill="#100f24" stroke="#313049" stroke-width="2" stroke-linejoin="round"/>
-<path d="{outline}" fill="url(#rim)" stroke="#fff4e8" stroke-opacity=".58" stroke-width=".8" stroke-linejoin="round"/>
-<path d="{outline}" transform="{inner}" fill="url(#enamel)" stroke="#141329" stroke-width="1.8"/>
-<g clip-path="url(#enamel-face)">
-  <path d="M22 104Q75 50 145 50v61H22Z" fill="url(#wash)"/>
-  <path d="M18 88Q61 57 77 30q-5 33-37 70ZM102 66q17 3 22-11l16 30-22 8Z" fill="{accent}" opacity=".085"/>
-  <path d="M21 112c20 22 101 26 118-2M22 115c26 24 94 27 116-1"
-    fill="none" stroke="{accent}" opacity=".32" stroke-width=".65"/>
+<g stroke-linejoin="round">
+  <use href="#flame" transform="translate(0 1)" fill="#0a0a23" stroke="#0a0a23" stroke-width="4"/>
+  <use href="#flame" fill="url(#porcelain)" stroke="url(#rim)" stroke-width="1.2"/>
+  <path d="{plate}" fill="#0a0a23" stroke="#0a0a23" stroke-width="5"/>
+  <path d="{plate}" fill="url(#enamel)" stroke="url(#rim)" stroke-width="2.6"/>
 </g>
-<path d="{outline}" transform="translate(80 82) scale(.864) translate(-80 -82)" fill="none"
-  stroke="{accent}" stroke-opacity=".51" stroke-width=".85"/>
-<path d="M80 28c2 12 15 13 8 25l-5 3q3-5-1-10c0 4-6 6-4 10-13-6-1-19 2-28Z" fill="url(#foil)"/>
-<path d="M43 61q-17 18 0 37m74-37q17 18 0 37" fill="none" stroke="{accent}" stroke-width="3" stroke-linecap="round"/>
-<g transform="translate(50 50) scale(1.25)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="{badge.path}" transform="translate(0 1)" stroke="#090a1c" stroke-width="3.5"/>
-  <path d="{badge.path}" stroke="url(#foil)" stroke-width="2.8"/>
-</g>
-<text x="80" y="124" fill="#fffdf8" text-anchor="middle" clip-path="url(#enamel-face)"
-  font-family="monospace" font-size="16" font-weight="700" letter-spacing="1">{escape(badge.label)}</text>
+<path d="M56 120V142" stroke="#9395ac" stroke-width=".8"/>
+<path d="{badge.path}" transform="translate(24 116.6) scale(.6)" fill="none" stroke="{accent}"
+  stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="137" fill="#fff" text-anchor="middle" clip-path="url(#enamel-face)"
+  font-family="Consolas,monospace" font-size="17" font-weight="700" letter-spacing="1">{escape(badge.label)}</text>
 </svg>'''.encode()
 
 

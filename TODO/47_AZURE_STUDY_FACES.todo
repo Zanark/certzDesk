@@ -1,0 +1,31 @@
+certzDesk Azure Applied Skills shield faces
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/46
+Milestone: A legible, consistent family for the nineteen Azure study illustrations
+Dependencies: Azure artwork identity and provenance (31), physical inspection (46)
+Purpose: Give each skill an identifiable emblem and its own nameplate, with clearance from the metal edge even at the curved shoulders.
+
+Tasks:
+- Use the supplied Azure tier reference for visual hierarchy, not issuer claims.
+- Compare real letterforms, weights, tracking and arc with the Microsoft Expert reference.
+- Replace just the nineteen Applied Skills PNGs, keeping their URLs, exact identities, disclosure and historical provenance.
+- Separate type from the emblem and check actual margins, silhouette and topic identity across the set.
+- Review the real library, reader, tray and enlarged faces, and check download and rendering costs.
+
+Acceptance criteria:
+- One transparent shield outline, consistent inset, one short title per ribbon, nineteen distinct symbols, no certification stars or implied professional tier.
+- The Azure change leaves all 31 certification references, other providers, course badges, case hardware, credential metadata and records untouched. Workstream 48 separately covers the requested freeCodeCamp course pins.
+- The renderer and checks stay offline. No additional request, font download or dynamic badge drawing on the site.
+
+Completion evidence:
+- All 19 PNGs have one symmetric 432 x 456 contour and distinct title and icon regions. The closest measured symbol clears the inner edge by about 21 source pixels.
+- Compared outlined Expert lettering with local fonts. Segoe UI Bold and tracked Regular gave the closest visual matches. No font file is served or inferred from SVG metadata.
+- Compared the full registry and earlier Git blobs. Only the 19 study paths changed pixels; earlier sheet coordinates and the Microsoft Learn predecessor survive. The PNGs total 2,001,537 bytes instead of 4,602,442.
+- On the isolated build, Edge checked every affected Home image, 19 readers and every Azure study pin front, back, side and return at 1280/light and 390/dark. The seeded collection stayed unchanged. See site/docs/REVIEW.md and site/docs/images/study-pin-faces.jpg.
+- Local design and technical qualification do not establish human approval or a universal rendering speed.
+
+Completion log:
+- 2027-01-02: The owner highlighted the first nineteen Azure Applied Skills study images, uneven clearance on Defender Controls and the hierarchy of the Expert reference. This pass is Azure study artwork only.
+- 2027-01-02: The owner also requested the look of the official badge fonts, not a different condensed typeface.
+- 2027-01-02: Replaced condensed lettering, separated the emblems and titles, then fit wide symbols to the curved inner rim after the rectangular fit left Storage too close.

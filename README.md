@@ -14,7 +14,15 @@
 
 [![Realistic study badges in the interactive metal-and-glass display](site/docs/images/realistic-badge-case.jpg)](https://zanark.github.io/certzDesk/collection.html)
 
-*Turn, explore, collect. AI-generated study artwork; catalogue preview—not earned.*
+*Turn, explore, collect. Study artwork is a catalogue preview, not an earned award.*
+
+<p align="center">
+  <a href="site/docs/images/study-pin-faces.jpg"><img src="site/docs/images/study-pin-faces.jpg" width="640" alt="Nineteen individual Azure study shields and six freeCodeCamp course pins in the badge inspector"></a>
+</p>
+
+*The [Azure study shields](https://zanark.github.io/certzDesk/index.html?provider=Azure&amp;kind=applied_skills#badge-library)
+use a curved nameplate above each symbol. The [freeCodeCamp pins](https://zanark.github.io/certzDesk/course-cases.html#course-case-fcc)
+keep the flame open and put the subject underneath.*
 
 <p align="center">
   <img src="site/docs/images/realistic-badge-inspection.jpg" alt="An original realistic study pin lifted for metallic inspection" width="616">

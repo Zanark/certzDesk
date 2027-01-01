@@ -1,0 +1,27 @@
+certzDesk freeCodeCamp pin silhouettes
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/47
+Milestone: Recognizable parenthesized flames on the course shelf and in the case
+Dependencies: Course artwork and provider cases (42), badge finish (44), raised fastener (46)
+Purpose: Carry the outline of the supplied freeCodeCamp reference into the cut of each pin, instead of printing small brackets on a different shape.
+
+Tasks:
+- Follow the supplied silhouette, including the two full-height parentheses, flame tips and open interior.
+- Preserve all six course identities, one short word per pin, individual topic drawings and the separate unmodified provider reference.
+- Check the actual front, reverse and hardware, compact cards, and static and enhanced cases.
+
+Acceptance criteria:
+- The open spaces in the reference remain visible on light and dark surfaces. No generic backing or extra lettering fills them.
+- Short names fit their metal on both sides, including PYTHON. The complete course titles remain accessible outside the pins.
+- Only the freeCodeCamp course artwork changes. No added remote artwork, font requests or achievement writes.
+
+Completion evidence:
+- Compared all 140 generated course images with the previous source. Only PYTHON, WEB, UI, SQL, APIS and STACK differ. Together they fell from 20,702 to 14,216 bytes.
+- Compared the white enamel with the separate reference, including its transparent openings. All six subjects fit the inset test. PYTHON has six drawing units to spare in the measured Edge text box.
+- Previewed Home, Courses, the tray, and all six raised pins at 1280/light and 390/dark. Browser tests also exercise 320px, no JavaScript, hover, keyboard focus, reduced motion, silhouette overlap, solid metal under the clasp and stamp, and unchanged stored achievements.
+- See site/docs/images/study-pin-faces.jpg for the actual inspector captures. These are independent study illustrations, not provider artwork or issued credentials.
+
+Completion log:
+- 2027-01-02: The owner supplied the white freeCodeCamp mark as the requested shape for all six course pins.
+- 2027-01-02: Replaced the solid campfire with open parentheses and a hollow flame. The separate one-word plate supports both the front inlay and the reverse hardware.

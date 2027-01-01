@@ -1657,209 +1657,209 @@
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-foundry-chat-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-foundry-chat-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Develop a Generative AI Chat App Using the Microsoft Foundry SDK",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Develop a Generative AI Chat App Using the Microsoft Foundry SDK",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-a-generative-ai-chat-app/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-a-generative-ai-chat-app/",
-      "asset_revision": "74d784aaee4b"
+      "asset_revision": "169398683571"
     },
     "microsoft-applied-skills-build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-postgres-ai-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-postgres-ai-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Build AI-powered solutions by using Microsoft Azure Database for PostgreSQL",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Build AI-powered solutions by using Microsoft Azure Database for PostgreSQL",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/build-ai-powered-solutions-by-using-microsoft-azure-database-for-postgresql/",
-      "asset_revision": "5bbf6e56a3a3"
+      "asset_revision": "2cea031931da"
     },
     "microsoft-applied-skills-configure-and-migrate-to-azure-database-for-postgresql": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-postgres-migrate-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-postgres-migrate-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Configure and migrate to Azure Database for PostgreSQL",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Configure and migrate to Azure Database for PostgreSQL",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-and-migrate-to-azure-database-for-postgresql/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-and-migrate-to-azure-database-for-postgresql/",
-      "asset_revision": "0d60455ef3bd"
+      "asset_revision": "1195feb8c9f8"
     },
     "microsoft-applied-skills-configure-secure-workloads-use-azure-virtual-networking": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-secure-network-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-network-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Configure secure access to your workloads using Azure networking",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Configure secure access to your workloads using Azure networking",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-secure-workloads-use-azure-virtual-networking/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-secure-workloads-use-azure-virtual-networking/",
-      "asset_revision": "4f2a30b66fe1"
+      "asset_revision": "6bf22f3b0b9c"
     },
     "microsoft-applied-skills-create-an-ai-agent": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-create-agent-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-create-agent-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Create an AI agent",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Create an AI agent",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/create-an-ai-agent/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/create-an-ai-agent/",
-      "asset_revision": "53da01970fc9"
+      "asset_revision": "3b718a3debce"
     },
     "microsoft-applied-skills-deploy-and-configure-azure-monitor": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-azure-monitor-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-azure-monitor-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Deploy and configure Azure Monitor",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Deploy and configure Azure Monitor",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-and-configure-azure-monitor/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-and-configure-azure-monitor/",
-      "asset_revision": "1d67b7725a80"
+      "asset_revision": "3282c7d203e0"
     },
     "microsoft-applied-skills-deploy-cloud-native-apps-using-azure-container-apps": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-container-apps-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-container-apps-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Deploy cloud-native apps using Azure Container Apps",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Deploy cloud-native apps using Azure Container Apps",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-cloud-native-apps-using-azure-container-apps/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-cloud-native-apps-using-azure-container-apps/",
-      "asset_revision": "34d6062dd750"
+      "asset_revision": "7b70e4a3fd3a"
     },
     "microsoft-applied-skills-develop-an-agent-with-integrated-tools": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-agent-tools-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-agent-tools-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Develop an agent with integrated tools",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Develop an agent with integrated tools",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-an-agent-with-integrated-tools/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-an-agent-with-integrated-tools/",
-      "asset_revision": "eabee3869bef"
+      "asset_revision": "c301d7dcb6eb"
     },
     "microsoft-applied-skills-develop-data-driven-applications-by-using-microsoft-azure-sql-database": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-sql-apps-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-sql-apps-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Develop data-driven applications by using Microsoft Azure SQL Database",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Develop data-driven applications by using Microsoft Azure SQL Database",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-data-driven-applications-by-using-microsoft-azure-sql-database/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-data-driven-applications-by-using-microsoft-azure-sql-database/",
-      "asset_revision": "7b6082a28e9e"
+      "asset_revision": "02b90f4d4cd2"
     },
     "microsoft-applied-skills-get-started-developing-agents-in-microsoft-foundry": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-foundry-start-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-foundry-start-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Get started developing agents in Microsoft Foundry",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Get started developing agents in Microsoft Foundry",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry/",
-      "asset_revision": "298abfec37d0"
+      "asset_revision": "c219b0b1f622"
     },
     "microsoft-applied-skills-get-started-with-azure-management-tasks": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-azure-ops-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-azure-ops-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Get started with Azure management tasks",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Get started with Azure management tasks",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-azure-management-tasks/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-azure-management-tasks/",
-      "asset_revision": "c49139ff7b85"
+      "asset_revision": "c82c3159600b"
     },
     "microsoft-applied-skills-get-started-with-cloud-security-and-monitoring-tasks": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-cloud-guard-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-cloud-guard-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Get started with cloud security and monitoring tasks",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Get started with cloud security and monitoring tasks",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/",
-      "asset_revision": "19f98908c226"
+      "asset_revision": "6ef91c7cf0cc"
     },
     "microsoft-applied-skills-implement-knowledge-mining-with-azure-ai-search": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-ai-search-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-ai-search-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Implement knowledge mining with Azure AI Search",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Implement knowledge mining with Azure AI Search",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-knowledge-mining-with-azure-ai-search/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-knowledge-mining-with-azure-ai-search/",
-      "asset_revision": "7fa5020649be"
+      "asset_revision": "8a7175e2c5f4"
     },
     "microsoft-applied-skills-implement-security-through-pipeline-using-devops": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-secure-devops-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-devops-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Implement security through a pipeline using Azure DevOps",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Implement security through a pipeline using Azure DevOps",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-security-through-pipeline-using-devops/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-security-through-pipeline-using-devops/",
-      "asset_revision": "5a80c11f9514"
+      "asset_revision": "bb60627a1ff4"
     },
     "microsoft-applied-skills-integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-mcp-tools-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-mcp-tools-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Integrate model context protocol tools with agents in Microsoft Foundry",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Integrate model context protocol tools with agents in Microsoft Foundry",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry/",
-      "asset_revision": "ec5a06e2e0dd"
+      "asset_revision": "70b84c653aba"
     },
     "microsoft-applied-skills-migrate-sql-workloads-azure-sql-database": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-sql-migrate-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-sql-migrate-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Migrate SQL Server workloads to Azure SQL Database",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Migrate SQL Server workloads to Azure SQL Database",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/migrate-sql-workloads-azure-sql-database/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/migrate-sql-workloads-azure-sql-database/",
-      "asset_revision": "9af2df998563"
+      "asset_revision": "23ce0ea6fe4c"
     },
     "microsoft-applied-skills-secure-ai-solutions-in-the-cloud": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-secure-ai-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-ai-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Secure AI solutions in the cloud",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Secure AI solutions in the cloud",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-ai-solutions-in-the-cloud/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-ai-solutions-in-the-cloud/",
-      "asset_revision": "77340157294d"
+      "asset_revision": "2e1c8c17224d"
     },
     "microsoft-applied-skills-secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-defender-controls-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-defender-controls-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls/",
-      "asset_revision": "5a8c1cabf9f6"
+      "asset_revision": "91831b5cc1a2"
     },
     "microsoft-applied-skills-secure-storage-azure-files-azure-blob-storage": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/azure-applied-secure-storage-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/azure-applied-secure-storage-study.png",
-      "label": "AI-generated unique STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Secure storage for Azure Files and Azure Blob Storage",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Microsoft Applied Skills: Secure storage for Azure Files and Azure Blob Storage",
       "issuer_artwork_label": "Unique user-requested study illustration, not official Microsoft Applied Skills artwork or a professional certification tier. The previous official image was a shared programme reference.",
       "issuer_artwork_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-storage-azure-files-azure-blob-storage/",
       "credential_source_url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-storage-azure-files-azure-blob-storage/",
-      "asset_revision": "c1f4b26ba4e4"
+      "asset_revision": "79ce3019a16d"
     },
     "microsoft-azure-database-administrator-associate": {
       "status": "verified",

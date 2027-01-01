@@ -5,6 +5,31 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-02 - What the two circles on Defender showed
+
+The owner circled the lower corners of the Defender pin. The shield on
+the left had room to breathe. The checklist on the right almost touched
+the edge. Making the drawing smaller would have left the long title and
+the illustration fighting for the same patch of blue.
+
+The Expert badge beside it offered a better clue. Its name had a surface
+of its own. On the new study shields, the name follows a white ribbon and
+the picture sits below. Defender now carries one checked shield. A folder
+needed a little more room at the bottom than a pointed shield did, so the
+fit follows the slope of the metal instead of an invisible rectangle.
+
+The first lettering still looked different. Microsoft's reference stores
+the letters as drawings. Comparing the same words side by side pointed to
+Segoe UI Bold for the main line and Regular with extra space for the small
+capitals. The study pins keep their own words and symbols, not certification
+stars.
+
+The freeCodeCamp reference turned the problem around. The parentheses
+weren't decoration inside a badge. They were part of its outline. Cutting
+away the space around the flame left nowhere in the middle to attach a
+pin. Turn one over: the small plate carrying the course name on the front
+now holds the hinge and catch on the back.
+
 ## 2027-01-02 - The first scroll was different
 
 The shelf looked smooth on the way back up. On the first trip down, it
