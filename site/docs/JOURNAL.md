@@ -37,6 +37,13 @@ turn over a badge and follow it back to the course without changing a record.
 The eight-stage route and its recall checkpoints remain available after the
 catalogue changes names.
 
+The first hosted build stopped before deployment. An older Node fixture still
+looked for a generic filter form and only supplied credential cards. It now
+models the actual Home markup and checks that course type and learning cost
+work together. The collection fixture also needed to recognize the mixed
+selectors. It now verifies that even a stray award control in a study case
+cannot turn on achievement storage. The reviewed artwork did not change.
+
 ## 2027-01-01 - Courses are not another tray of earned badges
 
 The owner asks for deep research into online courses and certifications in India

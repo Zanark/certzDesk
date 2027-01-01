@@ -34,14 +34,20 @@ const grid = { appendChild: () => { appendCount++; } };
 const cards = Array.from({ length: 154 }, (_, index) => ({
   dataset: { search: `credential ${index}`, title: `Credential ${index}`,
     code: `C-${index}`, provider: index % 2 ? "Google" : "Azure" },
-  parentElement: grid, hidden: false
+  hasAttribute: name => name === "data-card", parentElement: grid, hidden: false
 }));
-const results = { textContent: "" };
+const course = {
+  dataset: { search: "freecodecamp python", title: "Python Programming Fundamentals",
+    code: "PYTHON", provider: "freeCodeCamp", kind: "course_resource", cost: "course-free" },
+  hasAttribute: name => name === "data-course-library-card", parentElement: grid, hidden: false
+};
+cards.push(course);
+const results = { textContent: "", dataset: { resultNoun: "badges" } };
 const document = {
   documentElement: { dataset: {}, classList: { toggle() {} } },
-  querySelector: selector => ({ ".filters": form, ".results": results,
+  querySelector: selector => ({ "[data-library-filters]": form, ".results": results,
     ".empty": { hidden: true } }[selector] || null),
-  querySelectorAll: selector => selector === "[data-card]" ? cards : [],
+  querySelectorAll: selector => selector === "[data-card], [data-course-library-card]" ? cards : [],
   getElementById: () => null, addEventListener() {}
 };
 const windowFixture = { document, console, location: { href: "https://example.test/",
@@ -53,17 +59,23 @@ vm.runInNewContext(fs.readFileSync(require.resolve("../site.js"), "utf8"), {
   window: windowFixture, URL, URLSearchParams,
   FormData: function () { return Object.entries(controls).map(([key, control]) => [key, control.value]); }
 });
-assert.equal(cards.filter(item => !item.hidden).length, 154, "Every initial credential stays visible");
+assert.equal(cards.filter(item => !item.hidden).length, 155, "Credentials and courses both start visible");
 controls.provider.value = "Azure";
 formEvents.get("input")();
 assert.equal(cards.filter(item => !item.hidden).length, 77, "Every matching provider credential stays visible");
-assert.equal(results.textContent, "77 of 154 credentials matched");
+assert.equal(results.textContent, "77 of 155 badges matched");
 const unchangedAppends = appendCount;
 formEvents.get("change")();
 assert.equal(appendCount, unchangedAppends, "An unchanged filter must not reparent a focused result");
 controls.provider.value = "";
+controls.kind.value = "course_resource";
+controls.cost.value = "course-free";
+formEvents.get("input")();
+assert.deepEqual(cards.filter(item => !item.hidden), [course], "Course type and learning cost compose");
+controls.kind.value = "";
+controls.cost.value = "";
 formEvents.get("reset")();
-assert.equal(cards.filter(item => !item.hidden).length, 154, "Reset restores the whole library");
+assert.equal(cards.filter(item => !item.hidden).length, 155, "Reset restores the whole library");
 
 for (const bad of [null, "", "-1", "12", "999", "1.5", "1x", "<script>"]) {
   assert.equal(parseStep(bad, 12), null, String(bad));

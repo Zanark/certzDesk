@@ -33,8 +33,15 @@ function harness(initial = null, options = {}) {
         add:c => classes.add(c), remove:c => classes.delete(c)},
       getAttribute:name => attrs[name] ?? null,
       setAttribute(name,value) {attrs[name]=value;},
-      matches(selector) {return selector.startsWith(".") ? classes.has(selector.slice(1)) :
-        Object.hasOwn(attrs, selector.slice(1,-1));},
+      matches(selector) {
+        return selector.split(",").some(part => {
+          part = part.trim();
+          if (part.startsWith(".")) return classes.has(part.slice(1));
+          const match = /^\[([^=\]]+)(?:="([^"]*)")?\]$/.exec(part);
+          return match && Object.hasOwn(attrs, match[1]) &&
+            (match[2] === undefined || attrs[match[1]] === match[2]);
+        });
+      },
       querySelectorAll(selector) {return children.filter(child => child.matches(selector));},
       querySelector(selector) {return this.querySelectorAll(selector)[0] || null;},
       closest(selector) {return this.matches(selector) ? this : null;},
@@ -52,7 +59,8 @@ function harness(initial = null, options = {}) {
   const summary = node({}), count = node({"data-case-count":""}), completion = node({class:"case-completion"});
   const box = node({"data-case-provider":"Azure"}, [azure,count,completion]);
   box.querySelector = s => s === "summary" ? summary : box.querySelectorAll(s)[0] || null;
-  const main = node({class:"collection-main"});
+  const main = node(options.study ? {class:"collection-main","data-collection-mode":"study"} : {class:"collection-main"});
+  if (options.study) node({class:"collection-tools"});
   const document = {readyState:options.loading ? "loading" : "complete", body:main,
     querySelectorAll:selector => nodes.filter(n => n.matches(selector)),
     querySelector:selector => selector === "main" ? main : nodes.find(n => n.matches(selector)) || null,
@@ -63,7 +71,7 @@ function harness(initial = null, options = {}) {
     }};
   const shared = options.shared || {stored:initial,legacy:options.legacy ?? null};
   let blocked = options.blocked || false;
-  let writes = 0, confirms = 0, confirmation = true;
+  let reads = 0, writes = 0, confirms = 0, confirmation = true;
   const exports = [], revoked = [], blobs = [];
   document.createElement = () => {
     const link = node({});
@@ -79,6 +87,7 @@ function harness(initial = null, options = {}) {
     AbortController,
     localStorage: {
       getItem(key) {
+        reads++;
         if (blocked) throw Error("blocked");
         if (options.verifyFailure && writes && key === KEY) return "{unverified";
         return key === LEGACY_KEY ? shared.legacy ?? null : shared.stored;
@@ -93,9 +102,18 @@ function harness(initial = null, options = {}) {
   }
   vm.runInNewContext(fs.readFileSync(path.join(__dirname,"../collection.js"),"utf8"), {window});
   return {window,listeners,windowListeners,azure,google,azToggle,gToggle,warning,demo,lock,total,status,main,box,count,
-    node,exports,revoked,blobs,get stored() {return shared.stored;},get writes() {return writes;},get confirms() {return confirms;},
+    node,exports,revoked,blobs,get stored() {return shared.stored;},get reads() {return reads;},get writes() {return writes;},get confirms() {return confirms;},
     get legacy() {return shared.legacy;},confirm(value) {confirmation=value;},block(value) {blocked=value;},external(value) {shared.stored=value;}};
 }
+
+test("study cases do not initialize achievement storage even with a stray award control", () => {
+  const h = harness(json([AZ]), {study:true});
+  assert.equal(h.reads,0);
+  assert.equal(h.writes,0);
+  assert.equal(h.azToggle.disabled,true);
+  assert.equal(h.listeners.click,undefined);
+  assert.equal(h.stored,json([AZ]));
+});
 
 test("empty default; explicit credential awards synchronize duplicate cards without touching other awards", async () => {
   const h = harness();

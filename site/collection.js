@@ -922,7 +922,7 @@
     });
   }
   function init() {
-    const hasRecords = Boolean(doc.querySelector("[data-award-toggle], [data-collection-action]"));
+    const hasRecords = !study && Boolean(doc.querySelector("[data-award-toggle], [data-collection-action]"));
     if (hasRecords) {
       if (hydrateCatalogue()) load();
       ready = true;
@@ -937,12 +937,12 @@
       doc.addEventListener("visibilitychange", syncSpins);
     }
     doc.addEventListener("input", event => { if (event.target.matches("[data-collection-search]")) filter(); });
-    doc.addEventListener("change", event => { if (event.target.matches("[data-collection-filter]")) filter(); });
     if (study) doc.querySelector(".collection-tools").hidden = false;
-    if (!hasRecords) return;
-    if (!locksAvailable) warnLock("Web Locks cross-tab protection is unavailable in this browser or context. Recording, import and clearing are disabled rather than risking lost updates. Existing valid records can still be exported.");
+    if (hasRecords && !locksAvailable) warnLock("Web Locks cross-tab protection is unavailable in this browser or context. Recording, import and clearing are disabled rather than risking lost updates. Existing valid records can still be exported.");
     doc.addEventListener("change", async event => {
       const input = event.target;
+      if (input.matches("[data-collection-filter]")) filter();
+      if (!hasRecords) return;
       if (input.matches('[data-award-toggle]')) {
         if (tourActive || demo) {
           warn("Tutorial is read-only. No achievement was changed or saved. Exit the tutorial before editing your real collection.");
@@ -988,6 +988,7 @@
         } finally { input.value = ""; }
       }
     });
+    if (!hasRecords) return;
     doc.addEventListener("click", async event => {
       const button = event.target.closest("[data-collection-action]");
       if (!button) return;
