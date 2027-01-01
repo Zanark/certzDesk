@@ -205,11 +205,28 @@ class WebsiteTests(unittest.TestCase):
                  "recall": "Name one cost.", "resources": ["mba-fixture"]},
             ],
         }))
+        cls.write(site.fde.AI_PATH, json.dumps({
+            "schema_version": 1, "reviewed_on": "2026-12-12",
+            "scope": "Synthetic development course.",
+            "resources": [{
+                "id": "ai-fixture", "title": "Fixture testing", "provider": "Example",
+                "category": "review-testing", "type": "course",
+                "learning_cost": "free", "credential_cost": "unknown", "tools": "Compute may cost extra",
+                "access": "global-online", "level": "beginner", "study_time": "1 h",
+                "description": "Synthetic testing course", "tech_use": "Review a generated change.",
+                "practice": "Test a boundary.", "prerequisites": "Basic Python",
+                "source_url": "https://example.org/testing", "cost_url": "https://example.org/free",
+                "notes": "Course only.", "verified_date": "2026-12-12",
+            }],
+            "route": [{"title": "Test a change", "category": "review-testing", "task": "Try an empty file.",
+                       "recall": "What failed?", "resources": ["ai-fixture"]}],
+        }))
         cls.write(site.course_badges.DATA_PATH, json.dumps({
             "schema_version": 1,
             "providers": {"Example": ["example", "shield", "folio", "#c5e0ff", "#435c89", "#212a44", "Example folio"]},
             "identities": {"Example": ["https://example.org/", "EXAMPLE", "M7 17h34v20h-34z", "Fixture motif."]},
             "badges": {"fde-fixture": ["FIXTURE", "M6 13h36v23H6z M12 30l7-9 7 5 10-9"],
+                       "ai-fixture": ["TEST", "M9 20l9 9 19-16"],
                        "mba-fixture": ["FINANCE", "M5 10h34v20h-34z M13 16h21"]},
         }))
         cls.write("README.md", """# Library
@@ -279,6 +296,14 @@ class WebsiteTests(unittest.TestCase):
         self.assertLess(courses.index('class="course-track"'), courses.index('class="course-scope"'))
         self.assertLess(self.text("fde.html").index('id="fde-route"'), self.text("fde.html").index('class="course-scope"'))
         self.assertNotIn('id="mba-fixture"', self.text("fde.html"))
+        self.assertIn('data-track="ai"', courses)
+        self.assertIn('href="#ai-fixture"', courses)
+        self.assertIn("Compute may cost extra", courses)
+        self.assertIn('data-course-pin="ai-fixture"', self.text("course-cases.html"))
+        self.assertIn('href="courses.html#ai-fixture"', self.text())
+        self.assertEqual(json.loads(self.text("ai-development-resources.json"))["resources"][0]["id"], "ai-fixture")
+        for name in ("fde.html", "certifications.html", "free.html", "assets/collection-data.js"):
+            self.assertNotIn("ai-fixture", self.text(name))
         self.assertEqual(len(certifications.cards), 5)
         self.assertTrue(all(card["data-kind"] == "professional_certification" for card in certifications.cards))
         self.assertFalse(free.cards)  # The fixture's only standing-free entry is a digital badge.
@@ -642,7 +667,8 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         flow_data = fixture / Path(site.flows.DATA_PATH)
         flow_data.parent.mkdir(exist_ok=True)
         flow_data.write_bytes((ROOT / Path(site.flows.DATA_PATH)).read_bytes())
-        for path in (site.fde.DATA_PATH, site.fde.MBA_PATH, site.course_badges.DATA_PATH, *site.course_badges.BRAND_ASSETS):
+        for path in (*site.fde.CATALOGUES.values(), site.course_badges.DATA_PATH,
+                     *site.course_badges.BRAND_ASSETS, "site/docs/AI_DEVELOPMENT.md"):
             target = fixture / Path(path)
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes((ROOT / Path(path)).read_bytes())
@@ -657,7 +683,8 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         self.assertEqual(report["free_entries"], sum(e["free_status"] == "always_free" for e in entries))
         self.assertEqual(report["free_certifications"], 6)
         self.assertEqual(report["professional_certifications"], 116)
-        self.assertEqual(report["home_badges"], len(entries) + report["fde_resources"] + report["mba_resources"])
+        self.assertEqual(report["course_resources"], sum(report[f"{key}_resources"] for key in site.fde.CATALOGUES))
+        self.assertEqual(report["home_badges"], len(entries) + report["course_resources"])
         self.assertEqual(report["partial_entries"], len(partial))
         self.assertTrue(all(not p.startswith(".agent-context/") for p in report["input_paths"]))
         output = fixture / "site" / "_site"

@@ -55,15 +55,21 @@ SHAPES = {
     "ice": "M80 6L138 21L150 61L135 118L80 151L25 118L10 61L22 21Z",
     "instrument": "M31 14H129L145 30V57H152V98H145V129L129 144H31L15 129V98H8V57H15V30Z",
     "letterpress": "M17 15H130V24H143V143H30V134H17Z",
+    "links": "M21 79C-4 37 36 1 80 20C125 1 164 37 139 79C164 121 125 157 80 138C36 157-4 121 21 79Z",
     "mainframe": "M16 17H144V127L129 142H16Z",
+    "manual": "M29 13H117L143 39V143H29Q16 143 16 130V26Q16 13 29 13Z",
     "medallion": "M80 8a71 71 0 1 1 0 142 71 71 0 1 1 0-142Z",
+    "nodes": "M25 46A20 20 0 1 1 54 20H106A20 20 0 1 1 135 46V60A20 20 0 0 1 135 98V112A20 20 0 1 1 106 138H54A20 20 0 1 1 25 112V98A20 20 0 0 1 25 60Z",
     "notebook": "M26 14H129Q144 14 144 29V129Q144 144 129 144H26V135H16V23H26Z",
     "octagon": "M45 12H115L146 43V115L115 146H45L14 115V43Z",
     "pages": "M12 23Q46 6 80 21Q114 6 148 23V132Q114 126 80 147Q46 126 12 132Z",
+    "plot": "M13 38L34 17H65V11H95V17H126L147 38V119L126 140H34L13 119Z",
+    "prism": "M80 6L143 28V109L132 116L141 135L111 128L80 151L17 116V28Z",
     "repository": "M31 12H129Q145 12 145 28V108Q145 118 134 123L89 146Q80 151 71 146L26 123Q15 118 15 108V28Q15 12 31 12Z",
     "rise": "M15 34L36 15H144V121L121 142H15Z",
     "shield": "M14 14H146V77Q146 125 80 151Q14 125 14 77Z",
     "speech": "M32 16H128Q146 16 146 34V118Q146 136 128 136H67L38 150V136H32Q14 136 14 118V34Q14 16 32 16Z",
+    "stack": "M24 23V15H136V23H143V31H150V116L80 149L10 116V31H17V23Z",
     "stairs": "M15 24H97V13H145V128H108V142H15Z",
     "strata": "M80 7L145 27V112L131 117V126L80 150L29 126V117L15 112V27Z",
     "sun": "M80 7Q98 7 113 18Q144 27 149 61Q155 79 149 98Q144 129 113 140Q96 151 80 151Q64 151 47 140Q16 129 11 98Q5 79 11 61Q16 27 47 18Q62 7 80 7Z",
@@ -150,7 +156,7 @@ def prepare(model, resources, revision):
                 or url.scheme != "https" or not url.hostname or "." not in url.hostname
                 or url.username or url.password or url.port not in (443, None)
                 or any(c.isspace() for c in profile.reference)
-                or not re.fullmatch(r"[A-Z0-9]+[A-Z0-9 /.-]{0,20}", profile.imprint)
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9 /.-]{0,20}", profile.imprint)
                 or not DRAWING.fullmatch(profile.motif) or not profile.direction.strip()
                 or not all(HEX.fullmatch(color) for color in profile[3:6])):
             raise ValueError(f"Invalid or duplicate course case design: {name}")
@@ -223,6 +229,7 @@ def campfire_svg(item, badge):
 PORCELAIN = {
     "aws": ("#fffdfa", "#202e40", "#b66009"),
     "anthropic": ("#f7f1e7", "#352621", "#b85132"),
+    "bosi": ("#fff1cf", "#153942", "#156256"),
     "google": ("#ffffff", "#233750", "#265eba"),
     "google-cloud": ("#f7fbff", "#203550", "#286bd1"),
     "hubspot": ("#fff6ee", "#183953", "#bd401e"),
@@ -235,18 +242,25 @@ PORCELAIN = {
 }
 INLAYS = {
     "anthropic": '<path d="M21 16v128M25 18v125" stroke-width="1.4"/>',
+    "bosi": '<path d="M25 12v132M29 12v132M116 12v28h28M25 131h121" stroke-width="2"/>',
     "cbre-forage": '<path d="M10 40h13v62H10m140-62h-13v62h13M14 124h132"/>',
     "datatalks": '<path d="M27 51v27m6-17v23m94-23v23m6-33v27" stroke-width="2.6"/>',
     "databricks": '<path d="M13 12l67 15 67-15m-134 99 67 27 67-27" stroke="#ff654a" stroke-width="5"/>',
     "docker": '<path d="M9 48h142M24 56v36m7-36v36m98-36v36m7-36v36M9 116h142"/>',
+    "fsdl": '<path d="M14 28h23m86 0h23M10 99l26 12m88 0 26-12M10 107l42 20m56 0 42-20" stroke-width="3"/>',
     "hashicorp": '<path d="M15 35l24 14v42L15 77zm130 0-24 14v42l24-14Z" fill="#975eda" stroke="none"/>',
     "hubspot": '<path d="M16 80h14l9-14m82 0 9 14h14"/><circle cx="39" cy="66" r="3"/><circle cx="121" cy="66" r="3"/>',
     "ibm": '<path d="M10 17h140M10 23h140M10 29h140m-140 99h140m-140 6h140" stroke-width="3"/>',
     "kaggle": '<path d="M20 25v110m9-110v110" stroke-width="3" stroke="#20b9e7"/>',
+    "langchain": '<path d="M32 49q-11 12 0 25l5 6m1-14-6 8q-10 12 0 20M128 49q11 12 0 25l-5 6m-1-14 6 8q10 12 0 20" stroke-width="2.5" stroke-linecap="round"/>',
     "linux": '<path d="M18 56V22h32m60 115h29v-33" stroke-width="7"/>',
     "cncf": '<path d="M23 66V42l22-22h24m68 72v24l-22 22H91" stroke-width="4"/>',
+    "made-ml": '<path d="M26 32v62m9-45v45m9-45v45m72-45v45m9-45v45m9-62v62M18 57h31m-31 14h31M18 85h31m62-28h31m-31 14h31m-31 14h31" opacity=".63"/>',
     "mit": '<path d="M18 28h10v60H18zM31 28h4v36h-4zM117 127h27v7h-27z" fill="currentColor" stroke="none"/>',
     "microsoft": '<path d="M10 52h140" stroke-width="3" stroke-dasharray="33 4" opacity=".8"/>',
+    "n8n": '<path d="M35 27v34l-12 18 12 18v34m90-104v34l12 18-12 18v34" stroke-width="2.4"/>' +
+           "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#ff7899" stroke="#36152f" stroke-width="1.5"/>'
+                   for x in (35, 125) for y in (27, 61, 97, 131)),
     "nptel": '<path d="M18 78a62 62 0 0 1 124 0M28 111a62 62 0 0 0 104 0" stroke="#d89943" stroke-width="3"/>',
     "openai": '<circle cx="80" cy="79" r="62"/><circle cx="80" cy="79" r="56" stroke-dasharray="31 56"/>',
     "openlearn": '<path d="M17 26q32-12 63 0 31-12 63 0M20 126q29-4 60 13 31-17 60-13"/>',
@@ -254,6 +268,7 @@ INLAYS = {
     "pendo": '<path d="M95 20h44v44m-14-31 26-26" stroke="#ff709f" stroke-width="6"/>',
     "portswigger": '<path d="M11 24v66l27 30m111-96v66l-27 30" stroke="#ff713e" stroke-width="9"/>',
     "pmi": '<path d="M15 24h60" stroke="#f8a058" stroke-width="6"/><path d="M83 24h66" stroke="#55c9bd" stroke-width="6"/>',
+    "qdrant": '<path d="M16 33l28 16v40l-28 15m128-71-28 16v40l28 15" fill="#ef4166" stroke-width="2"/><path d="M17 39l14 15v29L16 99m127-60-14 15v29l15 16" stroke-width="2"/>',
     "salesforce": '<path d="M6 106l22-30 14 15 7-6m62 2 8 5 15-16 20 27" stroke-width="2.5"/>',
     "saylor": '<path d="M27 92V55M32 92V55M128 92V55M133 92V55M22 52h15m86 0h15" stroke-width="1.6"/>',
     "skillup": '<path d="M90 149l37-29h26M10 99l20-17" stroke="#f48a32" stroke-width="8"/>',

@@ -5,6 +5,27 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-01 - What should a developer learn after the assistant can code?
+
+The owner wanted something beyond customer engineering and business courses.
+There was an easy way to make the list longer: count the five courses inside
+the existing OpenAI API pathway one more time. That would have given the
+reader five new pictures and no new choice.
+
+Instead, the new route starts with a small mistake. A help desk receives
+"I am not Pro." A program that spots the word Pro offers the customer a
+feature they cannot use. Writing the function is the easy part. Can the
+developer catch that mistake, tell an old policy from the current one and
+show why the next version deserves to go live? The same ticket comes back
+at each stage, so a reader returning after a week has a way back in.
+
+Checking the lessons changed the selection. A GitHub exercise still
+described a model service that GitHub had retired. The Audio Course gave
+different completion rules in its introduction and its final unit. And a
+free nine-week course was open for study but not for a graded project.
+The retired dependency stayed out. The other cards explain the catch before
+anyone plans their study around a certificate.
+
 ## 2027-01-01 - The back of a pin should explain how it fastens
 
 The owner pointed out that the two highlights on the back looked like

@@ -5,6 +5,7 @@
 .course-track p:not(.eyebrow) { font-size: .87rem; color: var(--muted); margin: .45rem 0 0; max-width: 65ch; }
 .course-track-links { display:flex; flex-wrap:wrap; gap:.2rem 1rem; }
 .course-track-links a { display:inline-flex; align-items:center; min-height:44px; font-size:.84rem; }
+.course-track-links .start-route { margin-block: .25rem; }
 .course-scope { border-block: 1px solid var(--line); padding-inline: .25rem; }
 .course-scope summary { display: flex; gap: .65rem; align-items: center; min-height: 44px; color: var(--accent); font-size: .87rem; font-weight: 650; }
 .course-scope summary::before { content: "+"; color: var(--muted); }
@@ -53,6 +54,7 @@
 .fde-costs { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; min-height: 3.9em; padding-block: .42rem; background: var(--glass-clear); border: 1px solid var(--line); border-radius: 6px; font-size: .74rem; line-height: 1.4; font-weight: 600; }
 .fde-costs span { padding-inline: .65rem; }
 .fde-costs span + span { border-left: 1px solid var(--line); }
+.fde-costs small { display: block; font-size: .72rem; color: var(--muted); font-weight: 400; }
 .fde-card[data-learning=free] .fde-costs span:first-child, .course-library-card[data-cost=course-free] .course-chip { color: var(--accent); }
 .fde-card details { border-top: 1px solid var(--line); margin-top: auto; }
 .fde-card summary { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 44px; padding: .55rem 0; color: var(--accent); font-weight: 650; line-height: 1.4; }

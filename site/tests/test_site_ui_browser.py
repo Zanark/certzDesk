@@ -181,7 +181,7 @@ def build_ui_preview(testcase):
     registry = json.loads((ROOT / "site" / "data" / "badge-artwork.json").read_text("utf-8"))
     preview_paths = {"site/" + name for name in site.SITE_ASSETS}
     preview_paths.update(("site/data/badge-artwork.json", "site/badges/provenance.json",
-                          site.course_badges.DATA_PATH, site.fde.DATA_PATH, site.fde.MBA_PATH))
+                          site.course_badges.DATA_PATH, *site.fde.CATALOGUES.values(), "site/docs/AI_DEVELOPMENT.md"))
     preview_paths.update(record["asset"] for group in ("badges", "providers")
                          for record in registry[group].values() if record.get("asset"))
     for path in preview_paths:

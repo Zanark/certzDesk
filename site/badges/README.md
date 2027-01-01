@@ -360,6 +360,13 @@ Reference links document the visual source, not a grant
 of logo or seal rights. Cleared standalone identity artwork is labelled
 separately; the course artwork never represents issuer verification.
 
+The AI development track reuses the existing provider cases when possible.
+New designs include linked mint lobes for LangChain Academy, a rose-cut Q
+for Qdrant and pink workflow nodes for n8n. A terminal field manual, stacked
+lecture slides and a plotting grid distinguish the independent local-model,
+Full Stack Deep Learning and Made With ML material. The front and back use
+the same short topic label, not the full course title.
+
 freeCodeCamp's badges use original campfire-shaped enamel, with a different
 inlay color and topic motif for each of the six courses. The face carries one
 short word; the card carries the complete title and study-art disclosure.

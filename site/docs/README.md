@@ -3,6 +3,11 @@
 [Repository guide](../../README.md) | [Azure catalogue](../../certz/Azure/README.md) |
 [Development story](JOURNAL.md)
 
+For the course shelves, see [forward deployed engineering](FDE_RESEARCH.md),
+[executive business study](MBA_RESEARCH.md) and [AI development](AI_DEVELOPMENT.md).
+The AI guide includes a worked example, a changed policy to try later and
+the distinction between free lessons, tool requirements and course awards.
+
 The [2027 decision report](../../certz/2027/README.md) adds a separate market-research
 edition and seven new credential guides without duplicating existing ones.
 It supplies editable sources, a designed offline HTML/PDF report and exact

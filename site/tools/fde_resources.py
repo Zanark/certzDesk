@@ -8,6 +8,8 @@ from urllib.parse import urlsplit
 
 DATA_PATH = "site/data/fde-resources.json"
 MBA_PATH = "site/data/mba-resources.json"
+AI_PATH = "site/data/ai-development-resources.json"
+CATALOGUES = {"fde": DATA_PATH, "mba": MBA_PATH, "ai": AI_PATH}
 CATEGORIES = {
     "foundations": "Programming foundations",
     "full-stack": "Full-stack & API integration",
@@ -24,8 +26,17 @@ MBA_CATEGORIES = {
     "product": "Product & innovation", "operations": "Operations & programme delivery",
     "decisions": "Analytics & decision-making", "governance": "Ethics & governance",
 }
-ALL_CATEGORIES = CATEGORIES | MBA_CATEGORIES
-TRACKS = {"fde": "Forward deployed engineering", "mba": "Executive MBA-style"}
+AI_CATEGORIES = {
+    "coding-tools": "AI-assisted coding",
+    "review-testing": "Code review & testing",
+    "retrieval": "Search & retrieval",
+    "agent-flows": "Agents & workflow automation",
+    "model-runtime": "Local models, audio & vision",
+    "ai-delivery": "AI evaluation, operations & adoption",
+}
+TRACK_CATEGORIES = {"fde": CATEGORIES, "mba": MBA_CATEGORIES, "ai": AI_CATEGORIES}
+ALL_CATEGORIES = CATEGORIES | MBA_CATEGORIES | AI_CATEGORIES
+TRACKS = {"fde": "Forward deployed engineering", "mba": "Executive MBA-style", "ai": "AI development"}
 AWARDS = {
     "completion-certificate": "Course completion certificate",
     "digital-badge": "Provider digital badge",
@@ -55,7 +66,7 @@ ACCESS = {
     "india-online": "India-focused online resource",
     "cohort": "Cohort / enrolment window",
 }
-LEVELS = {"beginner", "intermediate", "advanced", "mixed"}
+LEVELS = ("beginner", "intermediate", "advanced", "mixed")
 TEXT_FIELDS = {
     "id", "title", "provider", "category", "type", "learning_cost",
     "credential_cost", "access", "level", "description", "fde_use",
@@ -73,9 +84,13 @@ def public_url(value):
 
 
 def validate(model, track="fde"):
-    categories = CATEGORIES if track == "fde" else MBA_CATEGORIES
-    fields = TEXT_FIELDS if track == "fde" else (
-        (TEXT_FIELDS - {"fde_use"}) | {"tech_use", "award", "requirements", "study_time"})
+    if track not in TRACK_CATEGORIES:
+        raise ValueError(f"Unknown course track: {track}")
+    categories = TRACK_CATEGORIES[track]
+    fields = TEXT_FIELDS
+    if track != "fde":
+        fields = (fields - {"fde_use"}) | {"tech_use", "study_time"}
+        fields |= {"award", "requirements"} if track == "mba" else {"tools"}
     if model.get("schema_version") != 1:
         raise ValueError("Unsupported study catalogue schema")
     cutoff = date.fromisoformat(model["reviewed_on"])
@@ -115,6 +130,16 @@ def validate(model, track="fde"):
         if track == "mba" and (item["learning_cost"] != "free" or item["credential_cost"] != "free"
                                or item["award"] not in AWARDS or item["type"] != "course"):
             raise ValueError(f"MBA courses need free study and a verified free award: {identifier}")
+        if track == "ai":
+            if (item["type"] not in {"course", "path"} or item["learning_cost"] != "free"
+                    or "price_label" in item):
+                raise ValueError(f"AI development needs a free course or learning path: {identifier}")
+            if item["credential_cost"] == "free":
+                if (item.get("award") not in {"completion-certificate", "digital-badge"}
+                        or not isinstance(item.get("requirements"), str) or not item["requirements"].strip()):
+                    raise ValueError(f"Free AI course award needs a type and requirements: {identifier}")
+            elif "award" in item or "requirements" in item:
+                raise ValueError(f"Cannot advertise a free AI course award: {identifier}")
         aliases = item.get("aliases", [])
         if not isinstance(aliases, list) or any(not isinstance(alias, str) or not alias.strip() for alias in aliases):
             raise ValueError(f"Invalid course aliases: {identifier}")
@@ -123,10 +148,14 @@ def validate(model, track="fde"):
     for source in model.get("role_sources", []):
         public_url(source["url"])
         if not source.get("label"):
-            raise ValueError("FDE role sources need labels")
+            raise ValueError("Course references need labels")
+    if track == "ai" and not model.get("route"):
+        raise ValueError("AI development needs a project route")
     for stage in model.get("route", []):
         if not stage.get("title") or not stage.get("task") or not stage.get("recall"):
-            raise ValueError("Each FDE route stage needs practice and revision")
+            raise ValueError("Each course route stage needs practice and revision")
+        if track == "ai" and not stage.get("resources"):
+            raise ValueError("Each AI project stage needs a course")
         if stage["category"] not in categories:
             raise ValueError("Course route refers to an unknown category")
         if any(identifier not in seen for identifier in stage.get("resources", [])):
@@ -134,8 +163,26 @@ def validate(model, track="fde"):
     return sorted(resources, key=lambda item: (
         list(LEARNING_COSTS).index(item["learning_cost"]),
         list(categories).index(item["category"]),
+        LEVELS.index(item["level"]) if track == "ai" else 0,
         item["provider"].casefold(), item["title"].casefold(),
     ))
+
+
+def prepare_catalogues(models):
+    """Keep shared providers, but reject a second card for the same course."""
+    tracks = {}
+    titles, sources = set(), set()
+    for track, model in models.items():
+        rows = validate(model, track)
+        for item in rows:
+            title = (item["provider"].casefold(), " ".join(item["title"].casefold().split()))
+            source = item["source_url"].partition("#")[0].rstrip("/")
+            if title in titles or source in sources:
+                raise ValueError(f"Duplicate study resource: {item['id']}")
+            titles.add(title)
+            sources.add(source)
+        tracks[track] = model, rows
+    return tracks
 
 
 def options(choices, placeholder):
@@ -151,15 +198,18 @@ def badge_image(art, classes=""):
 
 
 def cost_label(item):
-    return ("Free " + AWARDS[item["award"]].lower() if item.get("award") in AWARDS else
-            item.get("price_label") or CREDENTIAL_COSTS[item["credential_cost"]])
+    if item.get("award") in AWARDS:
+        window = " (live cohort only)" if item["access"] == "cohort" else ""
+        return "Free " + AWARDS[item["award"]].lower() + window
+    return item.get("price_label") or CREDENTIAL_COSTS[item["credential_cost"]]
 
 
 def library_card(item, art):
     e = escape
     title = e(item["title"])
     url = f'courses.html#{e(item["id"])}'
-    search = " ".join((item["id"], item["title"], item["provider"], item["description"],
+    track = item["id"].partition("-")[0]
+    search = " ".join((item["id"], TRACKS[track], item["title"], item["provider"], item["description"],
                        ALL_CATEGORIES[item["category"]], TYPES[item["type"]], *item.get("aliases", [])))
     return f'''<article class="credential-card course-library-card" data-course-library-card
 data-search="{e(search)}" data-provider="{e(item["provider"])}" data-kind="course_resource"
@@ -181,7 +231,8 @@ def card(item, art):
     search = " ".join(item[key] for key in (
         "id", "title", "provider", "description", "prerequisites", "notes",
         "category", "type", "access",
-    )) + " " + " ".join((application, ALL_CATEGORIES[item["category"]], TRACKS[track], *item.get("aliases", [])))
+    )) + " " + " ".join((application, ALL_CATEGORIES[item["category"]], TRACKS[track],
+                         item.get("tools", ""), *item.get("aliases", [])))
     attributes = {
         "search": search.casefold(), "category": item["category"],
         "provider": item["provider"], "learning": item["learning_cost"],
@@ -195,8 +246,9 @@ def card(item, art):
     award = (f"<dt>How to earn it</dt><dd>{e(item['requirements'])}</dd>"
              if "requirements" in item else "")
     time = f" · {e(item['study_time'])}" if item.get("study_time") else ""
-    application_label = ("Where this helps in a tech role" if track == "mba" else
-                         "How you might use it on a customer project")
+    application_label = ("How you might use it on a customer project" if track == "fde" else
+                         "Where this helps in a tech role")
+    tools = f'<small>{e(item["tools"])}</small>' if item.get("tools") else ""
     return f"""<article class="fde-card" id="{e(item['id'])}" data-fde-card {attrs}
 data-title="{e(item['title'])}" data-code="{e(art.label)}" data-study-metal="{e(art.provider.key)}">
 <header class="course-card-head">
@@ -205,7 +257,7 @@ data-title="{e(item['title'])}" data-code="{e(art.label)}" data-study-metal="{e(
 <h3><a href="{e(item['source_url'])}" rel="noreferrer">{e(item['title'])}</a></h3>
 <p class="fde-meta">{e(TYPES[item['type']])} · {e(item['level'].title())}{time}</p>
 <p class="course-study-label">Study badge · not an award</p></div></header>
-<div class="fde-costs"><span>{e(LEARNING_COSTS[item['learning_cost']])}</span>
+<div class="fde-costs"><span>{e(LEARNING_COSTS[item['learning_cost']])}{tools}</span>
 <span>{e(price)}</span></div>
 <p>{e(item['description'])}</p>
 <details><summary>Practice, prerequisites &amp; cost evidence</summary><dl>
@@ -241,18 +293,22 @@ def learning_route(model, resources):
     return route, role_sources
 
 
-def render(model, resources, art, mba_model=None, mba_resources=()):
-    all_resources = sorted([*resources, *mba_resources], key=lambda item: (
-        list(LEARNING_COSTS).index(item["learning_cost"]), item["id"].startswith("mba-")))
+def render(tracks, art):
+    model, resources = tracks["fde"]
+    all_resources = sorted((item for _, rows in tracks.values() for item in rows),
+                           key=lambda item: list(LEARNING_COSTS).index(item["learning_cost"]))
     providers = {name: name for name in sorted({r["provider"] for r in all_resources})}
     free = sum(item["learning_cost"] == "free" for item in all_resources)
     route, role_sources = learning_route(model, resources)
-    mba_intro = mba_route = mba_download = ""
-    category_choices = CATEGORIES
-    tracks = ()
-    if mba_model is not None:
-        category_choices = ALL_CATEGORIES
-        tracks = (("track", "Study track", TRACKS, "All tracks"),)
+    scope = "".join(f'<p>{escape(data["scope"])} Evidence cutoff: <time>{escape(data["reviewed_on"])}</time>.</p>'
+                    for data, _ in tracks.values())
+    category_choices = {key: label for track in tracks for key, label in TRACK_CATEGORIES[track].items()}
+    track_filter = (("track", "Study track", {k: TRACKS[k] for k in tracks}, "All tracks"),) if len(tracks) > 1 else ()
+    route_links = '<a class="start-route" href="#fde-route">Forward deployed engineering route <span aria-hidden="true">↗</span></a>'
+    downloads = '<a href="fde-resources.json" download>FDE resources (JSON)</a>'
+    mba_intro = mba_route = ai_route = ""
+    if "mba" in tracks:
+        mba_model, mba_resources = tracks["mba"]
         mba_intro = f'''<section class="course-track" aria-labelledby="mba-track-heading">
 <div><p class="eyebrow">For experienced tech professionals</p>
 <h2 id="mba-track-heading">Executive MBA-style learning</h2>
@@ -271,10 +327,27 @@ trade-off to a colleague. After one month, repeat the decision with a different 
 explain a prior choice, revisit its stage before adding a new one.</p>
 <p class="evidence">Curriculum references: {sources}. They inform this route; they do not accredit or endorse it.
 <a href="read/docs/MBA_RESEARCH.html">Research, award types and degree costs</a>.</p></section>'''
-        mba_download = '<a href="mba-resources.json" download>Business courses (JSON)</a>'
+        downloads += '<a href="mba-resources.json" download>Business courses (JSON)</a>'
+    if "ai" in tracks:
+        ai_model, ai_resources = tracks["ai"]
+        project, _ = learning_route(ai_model, ai_resources)
+        route_links += '<a class="start-route" href="#ai-route">AI development route <span aria-hidden="true">↗</span></a>'
+        downloads += '<a href="ai-development-resources.json" download>AI development (JSON)</a>'
+        ai_route = f'''<section id="ai-route" class="fde-route">
+<p class="eyebrow">AI development / one project</p><h2>Build an assistant that knows when to stop</h2>
+<p>Start with a fictional help desk. Its only policy says: "Pro customers can export a CSV file. Basic customers cannot."
+The assistant should quote the policy, ask for missing details and never change a plan. A CSV is a plain text table.
+Start with a simple rule so you have something to compare the AI with.</p>
+<p>Pick one course per stage. Use invented tickets, not work data. You can try the decisions below on paper
+with sample replies before spending anything on tools.</p>
+<div class="course-track-links"><a href="?track=ai#fde-catalogue">Browse {len(ai_resources)} AI development resources</a>
+<a href="read/docs/AI_DEVELOPMENT.html">Worked example, answers and course evidence</a></div>
+<ol>{project}</ol>
+<p class="notice">Tomorrow, replay a failed ticket without notes. Next week, change one policy and rerun the old cases.
+In a month, rebuild the simplest version and explain what the AI improved. Keep the rule if it still wins.</p></section>'''
     selectors = "".join(
         f'<label>{label}<select name="{name}">{options(choices, placeholder)}</select></label>'
-        for name, label, choices, placeholder in (*tracks,
+        for name, label, choices, placeholder in (*track_filter,
             ("category", "Skill area", category_choices, "All skill areas"),
             ("provider", "Provider", providers, "All providers"),
             ("learning", "Learning cost", LEARNING_COSTS, "All costs (free first)"),
@@ -287,13 +360,13 @@ explain a prior choice, revisit its stage before adding a new one.</p>
     return f"""<main id="main" class="fde-page studio-main">
 <section class="hero studio-hero"><div><span class="eyebrow">CERTZDESK / LIBRARY</span><h1>Courses</h1>
 <p class="hero-copy">Learn to build and ship software, work with customers, and lead technology decisions.</p>
-<a class="start-route" href="#fde-route">Forward deployed engineering route <span aria-hidden="true">↗</span></a></div>
+<div class="course-track-links">{route_links}</div></div>
 <div class="studio-stats"><span><strong>{len(all_resources)}</strong> resources</span>
 <span><strong>{free}</strong> free to study</span>
 <a href="course-cases.html"><strong>{len(providers)}</strong> provider cases</a></div></section>
 <section id="fde-catalogue" class="library"><div class="course-section-head"><div><h2>Browse the catalogue</h2>
 <p>Free study first. Where a certificate or exam costs extra, the card says so.</p></div>
-<div class="course-track-links"><a href="fde-resources.json" download>FDE resources (JSON)</a>{mba_download}</div></div>
+<div class="course-track-links">{downloads}</div></div>
 <form class="filters" id="fde-filters" hidden>
 <label class="search-label">Search topic, provider or skill<input type="search" name="q"
 placeholder="Python, RAG, India, Kubernetes, customer..." autocomplete="off"></label>
@@ -310,16 +383,17 @@ When returning after a break, explain the previous stage without notes before ad
 After one month, repeat it on a different practice problem. If recall fails, revisit that stage.</p>
 <p class="evidence">Role evidence: {role_sources}. This is a suggested study route, not an employer-approved syllabus.</p></section>
 {mba_route}
+{ai_route}
 {mba_intro}
 <details class="course-scope"><summary>About these courses &amp; what free means</summary>
 <div>
-<p><strong>A maintained catalogue, not everything on the internet.</strong> {escape(model['scope'])}</p>
+<p><strong>A maintained catalogue, not everything on the internet.</strong></p>{scope}
 <p><strong>Free learning is not a free certification.</strong> A course completion certificate, lab badge,
 job simulation, university qualification and proctored certification are different outcomes.
 Cloud usage, API tokens, hardware, subscriptions, tax, retakes and prerequisite exams can cost extra.
 None of these resources is a universal FDE licence or a hiring guarantee.</p>
 <p>India-focused platforms are marked separately. Global online links are intended for India and
 international discovery; admission, regional payments, languages, age, identity and exam-delivery rules
-must be checked with the provider. Evidence cutoff: <time>{escape(model['reviewed_on'])}</time>.</p>
+must be checked with the provider.</p>
 <p><a href="read/docs/FDE_RESEARCH.html">Read the research, exclusions and maintenance rules</a>.</p></div></details>
 </main>"""

@@ -39,10 +39,12 @@ class FdeTests(unittest.TestCase):
     def setUp(self):
         self.model = json.loads((ROOT / fde.DATA_PATH).read_text())
         self.mba = json.loads((ROOT / fde.MBA_PATH).read_text(encoding="utf-8"))
+        self.ai = json.loads((ROOT / fde.AI_PATH).read_text(encoding="utf-8"))
         self.artwork = json.loads((ROOT / badges.DATA_PATH).read_text(encoding="utf-8"))
 
     def all_courses(self):
-        return fde.validate(self.model) + fde.validate(self.mba, "mba")
+        tracks = fde.prepare_catalogues({"fde": self.model, "mba": self.mba, "ai": self.ai})
+        return [item for _, rows in tracks.values() for item in rows]
 
     def test_real_catalogue_and_route(self):
         records = fde.validate(self.model)
@@ -158,6 +160,33 @@ class FdeTests(unittest.TestCase):
                 model["resources"][0][field] = value
                 fde.validate(model, "mba")
 
+    def test_ai_route_and_course_awards_have_independent_evidence(self):
+        rows = fde.validate(self.ai, "ai")
+        by_id = {row["id"]: row for row in rows}
+        self.assertEqual(set(fde.AI_CATEGORIES), {stage["category"] for stage in self.ai["route"]})
+        for stage in self.ai["route"]:
+            self.assertTrue(all(by_id[key]["category"] == stage["category"] for key in stage["resources"]))
+        award = next(row for row in rows if row["credential_cost"] == "free")
+        for change in ({"tools": ""}, {"learning_cost": "limited-free"}, {"type": "platform"},
+                       {"requirements": ""}, {"award": "vendor-certificate"}, {"credential_cost": "paid"},
+                       {"price_label": "Always free"}):
+            model = copy.deepcopy(self.ai)
+            next(r for r in model["resources"] if r["id"] == award["id"]).update(change)
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                fde.validate(model, "ai")
+        self.ai["route"][0]["resources"] = []
+        with self.assertRaisesRegex(ValueError, "needs a course"):
+            fde.validate(self.ai, "ai")
+
+    def test_another_track_cannot_relist_a_course(self):
+        prior = self.model["resources"][0]
+        for change in ({"source_url": prior["source_url"].rstrip("/") + "/#overview"},
+                       {"title": prior["title"].upper(), "provider": prior["provider"]}):
+            model = copy.deepcopy(self.ai)
+            model["resources"][0].update(change)
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, "Duplicate study resource"):
+                fde.prepare_catalogues({"fde": self.model, "ai": model})
+
     def test_iit_kharagpur_is_searchable_paid_course_not_a_professional_award(self):
         resources = self.all_courses()
         art = badges.prepare(self.artwork, resources, "test")
@@ -250,6 +279,7 @@ class FdeBrowserTests(unittest.TestCase):
         from playwright.sync_api import sync_playwright
         directory = Path(os.environ["FDE_SITE_ROOT"])
         report = json.loads((directory / ".site-build.json").read_text(encoding="utf-8"))
+        ai = json.loads((directory / "ai-development-resources.json").read_text(encoding="utf-8"))
         handler = functools.partial(QuietSiteHandler, directory=str(directory))
         server = PreviewServer(("127.0.0.1", 0), handler)
         thread = threading.Thread(target=server.serve_forever, daemon=True)
@@ -314,9 +344,37 @@ class FdeBrowserTests(unittest.TestCase):
                         self.assertAlmostEqual(before, next_row.bounding_box()["height"], delta=1)
                         first.locator("summary").click()
                     page.get_by_role("link", name="Browse business courses").click()
+                    page.wait_for_url(base + "courses.html?track=mba#fde-catalogue")
+                    page.locator("#fde-filters").wait_for(state="visible")
                     self.assertEqual("mba", page.locator('[name="track"]').input_value())
                     self.assertEqual(report["mba_resources"], page.locator("[data-track=mba]:visible").count())
                     self.assertEqual(0, page.locator("[data-track=fde]:visible").count())
+                    page.locator('[name="category"]').select_option("finance")
+                    page.locator('[name="track"]').select_option("ai")
+                    self.assertEqual("", page.locator('[name="category"]').input_value())
+                    self.assertTrue(page.locator('[name="category"] option[value="finance"]').evaluate("o => o.hidden"))
+                    page.locator('a[href="#ai-route"]').click()
+                    page.locator('#ai-route a[href="?track=ai#fde-catalogue"]').click()
+                    page.wait_for_url(base + "courses.html?track=ai#fde-catalogue")
+                    page.locator("#fde-filters").wait_for(state="visible")
+                    self.assertEqual("ai", page.locator('[name="track"]').input_value())
+                    self.assertEqual(len(ai["resources"]), page.locator("[data-fde-card]:visible").count())
+                    page.locator('[name="credential"]').select_option("free")
+                    expected = {r["id"] for r in ai["resources"] if r["credential_cost"] == "free"}
+                    self.assertEqual(expected, set(page.locator("[data-fde-card]:visible").evaluate_all(
+                        "cards => cards.map(c => c.id)")))
+                    self.assertIn("live cohort only", page.locator("#ai-datatalks-dev-tools .fde-costs").inner_text())
+                    page.locator('#ai-route a[href="#ai-qdrant-beginner"]').click()
+                    course = page.locator("#ai-qdrant-beginner")
+                    self.assertTrue(course.is_visible())
+                    self.assertEqual("ai", page.locator('[name="track"]').input_value())
+                    course.locator(".course-sticker").click()
+                    page.wait_for_url(base + "course-cases.html#course-case-qdrant")
+                    self.assertEqual("Qdrant Academy", page.locator("[data-cabinet-provider]").input_value())
+                    self.assertEqual(raw, page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
+                    page.goto(base + "courses.html?track=mba#ai-qdrant-beginner")
+                    self.assertTrue(course.is_visible())
+                    self.assertEqual("ai", page.locator('[name="track"]').input_value())
                     page.locator('[name="track"]').select_option("fde")
                     page.locator('#fde-filters [name="q"]').fill("iit kgp fde")
                     self.assertEqual(1, page.locator("[data-fde-card]:visible").count())
@@ -359,24 +417,35 @@ class FdeBrowserTests(unittest.TestCase):
             page.wait_for_function("""el => new DOMMatrix(getComputedStyle(el).transform).m33 < -.99""",
                                    arg=linked.locator(".library-badge-spin").element_handle())
             page.emulate_media(reduced_motion="reduce")
+            page.wait_for_function("() => document.documentElement.classList.contains('motion-paused')")
             self.assertEqual(linked.locator(".library-badge-spin").evaluate("n=>getComputedStyle(n).transform"), "none")
             page.locator("#fde-filters [name=q]").fill("not-a-real-name-404")
             page.wait_for_function("() => !document.querySelector('.library-badge-spin')")
-            for name in sorted((directory / "assets" / "course-badges").glob("fde-fcc-*.svg")):
+            for name in sorted((directory / "assets" / "course-badges").glob("*.svg")):
+                if not name.name.startswith(("fde-fcc-", "ai-")):
+                    continue
                 page.goto(base + "assets/course-badges/" + name.name)
-                self.assertTrue(page.evaluate("""() => {
+                self.assertTrue(page.evaluate("""campfire => {
                     const text = document.querySelectorAll('svg text');
-                    const rim = document.querySelector('#enamel-face path');
-                    if (text.length !== 1 || !rim) return false;
-                    const {x, y, width, height} = text[0].getBBox();
-                    const inverse = rim.getCTM().inverse(), pad = 3;
-                    return [[x-pad,y-pad], [x+width+pad,y-pad],
-                            [x-pad,y+height+pad], [x+width+pad,y+height+pad]]
-                        .every(([a,b]) => rim.isPointInFill(new DOMPoint(a,b).matrixTransform(inverse)));
-                }"""), name.name)
+                    const rim = document.querySelector(campfire ? '#enamel-face path' : '#face path');
+                    if (!rim || !text.length || (campfire && text.length !== 1)) return false;
+                    const inverse = rim.getCTM().inverse(), pad = campfire ? 3 : 1;
+                    return [...text].every(label => {
+                        const {x, y, width, height} = label.getBBox();
+                        return [[x-pad,y-pad], [x+width+pad,y-pad],
+                                [x-pad,y+height+pad], [x+width+pad,y+height+pad]]
+                            .every(([a,b]) => rim.isPointInFill(new DOMPoint(a,b).matrixTransform(inverse)));
+                    });
+                }""", name.name.startswith("fde-fcc-")), name.name)
             page.close()
             context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
             page = context.new_page()
+            page.goto(base + "courses.html#ai-route")
+            self.assertEqual(len(ai["resources"]), page.locator("[data-track=ai]:visible").count())
+            page.locator('#ai-route a[href="#ai-github-test-debug"]').click()
+            page.locator("#ai-github-test-debug summary").click()
+            self.assertTrue(page.locator("#ai-github-test-debug dl").is_visible())
+            self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
             page.goto(base + "course-cases.html#course-case-fcc")
             panel = page.locator('#course-case-fcc')
             self.assertTrue(panel.is_visible())

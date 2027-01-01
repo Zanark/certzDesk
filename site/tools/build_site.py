@@ -50,6 +50,7 @@ PUBLIC_DOCS = (
     "certz/2027/EVIDENCE.md", "certz/2027/PRODUCTION.md",
     "certz/Google/README.md", "certz/Google/ROADMAP.md", "certz/Google/SOURCES.md",
     "site/badges/README.md", "site/docs/FDE_RESEARCH.md", "site/docs/MBA_RESEARCH.md",
+    "site/docs/AI_DEVELOPMENT.md",
 )
 FROZEN_ASSETS = (
     "certz/2027/editions/2026-12-12/report.html",
@@ -488,11 +489,9 @@ def build(root=ROOT, ref="HEAD"):
         artworks, artwork_assets = load_artwork(snapshot, entries + partial)
         required.update(("site/data/badge-artwork.json", "site/badges/provenance.json"))
         flow_model = snapshot.json(flows.DATA_PATH)
-        fde_model = snapshot.json(fde.DATA_PATH)
-        fde_entries = fde.validate(fde_model)
-        mba_model = snapshot.json(fde.MBA_PATH)
-        mba_entries = fde.validate(mba_model, "mba")
-        study_entries = fde_entries + mba_entries
+        tracks = fde.prepare_catalogues({track: snapshot.json(path) for track, path in fde.CATALOGUES.items()})
+        fde_entries = tracks["fde"][1]
+        study_entries = [item for _, rows in tracks.values() for item in rows]
         if {item["id"] for item in study_entries} & {e["id"] for e in entries + partial}:
             raise ValueError("Course study badge IDs must not be credential IDs")
         study_art = course_badges.prepare(snapshot.json(course_badges.DATA_PATH), study_entries, snapshot.commit[:12])
@@ -646,17 +645,16 @@ def build(root=ROOT, ref="HEAD"):
             "Course badge cases", cases.render_course_collection(
                 study_entries, study_art, course_badges.FORMS, course_badges.provider_identity),
             "course-cases.html", snapshot.commit, tour_example).encode()
-        generated["courses.html"] = shell("Courses", fde.render(
-            fde_model, fde_entries, study_art, mba_model, mba_entries),
-            "courses.html", snapshot.commit, tour_example).encode()
-        generated["fde.html"] = shell("Courses", fde.render(fde_model, fde_entries, study_art),
+        generated["courses.html"] = shell("Courses", fde.render(tracks, study_art),
+                                          "courses.html", snapshot.commit, tour_example).encode()
+        generated["fde.html"] = shell("Courses", fde.render({"fde": tracks["fde"]}, study_art),
                                       "fde.html", snapshot.commit, tour_example).encode()
         generated.update(course_badges.assets(study_entries, study_art))
         if any(item["provider"] == "freeCodeCamp" for item in fde_entries):
             for path, target in course_badges.BRAND_ASSETS.items():
                 generated[target] = snapshot.read(path)
-        generated["fde-resources.json"] = snapshot.read(fde.DATA_PATH)
-        generated["mba-resources.json"] = snapshot.read(fde.MBA_PATH)
+        for path in fde.CATALOGUES.values():
+            generated[PurePosixPath(path).name] = snapshot.read(path)
         generated["assets/collection-data.js"] = (
             '"use strict";window.CertzCollectionCatalogue = Object.freeze('
             + json.dumps(sorted(e["id"] for e in entries)) + ');\n'
@@ -710,8 +708,7 @@ def build(root=ROOT, ref="HEAD"):
             "home_badges": len(entries) + len(study_entries),
             "course_provider_cases": len({item["provider"] for item in study_entries}),
             "course_resources": len(study_entries),
-            "mba_resources": len(mba_entries),
-            "fde_resources": len(fde_entries),
+            **{f"{key}_resources": len(rows) for key, (_, rows) in tracks.items()},
             "fde_free_learning": sum(e["learning_cost"] == "free" for e in fde_entries),
             "partial_entries": len(partial),
             "visual_roadmaps": len(roadmap_sections),

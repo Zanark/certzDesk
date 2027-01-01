@@ -17,7 +17,20 @@
   const track = form.elements.namedItem("track");
   const initialTrack = new URLSearchParams(root.location.search).get("track");
   if (track && Array.from(track.options).some(option => option.value === initialTrack)) track.value = initialTrack;
+  let visibleTrack;
+  function updateTrack() {
+    if (!track || visibleTrack === track.value) return;
+    visibleTrack = track.value;
+    const included = cards.filter(card => !visibleTrack || card.dataset.track === visibleTrack);
+    for (const key of ["category", "provider"]) {
+      const select = form.elements.namedItem(key);
+      const choices = new Set(included.map(card => card.dataset[key]));
+      for (const option of select.options) option.hidden = Boolean(option.value) && !choices.has(option.value);
+      if (!choices.has(select.value)) select.value = "";
+    }
+  }
   function update() {
+    updateTrack();
     const filters = Object.fromEntries(new root.FormData(form));
     let visible = 0;
     cards.forEach(card => {
@@ -31,14 +44,20 @@
   form.addEventListener("change", update);
   form.addEventListener("submit", event => event.preventDefault());
   form.addEventListener("reset", () => root.setTimeout(update, 0));
-  root.document.addEventListener("click", event => {
-    const link = event.target.closest("a[href^='#']");
-    const target = link && root.document.getElementById(link.getAttribute("href").slice(1));
+  function revealCourse(hash) {
+    const target = root.document.getElementById(hash.slice(1));
     if (target && target.matches("[data-fde-card]") && target.hidden) {
       form.reset();
+      if (track) track.value = target.dataset.track;
       update();
     }
+  }
+  root.document.addEventListener("click", event => {
+    const link = event.target.closest("a[href^='#']");
+    if (link) revealCourse(link.getAttribute("href"));
   }, true);
+  root.addEventListener("hashchange", () => revealCourse(root.location.hash));
   form.hidden = false;
   update();
+  revealCourse(root.location.hash);
 })(typeof window !== "undefined" ? window : globalThis);

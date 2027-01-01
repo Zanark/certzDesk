@@ -1,0 +1,45 @@
+certzDesk AI development courses
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/44
+Milestone: A separate practical route for engineers using AI in software development
+Dependencies: Study catalogue and provider cases (41-44), individual course and award evidence
+Purpose: Help an experienced developer move beyond basic prompt writing. Learn to review generated changes, build bounded workflows, measure failures, retrieve evidence and make deployment choices.
+
+Tasks:
+- Compare individual provider syllabuses against existing courses and credential guides. Do not relist a course under a different title.
+- Separate free lessons from assessment, account, hardware and usage costs. Flag dated materials and cohort restrictions.
+- Add filtering, working route links, a research note, a JSON download, original study badges and corresponding cases.
+- Give readers one small project with a concrete test and a recall exercise at each stage.
+
+Acceptance criteria:
+- A reader can reach the new material from Courses and Home, distinguish study art from an earned credential and open the relevant provider case.
+- Every entry has a named syllabus, cost evidence, starting knowledge, suggested practice and a reason to take it.
+- Existing FDE and MBA-style routes, the certification shelves and local achievement records remain separate and intact.
+- Check the exact generated site in desktop and phone layouts, with and without scripting, including card alignment and badge details.
+
+Completion evidence:
+- 31 free-to-study entries from 12 providers, six new provider cases and
+  31 distinct illustrations. No selected title or source URL already appeared
+  in the HTML or JSON of release 4511f8e. The existing API pathway's five
+  component courses and a lab relying on retired GitHub Models were excluded.
+- The scoped evidence separates ten conditional no-fee awards, one paid exam,
+  nine cases with unverified award cost and eleven with no credential claimed.
+  No provider enrolment or award was performed.
+- The 1,067-file release rehearsal contains 140 course entries and 51 study
+  cases. The credential registry remains 193 records with 116 professional
+  certifications and six standing-free professional certifications.
+- 35 site, studio and layout checks plus 14 course checks passed. The
+  geometry check caught insufficient clearance above the Qdrant imprint;
+  after widening the shoulder all new lettering and the six freeCodeCamp
+  labels fit. Browser tests now wait for the deferred filters and motion
+  preference update before reading the resulting state.
+- Reviewed front/back contact sheets and checked 31 course destinations,
+  card alignment and the guide in 390, 810 and 1280 pixel browser profiles.
+  Static reading, direct links, filtering, study cases and unchanged saved
+  records were exercised separately. This is not owner approval.
+
+Completion log:
+- 2027-01-01: The owner requested new courses for developers working with AI, without repeating topics already listed as courses or pathways.
+- 2027-01-01: Added an AI development filter, a six-stage help desk example,
+  repeat practice with a changed policy and a source-backed research guide.
