@@ -5,6 +5,35 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-01 - Teach the business decision, not just the build
+
+The owner asked what a working technologist could learn from an executive MBA
+without paying for the classes or the certificate. The search turned up an
+important near-miss: an actual tuition-free degree can still charge for every
+proctored exam. Open Saylor courses, by contrast, list their own free
+completion exams. The new business track names that distinction rather than
+turning the words “free Certificate” into a degree claim.
+
+The route uses one decision that feels familiar to a tech lead: whether to
+fund a change. It starts with the customer and a spreadsheet, then asks what
+will persuade other teams, how to run the rollout, what to measure and when to
+stop. The point is to leave with a decision memo that someone can challenge,
+not a list of attendance badges.
+
+A separate correction came from the owner spotting IIT Kharagpur's absence.
+The exact course surfaced on Futurense's cohort listing. It covers both
+engineering and management, but its advertised INR 175,820 price means it
+belongs among the paid FDE resources, not with the no-fee business courses.
+The institute's cheaper or more expensive programmes are not substitutes for
+the requested title.
+
+The owner also crossed out the three badges in the Courses header. The
+page now uses the same title-and-counts structure as Certifications, while
+the cards and cases retain the art. The artwork follows provider references
+without reminting an official seal. IIT Madras gets a maroon-and-gold lamp
+medallion. The freeCodeCamp faces keep their one short word and no extra
+lettering.
+
 ## 2027-01-01 - One front door, two kinds of badge
 
 The research page had put its subject in the navigation. The owner wanted the

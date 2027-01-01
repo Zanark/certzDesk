@@ -49,7 +49,7 @@ PUBLIC_DOCS = (
     "site/docs/JOURNAL.md", "certz/2027/README.md", "certz/2027/REPORT.md",
     "certz/2027/EVIDENCE.md", "certz/2027/PRODUCTION.md",
     "certz/Google/README.md", "certz/Google/ROADMAP.md", "certz/Google/SOURCES.md",
-    "site/badges/README.md", "site/docs/FDE_RESEARCH.md",
+    "site/badges/README.md", "site/docs/FDE_RESEARCH.md", "site/docs/MBA_RESEARCH.md",
 )
 FROZEN_ASSETS = (
     "certz/2027/editions/2026-12-12/report.html",
@@ -490,9 +490,12 @@ def build(root=ROOT, ref="HEAD"):
         flow_model = snapshot.json(flows.DATA_PATH)
         fde_model = snapshot.json(fde.DATA_PATH)
         fde_entries = fde.validate(fde_model)
-        if {item["id"] for item in fde_entries} & {e["id"] for e in entries + partial}:
+        mba_model = snapshot.json(fde.MBA_PATH)
+        mba_entries = fde.validate(mba_model, "mba")
+        study_entries = fde_entries + mba_entries
+        if {item["id"] for item in study_entries} & {e["id"] for e in entries + partial}:
             raise ValueError("Course study badge IDs must not be credential IDs")
-        study_art = course_badges.prepare(snapshot.json(course_badges.DATA_PATH), fde_entries, snapshot.commit[:12])
+        study_art = course_badges.prepare(snapshot.json(course_badges.DATA_PATH), study_entries, snapshot.commit[:12])
         certifications, free_certifications = experience.certification_shelves(entries)
         documents, frozen, downloads = publication_paths(snapshot, required, entries, partial)
         snapshot.preload(documents | frozen | downloads | {"site/" + n for n in SITE_ASSETS})
@@ -627,7 +630,7 @@ def build(root=ROOT, ref="HEAD"):
 <article class="document"><p class="eyebrow">Library reader · {escape(path)}</p>{sibling_nav}{credential_context}{warning}{content}
 <p class="source-note">Source: <code>{escape(path)}</code> at <code>{snapshot.commit[:12]}</code>. Links without a destination point outside this publication's explicit scope or to an unavailable anchor.</p></article></main>"""
             generated[routes[path]] = shell(title, body, routes[path], snapshot.commit, tour_example).encode()
-        course_cards = [(item, fde.library_card(item, study_art[item["id"]])) for item in fde_entries]
+        course_cards = [(item, fde.library_card(item, study_art[item["id"]])) for item in study_entries]
         for path, title, shelf in (
             ("index.html", "Learning desk", "home"),
             ("certifications.html", "Certifications", "certifications"),
@@ -641,16 +644,19 @@ def build(root=ROOT, ref="HEAD"):
             "collection.html", snapshot.commit, tour_example).encode()
         generated["course-cases.html"] = shell(
             "Course badge cases", cases.render_course_collection(
-                fde_entries, study_art, course_badges.FORMS, course_badges.provider_identity),
+                study_entries, study_art, course_badges.FORMS, course_badges.provider_identity),
             "course-cases.html", snapshot.commit, tour_example).encode()
-        course_body = fde.render(fde_model, fde_entries, study_art)
-        for path in ("courses.html", "fde.html"):
-            generated[path] = shell("Courses", course_body, path, snapshot.commit, tour_example).encode()
-        generated.update(course_badges.assets(fde_entries, study_art))
+        generated["courses.html"] = shell("Courses", fde.render(
+            fde_model, fde_entries, study_art, mba_model, mba_entries),
+            "courses.html", snapshot.commit, tour_example).encode()
+        generated["fde.html"] = shell("Courses", fde.render(fde_model, fde_entries, study_art),
+                                      "fde.html", snapshot.commit, tour_example).encode()
+        generated.update(course_badges.assets(study_entries, study_art))
         if any(item["provider"] == "freeCodeCamp" for item in fde_entries):
             for path, target in course_badges.BRAND_ASSETS.items():
                 generated[target] = snapshot.read(path)
         generated["fde-resources.json"] = snapshot.read(fde.DATA_PATH)
+        generated["mba-resources.json"] = snapshot.read(fde.MBA_PATH)
         generated["assets/collection-data.js"] = (
             '"use strict";window.CertzCollectionCatalogue = Object.freeze('
             + json.dumps(sorted(e["id"] for e in entries)) + ');\n'
@@ -701,8 +707,10 @@ def build(root=ROOT, ref="HEAD"):
             "free_entries": sum(e["free_status"] == "always_free" for e in entries),
             "professional_certifications": len(certifications),
             "free_certifications": len(free_certifications),
-            "home_badges": len(entries) + len(fde_entries),
-            "course_provider_cases": len({item["provider"] for item in fde_entries}),
+            "home_badges": len(entries) + len(study_entries),
+            "course_provider_cases": len({item["provider"] for item in study_entries}),
+            "course_resources": len(study_entries),
+            "mba_resources": len(mba_entries),
             "fde_resources": len(fde_entries),
             "fde_free_learning": sum(e["learning_cost"] == "free" for e in fde_entries),
             "partial_entries": len(partial),

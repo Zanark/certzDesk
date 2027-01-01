@@ -8,13 +8,16 @@ Certifications** (`free.html`) further requires standing-free assessment and
 issuance and an available programme. The broader zero-fee credential list
 remains reachable through Home's Cost filter.
 
-**Courses** (`courses.html`) shows all 81 reviewed FDE learning resources from
-`site\data\fde-resources.json`. This includes learning paths, provider libraries,
-references and exam-prep entries as labelled. `fde.html` still opens the same
-catalogue and existing section anchors; the public download stays
-`fde-resources.json`.
+**Courses** (`courses.html`) combines the FDE and executive MBA-style tracks.
+Choose a Study track to narrow the list. Its header uses the ordinary studio
+layout; the art stays on the course cards and in provider cases. `fde.html`
+still opens the FDE track and its existing section anchors. The FDE download
+stays `fde-resources.json`, and the business download is `mba-resources.json`.
 `site\docs\FDE_RESEARCH.md` records research scope, official evidence, India
 access caveats, pricing distinctions, exclusions and update rules.
+`site\docs\MBA_RESEARCH.md` explains the route for experienced tech
+professionals, types of free awards, and costs of actual degree programmes.
+The business track admits only individual courses with a no-fee credential.
 
 The page prioritizes free learning, independently filters credential cost and
 provides eight practical stages with recall/revision. Provider catalogues count
@@ -24,9 +27,10 @@ an award issued by the provider. The read-only **Course cases** at
 registry. Each provider has an authored palette and case material. Single view
 shows all of that case's pins by default; static cases work without JavaScript.
 
-Add a reviewed resource's short badge name and unique artwork path to
-`site\data\course-artwork.json`. Validate it with the same snapshot as the
-resource catalogue. `site\tools\course_badges.py` emits local SVGs and the case
+Add a reviewed resource's short badge name and unique topic drawing to
+`site\data\course-artwork.json`. Each provider identity records its reference
+URL, original visual motif and design direction. Validate it with the same
+snapshot as both resource catalogues. `site\tools\course_badges.py` emits local SVGs and the case
 palettes; `site\badges\README.md` explains art provenance and the provider mark
 boundary. Course records do not change the credential fee counts or saved awards.
 `site\tools\fde_resources.py` validates and renders the data; `site\fde.js`

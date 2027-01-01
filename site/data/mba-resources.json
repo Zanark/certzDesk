@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2027-01-01",
+  "scope": "A zero-fee, executive MBA-style study route for experienced technology professionals. Each selected course has public evidence for free study and a no-fee provider certificate or badge. These are individual non-degree learning awards, not an MBA, an EMBA, university credit, or guaranteed recognition. Account creation, completion requirements and access windows still apply.",
+  "role_sources": [
+    {"label": "MIT Sloan Executive MBA curriculum", "url": "https://mitsloan.mit.edu/emba/program-curriculum"},
+    {"label": "INSEAD Global Executive MBA overview", "url": "https://www.insead.edu/master-programmes/global-executive-mba"}
+  ],
+  "resources": [
+    {
+      "id": "mba-saylor-strategic-management", "title": "BUS501: Strategic Management", "provider": "Saylor University", "category": "strategy",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "intermediate", "study_time": "22 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the Certificate Final Exam in the open course.",
+      "description": "Set direction, study competitive conditions, choose a strategy and measure whether execution changed the outcome.",
+      "tech_use": "Turn an infrastructure or product strategy into an explicit choice about who to serve and what not to build.",
+      "practice": "Write a strategy on one page, with two rejected alternatives and a measurable outcome.",
+      "prerequisites": "Basic business vocabulary helps; no graduate admission to use the open course.",
+      "source_url": "https://learn.saylor.org/course/bus501", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "The open course lists a free certificate. This Business Administration capstone is not an MBA capstone or degree credit.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-strategic-it", "title": "BUS303: Strategic Information Technology", "provider": "Saylor University", "category": "strategy",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "intermediate", "study_time": "35 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Examine when IT spending supports a business objective, with examples from process redesign and business intelligence.",
+      "tech_use": "Compare building an internal platform, buying a service, and improving a process without new software.",
+      "practice": "Score the three options against adoption, cost, switching risk and time to value.",
+      "prerequisites": "Working knowledge of a business process; coding is not the focus.",
+      "source_url": "https://learn.saylor.org/course/bus303", "cost_url": "https://support.saylor.org/hc/en-us/articles/23597374410900",
+      "notes": "Use the free certificate exam, not the separate proctored credit exam. Credit and transfer are separate.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-microeconomics", "title": "ECON101: Principles of Microeconomics", "provider": "Saylor University", "category": "strategy",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "32 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Study demand, pricing sensitivity, production costs and differences between competitive market structures.",
+      "tech_use": "Reason about why a per-seat price increase might work for one software customer segment and not another.",
+      "practice": "Model how three hypothetical demand responses change revenue and contribution margin.",
+      "prerequisites": "Basic algebra and reading graphs.",
+      "source_url": "https://learn.saylor.org/course/econ101", "cost_url": "https://support.saylor.org/hc/en-us/articles/23597374410900",
+      "notes": "Foundational economics. The free Certificate Final Exam is separate from the credit option.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-international-business", "title": "BUS613: Advanced International Business", "provider": "Saylor University", "category": "strategy",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "20 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Explore market selection and entry when customer behavior, public policy and business conditions differ by country.",
+      "tech_use": "Compare direct sales, a local partner and a narrower trial launch for an international software product.",
+      "practice": "Make a two-market comparison with evidence gaps, local support costs and explicit exit conditions.",
+      "prerequisites": "Prior marketing or business exposure helps.",
+      "source_url": "https://learn.saylor.org/course/bus613", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "The open graduate-level course offers a free completion certificate, not recognition as a graduate student.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-managerial-accounting", "title": "BUS105: Managerial Accounting", "provider": "Saylor University", "category": "finance",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "intermediate", "study_time": "53 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Use internal cost and performance information to make pricing, budgeting and resource-allocation decisions.",
+      "tech_use": "Explain how usage-based infrastructure and staffed support affect product margins.",
+      "practice": "Calculate contribution per active customer and compare it with a break-even customer count.",
+      "prerequisites": "Introductory financial accounting and spreadsheet basics are helpful.",
+      "source_url": "https://learn.saylor.org/course/bus105", "cost_url": "https://support.saylor.org/hc/en-us/articles/23597374410900",
+      "notes": "Open-course completion is free. The separately advertised credit exam is not the free certificate.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-financial-management", "title": "BUS601: Financial Management", "provider": "Saylor University", "category": "finance",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "55 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Study financing, investment evaluation and how managers allocate capital across competing uses.",
+      "tech_use": "Defend a migration or modernization investment in a budget meeting using cash flows instead of a feature list.",
+      "practice": "Build a discounted cash-flow comparison with base, downside and upside adoption assumptions.",
+      "prerequisites": "Comfort with arithmetic, financial statements and spreadsheets.",
+      "source_url": "https://learn.saylor.org/course/bus601", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Use the open course at learn.saylor.org. Its free certificate does not include degree enrolment or proctored MBA credit.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-managing-people", "title": "BUS603: Managing People", "provider": "Saylor University", "category": "people",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "66 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Study motivation, communication, group dynamics and management at individual, team and organizational levels.",
+      "tech_use": "Move from solving every technical problem yourself to giving a team ownership and feedback.",
+      "practice": "Draft a delegation plan for a recurring incident-review task with expectations and feedback checkpoints.",
+      "prerequisites": "Experience working on a team gives the examples useful context.",
+      "source_url": "https://learn.saylor.org/course/bus603", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Graduate-level open course; the completion certificate is not a degree or HR licence.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-negotiation", "title": "BUS641: Strategic Negotiations and Conflict Management", "provider": "Saylor University", "category": "people",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "34 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Work through negotiation approaches and ways to manage conflict between teams, customers and suppliers.",
+      "tech_use": "Negotiate rollout timing or shared engineering capacity without treating the meeting as a contest.",
+      "practice": "Write an opening proposal, fallback and tradeable items for a deadline dispute; role-play both sides.",
+      "prerequisites": "Use a fictional or privacy-safe workplace example.",
+      "source_url": "https://learn.saylor.org/course/bus641", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Free course completion certificate; it is not a professional mediation credential.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-organizational-change", "title": "BUS643: Leading Organizational Change", "provider": "Saylor University", "category": "people",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "35 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Analyze organizational readiness, culture, resistance and the work of sustaining a change after launch.",
+      "tech_use": "Increase adoption of a new developer tool without relying on a mandate or counting installs as success.",
+      "practice": "Create a stakeholder and readiness map with adoption check-ins, one intervention and an exit condition.",
+      "prerequisites": "A past change project helps, but isn't an enrolment condition stated on the open course page.",
+      "source_url": "https://learn.saylor.org/course/bus643", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Graduate-level open course; no degree credit is included in the free certificate.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-marketing-management", "title": "BUS602: Marketing Management", "provider": "Saylor University", "category": "go-to-market",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "45 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Build a strategic marketing plan using the competitive environment and the product, price, promotion and place decisions.",
+      "tech_use": "Connect a technical launch to buyer needs, a pricing hypothesis and a channel that can reach those buyers.",
+      "practice": "Write a launch plan for one customer segment and specify how you'll test the message before paying to scale.",
+      "prerequisites": "Introductory marketing vocabulary helps.",
+      "source_url": "https://learn.saylor.org/course/bus602", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "The open graduate-level course lists a free certificate; no MBA admission is needed for this course route.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-innovation", "title": "BUS604: Innovation and Sustainability", "provider": "Saylor University", "category": "product",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "45 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Study innovation that accounts for environmental and social effects as well as economic returns.",
+      "tech_use": "Evaluate technical design options that reduce material or computing waste without shifting the burden elsewhere.",
+      "practice": "Write a pilot charter that measures unit cost, energy use and user impact separately.",
+      "prerequisites": "A working understanding of products and business trade-offs.",
+      "source_url": "https://learn.saylor.org/course/bus604", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Free course completion, not a sustainability audit or accreditation.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-project-management", "title": "BUS605: Strategic Project Management", "provider": "Saylor University", "category": "operations",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "44 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Choose a project approach, then connect scope, delivery and risk back to the business goal.",
+      "tech_use": "Plan a cross-team migration with explicit ownership, dependencies and decisions rather than just sprint dates.",
+      "practice": "Build a decision calendar and an escalation path for a dependency that might arrive two weeks late.",
+      "prerequisites": "Experience contributing to a project helps.",
+      "source_url": "https://learn.saylor.org/course/bus605", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Saylor completion certificate. Even though the course references PMI methods, it does not confer PMP or CAPM.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-operations", "title": "BUS606: Operations and Supply Chain Management", "provider": "Saylor University", "category": "operations",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "96 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Study capacity, forecasting, quality, inventory and the impact of disruptions on delivery.",
+      "tech_use": "Translate demand variability into staffing or infrastructure capacity decisions for a software service.",
+      "practice": "Compare staffing plans under normal demand and an outage surge; identify the constraint before adding capacity.",
+      "prerequisites": "Spreadsheet fluency and comfort with quantitative examples.",
+      "source_url": "https://learn.saylor.org/course/bus606", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Substantial open graduate-level course. The certificate is free, while the time commitment is not small.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-data-decisions", "title": "BUS607: Data-Driven Decision-Making", "provider": "Saylor University", "category": "decisions",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "40 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Use data to support management decisions while examining assumptions and interpreting evidence in context.",
+      "tech_use": "Design a release decision around a baseline, uncertainty and counter-metrics instead of selecting the most flattering chart.",
+      "practice": "Write a go/no-go rule before analyzing a fictional pilot, then see whether a second data slice changes the decision.",
+      "prerequisites": "Basic descriptive statistics and spreadsheet literacy help.",
+      "source_url": "https://learn.saylor.org/course/bus607", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Free course certificate; do not treat it as statistical licensure or automatic academic credit.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-saylor-ethical-strategy", "title": "BUS608: Ethical and Strategic Management", "provider": "Saylor University", "category": "governance",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "advanced", "study_time": "69 h",
+      "award": "completion-certificate", "requirements": "Score at least 70% on the open-course Certificate Final Exam.",
+      "description": "Compare ethical frameworks and consider how organizational incentives shape strategic decisions.",
+      "tech_use": "Explain who bears the risk when a team ships an AI feature that benefits one group but disappoints another.",
+      "practice": "Write a decision record with affected stakeholders, an accountable owner, and conditions that would stop the launch.",
+      "prerequisites": "Experience with a technology trade-off gives the case analysis context.",
+      "source_url": "https://learn.saylor.org/course/bus608", "cost_url": "https://support.saylor.org/hc/en-us/articles/23057527814292",
+      "notes": "Open-course completion certificate, not a compliance opinion, licence or credit-bearing MBA degree.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-hp-strategic-planning", "title": "Strategic Planning in the AI Age", "provider": "HP LIFE", "category": "strategy",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "Up to 1 h",
+      "award": "completion-certificate", "requirements": "Register for a free HP LIFE account and finish the course.",
+      "description": "Create a practical strategy using goals, constraints and tools such as SWOT and Now/Next/Later.",
+      "tech_use": "Organize the trade-offs in a short platform investment pitch before tackling a longer strategy course.",
+      "practice": "Write three measurable priorities and move one attractive proposal explicitly to Later.",
+      "prerequisites": "None stated; bring a fictional project idea.",
+      "source_url": "https://www.life-global.org/course/447-strategic-planning-in-the-ai-age", "cost_url": "https://www.life-global.org/allcourses?page=1",
+      "notes": "HP LIFE lists free study and a free certificate for finished courses. It's an introduction, not an executive qualification.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-hp-cash-flow", "title": "Cash Flow", "provider": "HP LIFE", "category": "finance",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "Up to 1 h",
+      "award": "completion-certificate", "requirements": "Register for a free HP LIFE account and finish the course.",
+      "description": "Track money coming in and going out using a basic cash-flow spreadsheet.",
+      "tech_use": "See why a software contract can be profitable on paper but still run short of cash before invoices are paid.",
+      "practice": "Model a three-month implementation with contractor payments and a customer paying a month late.",
+      "prerequisites": "Basic spreadsheet use.",
+      "source_url": "https://www.life-global.org/course/24-cash-flow", "cost_url": "https://www.life-global.org/allcourses?page=1",
+      "notes": "HP LIFE's completion certificate is free. The worked exercise can be done in a free spreadsheet.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-hp-profit-loss", "title": "Profit and Loss", "provider": "HP LIFE", "category": "finance",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "Up to 1 h",
+      "award": "completion-certificate", "requirements": "Register for a free HP LIFE account and finish the course.",
+      "description": "Read a profit and loss statement and see how revenue and expenses determine the result.",
+      "tech_use": "Explain how changing hosting, support or acquisition costs affects the profit of a product line.",
+      "practice": "Write a simple monthly P&L for a fictional SaaS product and separate its costs from cash timing.",
+      "prerequisites": "Basic arithmetic.",
+      "source_url": "https://www.life-global.org/course/20", "cost_url": "https://www.life-global.org/allcourses?page=1",
+      "notes": "Free short course and completion certificate. It does not replace financial accounting or regulated advice.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-hp-leadership", "title": "Effective Leadership", "provider": "HP LIFE", "category": "people",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "Short self-paced course",
+      "award": "completion-certificate", "requirements": "Register for a free HP LIFE account and finish the course.",
+      "description": "Explore how self-awareness, planning and communication inform practical leadership.",
+      "tech_use": "Prepare for a team-lead role by choosing one observable behavior to change in a recurring meeting.",
+      "practice": "Ask for feedback on that behavior and agree on a follow-up check after two weeks.",
+      "prerequisites": "No management title required.",
+      "source_url": "https://www.life-global.org/course/13-effective-leadership", "cost_url": "https://www.life-global.org/allcourses?page=1",
+      "notes": "Free completion certificate; the course is a short starting point, not leadership accreditation.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-hp-data-storytelling", "title": "Data Storytelling Basics", "provider": "HP LIFE", "category": "decisions",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "Short self-paced course",
+      "award": "completion-certificate", "requirements": "Register for a free HP LIFE account and finish the course.",
+      "description": "Turn data into an explanation and a next decision for a specific audience.",
+      "tech_use": "Translate reliability, latency or adoption figures into a decision a non-technical leader can make.",
+      "practice": "Make one clear chart with a denominator, baseline, uncertainty note and recommended action.",
+      "prerequisites": "Comfort interpreting a simple chart.",
+      "source_url": "https://www.life-global.org/course/456-data-storytelling-basics", "cost_url": "https://www.life-global.org/allcourses?page=1",
+      "notes": "HP LIFE lists a free completion certificate. You don't need a paid visualization tool for the suggested project.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-openlearn-leadership", "title": "Leadership and Followership", "provider": "OpenLearn", "category": "people",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "intermediate", "study_time": "24 h",
+      "award": "digital-badge", "requirements": "Register, complete the course and score at least 50% on each of the Week 4 and Week 8 badge quizzes.",
+      "description": "Reflect on leadership styles and how team members shape decisions even when they aren't the formal manager.",
+      "tech_use": "Learn to lead a cross-team architecture review without authority over the people in the room.",
+      "practice": "Keep a short leadership journal and compare two ways to invite dissent before an important decision.",
+      "prerequisites": "Reflection on prior team experience.",
+      "source_url": "https://www.open.edu/openlearn/education-development/learning/leadership-and-followership/",
+      "cost_url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=143830&section=1.2",
+      "notes": "This specific course offers a free badge and a Statement of Participation. Neither carries formal Open University credit.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-pendo-product-judgment", "title": "Product Judgment: Making Confident Decisions Without Complete Data", "provider": "Pendo Learning Lab", "category": "product",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "intermediate", "study_time": "About 1 h",
+      "award": "digital-badge", "requirements": "Complete the lessons and activities and get at least six of eight answers correct on the final assessment.",
+      "description": "Combine incomplete signals, restate a stakeholder request as a problem and decide which problem matters most.",
+      "tech_use": "Prioritize a software roadmap when interviews, usage figures and executive requests point in different directions.",
+      "practice": "Convert a request to add a feature into two rival hypotheses; identify the cheapest check that separates them.",
+      "prerequisites": "A real or fictional product decision from your work.",
+      "source_url": "https://www.pendo.io/learninglab/course/product-judgement/", "cost_url": "https://www.pendo.io/learninglab/course/product-judgement/",
+      "notes": "Pendo advertises free enrolment and a shareable Learning Lab badge. Its older product analytics URL redirected to a different course; this is the current exact course page.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-hubspot-revenue-operations", "title": "Revenue Operations Certification", "provider": "HubSpot Academy", "category": "go-to-market",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "intermediate", "study_time": "About 7 h",
+      "award": "vendor-certificate", "requirements": "Create a free Academy account and pass the certification assessment; check the current Academy completion steps.",
+      "description": "Align marketing, sales and customer support around how buyers move through the business.",
+      "tech_use": "Find where a software trial or onboarding workflow loses ownership between teams.",
+      "practice": "Define a sales-to-onboarding handoff, an owner, a time target and one customer-impact metric.",
+      "prerequisites": "Basic familiarity with a sales or customer-success workflow is useful.",
+      "source_url": "https://academy.hubspot.com/courses/revenue-operations", "cost_url": "https://academy.hubspot.com/certification-overview?price=free",
+      "notes": "Listed under HubSpot Academy's free certifications. Other HubSpot software-specific credentials may require paid features; assess them separately.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-hubspot-digital-marketing", "title": "Digital Marketing Certification", "provider": "HubSpot Academy", "category": "go-to-market",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "About 3 h",
+      "award": "vendor-certificate", "requirements": "Create a free Academy account and complete the certification assessment and any listed activities.",
+      "description": "Survey digital channels and plan how to reach, inform and measure engagement with an audience.",
+      "tech_use": "Help an engineering-led product communicate its value to new customers instead of only describing its architecture.",
+      "practice": "Create a low-cost launch plan with one channel, one user action and one metric that rules out vanity traffic.",
+      "prerequisites": "None specified for the free introductory certification.",
+      "source_url": "https://academy.hubspot.com/courses/digital-marketing", "cost_url": "https://academy.hubspot.com/certification-overview?price=free",
+      "notes": "Provider certification under the Academy free list. The recommended exercise does not require buying ads or HubSpot software.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-pmi-kickoff", "title": "KICKOFF: Project Management Basics", "provider": "Project Management Institute", "category": "operations",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "Under 1 h",
+      "award": "digital-badge", "requirements": "Create a free KICKOFF account and complete an agile or predictive learning path to earn a shareable badge.",
+      "description": "Practice basic project planning using bite-sized explanations and a choice of delivery approach.",
+      "tech_use": "Give engineers and non-engineers a common language for running a small cross-team project.",
+      "practice": "Fill one kickoff brief with a decision owner, a risk, the smallest useful result and a due date.",
+      "prerequisites": "No project manager title needed.",
+      "source_url": "https://kickoff.pmi.org/", "cost_url": "https://www.pmi.org/kickoff",
+      "notes": "PMI's KICKOFF information advertises no-cost access and a shareable completion badge. PMP and CAPM exams are separate.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-skillup-change-foundations", "title": "Change Management Foundations", "provider": "Simplilearn SkillUp", "category": "people",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "1 h",
+      "award": "completion-certificate", "requirements": "Enrol in the free SkillUp course and complete it within the listed 90 days of access.",
+      "description": "Review change readiness, stakeholder communication, and introductory Kotter and ADKAR models.",
+      "tech_use": "Prepare a team to adopt a changed deployment or incident process without increasing confusion.",
+      "practice": "Interview a fictional reluctant adopter and rewrite the change plan to address one concrete objection.",
+      "prerequisites": "None stated for this foundation course.",
+      "source_url": "https://www.simplilearn.com/change-management-foundations-course-free-certification-skillup",
+      "cost_url": "https://www.simplilearn.com/skillup-free-online-courses/management",
+      "notes": "Free SkillUp completion certificate; the provider lists 90 days of course access. Not a Prosci certification.", "verified_date": "2027-01-01"
+    },
+    {
+      "id": "mba-skillup-process-management", "title": "Fundamentals of Business Process Management", "provider": "Simplilearn SkillUp", "category": "operations",
+      "type": "course", "learning_cost": "free", "credential_cost": "free", "access": "global-online", "level": "beginner", "study_time": "1 h",
+      "award": "completion-certificate", "requirements": "Finish the free SkillUp course within the listed 90 days of access.",
+      "description": "Learn to model, measure and improve an existing business process before deciding what to automate.",
+      "tech_use": "Identify delays in access requests or deployments and distinguish policy constraints from avoidable handoffs.",
+      "practice": "Map the process, label waiting versus active work, and design one measured improvement that avoids skipping controls.",
+      "prerequisites": "Pick a familiar process; no analytics package is required for our exercise.",
+      "source_url": "https://www.simplilearn.com/fundamentals-of-business-process-management-free-certification-course-skillup",
+      "cost_url": "https://www.simplilearn.com/skillup-free-online-courses/business",
+      "notes": "No-fee course completion certificate, not Lean Six Sigma certification. Access is listed as 90 days.", "verified_date": "2027-01-01"
+    }
+  ],
+  "route": [
+    {"category":"strategy","title":"Choose the problem worth funding","task":"Write a strategy brief: who has the problem, how you know it matters, and what you will not build.","recall":"Name the customer, the baseline and the trade-off without reading the brief.","resources":["mba-hp-strategic-planning","mba-saylor-strategic-management","mba-saylor-strategic-it"]},
+    {"category":"finance","title":"Price the decision","task":"Make a spreadsheet showing recurring costs, one-time costs and three adoption scenarios. Keep profit separate from the timing of cash payments.","recall":"Explain one situation where the project looks profitable but runs short of cash.","resources":["mba-hp-profit-loss","mba-hp-cash-flow","mba-saylor-financial-management"]},
+    {"category":"product","title":"Test the idea before committing","task":"Write two explanations for the same customer pain. Choose the fastest safe test that could prove your preferred explanation wrong.","recall":"What result would actually change your mind?","resources":["mba-pendo-product-judgment","mba-saylor-innovation"]},
+    {"category":"go-to-market","title":"Show who adopts it and how","task":"Map the buyer, users and handoff from initial interest to successful onboarding. Assign one owner at each handoff.","recall":"Distinguish a customer who has signed from one who has seen value.","resources":["mba-hubspot-revenue-operations","mba-saylor-marketing-management"]},
+    {"category":"people","title":"Get other teams behind the plan","task":"Map who decides, who does the work, and who bears risk. Practise negotiating a constraint without promising something you cannot deliver.","recall":"Explain your fallback if the other team says no.","resources":["mba-openlearn-leadership","mba-saylor-negotiation","mba-skillup-change-foundations"]},
+    {"category":"operations","title":"Plan a rollout you can actually run","task":"Draw the delivery process, name the bottleneck and decide when to pause or roll back. Assign an owner to each decision.","recall":"Name the first sign that capacity or the handoff is failing.","resources":["mba-pmi-kickoff","mba-skillup-process-management","mba-saylor-project-management"]},
+    {"category":"decisions","title":"Measure value, not just activity","task":"Pick a metric and a counter-metric. Compare with the baseline and state exactly how uncertainty affects your go/no-go call.","recall":"Describe one way the main metric could improve while the customer gets a worse outcome.","resources":["mba-hp-data-storytelling","mba-saylor-data-decisions"]},
+    {"category":"governance","title":"Present a decision and its limits","task":"Submit a two-page memo with one recommendation, downside, stakeholder impact, owner and a review date. Keep the spreadsheet and rollout plan as appendices.","recall":"Pitch it in 90 seconds; state the evidence that would make you stop the project.","resources":["mba-saylor-ethical-strategy"]}
+  ]
+}

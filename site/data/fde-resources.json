@@ -42,6 +42,27 @@
       "verified_date": "2027-01-01"
     },
     {
+      "id": "fde-iit-kharagpur-forward-deployed-ai",
+      "title": "IIT Kharagpur: Executive Post Graduate Certification in Forward Deployed AI Engineering and Management",
+      "provider": "IIT Kharagpur",
+      "category": "delivery",
+      "type": "course",
+      "learning_cost": "paid",
+      "credential_cost": "paid",
+      "access": "cohort",
+      "level": "intermediate",
+      "description": "Futurense lists a six-month, 125-hour live online cohort covering client discovery, production AI delivery, cost justification, governance and a capstone.",
+      "fde_use": "Connect technical delivery to customer constraints, operational ownership and business outcomes.",
+      "practice": "Write a customer discovery brief, a deployment and rollback plan, and an 18-month cost and benefit model for one fictional engagement.",
+      "prerequisites": "The FAQ welcomes graduates from technical or business backgrounds with basic programming familiarity; it also lists a Python and SQL bridge. Confirm whether your degree qualifies.",
+      "source_url": "https://www.futurense.com/iit-kharagpur/executive-pg-certification-in-forward-deployed-ai",
+      "cost_url": "https://www.futurense.com/iit-kharagpur/executive-pg-certification-in-forward-deployed-ai#fees",
+      "price_label": "INR 175,820 including GST",
+      "aliases": ["IIT KGP FDE", "IIT Kharagpur FDE", "Futurense"],
+      "notes": "The delivery partner advertises Cohort 1 starting 10 January 2027: INR 149,000 plus INR 26,820 GST. It lists IIT Kharagpur issuance on successful completion (quizzes 20%, labs 30%, capstone 50%). This is a programme certificate, not an MBA, a universal FDE licence or a placement guarantee. The exact price and cohort are from the partner intake page, not an independently matched institute-domain announcement.",
+      "verified_date": "2027-01-01"
+    },
+    {
       "id": "fde-futureskills-prime",
       "title": "FutureSkills Prime",
       "provider": "nasscom and MeitY",

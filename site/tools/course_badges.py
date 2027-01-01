@@ -3,6 +3,7 @@
 from html import escape
 import re
 from typing import NamedTuple
+from urllib.parse import urlsplit
 
 
 DATA_PATH = "site/data/course-artwork.json"
@@ -15,10 +16,12 @@ BRAND_ASSETS = {
 }
 
 
-def provider_identity(name):
+def provider_identity(name, profile):
+    reference = (f'<p>{escape(profile.direction)} '
+                 f'<a href="{escape(profile.reference)}" rel="noreferrer">Provider reference</a>.</p>')
     if name != "freeCodeCamp":
-        return ""
-    return f'''<figure class="course-brand-mark">
+        return reference
+    return reference + f'''<figure class="course-brand-mark">
 <div><img src="{ASSET_DIR}fcc-glyph.svg" width="64" height="44" alt="freeCodeCamp glyph" loading="lazy"></div>
 <figcaption>Official provider mark, shown separately under the <a href="{BRAND_GUIDE}">brand guidelines</a>.
 CertzDesk's campfire silhouettes are original illustrations, not official marks or awards.
@@ -57,11 +60,6 @@ FORMS = {
     "vault": ("book-right", 2, 2, 42, "4px 25px"),
     "window": ("fixed", 3, 2, 18, "5px 5px 22px 22px"),
 }
-MARKS = {
-    "foundations": "01 / CODE", "full-stack": "02 / WEB", "ai": "03 / AI",
-    "data": "04 / DATA", "cloud": "05 / CLOUD", "delivery": "06 / SHIP",
-    "customer": "07 / FIELD", "security": "08 / SAFE",
-}
 HEX = re.compile(r"#[a-fA-F0-9]{6}")
 KEY = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 DRAWING = re.compile(r"[Mm][MmLlHhVvCcSsQqTtAaZz0-9., +\-]{10,519}")
@@ -75,6 +73,10 @@ class Provider(NamedTuple):
     enamel: str
     lining: str
     design: str
+    reference: str
+    imprint: str
+    motif: str
+    direction: str
 
 
 class Badge(NamedTuple):
@@ -92,19 +94,30 @@ class Badge(NamedTuple):
 def prepare(model, resources, revision):
     if model.get("schema_version") != 1:
         raise ValueError("Unsupported course artwork schema")
-    providers, badges = model["providers"], model["badges"]
+    providers, badges, identities = model["providers"], model["badges"], model["identities"]
     if set(providers) != {item["provider"] for item in resources}:
         raise ValueError("Course case designs must cover exactly the reviewed providers")
     if set(badges) != {item["id"] for item in resources}:
         raise ValueError("Course artwork must cover exactly the reviewed resources")
+    if set(identities) != set(providers):
+        raise ValueError("Every course provider needs an artwork reference")
     keys, designs, drawings = set(), set(), set()
     parsed = {}
     for name, row in providers.items():
         if not isinstance(row, list) or len(row) != 7 or not all(isinstance(s, str) for s in row):
             raise ValueError(f"Incomplete course case design: {name}")
-        profile = Provider(*row)
+        identity = identities[name]
+        if not isinstance(identity, list) or len(identity) != 4 or not all(isinstance(s, str) for s in identity):
+            raise ValueError(f"Incomplete provider artwork reference: {name}")
+        profile = Provider(*row, *identity)
+        url = urlsplit(profile.reference)
         if (not KEY.fullmatch(profile.key) or profile.key in keys or profile.shape not in SHAPES
                 or profile.form not in FORMS or not profile.design.strip() or profile.design in designs
+                or url.scheme != "https" or not url.hostname or "." not in url.hostname
+                or url.username or url.password or url.port not in (443, None)
+                or any(c.isspace() for c in profile.reference)
+                or not re.fullmatch(r"[A-Z0-9]+[A-Z0-9 /.-]{0,20}", profile.imprint)
+                or not DRAWING.fullmatch(profile.motif) or not profile.direction.strip()
                 or not all(HEX.fullmatch(color) for color in profile[3:6])):
             raise ValueError(f"Invalid or duplicate course case design: {name}")
         keys.add(profile.key)
@@ -177,6 +190,8 @@ def svg(item, badge):
     if badge.accent:
         return campfire_svg(item, badge)
     profile = badge.provider
+    if profile.key in {"iit-madras", "iit-kharagpur"}:
+        return institute_medallion(item, badge)
     shape = SHAPES[profile.shape]
     size = min(14, 146 // len(badge.label))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
@@ -199,16 +214,48 @@ def svg(item, badge):
 <path d="{shape}" transform="translate(0 3)" fill="{profile.lining}" stroke="{profile.lining}" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="{shape}" fill="url(#alloy)" stroke="#fff9ed" stroke-opacity=".7" stroke-width="1" stroke-linejoin="round"/>
 <path d="{shape}" transform="translate(80 80) scale(.91) translate(-80 -80)" fill="url(#enamel)" stroke="{profile.lining}" stroke-width="2.2"/>
-<path d="M12 41L152 10v17L9 68Z" fill="#ffffff" opacity=".06" clip-path="url(#face)"/>
+<g clip-path="url(#face)">
+  <path d="M12 41L152 10v17L9 68Z" fill="#ffffff" opacity=".08"/>
+  <path d="{profile.motif}" transform="translate(30 20) scale(2.1)" fill="none" stroke="{profile.metal}" stroke-width="1.15" opacity=".21"/>
+</g>
 <path d="{shape}" transform="translate(80 80) scale(.865) translate(-80 -80)" fill="none" stroke="{profile.metal}" stroke-opacity=".4" stroke-width=".8"/>
-<text x="80" y="38" fill="#f2f2ef" opacity=".9" text-anchor="middle" font-family="monospace" font-size="7" letter-spacing="1.2">{MARKS[item["category"]]}</text>
-<g transform="translate(56 42)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M45 42h70" stroke="{profile.metal}" stroke-opacity=".38" stroke-width=".8"/>
+<text x="80" y="37" fill="#fffdf7" text-anchor="middle" font-family="monospace" font-weight="700" font-size="8" letter-spacing=".8">{escape(profile.imprint)}</text>
+<g transform="translate(56 44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path d="{badge.path}" transform="translate(0 1.5)" stroke="{profile.lining}" stroke-width="3.6"/>
   <path d="{badge.path}" stroke="url(#ink)" stroke-width="2.45"/>
 </g>
 <path d="M51 95h-4m62 0h4" stroke="{profile.metal}" opacity=".68" stroke-linecap="round"/>
 <text x="80" y="104" fill="#fffdf7" text-anchor="middle" font-family="monospace" font-size="{size}" font-weight="700">{escape(badge.label)}</text>
 <text x="80" y="119" fill="{profile.metal}" text-anchor="middle" font-family="monospace" font-size="7" font-weight="700" letter-spacing="1.8">STUDY</text>
+</svg>'''.encode()
+
+
+def institute_medallion(item, badge):
+    p = badge.provider
+    accent = "#a74b2c" if p.key == "iit-madras" else "#316856"
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<title>{escape(item["title"])} - original CertzDesk study badge</title>
+<defs>
+  <linearGradient id="brass" x2=".8" y2="1"><stop stop-color="#fff5c9"/>
+    <stop offset=".27" stop-color="{p.metal}"/><stop offset=".58" stop-color="{accent}"/>
+    <stop offset=".8" stop-color="{p.metal}"/><stop offset="1" stop-color="{p.lining}"/></linearGradient>
+  <radialGradient id="field"><stop stop-color="#f8e6ab"/><stop offset="1" stop-color="{p.metal}"/></radialGradient>
+</defs>
+<circle cx="80" cy="82" r="70" fill="{p.lining}"/>
+<circle cx="80" cy="79" r="70" fill="url(#brass)"/>
+<circle cx="80" cy="79" r="66" fill="{p.enamel}" stroke="{p.lining}"/>
+<circle cx="80" cy="79" r="48" fill="url(#field)" stroke="#fff4d1" stroke-width="1.6"/>
+<circle cx="80" cy="79" r="44" fill="none" stroke="{accent}" opacity=".36"/>
+<text x="80" y="28" fill="#fffae9" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" letter-spacing=".75">{escape(p.imprint)}</text>
+<g transform="translate(52 35) scale(1.17)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="{p.motif}" transform="translate(0 1)" stroke="#fff5d5" stroke-width="4"/>
+  <path d="{p.motif}" stroke="{p.enamel}" stroke-width="3"/>
+</g>
+<path d="M62 89h36" stroke="{p.enamel}" opacity=".65"/>
+<g transform="translate(70.5 90) scale(.39)" fill="none" stroke="{p.enamel}" stroke-width="3" stroke-linecap="round"><path d="{badge.path}"/></g>
+<text x="80" y="117" fill="{p.lining}" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700">{escape(badge.label)}</text>
+<text x="80" y="139" fill="#fff5d6" text-anchor="middle" font-family="monospace" font-size="7" letter-spacing="2">STUDY</text>
 </svg>'''.encode()
 
 

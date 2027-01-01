@@ -350,6 +350,14 @@ the case uses the provider palette for its brushed-metal reverse. These SVGs
 do not belong to the issued credential artwork registry and never count as
 earned records.
 
+Each provider design links to a public visual reference. The face pairs
+name lettering, provider-inspired geometry and an original topic drawing.
+IIT Madras uses a circular maroon-and-gold medallion and a separately drawn
+lamp rather than republishing the institute seal. IIT Kharagpur uses a
+campus engraving. Reference links document the visual source, not a grant
+of logo or seal rights. Cleared standalone identity artwork is labelled
+separately; the course artwork never represents issuer verification.
+
 freeCodeCamp's badges use original campfire-shaped enamel, with a different
 inlay color and topic motif for each of the six courses. The face carries one
 short word; the card carries the complete title and study-art disclosure.

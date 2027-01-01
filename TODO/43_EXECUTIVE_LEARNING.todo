@@ -1,0 +1,42 @@
+certzDesk executive learning, India FDE coverage and provider-oriented study art
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/42
+Milestone: Free business learning for experienced tech professionals and corrected course presentation
+Dependencies: FDE source catalogue (41), read-only course badges and case rendering (42), first-party programme and credential evidence
+Purpose: Make it possible to earn useful, no-fee business-course credentials without mistaking short courses for an MBA, and to find the exact IIT Kharagpur FDE programme.
+
+Tasks:
+- Compare MBA curricula, zero-fee course certificates and digital badges, actual degree costs and regional limits.
+- Add a separate executive MBA-style track within Courses, with official sources and a revision-based work portfolio route.
+- Add the exact IIT Kharagpur forward-deployed AI programme and its published paid price.
+- Adapt the original study badges to provider visual references, including the IIT Madras colors and lamp motif. Preserve the six single-word freeCodeCamp faces.
+- Match the Courses masthead to the Certifications page; keep art on catalogue cards and in provider cases.
+
+Acceptance criteria:
+- Every business-track course has both free study and a no-fee credential, with its exact type and conditions. Degrees and paid cohorts remain separate.
+- Both tracks, provider search, old FDE anchors, Home, and study cases continue to work. A course badge never becomes an issued or recorded credential.
+- Each provider has a referenced design, each entry has its own drawing, and the course masthead has no badge display.
+- Every freeCodeCamp face has exactly one short word fully inside its outline. Provider seals are not recreated as issuer awards.
+- Validate the committed build, filters, no-JavaScript reading, course case navigation and relevant badge geometry.
+
+Completion evidence:
+- The candidate builds 1,033 files. Courses has 109 entries: 82 FDE resources
+  and 27 free business courses across eight skill areas. Study cases cover 45
+  providers. The 193-entry credential registry, its six free professional
+  certifications, and the achievement storage contract are unchanged.
+- The exact partner listing identifies the paid IIT Kharagpur cohort at INR
+  175,820 including GST. Its name, provider alias and fee are searchable.
+- Twenty-three website tests, eight Studio tests and eleven course checks pass,
+  including the real corpus, actual mobile/desktop Edge and no-JavaScript use.
+  The masthead has no badge display. All 109 assets decode; the 45 provider
+  treatments and revised IIT medallions were inspected in contact sheets. The
+  six freeCodeCamp faces each keep one short label within the enamel in Edge.
+- This is a local qualification, not a claim of live deployment or acceptance.
+
+Completion log:
+- 2027-01-01: The owner requests extensive no-fee executive business learning for experienced tech staff, flags the missing IIT Kharagpur programme, and asks for stronger provider visual identity.
+- 2027-01-01: The owner rejects the badge display in the Courses masthead and repeats the single-short-word, in-bounds requirement for freeCodeCamp artwork.
+- 2027-01-01: Local verification distinguishes free certificates and badges from
+  tuition-free-but-fee-bearing degrees, and standing free courses from the paid
+  FDE cohort. The credential shelves continue to use their existing criteria.

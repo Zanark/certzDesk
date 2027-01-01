@@ -48,6 +48,7 @@ Tasks:
 - 40_REPOSITORY_RECOVERY.todo: completed public-safe context recovery and independently restored full ordinary-file private backup outside the checkout; keep that separate local archive.
 - 41_FDE_RESOURCE_CATALOGUE.todo: India/global free-first FDE resources, independent credential costs and a revision-based beginner route.
 - 42_COURSE_BADGES.todo: combined library, certification-only shelves, original course badges and provider trays.
+- 43_EXECUTIVE_LEARNING.todo: no-fee business study, IIT Kharagpur FDE coverage, provider-oriented art and a simpler Courses header.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

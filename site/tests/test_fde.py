@@ -38,7 +38,11 @@ class PreviewServer(http.server.ThreadingHTTPServer):
 class FdeTests(unittest.TestCase):
     def setUp(self):
         self.model = json.loads((ROOT / fde.DATA_PATH).read_text())
+        self.mba = json.loads((ROOT / fde.MBA_PATH).read_text(encoding="utf-8"))
         self.artwork = json.loads((ROOT / badges.DATA_PATH).read_text(encoding="utf-8"))
+
+    def all_courses(self):
+        return fde.validate(self.model) + fde.validate(self.mba, "mba")
 
     def test_real_catalogue_and_route(self):
         records = fde.validate(self.model)
@@ -80,7 +84,7 @@ class FdeTests(unittest.TestCase):
     def test_escape_and_independent_costs(self):
         resource = copy.deepcopy(self.model["resources"][0])
         resource.update(title='<script>bad</script>', learning_cost="free", credential_cost="paid")
-        designs = badges.prepare(self.artwork, fde.validate(self.model), "test")
+        designs = badges.prepare(self.artwork, self.all_courses(), "test")
         html = fde.card(resource, designs[resource["id"]])
         self.assertNotIn("<script>", html)
         self.assertIn("&lt;script&gt;", html)
@@ -92,13 +96,14 @@ class FdeTests(unittest.TestCase):
         self.assertIn('assets/course-badges/' + resource["id"] + ".svg", html)
 
     def test_artwork_covers_every_resource_and_keeps_marks_outside_badges(self):
-        resources = fde.validate(self.model)
+        resources = self.all_courses()
         art = badges.prepare(self.artwork, resources, "test")
         outputs = badges.assets(resources, art)
         images = [content for path, content in outputs.items() if path.endswith(".svg")]
         self.assertEqual(len(images), len(resources))
         self.assertEqual(len({badge.path for badge in art.values()}), len(resources))
-        self.assertEqual(len({b.provider for b in art.values()}), 38)
+        self.assertEqual({b.provider.key for b in art.values()},
+                         {row[0] for row in self.artwork["providers"].values()})
         for item in resources:
             data = outputs[badges.ASSET_DIR + item["id"] + ".svg"]
             svg = ET.fromstring(data)
@@ -111,8 +116,10 @@ class FdeTests(unittest.TestCase):
                 self.assertRegex(labels[0], r"^[A-Z]{2,6}$")
             else:
                 self.assertIn("STUDY", labels)
-        self.assertIn("fcc-glyph.svg", badges.provider_identity("freeCodeCamp"))
-        self.assertFalse(badges.provider_identity("Harvard University"))
+        self.assertIn("fcc-glyph.svg", badges.provider_identity("freeCodeCamp", art["fde-fcc-python"].provider))
+        iitm = art["fde-iitm-programming-diploma"].provider
+        self.assertIn("IIT MADRAS", outputs[badges.ASSET_DIR + "fde-iitm-programming-diploma.svg"].decode())
+        self.assertIn("brass lamp", badges.provider_identity("IIT Madras", iitm))
         for kind in ("missing", "duplicate", "injection"):
             altered = copy.deepcopy(self.artwork)
             first, second = list(altered["badges"])[:2]
@@ -124,6 +131,33 @@ class FdeTests(unittest.TestCase):
                 altered["badges"][first][1] = 'M0 0" onload="bad()'
             with self.subTest(kind=kind), self.assertRaises(ValueError):
                 badges.prepare(altered, resources, "test")
+        altered = copy.deepcopy(self.artwork)
+        del altered["identities"]["IIT Madras"]
+        with self.assertRaisesRegex(ValueError, "artwork reference"):
+            badges.prepare(altered, resources, "test")
+
+    def test_mba_requires_free_assessed_or_completion_award(self):
+        resources = fde.validate(self.mba, "mba")
+        self.assertEqual({item["category"] for item in resources}, set(fde.MBA_CATEGORIES))
+        self.assertEqual(len(self.mba["route"]), len(fde.MBA_CATEGORIES))
+        for field, value in (("learning_cost", "limited-free"), ("credential_cost", "paid"),
+                             ("award", "participation"), ("type", "certification"), ("requirements", "")):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                model = copy.deepcopy(self.mba)
+                model["resources"][0][field] = value
+                fde.validate(model, "mba")
+
+    def test_iit_kharagpur_is_searchable_paid_course_not_a_professional_award(self):
+        resources = self.all_courses()
+        art = badges.prepare(self.artwork, resources, "test")
+        identifier = "fde-iit-kharagpur-forward-deployed-ai"
+        item = next(resource for resource in resources if resource["id"] == identifier)
+        html = fde.card(item, art[identifier])
+        self.assertIn('data-learning="paid"', html)
+        self.assertIn('data-credential="paid"', html)
+        self.assertIn("iit kgp fde", html)
+        self.assertIn("Programme fee: INR 175,820 including GST", html)
+        self.assertNotIn("data-award-toggle", html)
 
     def test_node_combined_filters(self):
         module = json.dumps(str(ROOT / "site" / "fde.js"))
@@ -166,7 +200,7 @@ class FdeBrowserTests(unittest.TestCase):
                     errors = []
                     page = context.new_page()
                     page.on("pageerror", lambda error: errors.append(str(error)))
-                    page.goto(url + "/courses.html")
+                    page.goto(url + "/fde.html")
                     page.wait_for_selector("#fde-filters", state="visible")
                     self.assertEqual(count, page.locator("[data-fde-card]:visible").count())
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width + 1)
@@ -187,7 +221,7 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertTrue(page.locator("#fde-cs50-python").is_visible())
                     self.assertEqual(count, page.locator("[data-fde-card]:visible").count())
                     if os.environ.get("FDE_SCREENSHOT_DIR"):
-                        page.goto(url + "/courses.html")
+                        page.goto(url + "/fde.html")
                         page.screenshot(path=str(Path(os.environ["FDE_SCREENSHOT_DIR"]) / f"fde-{width}-{theme}.png"))
                     context.close()
             context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
@@ -231,7 +265,7 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
                     page.locator('[name="kind"]').select_option("course_resource")
                     self.assertEqual(0, page.locator("[data-card]:visible").count())
-                    self.assertEqual(report["fde_resources"], page.locator("[data-course-library-card]:visible").count())
+                    self.assertEqual(report["course_resources"], page.locator("[data-course-library-card]:visible").count())
                     self.assertEqual(0, page.locator("[data-course-library-card] [data-award-toggle]").count())
                     nav.get_by_role("link", name="Certifications", exact=True).click()
                     self.assertEqual(report["professional_certifications"], page.locator("[data-card]").count())
@@ -243,6 +277,17 @@ class FdeBrowserTests(unittest.TestCase):
                     page.evaluate("raw => localStorage.setItem('certzdesk.collection.v2', raw)", raw)
                     nav.get_by_role("link", name="Courses", exact=True).click()
                     self.assertEqual(0, page.locator("[data-award-toggle]").count())
+                    self.assertEqual(0, page.locator(".studio-hero img").count())
+                    self.assertEqual(report["course_resources"], page.locator("[data-fde-card]:visible").count())
+                    page.get_by_role("link", name="Browse business courses").click()
+                    self.assertEqual("mba", page.locator('[name="track"]').input_value())
+                    self.assertEqual(report["mba_resources"], page.locator("[data-track=mba]:visible").count())
+                    self.assertEqual(0, page.locator("[data-track=fde]:visible").count())
+                    page.locator('[name="track"]').select_option("fde")
+                    page.locator('#fde-filters [name="q"]').fill("iit kgp fde")
+                    self.assertEqual(1, page.locator("[data-fde-card]:visible").count())
+                    self.assertTrue(page.locator("#fde-iit-kharagpur-forward-deployed-ai").is_visible())
+                    page.locator('#fde-filters [name="q"]').fill("")
                     fcc = page.locator("#fde-fcc-web-design")
                     fcc.scroll_into_view_if_needed()
                     page.wait_for_function("img => img.complete && img.naturalWidth > 0",
@@ -251,7 +296,7 @@ class FdeBrowserTests(unittest.TestCase):
                     page.wait_for_url(base + "course-cases.html#course-case-fcc")
                     self.assertEqual(0, page.locator("[data-award-toggle], [data-pin-id], [data-cabinet-earned]").count())
                     self.assertEqual(report["course_provider_cases"], page.locator("[data-case-provider]").count())
-                    self.assertEqual(report["fde_resources"], page.locator("[data-course-pin]").count())
+                    self.assertEqual(report["course_resources"], page.locator("[data-course-pin]").count())
                     self.assertEqual("freeCodeCamp", page.locator("[data-cabinet-provider]").input_value())
                     self.assertTrue(page.locator("[data-cabinet-single-view]").is_checked())
                     self.assertEqual(6, page.locator(".cabinet-pin").count())

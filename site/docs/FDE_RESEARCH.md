@@ -2,10 +2,20 @@
 
 Research cutoff: **2027-01-01**. This is a maintained discovery snapshot, not a
 claim that every online course, country or exam appointment has been checked.
-The website's Courses shelf contains **81 resources across 38 provider
+The FDE track on the website's Courses shelf contains **82 resources across 39 provider
 labels**, including **72 free-learning entries**. Provider catalogues count as
 one entry, not as hundreds of individually verified courses. Exact records,
 official source/cost links and caveats are in `site/data/fde-resources.json`.
+
+The India cohort from IIT Kharagpur is listed under its full title,
+**Executive Post Graduate Certification in Forward Deployed AI Engineering and
+Management**. [Futurense's programme and fee page](https://www.futurense.com/iit-kharagpur/executive-pg-certification-in-forward-deployed-ai#fees)
+advertises a six-month, 125-hour live cohort starting January 10, 2027, at
+INR 149,000 plus INR 26,820 GST. The partner lists IIT Kharagpur as issuer
+after successful completion. The exact intake and price come from this
+partner page; a matching institute-domain announcement was not independently
+verified. This is a paid programme certificate, not an MBA, an industry-wide
+FDE licence, or a guaranteed job. Search for `IIT KGP FDE` to find it.
 
 ## The mental model
 

@@ -263,7 +263,7 @@ def render_course_collection(resources, art, forms, identity):
 <span class="case-count">{len(slots)} {'badge' if len(slots) == 1 else 'badges'}</span><span class="case-latch" aria-hidden="true">Open / close</span></summary>
 <div class="case-interior" id="course-case-{profile.key}"><button type="button" class="course-showroom-link" data-study-showroom hidden>View in 3D <span aria-hidden="true">↑</span></button>
 <details class="case-identity-source"><summary>About this case</summary>
-<p>{escape(profile.design)}. The provider name identifies the resources, not the maker of these badges.</p>{identity(name)}</details>
+<p>{escape(profile.design)}. The provider name identifies the resources, not the maker of these badges.</p>{identity(name, profile)}</details>
 <ul class="case-cushion">{''.join(slots)}</ul></div></details>''')
     return collection_page(cases, providers, len(resources), study=True)
 
