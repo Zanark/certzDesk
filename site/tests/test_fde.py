@@ -138,17 +138,6 @@ class FdeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "artwork reference"):
             badges.prepare(altered, resources, "test")
 
-    def test_pin_fitting_is_a_self_contained_drawing_with_an_open_catch(self):
-        svg = ET.parse(ROOT / "site" / "badge-fastener.svg")
-        hook = svg.find(".//*[@id='hook']")
-        self.assertNotEqual(hook.get("d")[-1].lower(), "z")
-        self.assertIsNotNone(svg.find(".//*[@id='needle']"))
-        ids = {node.get("id") for node in svg.iter() if "id" in node.attrib}
-        for node in svg.iter():
-            self.assertNotIn(node.tag.split("}")[-1], {"image", "script", "animate", "foreignObject"})
-            if "href" in node.attrib:
-                self.assertIn(node.get("href"), {"#" + key for key in ids})
-
     def test_mba_requires_free_assessed_or_completion_award(self):
         resources = fde.validate(self.mba, "mba")
         self.assertEqual({item["category"] for item in resources}, set(fde.MBA_CATEGORIES))
@@ -390,6 +379,7 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertEqual(report["course_provider_cases"], page.locator("[data-case-provider]").count())
                     self.assertEqual(report["course_resources"], page.locator("[data-course-pin]").count())
                     self.assertEqual("freeCodeCamp", page.locator("[data-cabinet-provider]").input_value())
+                    self.assertEqual(0, page.locator(".pin-part").count())
                     self.assertTrue(page.locator("[data-cabinet-single-view]").is_checked())
                     self.assertEqual(6, page.locator(".cabinet-pin").count())
                     self.assertEqual(6, page.locator("#course-case-fcc .pin-art:visible").count())
@@ -401,8 +391,16 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertEqual(1, page.locator("[data-cabinet-spin] > .badge-fastener").count())
                     self.assertEqual("WEB", page.locator("[data-cabinet-spin] .badge-back-code").inner_text())
                     self.assertIn("not an award", page.locator(".cabinet-inspector-state").inner_text())
+                    page.locator("[data-cabinet-side]").click()
+                    side = page.locator("[data-cabinet-spin]")
+                    self.assertTrue(side.evaluate("""n=>{
+                        const back=n.querySelector('.badge-back').getBoundingClientRect();
+                        const shaft=[...n.querySelectorAll('.pin-needle i')];
+                        return shaft.length>0 && shaft.every(s=>s.getBoundingClientRect().bottom<back.top);
+                    }"""))
                     self.assertEqual(raw, page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
                     page.locator("[data-cabinet-return]").click()
+                    self.assertEqual(0, page.locator(".pin-part").count())
                     page.locator("[data-cabinet-inspector]").get_by_role("link", name="Course details").click()
                     page.wait_for_url(base + "courses.html#fde-fcc-web-design")
                     self.assertTrue(fcc.is_visible())
@@ -412,13 +410,26 @@ class FdeBrowserTests(unittest.TestCase):
             page.goto(base + "courses.html")
             linked = page.locator("#fde-fcc-web-design .course-sticker")
             linked.scroll_into_view_if_needed()
-            linked.locator(".badge-fastener").wait_for(state="attached")
+            self.assertEqual(0, page.locator(".library-badge-spin").count())
             linked.hover()
-            page.wait_for_function("""el => new DOMMatrix(getComputedStyle(el).transform).m33 < -.99""",
+            linked.locator(".badge-fastener").wait_for(state="attached")
+            self.assertEqual(1, page.locator(".library-badge-spin").count())
+            self.assertEqual(0, page.locator(".pin-part").count())
+            page.wait_for_function("""el => {
+                const turn = new DOMMatrix(getComputedStyle(el).transform);
+                return turn.m11 < -.99 && turn.m33 < -.9 && turn.m23 > .25;
+            }""",
                                    arg=linked.locator(".library-badge-spin").element_handle())
             page.emulate_media(reduced_motion="reduce")
             page.wait_for_function("() => document.documentElement.classList.contains('motion-paused')")
-            self.assertEqual(linked.locator(".library-badge-spin").evaluate("n=>getComputedStyle(n).transform"), "none")
+            linked.locator(".library-badge-spin").wait_for(state="detached")
+            self.assertTrue(linked.locator(":scope > img").is_visible())
+            page.mouse.move(0, 0)
+            page.emulate_media(reduced_motion="no-preference")
+            page.wait_for_function("() => document.documentElement.classList.contains('motion-on')")
+            page.keyboard.press("Tab")
+            linked.focus()
+            linked.locator(".badge-fastener").wait_for(state="attached")
             page.locator("#fde-filters [name=q]").fill("not-a-real-name-404")
             page.wait_for_function("() => !document.querySelector('.library-badge-spin')")
             for name in sorted((directory / "assets" / "course-badges").glob("*.svg")):

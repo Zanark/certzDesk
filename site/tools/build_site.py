@@ -57,7 +57,7 @@ FROZEN_ASSETS = (
     "certz/2027/editions/2026-12-12/report.pdf",
 )
 MAINTAINED_REFERENCES = ("certz/2027/report.pdf",)
-SITE_ASSETS = ("site.css", "studio.css", "collection.css", "typography.css", "brand.svg", "badge-fastener.svg",
+SITE_ASSETS = ("site.css", "studio.css", "collection.css", "typography.css", "brand.svg",
                "site.js", "collection.js", "tour.js", "favicon.svg", "fde.css", "fde.js")
 SOURCE_FILES = ("README.md", "ROADMAP.md", "SOURCES.md")
 

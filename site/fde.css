@@ -41,9 +41,12 @@
 .course-sticker .library-badge-spin { transform: none; animation: none; }
 .course-sticker .badge-face::after { animation: none; }
 .motion-on .course-sticker .library-badge-spin { transition: transform .55s ease; }
-.motion-on .course-sticker:focus-visible .library-badge-spin { transform: rotateY(180deg); }
+.motion-on .course-sticker:focus-visible .library-badge-spin { transform: rotateX(19deg) rotateY(180deg); }
 @media (hover: hover) {
-  .motion-on .course-sticker:hover .library-badge-spin { transform: rotateY(180deg); }
+  .motion-on .course-sticker:hover .library-badge-spin { transform: rotateX(19deg) rotateY(180deg); }
+}
+@starting-style {
+  .motion-on .course-sticker:is(:hover,:focus-visible) .library-badge-spin { transform: none; }
 }
 .fde-card h3 { font-size: 1.03rem; line-height: 1.32; letter-spacing: -.02em; margin: .36rem 0; }
 .fde-card h3 a { color: var(--ink); text-decoration-color: var(--line); }

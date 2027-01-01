@@ -5,6 +5,28 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-02 - Turn the badge sideways
+
+The owner saw the new hook and still called it printed. Turning it sideways
+explained why. The whole mechanism was one drawing, slightly closer to the
+viewer than the badge. The needle could never cast a separate shadow or
+leave a gap you could see through. This time the hinge and catch stand on
+their own supports. A Side button lets someone check the gap without having
+to catch the badge halfway through a turn.
+
+It worked beautifully for one pin and badly for a shelf. The owner had
+also asked us not to slow the site down. In the first desktop trial, just
+eight visible badges created 344 hardware elements. Frame callbacks during
+a scroll fell to about 18 per second. Hiding models farther down the page
+could not fix the cost of the eight already in view.
+
+So the full mechanism now belongs to the pin in your hand. A turning
+thumbnail needs just two elements for the fitting. A course link needs
+none until someone focuses or hovers over it. The initial library also
+stopped moving every card back into the order it already had. The follow-up
+desktop and phone-width runs were back near 60 frame callbacks per second.
+That is what the local browser measured, not a promise about every phone.
+
 ## 2027-01-01 - What should a developer learn after the assistant can code?
 
 The owner wanted something beyond customer engineering and business courses.

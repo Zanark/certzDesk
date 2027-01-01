@@ -272,7 +272,8 @@ def collection_page(cases, providers, count, study=False):
     options = "".join(f'<option value="{escape(n)}">{escape(n)}</option>' for n in providers)
     title = "Course badge cases" if study else "Your badge cases"
     help_copy = ('''<p>These are study badges, not achievements. Pick a provider and select a badge to
-inspect its front and reverse. Single view fits all that provider's badges in one tray.
+inspect its front and reverse. Choose Side to see the pin stand above the metal.
+Single view fits all that provider's badges in one tray.
 Turn it off for larger, paginated badges. Course links open the catalogue and its provider evidence.</p>
 <p>Drag the case to orbit, scroll to zoom, or use Case controls. The cases below work without JavaScript.</p>'''
                  if study else '''
@@ -286,7 +287,7 @@ case orientation, position and zoom without changing your collection.
 With the view focused, arrow keys orbit, Shift-arrows roll, Alt-arrows pan,
 plus/minus zoom and Home resets. Select a badge to lift it into a slowly turning
 metal study model. Drag the badge or use Front, Back and Pause turn to inspect
-it. The reverse is an illustrative mounting, not issuer artwork.
+it. Choose Side to see the raised needle and catch. The reverse is an illustrative mounting, not issuer artwork.
 Its overview and recommended roadmap remain below the view.
 Uncheck “Recorded only” to preview the catalogue without recording achievements.
 Single view fits all badges matching that filter into one tray and is on by default for every provider.
@@ -357,7 +358,7 @@ If protection is unavailable or blocked, mutations remain disabled; valid record
 <div class="badge-lift" data-cabinet-lift><div class="badge-hover"><div class="badge-spin" data-cabinet-spin></div></div></div>
 <div class="badge-display-shadow" aria-hidden="true"></div></div>
 <div class="badge-inspection-controls">
-<div class="badge-turn-buttons"><button type="button" data-cabinet-front>Front</button><button type="button" data-cabinet-back>Back</button><button type="button" data-cabinet-auto aria-pressed="false">Pause turn</button></div>
+<div class="badge-turn-buttons"><button type="button" data-cabinet-front>Front</button><button type="button" data-cabinet-back>Back</button><button type="button" data-cabinet-side title="See the gap under the pin">Side</button><button type="button" data-cabinet-auto aria-pressed="false">Pause turn</button></div>
 <label class="badge-rotation-label"><span class="cabinet-sr">Badge rotation</span><input type="range" min="-180" max="180" value="-18" data-cabinet-rotation aria-label="Badge rotation"></label>
 <p>Metal study model · reverse is illustrative.</p></div>
 </section></div>

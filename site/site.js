@@ -277,6 +277,14 @@
   const cards = Array.from(doc.querySelectorAll("[data-card], [data-course-library-card]"));
   const originalIndex = new Map(cards.map((card, index) => [card, index]));
   const grid = cards.length ? cards[0].parentElement : doc.querySelector(".card-grid");
+  if (root.IntersectionObserver && cards.length) {
+    // Keep the glass just beyond the visible rows, not on hundreds of distant cards.
+    const glass = new root.IntersectionObserver(entries => {
+      for (const entry of entries) entry.target.classList.toggle("near-viewport", entry.isIntersecting);
+    }, {rootMargin: "800px 0px"});
+    grid.classList.add("viewport-glass");
+    cards.forEach(card => glass.observe(card));
+  }
   const status = doc.querySelector(".results");
   const empty = doc.querySelector(".empty");
   const keys = ["q", "provider", "kind", "cost", "status", "sort"];
@@ -295,11 +303,7 @@
     });
   }
   readURL();
-  function update(replaceURL = true) {
-    const filters = Object.fromEntries(new FormData(form));
-    const signature = JSON.stringify(keys.map(key => filters[key] || ""));
-    if (signature === lastFilters) return;
-    lastFilters = signature;
+  function filterCards(filters) {
     const exactCode = Boolean(normalise(filters.q)) &&
       cards.some(card => card.hasAttribute("data-card") && (card.dataset.exam || /\d/.test(card.dataset.code)) &&
         normalise(card.dataset.code) === normalise(filters.q));
@@ -316,8 +320,18 @@
       grid.appendChild(card);
       card.hidden = false;
     });
-    status.textContent = `${filtered.length} of ${cards.length} ${status.dataset.resultNoun} matched`;
-    empty.hidden = filtered.length !== 0;
+    return filtered.length;
+  }
+  function update(replaceURL = true) {
+    const filters = Object.fromEntries(new FormData(form));
+    const signature = JSON.stringify(keys.map(key => filters[key] || ""));
+    if (signature === lastFilters) return;
+    // The unfiltered HTML is already in the correct order.
+    const initial = lastFilters === null && keys.every(key => !filters[key]);
+    const count = initial ? cards.length : filterCards(filters);
+    lastFilters = signature;
+    status.textContent = `${count} of ${cards.length} ${status.dataset.resultNoun} matched`;
+    empty.hidden = count !== 0;
     doc.querySelectorAll("[data-provider-shortcut]").forEach(button => {
       button.setAttribute("aria-pressed", String(button.dataset.providerShortcut === (filters.provider || "")));
     });

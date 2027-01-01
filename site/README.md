@@ -155,23 +155,33 @@ static face lighting follows the case pins' alpha contours and remains
 available when decorative motion is paused.
 
 Cards use three side slices and two bevel shoulders; readers and enlarged
-inspection retain nine side slices and three shoulders. All reverses have
-provider-tinted satin metal, a short stamp and one local `badge-fastener.svg`
-with a hinge, needle and open catch. It sits above the back, outside the
-alpha mask so it can bridge gaps in openwork badges. The reverse mirrors
-the shape, not the stamp. The hardware is illustrative, not issuer artwork.
+inspection retain nine side slices and three shoulders. Reverses have
+provider-tinted satin metal and a short stamp. The reverse mirrors the
+shape, not the stamp. The hardware is illustrative, not issuer artwork.
 
-In Courses, hover or keyboard-focus a study badge to see its back with
-motion enabled. The link still opens its provider case. For a still view
-use the case's Front and Back controls, including with reduced motion.
+Only lifting a pin in either case builds the detailed fitting. In
+`collection.js`, `makeInspectionPin` joins a pair of supports to a rolled
+hinge, a tapered needle and an open catch. Each part has end faces and
+perpendicular walls in the rotating badge's coordinate system. The shaft
+stands 9.6% of the smaller badge dimension above the back. Only the shadow
+is clipped to the metal, so the pin can bridge gaps in openwork designs.
+**Side** shows the clearance underneath without requiring animation.
+Returning to the case detaches the geometry; the next selection reuses it.
+
+In Courses, ordinary links show the original image. Hover or keyboard focus
+creates a lightweight turning preview when motion is enabled. The link
+still opens its provider case. Front, Back and Side work with reduced motion.
 Static study trays show their faces without needing an achievement.
 
 Library relief is instantiated only while its button intersects the viewport.
 Leaving the viewport, filtering a card out or hiding the tab releases those
 planes and restores the original lazy image; returning rebuilds a normal-speed
 model. One shared observer controls this lifecycle. Browsers without that
-observer retain original images and credential links instead of constructing
-the entire catalogue. Reader and enlarged-inspection geometry stays independent.
+observer retain original images and credential links. Cards and readers
+use a raised needle and tilted catch without the inspection mesh. Separately,
+the library enables backdrop blur only within 800px of the viewport, so a
+large catalogue need not retain a compositor layer per distant glass card.
+No new rendering library, image request or per-frame script drives the pin.
 
 Library fronts display the original alpha image directly, without a second
 whole-face mask or metallic underpaint. Only their lighting is masked, with a

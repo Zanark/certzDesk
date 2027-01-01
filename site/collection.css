@@ -199,12 +199,12 @@
 .badge-inspection-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;font:600 .75rem/1.5 system-ui,sans-serif;color:#d4e4f2}
 .badge-inspection-header>span{min-width:0;max-width:65%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .badge-inspection button{font-size:.72rem!important;white-space:nowrap;box-shadow:inset 0 1px #ffffff18}
-.badge-presentation{display:grid;place-items:center;position:relative;min-height:0;perspective:1100px;touch-action:pan-y;cursor:grab}
+.badge-presentation{display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr);place-items:center;position:relative;min-height:0;perspective:1100px;touch-action:pan-y;cursor:grab}
 .badge-presentation:active{cursor:grabbing}
-.badge-lift{position:relative;width:min(64vw,300px);height:min(64vw,300px);max-width:80%;max-height:90%;transform-style:preserve-3d;animation:badge-rise .8s cubic-bezier(.16,.85,.25,1) both}
+.badge-lift{position:relative;pointer-events:none;width:min(64vw,300px);height:min(64vw,300px);max-width:80%;max-height:90%;transform-style:preserve-3d;animation:badge-rise .8s cubic-bezier(.16,.85,.25,1) both}
 .badge-hover,.badge-spin{position:relative;width:100%;height:100%;transform-style:preserve-3d}
 .badge-hover{animation:badge-hover 6s ease-in-out infinite}
-.badge-spin{transform:rotateX(-9deg) rotateY(var(--badge-y,-18deg));animation:badge-revolve 28s ease-in-out infinite}
+.badge-spin{transform:rotateX(var(--badge-x,-9deg)) rotateY(var(--badge-y,-18deg));animation:badge-revolve 28s ease-in-out infinite}
 .badge-inspection[data-paused=true] .badge-spin{animation-play-state:paused}
 .badge-inspection[data-manual=true] .badge-spin{animation:none}
 .badge-face,.badge-edge,.badge-bevel{position:absolute;inset:0;mask:var(--badge-mask,none) center/contain no-repeat;pointer-events:none}
@@ -295,24 +295,157 @@
   text-transform: uppercase;
   letter-spacing: .09em;
 }
+.badge-spin { --pin-offset: 6.5cqmin; }
+.badge-spin[data-badge-provider="Linux Foundation / CNCF"]:not([data-study-metal]) { --pin-offset: 13.5cqmin; }
+.pin-shadow {
+  position: absolute;
+  top: calc(50% - var(--pin-offset));
+  left: 50%;
+  width: 64cqmin;
+  height: 26cqmin;
+  transform: translate(-50%,-50%) scaleX(-1);
+  background:
+    radial-gradient(ellipse 7cqmin 10cqmin at 20% 56%,#122536b8 30%,transparent),
+    radial-gradient(ellipse 8cqmin 6cqmin at 79% 70%,#14242d91 30%,transparent),
+    radial-gradient(ellipse 10cqmin 9cqmin at 83% 58%,#1a243964,transparent);
+}
+.pin-shadow::after {
+  content: "";
+  position: absolute;
+  left: 20%;
+  top: 60%;
+  width: 63%;
+  height: 2.2cqmin;
+  background: #13223170;
+  filter: blur(1cqmin);
+}
 .badge-fastener {
   position: absolute;
   inset: 0;
+  container-type: size;
   pointer-events: none;
-  backface-visibility: hidden;
-  background: url("badge-fastener.svg") center/contain no-repeat;
-  transform: rotateY(180deg) translateZ(calc(var(--badge-back-depth,5px) + var(--pin-rise,2.5px)));
+  transform-style: preserve-3d;
+  transform: rotateY(180deg) translateZ(calc(var(--badge-back-depth,5px) + .15px));
 }
-.badge-spin[data-badge-provider="Linux Foundation / CNCF"]:not([data-study-metal]) .badge-fastener { translate: 0 -7%; }
+.badge-fastener::before,.badge-fastener::after {
+  content: "";
+  position: absolute;
+  transform: translate(-50%,-50%) translateZ(.55cqmin);
+  border-radius: 1.7cqmin;
+  background: linear-gradient(155deg,#f7f8f0,#8796a0 25%,#4a5864 55%,#c3d1d5 87%,#536673);
+  box-shadow: inset 0 .45cqmin .3cqmin #ffffffaa,0 .55cqmin .35cqmin #192634a8;
+}
+.badge-fastener::before {
+  left: calc(50% - 20cqmin);
+  top: calc(50% - var(--pin-offset));
+  width: 9cqmin;
+  height: 14cqmin;
+}
+.badge-fastener::after {
+  left: calc(50% + 17.5cqmin);
+  top: calc(50% - var(--pin-offset) + 4.25cqmin);
+  width: 10cqmin;
+  height: 6cqmin;
+}
+.pin-preview::before,.pin-preview::after {
+  width: 5.5cqmin;
+  height: 10cqmin;
+  transform: translate(-50%,-50%) translateZ(4.8cqmin) rotateX(-75deg);
+  border-radius: .7cqmin;
+}
+.pin-preview::after {
+  height: 7cqmin;
+  transform: translate(-50%,-50%) translateZ(3.4cqmin) rotateX(-75deg);
+}
+.pin-preview .pin-needle {
+  position: absolute;
+  left: calc(50% - 20cqmin);
+  top: calc(50% - var(--pin-offset) - 1.2cqmin);
+  width: 43cqmin;
+  height: 2.4cqmin;
+  transform: translateZ(9.6cqmin);
+  transform-style: preserve-3d;
+  background: linear-gradient(#30434f,#fffff2 36%,#96aab3 63%,#1c313d);
+  box-shadow: 0 4cqmin 1.8cqmin #10243560;
+}
+.pin-preview .pin-needle::before,.pin-preview .pin-needle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%,-50%);
+}
+.pin-preview .pin-needle::before {
+  left: 0;
+  width: 7cqmin;
+  height: 12cqmin;
+  border-radius: 1.3cqmin;
+  background: linear-gradient(transparent 30%,#1f3346 32% 36%,transparent 38% 62%,#1f3346 64% 68%,transparent 70%),
+              linear-gradient(90deg,#2b404a,#f4f5ed 36%,#7e8f9b 64%,#334855);
+}
+.pin-preview .pin-needle::after {
+  left: 90%;
+  width: 14cqmin;
+  height: 14cqmin;
+  mask: radial-gradient(circle closest-side,transparent 44%,#000 54%);
+  clip-path: polygon(0 0,100% 0,100% 100%,33% 100%,50% 50%,0 13%);
+  border-radius: 50%;
+  transform: translate(-50%,-50%) rotateX(-34deg);
+}
+.pin-part,.pin-part i {
+  position: absolute;
+  left: 50%;
+  top: calc(50% - var(--pin-offset));
+  transform-style: preserve-3d;
+}
+.pin-part { aspect-ratio: 1; }
+.pin-part::before,.pin-part::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: var(--outline);
+  background: linear-gradient(135deg,#eef1eb,#5c707b 42%,#afbec5);
+  transform: translateZ(var(--half-length));
+}
+.pin-part::after { transform: translateZ(calc(-1 * var(--half-length))); }
+.pin-part i {
+  top: 50%;
+  height: calc(2 * var(--half-length));
+  background-image: linear-gradient(#0a172650,transparent 25% 78%,#fff7);
+}
+.pin-barrel i {
+  background-image: linear-gradient(#fff9,transparent 6% 28%,#132332db 30% 33%,#fff9 35%,
+    transparent 38% 62%,#132332db 64% 67%,#fff9 69%,transparent 73% 94%,#1e3245a1);
+}
+.pin-barrel::before,.pin-barrel::after {
+  background: radial-gradient(circle closest-side,#38434c 25%,#e9edea 34%,#768996 61%,#f1f3e9 78%,#374351);
+}
+.pin-needle i {
+  background-image: linear-gradient(#1a3249bb 4%,transparent 22%,#fff3 60%,transparent 82%,#24364533);
+}
+.pin-needle i::after {
+  content: "";
+  position: absolute;
+  inset: 99.8% 0 auto;
+  height: 5.7cqmin;
+  transform-origin: top;
+  transform: rotateX(-12deg);
+  clip-path: polygon(0 0,100% 0,50% 100%);
+  background-color: inherit;
+}
+.pin-catch::before,.pin-catch::after,.pin-preview .pin-needle::after {
+  background:
+    radial-gradient(circle closest-side,transparent 48%,#293744ad 52%,#fff7 61%,transparent 74%,#ffffff90 88%,#2638428a),
+    conic-gradient(from -40deg,#657480,#f8f9ef 16%,#758d9d 30%,#354958 40%,#dce5e6 50%,#6b7b86 62%,#f2eee6 80%,#657480);
+}
 .badge-display-shadow{position:absolute;bottom:2%;left:28%;width:44%;height:8%;border-radius:50%;background:#0009;filter:blur(13px);pointer-events:none}
 .badge-inspection-controls{display:flex;flex-direction:column;align-items:center;gap:.45rem}
-.badge-turn-buttons{display:flex;justify-content:center;gap:.5rem}
+.badge-turn-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem}
 .badge-rotation-label{display:flex;justify-content:center;width:min(260px,85%)}
 .badge-rotation-label input{width:100%;min-height:32px;accent-color:#c1d9e8}
 .badge-inspection-controls p{margin:0;color:#aabed0;font-size:.61rem;text-align:center}
 @keyframes badge-rise{from{transform:translate3d(var(--badge-from-x,0px),var(--badge-from-y,100px),-100px) scale(var(--badge-from-scale,.2))}to{transform:translate3d(0,0,0) scale(1)}}
 @keyframes badge-hover{0%,100%{transform:translateY(-5px)}50%{transform:translateY(4px)}}
-@keyframes badge-revolve{0%,10%,100%{transform:rotateX(-9deg) rotateY(-18deg)}44%,60%{transform:rotateX(-9deg) rotateY(198deg)}}
+@keyframes badge-revolve{0%,10%,100%{transform:rotateX(-9deg) rotateY(-18deg)}44%,60%{transform:rotateX(23deg) rotateY(198deg)}}
 @keyframes badge-shimmer{0%,65%{background-position:100% 0;opacity:0}70%{opacity:.42}90%,100%{background-position:0 0;opacity:0}}
 @media(max-width:600px){.cabinet-badge-surface{width:90%;max-height:66%}}
 @media(prefers-reduced-motion:reduce){.cabinet-badge-surface::after,.badge-face::after{animation:none!important;opacity:0}}

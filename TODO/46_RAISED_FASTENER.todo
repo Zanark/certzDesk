@@ -1,0 +1,46 @@
+certzDesk raised pin hardware
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/45
+Milestone: A pin with actual depth and a visible gap behind the needle
+Dependencies: Alpha-contour badge renderer, viewport mounting, case inspection and workstream 44
+Purpose: Replace the printed appearance of the reverse illustration with parts that stand away from the back when a badge turns.
+
+Tasks:
+- Model the pivot, mounts, steel shaft and open catch in the same 3D space as the badge, not on a single image.
+- Show their depth in a still rear view and in a side profile. Preserve the face art and metal colors.
+- Keep the cost of compact models bounded by viewport visibility and preserve reduced motion.
+- Compare cold loading, scrolling and rotation against the same catalogue with the previous flat fitting.
+
+Acceptance criteria:
+- A profile view shows clear air between the needle and badge and real supports at the ends. The hook stays open.
+- Geometry moves with manual and automatic turns and is visible on credential and course models.
+- No external rendering library, extra animation loop, change to earned records or need for motion to inspect depth.
+- No detailed solids on initial load, in scrolling cards or in the reader. Only a selected case pin needs the full geometry.
+- Review actual front, oblique, back and profile views at phone and desktop sizes.
+
+Completion evidence:
+- Reviewed 20 front, rear, oblique and side views across Azure, freeCodeCamp,
+  Linux Foundation / CNCF and LangChain Academy, plus the compact variants.
+  Actual side projection clears the metal at 320, 390 and 1280 pixels. Tests
+  check both mounting assemblies, barrel alignment and the tilted open catch.
+- 18 course and UI scenarios pass on the 1,066-file candidate. Mobile hit
+  testing exposed a model overlapping the turn controls. A bounded grid
+  track and drag surface fixed it without forcing clicks.
+- A 54-visit comparison covered Home, Courses and the credential case. A
+  further 18 cold Home visits tested the final glass and startup changes.
+  No detailed mesh was created at load. The final desktop Home sample had
+  257 compositor layers versus 449 on the same 333-card flat-pin baseline.
+  The 390px sample fell from 382 to 254. Median scroll cadence was 59.9
+  callbacks/s at each width for both versions.
+- Median Home load against the previous public source was 1,647 vs 1,686 ms
+  desktop and 719 vs 719 ms at phone width. Against the same-catalogue
+  flat version, phone load was 37 ms higher. These are local browser runs,
+  not an all-device guarantee or visual acceptance. See site/docs/REVIEW.md.
+
+Completion log:
+- 2027-01-01: The owner reports that the raised SVG still looks printed and requests actual three-dimensional hardware.
+- 2027-01-02: The owner requires that the correction not slow browsing or page loads.
+- 2027-01-02: Rejected the all-mesh prototype. Reuse a single assembly in
+  inspection; make the smaller fitting from two elements. Defer course
+  previews until interaction and avoid distant blur and initial reordering.

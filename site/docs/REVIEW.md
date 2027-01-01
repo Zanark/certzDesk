@@ -1,5 +1,52 @@
 # Roadmap review record
 
+## January 2, 2027 - A raised pin without a shelf full of meshes
+
+The earlier reverse at `4511f8e` used one illustrated plane. The owner
+reported it still looked printed. The new inspection uses an extruded open
+catch, barrel, needle and two mounts. Front, Back, oblique and Side views
+were inspected for solid, asymmetrical and openwork shapes. A phone check
+caught the rotating badge taking clicks meant for the turn controls. Its
+grid cell now respects the room left by the controls, and the surrounding
+presentation surface owns the drag gesture. The profile check measures
+the visible gap and the two complete support assemblies, not just a Z value.
+
+The first full-geometry prototype was not shipped. Eight visible Home cards
+had 344 fitting elements and 1,017 compositor layers for the page in one
+desktop trial. Even with viewport mounting, frame callbacks while scrolling
+fell to about 18 per second. The replacement uses 16 fitting elements for
+those eight cards. It constructs the detailed solid only on inspection.
+The browser checks also cover dropping it on return, still course links,
+keyboard focus, reduced motion, filtering, historical URLs and saved data.
+
+### Reproducing the load comparison
+
+Use the same browser and source snapshot builder, isolated loopback sites,
+gzip and fresh cache-disabled browser contexts. The recorded local comparison
+used headless Edge, 900px height, device scale 2, 35ms simulated latency and
+1,500,000 bytes/s download. Each cell below is a median of three visits.
+First paint means first contentful paint; load is navigation `loadEventEnd`.
+After bringing the grid into view, sample the layer tree and scroll at
+2.4 CSS pixels/ms for 1.35 seconds using animation frame callbacks.
+
+| Home version | Width | First paint | Load | Requests | Layers | Scroll callbacks/s |
+|---|---:|---:|---:|---:|---:|---:|
+| Prior public source `4511f8e`, 302 cards | 1280 | 448 ms | 1686 ms | 30 | 418 | 59.9 |
+| Flat pin `b4fe2f4`, 333 cards | 1280 | 432 ms | 1656 ms | 30 | 449 | 59.9 |
+| New fitting and bounded glass, 333 cards | 1280 | 424 ms | 1647 ms | 29 | 257 | 59.9 |
+| Prior public source `4511f8e`, 302 cards | 390 | 436 ms | 719 ms | 17 | 351 | 59.9 |
+| Flat pin `b4fe2f4`, 333 cards | 390 | 412 ms | 682 ms | 17 | 382 | 59.9 |
+| New fitting and bounded glass, 333 cards | 390 | 420 ms | 719 ms | 17 | 254 | 59.9 |
+
+The narrower layout was 37 ms slower to load than the same-size flat
+catalogue and essentially level with the earlier public version. The
+larger catalogue and new styling add about 8-9 KB of compressed Home
+responses versus the earlier public version. No initial visit constructed
+the detailed mesh. The selected model costs more to draw than a flat image;
+the separate case comparison measured about 60 callbacks/s while turning
+one pin at both widths. These are local samples, not measurements of
+physical phone GPUs, public network latency or frames actually displayed.
+
 ## December 17 consolidated library information
 
 The owner explicitly supersedes the earlier FREE-strip placement: remove

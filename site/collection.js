@@ -385,6 +385,7 @@
     }
     function stopInspection(restoreFocus = false) {
       inspection.hidden = true;
+      spin.replaceChildren();
       showroom.classList.remove("cabinet-inspecting");
       badgeDragging = null;
       if (restoreFocus) {
@@ -392,10 +393,11 @@
         if (button) button.focus({preventScroll: true});
       }
     }
-    function manualRotation(value) {
+    function manualRotation(value, pitch) {
       inspection.dataset.manual = "true";
       rotation.value = String(Math.max(-180, Math.min(180, value)));
       spin.style.setProperty("--badge-y", rotation.value + "deg");
+      if (pitch !== undefined) spin.style.setProperty("--badge-x", pitch + "deg");
       find("auto").textContent = "Auto turn";
       find("auto").setAttribute("aria-pressed", "true");
     }
@@ -409,6 +411,7 @@
       find("auto").textContent = motion.matches ? "Start turn" : "Pause turn";
       find("auto").setAttribute("aria-pressed", String(motion.matches));
       rotation.value = "-18";
+      spin.style.removeProperty("--badge-x");
       spin.style.setProperty("--badge-y", "-18deg");
       inspection.hidden = false;
       showroom.classList.add("cabinet-inspecting");
@@ -421,12 +424,14 @@
       find("return").focus({preventScroll: true});
     }
     find("return").addEventListener("click", () => stopInspection(true));
-    find("front").addEventListener("click", () => manualRotation(0));
-    find("back").addEventListener("click", () => manualRotation(180));
+    find("front").addEventListener("click", () => manualRotation(0, -9));
+    find("back").addEventListener("click", () => manualRotation(180, 23));
+    find("side").addEventListener("click", () => manualRotation(180, 83));
     rotation.addEventListener("input", () => manualRotation(Number(rotation.value)));
     find("auto").addEventListener("click", () => {
       const paused = inspection.dataset.manual !== "true" && inspection.dataset.paused !== "true";
       delete inspection.dataset.manual;
+      spin.style.removeProperty("--badge-x");
       inspection.dataset.paused = String(paused);
       find("auto").textContent = paused ? "Resume turn" : "Pause turn";
       find("auto").setAttribute("aria-pressed", String(paused));
@@ -447,7 +452,7 @@
       const matrix = new root.DOMMatrixReadOnly(getComputedStyle(spin).transform);
       const angle = Math.atan2(matrix.m31, matrix.m11) * 180 / Math.PI;
       badgeDragging = {id: event.pointerId, x: event.clientX, angle};
-      manualRotation(angle);
+      manualRotation(angle, Math.atan2(matrix.m23, matrix.m22) * 180 / Math.PI);
       presentation.setPointerCapture(event.pointerId);
     });
     presentation.addEventListener("pointermove", event => {
@@ -778,6 +783,64 @@
     draw();
     paintCamera();
   }
+  // Only the selected pin needs closed solids. Reuse it between inspections.
+  let inspectionPin;
+  function makeInspectionPin() {
+    const assembly = doc.createElement("span");
+    assembly.className = "badge-fastener";
+    assembly.setAttribute("aria-hidden", "true");
+    const unit = value => value.toFixed(3) + "cqmin";
+    const steel = ["#b7c9d0", "#fffef3", "#9eb0b8", "#384954", "#7b8c95", "#d3dfe2",
+      "#899ca8", "#415361", "#85949a", "#bac9cd", "#364653", "#617885"];
+
+    // Extrude a clockwise outline along local Z. Each edge gets a perpendicular
+    // wall, so a turn exposes solid sides rather than stacked copies of a face.
+    function solid(name, outline, length, x, y, z, rotation = "") {
+      const part = doc.createElement("span");
+      part.className = "pin-part pin-" + name;
+      const radius = Math.max(...outline.flat().map(Math.abs));
+      const percent = value => (50 + 50 * value / radius).toFixed(2) + "%";
+      part.style.width = unit(2 * radius);
+      part.style.transform = `translate(-50%,-50%) translate3d(${unit(x)},${unit(y)},${unit(z)}) ${rotation}`;
+      part.style.setProperty("--half-length", unit(length / 2));
+      part.style.setProperty("--outline", "polygon(" + outline.map(
+        ([a, b]) => `${percent(a)} ${percent(b)}`).join(",") + ")");
+      outline.forEach(([a, b], index) => {
+        const [c, d] = outline[(index + 1) % outline.length];
+        const dx = c - a, dy = d - b, width = Math.hypot(dx, dy);
+        const wall = doc.createElement("i");
+        wall.style.width = unit(width + .12);
+        wall.style.transform = `translate(-50%,-50%) translate(${unit((a + c) / 2)},${unit((b + d) / 2)}) ` +
+          `rotateZ(${Math.atan2(dy, dx)}rad) rotateX(90deg)`;
+        const light = (.8 * dx - .5 * dy) / width;
+        wall.style.backgroundColor = name === "needle" ? steel[index] :
+          name === "barrel" ? steel[(steel.length - index) % steel.length] :
+          `hsl(202 13% ${Math.round(47 + 27 * light)}%)`;
+        part.append(wall);
+      });
+      assembly.append(part);
+    }
+    function circle(radius, start) {
+      return steel.map((_, i) => {
+        const angle = start + (i - .5) * 2 * Math.PI / steel.length;
+        return [radius * Math.cos(angle), radius * Math.sin(angle)];
+      });
+    }
+    const height = 9.6;
+    solid("hinge", [[-2.5,-4.8],[2.5,-4.8],[2.5,4.8],[-2.5,4.8]], height, -20, 0, height / 2);
+    solid("barrel", circle(3.3, -Math.PI / 2), 12, -20, 0, height, "rotateX(-90deg)");
+    solid("needle", circle(1.2, Math.PI), 37, -1.5, 0, height, "rotateY(90deg)");
+    solid("socket", [[-2,-1.8],[2,-1.8],[2,1.8],[-2,1.8]], 6.4, 17.5, 4.25, 3.2);
+
+    // The low end meets the socket; the other end curls up over the tapered tip.
+    const steps = 15;
+    const arc = radius => Array.from({length: steps + 1}, (_, i) => {
+      const angle = (-143 + 249 * i / steps) * Math.PI / 180;
+      return [radius * Math.cos(angle), radius * Math.sin(angle)];
+    });
+    solid("catch", [...arc(7), ...arc(3.7).reverse()], 3.1, 18.7, 0, 9.1, "rotateX(-34deg)");
+    return assembly;
+  }
   function renderMetalBadge(spin, art, identifier, provider, studyMetal) {
     spin.replaceChildren();
     spin.dataset.badgeProvider = provider;
@@ -804,7 +867,7 @@
     front.className = "badge-face badge-front";
     back.className = "badge-face badge-back";
     back.setAttribute("role", "img");
-    back.setAttribute("aria-label", "Illustrative " + provider + "-tinted brushed-metal reverse with a hinged pin and open hook, not issuer artwork");
+    back.setAttribute("aria-label", "Illustrative " + provider + "-tinted brushed-metal reverse with a raised hinged pin and open hook, not issuer artwork");
     if (art) {
       const image = art.cloneNode();
       image.className = "badge-face-art";
@@ -813,22 +876,34 @@
     } else front.textContent = "Artwork unavailable";
     const stamp = doc.createElement("span");
     stamp.className = "badge-back-code";
-    const maxLetters = compact ? 9 : 15;
+    const maxLetters = compact ? 12 : 15;
     const mark = [identifier, provider, "certzDesk"].find(text => text && text.length <= maxLetters);
     stamp.textContent = mark;
     stamp.style.setProperty("--letters", mark.length);
     back.append(stamp);
-
-    // The pin spans openwork (e.g. a wheel's spokes), not just painted pixels.
-    const fastener = doc.createElement("span");
-    fastener.className = "badge-fastener";
-    fastener.setAttribute("aria-hidden", "true");
-    spin.append(front, back, fastener);
+    spin.append(front, back);
+    if (spin.hasAttribute("data-cabinet-spin")) {
+      // Only the cast shadow is clipped by the die. The hardware must bridge cut-outs.
+      const shadow = doc.createElement("span");
+      shadow.className = "pin-shadow";
+      back.append(shadow);
+      inspectionPin ??= makeInspectionPin();
+      spin.append(inspectionPin);
+    } else {
+      const fitting = doc.createElement("span");
+      fitting.className = "badge-fastener pin-preview";
+      fitting.setAttribute("aria-hidden", "true");
+      const needle = doc.createElement("span");
+      needle.className = "pin-needle";
+      fitting.append(needle);
+      spin.append(fitting);
+    }
   }
   const spinControls = new Map();
   const spinVisibility = root.IntersectionObserver ? new root.IntersectionObserver(entries => {
     entries.forEach(entry => {
       const control = spinControls.get(entry.target);
+      if (!control || control.visible === entry.isIntersecting) return;
       control.visible = entry.isIntersecting;
       control.sync();
     });
@@ -847,10 +922,13 @@
     }
     function sync() {
       if (showModel) showModel(control.visible && !doc.hidden);
-      button.disabled = !enabled();
-      spin.style.animationPlayState = enabled() ? "" : "paused";
-      spin.style.setProperty("--badge-play-state", enabled() ? "running" : "paused");
-      if (!enabled()) reset();
+      const active = enabled();
+      button.disabled = !active;
+      if (spin.isConnected) {
+        spin.style.animationPlayState = active ? "" : "paused";
+        spin.style.setProperty("--badge-play-state", active ? "running" : "paused");
+      }
+      if (!active && frame) reset();
     }
     function advance(now) {
       if (!enabled() || !spin.isConnected) { reset(); return; }
@@ -877,10 +955,10 @@
   }
   function initLibraryBadges() {
     if (!spinVisibility) return;
-    all(".credential-card .sticker-stage, .course-sticker").forEach(stage => {
+    all(".credential-card .sticker-stage").forEach(stage => {
       const art = stage.querySelector("img");
       if (!art || stage.tagName !== "A") return;
-      const card = stage.closest(".credential-card, .fde-card");
+      const card = stage.closest(".credential-card");
       const spin = doc.createElement("span");
       spin.className = "badge-spin library-badge-spin";
       function showModel(visible) {
@@ -894,12 +972,6 @@
           spin.replaceChildren();
         }
       }
-      if (stage.classList.contains("course-sticker")) {
-        // A course badge remains a direct link to its case, even with motion off.
-        spinControls.set(stage, {visible: false, sync() { showModel(this.visible && !doc.hidden); }});
-        spinVisibility.observe(stage);
-        return;
-      }
       const button = doc.createElement("button");
       button.type = "button";
       button.className = stage.className;
@@ -908,6 +980,35 @@
       stage.replaceWith(button);
       attachSpinMomentum(button, spin, showModel);
     });
+  }
+  function initCourseBadges() {
+    const grid = doc.querySelector(".fde-grid");
+    if (!grid || !spinVisibility) return;
+    // A stationary course link needs only its original image until a flip is requested.
+    function flip(event) {
+      const stage = event.target.closest(".course-sticker");
+      if (!stage || spinControls.has(stage) || !stage.matches(":hover,:focus-visible") ||
+          !doc.documentElement.classList.contains("motion-on")) return;
+      const card = stage.closest(".fde-card"), art = stage.querySelector("img");
+      const spin = doc.createElement("span");
+      spin.className = "badge-spin library-badge-spin";
+      renderMetalBadge(spin, art, card.dataset.code, card.dataset.provider, card.dataset.studyMetal);
+      art.replaceWith(spin);
+      function release() {
+        spinVisibility.unobserve(stage);
+        spinControls.delete(stage);
+        spin.replaceWith(art);
+      }
+      spinControls.set(stage, {visible: true, sync() {
+        if (!this.visible || doc.hidden || !doc.documentElement.classList.contains("motion-on")) release();
+      }});
+      spinVisibility.observe(stage);
+      spin.addEventListener("transitionend", e => {
+        if (e.target === spin && !stage.matches(":hover,:focus-visible")) release();
+      });
+    }
+    grid.addEventListener("pointerover", flip);
+    grid.addEventListener("focusin", flip);
   }
   function initReaderBadges() {
     all("[data-reader-badge]").forEach(figure => {
@@ -937,8 +1038,9 @@
     }
     initCabinet();
     initLibraryBadges();
+    initCourseBadges();
     initReaderBadges();
-    if (spinControls.size) {
+    if (spinControls.size || doc.querySelector(".fde-grid")) {
       const syncSpins = () => spinControls.forEach(control => control.sync());
       new root.MutationObserver(syncSpins).observe(doc.documentElement, {attributes: true, attributeFilter: ["class"]});
       doc.addEventListener("visibilitychange", syncSpins);

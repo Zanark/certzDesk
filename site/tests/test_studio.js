@@ -60,6 +60,7 @@ vm.runInNewContext(fs.readFileSync(require.resolve("../site.js"), "utf8"), {
   FormData: function () { return Object.entries(controls).map(([key, control]) => [key, control.value]); }
 });
 assert.equal(cards.filter(item => !item.hidden).length, 155, "Credentials and courses both start visible");
+assert.equal(appendCount, 0, "The initial free-first library must not move every card");
 controls.provider.value = "Azure";
 formEvents.get("input")();
 assert.equal(cards.filter(item => !item.hidden).length, 77, "Every matching provider credential stays visible");

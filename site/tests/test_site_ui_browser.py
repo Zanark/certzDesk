@@ -197,6 +197,7 @@ def check_raised_badge(testcase, spin, compact=False):
     model = spin.evaluate("""n=>{
       const front=n.querySelector('.badge-front'), art=front.querySelector('img');
       const matrix=e=>{const m=new DOMMatrix(getComputedStyle(e).transform);return {z:m.m43,scale:m.m11}};
+      const depth=selector=>new DOMMatrix(getComputedStyle(n.querySelector(selector)).transform).m43;
       return {
         front:matrix(front),
         edges:[...n.querySelectorAll('.badge-edge')].map(matrix),
@@ -205,7 +206,10 @@ def check_raised_badge(testcase, spin, compact=False):
         lightingMask:getComputedStyle(front,'::before').maskImage,
         lighting:getComputedStyle(front,'::before').backgroundImage,
         lightingZ:getComputedStyle(front,'::before').zIndex,
-        fastener:getComputedStyle(n.querySelector('.badge-fastener')).backgroundImage,
+        needle:depth('.pin-needle'),
+        facets:n.querySelectorAll('.pin-part i').length,
+        inspection:n.hasAttribute('data-cabinet-spin'),
+        width:Math.min(n.offsetWidth,n.offsetHeight),
         stamp:n.querySelector('.badge-back-code').textContent
       };
     }""")
@@ -223,7 +227,8 @@ def check_raised_badge(testcase, spin, compact=False):
         testcase.assertGreater(surface["z"], previous["z"])
         testcase.assertLess(surface["scale"], previous["scale"])
         previous = surface
-    testcase.assertIn("badge-fastener.svg", model["fastener"])
+    testcase.assertGreater(model["needle"], model["width"] * .06)
+    testcase.assertEqual(model["facets"] > 0, model["inspection"])
     testcase.assertTrue(model["stamp"])
     return model
 
@@ -243,7 +248,9 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         page.wait_for_function("()=>Boolean(window.CertzCollection)")
         page.wait_for_function("()=>document.querySelectorAll('.library-badge-spin').length<=16")
         evidence["initial_models"] = page.locator(".library-badge-spin").count()
+        testcase.assertEqual(page.locator(".pin-part").count(), 0)
         testcase.assertGreater(page.locator("[data-card]").count(), 100)
+        testcase.assertEqual(page.locator("[data-card]").last.evaluate("n=>getComputedStyle(n).backdropFilter"), "none")
         testcase.assertLessEqual(evidence["initial_models"], 16)
         testcase.assertEqual(set(page.locator("[data-award-toggle]:checked").evaluate_all(
             "ns=>ns.map(n=>n.dataset.awardToggle)")), expected)
@@ -340,6 +347,8 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         first_spin = first_button.locator(".library-badge-spin")
         first_button.scroll_into_view_if_needed()
         page.wait_for_function("n=>!n.disabled", arg=first_button.element_handle())
+        testcase.assertNotEqual(page.locator("[data-card]").first.evaluate(
+            "n=>getComputedStyle(n).backdropFilter"), "none")
         first_button.click()
         previous_model = first_spin.element_handle()
         page.locator("footer").scroll_into_view_if_needed()
@@ -381,6 +390,7 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         inspected.wait_for(state="visible")
         evidence["inspection_geometry"] = check_raised_badge(testcase, inspected)
         page.locator("[data-cabinet-return]").click()
+        testcase.assertEqual(page.locator(".pin-part").count(), 0)
         page.locator("[data-collection-backup]>summary").click()
         page.once("dialog", lambda dialog: dialog.accept())
         page.locator('[data-collection-action="clear"]').click()
@@ -591,10 +601,9 @@ def check_provider_metal_backs(testcase, browser, base, width, theme, output=Non
         edgeCount:n.querySelectorAll('.badge-edge').length,
         bevelCount:n.querySelectorAll('.badge-bevel').length,
         fasteners:n.querySelectorAll(':scope > .badge-fastener').length,
-        pin:getComputedStyle(n.querySelector('.badge-fastener')).backgroundImage,
-        hiddenFront:getComputedStyle(n.querySelector('.badge-fastener')).backfaceVisibility,
-        raised:(new DOMMatrix(getComputedStyle(n.querySelector('.badge-fastener')).transform)).m43 <
-               (new DOMMatrix(getComputedStyle(n.querySelector('.badge-back')).transform)).m43,
+        pin:getComputedStyle(n.querySelector('.badge-fastener')).transformStyle,
+        raised:(new DOMMatrix(getComputedStyle(n.querySelector('.pin-needle')).transform)).m43 >
+               .06*Math.min(n.offsetWidth,n.offsetHeight),
         masked:getComputedStyle(n.querySelector('.badge-back')).maskImage!=='none',
         motion:getComputedStyle(n).animationPlayState,
         shimmer:getComputedStyle(n.querySelector('.badge-back'),'::after').animationName})"""
@@ -628,8 +637,7 @@ def check_provider_metal_backs(testcase, browser, base, width, theme, output=Non
             testcase.assertIn(name, finish["label"])
             testcase.assertIn("not issuer artwork", finish["label"])
             testcase.assertEqual((finish["edgeCount"], finish["bevelCount"], finish["fasteners"]), (9, 3, 1))
-            testcase.assertIn("badge-fastener.svg", finish["pin"])
-            testcase.assertEqual(finish["hiddenFront"], "hidden")
+            testcase.assertEqual(finish["pin"], "preserve-3d")
             testcase.assertTrue(finish["raised"])
             testcase.assertTrue(finish["masked"])
             testcase.assertEqual((finish["motion"], finish["shimmer"]), ("paused", "none"))
@@ -2106,6 +2114,28 @@ class PhysicalCabinetBrowserTests(unittest.TestCase):
                 self.assertLess(spin.evaluate("n=>new DOMMatrixReadOnly(getComputedStyle(n).transform).m33"), 0)
                 if output:
                     viewer.screenshot(path=str(output / f"badge-{width}-back.png"))
+                page.locator("[data-cabinet-side]").click()
+                profile = spin.evaluate("""n=>{
+                    const extent=part=>{
+                        const walls=[...n.querySelectorAll(part+' i')].map(e=>e.getBoundingClientRect());
+                        return {top:Math.min(...walls.map(r=>r.top)), bottom:Math.max(...walls.map(r=>r.bottom))};
+                    };
+                    const matrix=part=>new DOMMatrix(getComputedStyle(n.querySelector(part)).transform);
+                    const back=n.querySelector('.badge-back').getBoundingClientRect().top;
+                    const rod=extent('.pin-needle').bottom;
+                    const support=(post,head)=>post.bottom>=back && post.top<=head.bottom && head.top<=rod;
+                    return {gap:back-rod, size:Math.min(n.offsetWidth,n.offsetHeight),
+                        jointOffset:matrix('.pin-needle').m43-matrix('.pin-barrel').m43,
+                        hookPitch:matrix('.pin-catch').m23,
+                        left:support(extent('.pin-hinge'),extent('.pin-barrel')),
+                        right:support(extent('.pin-socket'),extent('.pin-catch'))};
+                }""")
+                self.assertGreater(profile["gap"], profile["size"] * .025)
+                self.assertTrue(profile["left"] and profile["right"], profile)
+                self.assertAlmostEqual(profile["jointOffset"], 0, delta=.1)
+                self.assertLess(profile["hookPitch"], -.3)
+                if output:
+                    viewer.screenshot(path=str(output / f"badge-{width}-side.png"))
                 page.locator("[data-cabinet-front]").click()
                 self.assertGreater(spin.evaluate("n=>new DOMMatrixReadOnly(getComputedStyle(n).transform).m33"), 0)
                 if output:

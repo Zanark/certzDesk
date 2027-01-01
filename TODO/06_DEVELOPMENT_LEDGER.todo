@@ -17,6 +17,10 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2027-01-02: The owner's depth and performance correction follows the new
+  study track at b4fe2f4. Workstream 46 replaces the SVG with solid inspection
+  parts, lightweight previews and an explicit Side view. The first all-mesh
+  prototype was rejected on measured scrolling cost. See site/docs/REVIEW.md.
 - 2027-01-01: Workstream 45 adds 31 AI development entries. The reviewed
   snapshot has 333 Home cards and 51 study cases. A course record still
   cannot appear in the achievement registry. The AI route revisits one
