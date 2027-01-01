@@ -2,6 +2,7 @@
 
 import importlib.util
 from html.parser import HTMLParser
+from io import BytesIO
 import json
 from pathlib import Path, PurePosixPath
 import subprocess
@@ -9,6 +10,7 @@ import unittest
 from urllib.parse import unquote, urlsplit
 
 import markdown
+from PIL import Image, ImageChops, ImageOps
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -23,6 +25,77 @@ def original(path):
 
 
 class RepositoryLayoutTests(unittest.TestCase):
+    def test_provider_edits_preserve_originals_and_limit_insets_to_existing_prints(self):
+        original = site.Snapshot(ROOT, "2c88fc570d73a28111ebaf7a3fa606f44e0055cf")
+        records = original.json("site/data/badge-artwork.json")["badges"]
+        source = original.json("site/badges/provenance.json")["assets"]
+        current = json.loads(site.artwork.PROVENANCE.read_text("utf-8"))["assets"]
+        protected = {"HashiCorp", "The Open Group", "ISC2", "NVIDIA", "Red Hat"}
+        edits = {path: entry for path, entry in current.items()
+                 if entry.get("original_design", {}).get("revision") == "provider-study-png-v2"}
+        original.preload(edits)
+        marks = {}
+        for provider, (path, digest) in site.artwork.STUDY_MARKS.items():
+            data = (ROOT / path).read_bytes()
+            self.assertEqual(site.artwork.sha256(data), digest)
+            image = Image.open(BytesIO(data)).convert("RGBA")
+            marks[provider] = image.crop(image.getbbox())
+        for path, entry in source.items():
+            profile = entry.get("original_design", {}).get("provider_profile")
+            if profile in protected or entry["kind"] in {"issuer-art", "user-supplied", "provider-identity"}:
+                self.assertEqual(current[path], entry, path)
+        for path, entry in edits.items():
+            with self.subTest(asset=path):
+                prior, receipt = source[path], entry["previous_raster"]
+                self.assertEqual(receipt["source_commit"], original.commit)
+                self.assertEqual(prior["kind"], "study-fallback")
+                self.assertEqual(prior["credential_ids"], entry["credential_ids"])
+                self.assertEqual(records[entry["credential_ids"][0]]["asset"], path)
+                for key in ("generation", "dimensions", "sha256", "source_sha256", "visual_review"):
+                    self.assertEqual(receipt[key], prior[key])
+                for key in ("admission", "supersedes", "replaces"):
+                    self.assertEqual(entry[key], prior[key])
+                self.assertEqual(entry["style_review"]["reference_basis"], prior["style_review"]["reference_basis"])
+                self.assertEqual(site.artwork.sha256(original.read(path)), prior["sha256"])
+                tool = ROOT / entry["generation"]["tool"]
+                self.assertEqual(site.artwork.sha256(tool.read_text("utf-8").encode()), entry["source_sha256"])
+                after = Image.open(ROOT / path).convert("RGBA")
+                profile = entry["original_design"]["provider_profile"]
+                if profile in marks:
+                    # A word or icon over the smile or hands would damage the opaque reference pixels.
+                    mark = marks[profile]
+                    left, top, right, _ = after.getbbox()
+                    if profile == "AWS":
+                        mark = ImageOps.contain(mark, (right - left, right - left), Image.Resampling.BICUBIC)
+                    x = (after.width - mark.width) // 2
+                    painted = after.crop((x, top, x + mark.width, top + mark.height))
+                    solid = mark.getchannel("A").point(lambda a: 255 if a == 255 else 0)
+                    delta = ImageChops.difference(mark.convert("RGB"), painted.convert("RGB"))
+                    self.assertIsNone(ImageChops.multiply(delta.convert("L"), solid).getbbox())
+                if entry["generation"]["operation"] == "inset":
+                    before = Image.open(BytesIO(original.read(path))).convert("RGBA")
+                    self.assertEqual(before.size, after.size)
+                    self.assertIsNone(ImageChops.difference(before.getchannel("A"), after.getchannel("A")).getbbox())
+                    diff = ImageChops.difference(before.convert("RGB"), after.convert("RGB"))
+                    self.assertIsNotNone(diff.getbbox())
+                    red, green, blue = diff.split()
+                    changed = ImageChops.lighter(red, ImageChops.lighter(green, blue))
+                    self.assertLess(sum(changed.histogram()[1:]), after.width * after.height // 4)
+                    self.assertIsNone(diff.crop((0, 0, after.width, 80)).getbbox())
+
+    def test_google_cybersecurity_centers_type_on_the_blue_disc_not_the_ear(self):
+        image = Image.open(ROOT / "site/badges/google-career-cybersecurity-study.png").convert("RGB")
+        # Scan the uninterrupted blue row just above the lettering, stopping before the outer trim.
+        row = ImageChops.subtract(image.getchannel("B"), image.getchannel("R")).crop(
+            (0, 130, image.width, 131)).tobytes()
+        middle = image.width // 2
+        start = next(x for x in range(middle, -1, -1) if row[x] < 80) + 1
+        end = next(x for x in range(middle, image.width) if row[x] < 80)
+        ink = image.getchannel("R").crop((start + 4, 138, end - 1, 179)).point(
+            lambda value: 255 if value > 180 else 0)
+        left, _, right, _ = ink.getbbox()
+        self.assertAlmostEqual(4 + left, 1 + ink.width - right, delta=2)
+
     def test_all_relative_markdown_links_and_readme_images_reach_existing_sources(self):
         class Links(HTMLParser):
             def __init__(self):

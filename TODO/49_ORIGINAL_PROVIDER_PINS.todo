@@ -1,0 +1,30 @@
+certzDesk original provider study pins
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/49
+Milestone: Improve original study illustrations without touching real awards or direct replicas
+Dependencies: Exact credential artwork (09), provider-family raster review (28), course cases (42), typography and silhouette work (47-48)
+Purpose: Apply the hierarchy and readable inset lettering of the accepted study work to independent designs while keeping each provider recognizable.
+
+Tasks:
+- Review Hugging Face, Neo4j and Redis separately, including the difference between a certificate and a badge.
+- Check HashiCorp, The Open Group, ISC2, Oracle, NVIDIA and Red Hat independently against the existing issuer evidence and displayed artwork.
+- Protect official, supplied and directly reproduced badge designs before promoting any new pixels.
+- Check course illustrations separately from credential artwork and keep visible research entries outside the admitted library.
+
+Acceptance criteria:
+- Every changed image is original study or research artwork. Uncertain issuer copies stay unchanged. No case, issuer link, achievement or admission changes.
+- Unique subjects are clear at inspection size, with consistent silhouettes and room between labels, artwork and edges.
+- Historical provenance, local publication and the real rotated fronts and reverses are checked. The site needs no extra network assets or fonts.
+
+Completion evidence:
+- Nine separate reviews. Protected the 15 credential images for HashiCorp (2), The Open Group (2), ISC2 (3), NVIDIA (4) and Red Hat (4). The named reference hashes matched; unavailable exact pixels were not a reason to replace possible reproductions.
+- Redrew four Hugging Face credential studies, three Neo4j graph pins, one Redis stack and six Oracle OCI studies. One of the latter remains a research-only card. No certificate templates or held issuer badges were imported.
+- The six Hugging Face and two HashiCorp course illustrations are separate original designs. All ten Hugging Face pins display the complete open-palmed symbol. Verified the four PNGs against every opaque pixel of the approved 512px mark.
+- The combined preview checked Home, the admitted readers, course cards, all affected cases, both research entries and unchanged saved records in 1280/light and 390/dark Edge. See site/docs/REVIEW.md and site/docs/images/provider-study-faces.jpg.
+- Agent visual checks and software previews are not human acceptance or an issuer licence.
+
+Completion log:
+- 2027-01-02: The owner requested parallel work for nine named providers and explicitly excluded direct reproductions. The initial AWS and Google spacing work is tracked separately under 50.
+- 2027-01-02: The owner rejected a smiling character gripping a plaque. Use the actual open-palmed Hugging Face symbol on the four original study faces and all six course pins.
+- 2027-01-02: Used the standalone brand asset, keeping the mouth and palms clear of every title and topic inlay. Reproduced all selected PNGs from their recorded inputs.

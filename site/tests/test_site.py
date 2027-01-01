@@ -668,7 +668,8 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         flow_data.parent.mkdir(exist_ok=True)
         flow_data.write_bytes((ROOT / Path(site.flows.DATA_PATH)).read_bytes())
         for path in (*site.fde.CATALOGUES.values(), site.course_badges.DATA_PATH,
-                     *site.course_badges.BRAND_ASSETS, "site/docs/AI_DEVELOPMENT.md"):
+                     *site.course_badges.BRAND_ASSETS, *(p for p, _ in site.course_badges.INLINE_MARKS.values()),
+                     "site/docs/AI_DEVELOPMENT.md"):
             target = fixture / Path(path)
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes((ROOT / Path(path)).read_bytes())

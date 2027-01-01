@@ -1,0 +1,31 @@
+certzDesk AWS cloud study pins and Google badge padding
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/48
+Milestone: A supplied cloud silhouette for AWS and inset-only changes for Google
+Dependencies: Reference-shaped artwork (28), course badges (42)
+Purpose: Follow the supplied orange AWS cloud with a separately padded subject plate. Keep Google shapes and artwork, adjusting only cramped or unbalanced lettering.
+
+Tasks:
+- Inspect the AWS and Google credential families independently, including any visible research art.
+- Preserve supplied certification images, issuer assets and direct reproductions. Use the AWS identity reference on original study artwork only.
+- Check course labels at the AWS nameplate and Google circular inner edge.
+- Compare compact and inspection sizes and verify browser labels and underlying credentials remain intact.
+
+Acceptance criteria:
+- The AWS cloud, lowercase lettering and smile remain visible above each short title. Both supplied certification PNGs stay byte-identical.
+- Google retains the same design, wording, colors, contour and dimensions. Only eligible title and footer ink needing clearance moves or scales.
+- Same credential IDs, provider images and classifications. No artwork promotion to issuer status.
+- Retain exact prior artwork lineage and confirm the site uses the selected assets and cache revisions.
+
+Completion evidence:
+- Eight AWS study PNGs use the complete painted area of the supplied, high-resolution cloud. Six course fronts use the corresponding vector outline. All 14 have separate navy plates. The two supplied certification images and the case logo are unchanged.
+- Reviewed 60 Google credential and research faces, including source comparisons on the previously retained sheet. Adjusted 19 original prints without altering dimensions or alpha, including the still-excluded Advanced Omnichannel research entry. No changes to the other 41.
+- Centered Cybersecurity on its inner blue disc rather than its projecting outer corner. Measured one pixel of remaining imbalance instead of 15. The six Google course imprints now have at least six drawing units of clearance.
+- The combined release preview checked every changed image on Home, 39 readers and 20 course entries, with 118 Front/Back/Side/return interactions across two viewport profiles. All 41 updated PNGs reproduced byte-for-byte offline. The two research cards did not enter the cases.
+- See site/docs/images/google-study-spacing.jpg and site/docs/images/provider-study-faces.jpg. These are technical checks, not a claim that an issuer created the study artwork.
+
+Completion log:
+- 2027-01-02: The owner liked these two families and requested spacing fixes only, in parallel with workstream 49.
+- 2027-01-02: A later supplied image superseded padding-only for AWS. The new instruction does not replace the two supplied AWS certification images or change the Google scope.
+- 2027-01-02: Discarded the interim AWS hexagon edits. Kept the supplied reference intact above the inset titles and verified the Google variants against their original visible contours.

@@ -182,6 +182,7 @@ def build_ui_preview(testcase):
     preview_paths = {"site/" + name for name in site.SITE_ASSETS}
     preview_paths.update(("site/data/badge-artwork.json", "site/badges/provenance.json",
                           site.course_badges.DATA_PATH, *site.fde.CATALOGUES.values(), "site/docs/AI_DEVELOPMENT.md"))
+    preview_paths.update(path for path, _ in site.course_badges.INLINE_MARKS.values())
     preview_paths.update(record["asset"] for group in ("badges", "providers")
                          for record in registry[group].values() if record.get("asset"))
     for path in preview_paths:

@@ -1,8 +1,52 @@
 # Exact credential artwork
 
 Real/supplied references, official shared tier illustrations and explicitly requested
-original study fallbacks never prove earning or issuer verification. Company logos
-remain separate; no substitute company marks are invented.
+original study fallbacks never prove earning or issuer verification. Provider
+identity is separate from an issued badge, even where a study illustration
+includes an identified provider mark.
+
+## January 2, 2027 - Provider study artwork and spacing
+
+The selection rule is deliberately narrower than `kind: study-fallback`.
+The 15 HashiCorp, The Open Group, ISC2, NVIDIA and Red Hat credential faces
+have audit hashes for the matching named templates. The local evidence did
+not rule out close reproductions. They remain unchanged, as do the supplied
+AWS Cloud Practitioner and Solutions Architect Associate images. A matching
+audit hash identifies the reference, not necessarily the selected PNG.
+
+The 22 newly drawn PNGs cover Hugging Face (4), Neo4j (3), Redis (1),
+Oracle (6) and AWS (8). Nineteen Google PNGs only move or proportionally
+fit existing print. No new research entry is admitted. The separate course
+generator draws six Hugging Face, six AWS and two HashiCorp pins and adjusts
+the spacing on six Google and Google Cloud course faces.
+
+### Provider symbols on original study pins
+
+- [Hugging Face's brand page](https://huggingface.co/brand) offers its
+  [standalone hugging symbol](https://huggingface.co/datasets/huggingface/brand-assets/resolve/233827f481bf0f0f413795f1f3cd1b131f77e55a/hf-logo.svg)
+  for projects. The six course fronts include that complete vector. The four
+  credential illustrations use its 512 x 512 transparent Edge rendering.
+  Both open hands, eyes and smile stay visible, with the topic drawn below.
+  This identifies Hugging Face; no certificate or endorsement is implied.
+- The requested orange cloud matches the earlier high-resolution,
+  user-supplied `provider-aws-user-reference.png` without the black canvas.
+  The PNG studies preserve the complete painted cloud, lowercase letters and
+  smile. `site/course-brand/aws-cloud.svg` follows the same outline, white
+  interior, lettering and two orange smile contours for course illustrations.
+  It is a local rendering of the supplied reference, not a new issuer badge
+  or independently authenticated logo download. AWS retains its marks.
+- Course SVGs contain only the two hash-checked, path-only identity sources
+  where approved. No remote images, web fonts, scripts or credential images
+  are fetched to construct the faces. The original case logos are unchanged.
+
+For `provider-study-png-v2`, `generation.operation` is `redraw` or `inset`.
+`source_sha256` covers the LF-normalized recipe, `identity_mark` binds any
+additional raster input, and `sha256` covers the selected PNG. `previous_raster`
+identifies the prior Git blob and its native atlas crop. The older
+`supersedes` and `replaces` records stay intact. For an inset, use the prior
+print as the input, not the adjusted output: a second pass would move the
+same text twice. The Git history tests compare the actual alpha on both
+sides and reject changes to protected references.
 
 ## January 2, 2027 - Azure study faces
 
@@ -372,9 +416,9 @@ IIT Madras uses a circular maroon-and-gold medallion and a separately drawn
 lamp rather than republishing the institute seal. IIT Kharagpur uses a blue
 gear around a circuit tree and an open book. The provider imprint and subject
 glyph occupy separate areas so the two drawings don't obscure each other.
-Reference links document the visual source, not a grant
-of logo or seal rights. Cleared standalone identity artwork is labelled
-separately; the course artwork never represents issuer verification.
+Reference links document the visual source, not a general grant
+of logo or seal rights. The scoped AWS and Hugging Face uses are described
+above; the course artwork never represents issuer verification.
 
 The AI development track reuses the existing provider cases when possible.
 New designs include linked mint lobes for LangChain Academy, a rose-cut Q

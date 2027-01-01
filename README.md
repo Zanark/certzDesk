@@ -17,6 +17,15 @@
 *Turn, explore, collect. Study artwork is a catalogue preview, not an earned award.*
 
 <p align="center">
+  <a href="site/docs/images/provider-study-faces.jpg"><img src="site/docs/images/provider-study-faces.jpg" width="880" alt="35 original study pins: AWS clouds, Hugging Face open hands, Neo4j graphs, Redis layers, OCI subjects and Terraform courses"></a>
+</p>
+
+*The [AWS cloud](https://zanark.github.io/certzDesk/index.html?provider=AWS#badge-library)
+and [Hugging Face symbol](https://zanark.github.io/certzDesk/index.html?provider=Hugging%20Face#badge-library)
+sit above the subject instead of behind it. [Google's spacing gallery](site/docs/images/google-study-spacing.jpg)
+shows the existing shapes with the lettering inset from the edges.*
+
+<p align="center">
   <a href="site/docs/images/study-pin-faces.jpg"><img src="site/docs/images/study-pin-faces.jpg" width="640" alt="Nineteen individual Azure study shields and six freeCodeCamp course pins in the badge inspector"></a>
 </p>
 

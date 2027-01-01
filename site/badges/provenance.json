@@ -4561,48 +4561,29 @@
         "aws-ai-practitioner"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-ai-practitioner-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "6278ece055304c90826cb375385aa0c83c690b3454eab3c23416f213aa42193e",
-      "bytes": 147635,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "df8c5736016713b6ece480ed75a2a9571374c9f234da38986d7a429f101b9742",
+      "bytes": 54298,
       "dimensions": [
-        345,
-        393
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          36,
-          34,
-          377,
-          423
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-aipractitioner-marker.svg",
         "registry": {
@@ -4764,14 +4745,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-ai-practitioner.png",
           "sha256": "9d15292d5d90829ccf3107844384272c247f22063b71083fb57e7c72af9d5f04"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "6278ece055304c90826cb375385aa0c83c690b3454eab3c23416f213aa42193e",
+        "dimensions": [
+          345,
+          393
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            36,
+            34,
+            377,
+            423
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/aws-cloud-ops-engineer-associate-study.png": {
@@ -4780,48 +4798,29 @@
         "aws-cloud-ops-engineer-associate"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-cloud-ops-engineer-associate-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "c83703f10a816f0d34e30248e57c4ebc264351ba5b8872411ebcafc36d1b3a4f",
-      "bytes": 153534,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "70764449932ebac13cea39c79a3ddf1400333d595c28f5cd8b9956161a71d1b0",
+      "bytes": 53334,
       "dimensions": [
-        345,
-        393
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          440,
-          34,
-          781,
-          423
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-cloudopsengineerassociate-marker.svg",
         "registry": {
@@ -4985,14 +4984,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-cloud-ops-engineer-associate.png",
           "sha256": "fd2eb1ed8480295b9601c823eaf29798699afa6c73df515cb76fd23bc6aa71be"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "c83703f10a816f0d34e30248e57c4ebc264351ba5b8872411ebcafc36d1b3a4f",
+        "dimensions": [
+          345,
+          393
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            440,
+            34,
+            781,
+            423
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/aws-data-engineer-associate-study.png": {
@@ -5001,48 +5037,29 @@
         "aws-data-engineer-associate"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-data-engineer-associate-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "9ae8d376d5ea2b768bd680f8be2c34a89580a24836d4b13e367978b3828c2c60",
-      "bytes": 149402,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "6fe300db4db9bd89e5655e47a4b6b4e2a26c93b07b5456b054c01de0fe357ab2",
+      "bytes": 54006,
       "dimensions": [
-        346,
-        393
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          844,
-          34,
-          1186,
-          423
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-dataengineerassociate-marker.svg",
         "registry": {
@@ -5206,14 +5223,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-data-engineer-associate.png",
           "sha256": "28d273800fe6d93257f249c9fc0f4565ecadb01aaec5471b2761744c96ac27d7"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "9ae8d376d5ea2b768bd680f8be2c34a89580a24836d4b13e367978b3828c2c60",
+        "dimensions": [
+          346,
+          393
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            844,
+            34,
+            1186,
+            423
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/aws-dev-ops-engineer-professional-study.png": {
@@ -5222,48 +5276,29 @@
         "aws-dev-ops-engineer-professional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-dev-ops-engineer-professional-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "cc2f8932b84abdffff912247529f6210f6807d9fa93ebf8d0a0f632722916722",
-      "bytes": 148828,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "4234455eebe553c5013c88f558bcaffc53fd2e5c0a5337c1ccc92cd15e8d350c",
+      "bytes": 51340,
       "dimensions": [
-        345,
-        394
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          36,
-          439,
-          377,
-          829
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-devopsengineerprofessional-marker.svg",
         "registry": {
@@ -5427,14 +5462,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-dev-ops-engineer-professional.png",
           "sha256": "2779035ea8c9d0416ec29d101bf87efe56842c4e99c72b0126f5f2c4846cc7db"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "cc2f8932b84abdffff912247529f6210f6807d9fa93ebf8d0a0f632722916722",
+        "dimensions": [
+          345,
+          394
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            36,
+            439,
+            377,
+            829
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/aws-generative-ai-developer-professional-study.png": {
@@ -5443,48 +5515,29 @@
         "aws-generative-ai-developer-professional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-generative-ai-developer-professional-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "51e1fd8991f7e330484d83b46f58a8963d9baf1a30f640658ff42fdaa199cfb3",
-      "bytes": 155706,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "8710fdea9262d79a4801157b08cdd8253f033113898157cfcbb6c60c42155a5f",
+      "bytes": 54572,
       "dimensions": [
-        345,
-        394
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          440,
-          439,
-          781,
-          829
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-generative-ai-developer-professional-marker.svg",
         "registry": {
@@ -5644,14 +5697,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-generative-ai-developer-professional.png",
           "sha256": "1ca79cd4d23baa2c1373a47e200a6cd9636a8ce3e7659774d792c6835cf8359a"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "51e1fd8991f7e330484d83b46f58a8963d9baf1a30f640658ff42fdaa199cfb3",
+        "dimensions": [
+          345,
+          394
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            440,
+            439,
+            781,
+            829
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/aws-machine-learning-engineer-associate-study.png": {
@@ -5660,48 +5750,29 @@
         "aws-machine-learning-engineer-associate"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-machine-learning-engineer-associate-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "ab55c0efeb6ee3c17480be1751280f2484afbede5c2fc028fea0182aae359daf",
-      "bytes": 156048,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "e14ca93d4fc201d207b9c341e1f9e2e007265637f30f772141d6815da877a455",
+      "bytes": 52065,
       "dimensions": [
-        347,
-        394
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          843,
-          439,
-          1186,
-          829
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-machinelearningengineerassociate-marker.svg",
         "registry": {
@@ -5865,14 +5936,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-machine-learning-engineer-associate.png",
           "sha256": "ca4515cfe8876c373cd9716191491f21e947f8da9de9ff96fb4b860b304e029d"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "ab55c0efeb6ee3c17480be1751280f2484afbede5c2fc028fea0182aae359daf",
+        "dimensions": [
+          347,
+          394
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            843,
+            439,
+            1186,
+            829
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/aws-security-specialty-study.png": {
@@ -5881,48 +5989,29 @@
         "aws-security-specialty"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-security-specialty-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "87a13f04eddf21d22dd4fe4c3ad851ae31337495509ba827cbc7513b8454b920",
-      "bytes": 153651,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "b58e85cf8c92daca1c467b631da3b24dbd26acab77187663ff3e160f96fdfd36",
+      "bytes": 51297,
       "dimensions": [
-        343,
-        395
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          0,
-          2
-        ],
-        "crop_box": [
-          37,
-          846,
-          376,
-          1237
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-securityspecialty-marker.svg",
         "registry": {
@@ -6086,14 +6175,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-security-specialty.png",
           "sha256": "b9daec60567ebd1c0051a204d5ad28b0d2bf35078c8f6f90112e9372f65a84fd"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "87a13f04eddf21d22dd4fe4c3ad851ae31337495509ba827cbc7513b8454b920",
+        "dimensions": [
+          343,
+          395
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            0,
+            2
+          ],
+          "crop_box": [
+            37,
+            846,
+            376,
+            1237
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/aws-solutions-architect-professional-study.png": {
@@ -6102,48 +6228,29 @@
         "aws-solutions-architect-professional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Owner-requested orange-cloud study design using the supplied AWS identity reference. Not a certification badge, endorsement or general trademark licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-solutions-architect-professional-study.png",
-      "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-      "sha256": "7e2c1509e31ddefd65bea45369bb57bb6db0104ec92722bab755c131eb1eeaaf",
-      "bytes": 154390,
+      "source_sha256": "cc2600ef4cdf207021b980c7ace8b50898993bf80951fefe8ef157f194fa56d9",
+      "sha256": "702d411dd2f3e54a4749013607db21b616d3e8c4abd6818484cb760f69dee3b1",
+      "bytes": 54165,
       "dimensions": [
-        344,
-        395
+        468,
+        406
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "AWS",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-aws",
-        "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
-        "source_dimensions": [
-          1224,
-          1285
-        ],
-        "grid": [
-          3,
-          3
-        ],
-        "cell": [
-          1,
-          2
-        ],
-        "crop_box": [
-          441,
-          846,
-          781,
-          1237
-        ]
+        "tool": "site/tools/study_pins/aws.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete cloud and smile sit above a separately drawn subject plate. Only transparent exterior padding is omitted from the supplied reference.",
       "replaces": {
         "asset": "site/badges/aws-solutionsarchitectprofessional-marker.svg",
         "registry": {
@@ -6307,14 +6414,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "user-supplied-family",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/aws-solutions-architect-professional.png",
           "sha256": "0ec86a831afd53a50e6e1a72647f0b53bfd568ea998ac97cd636e932d37e568b"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "7e2c1509e31ddefd65bea45369bb57bb6db0104ec92722bab755c131eb1eeaaf",
+        "dimensions": [
+          344,
+          395
+        ],
+        "source_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-aws",
+          "atlas_sha256": "3ffafa5930f80c85376ba18205f62ac259adf7a278ef0322af3bc6e8524a755e",
+          "source_dimensions": [
+            1224,
+            1285
+          ],
+          "grid": [
+            3,
+            3
+          ],
+          "cell": [
+            1,
+            2
+          ],
+          "crop_box": [
+            441,
+            846,
+            781,
+            1237
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/badges/provider-aws-user-reference.png",
+        "sha256": "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"
       }
     },
     "site/badges/google-career-advanced-data-analytics-study.png": {
@@ -6326,45 +6470,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-career-advanced-data-analytics-study.png",
-      "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-      "sha256": "dc0e63a6904611e4e1f760ee5a65bcc0ac6ceac0c513630461f605338ec4148c",
-      "bytes": 136176,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "a74cb31af7fb65d4c009daee9b267bc184ea2de7e91c91d11011f2fc525b1689",
+      "bytes": 135873,
       "dimensions": [
         359,
         331
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-career-teardrop",
-        "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          23,
-          89,
-          378,
-          416
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googlecareer-advanceddataanalytics-marker.svg",
         "registry": {
@@ -6536,6 +6661,39 @@
           "asset": "site/badges/.review/google-career-advanced-data-analytics.png",
           "sha256": "7f56c195f4d2631edc9d6e8754d8696c93af46eea9cc8065437fbda2e01d68c1"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "dc0e63a6904611e4e1f760ee5a65bcc0ac6ceac0c513630461f605338ec4148c",
+        "dimensions": [
+          359,
+          331
+        ],
+        "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-career-teardrop",
+          "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            23,
+            89,
+            378,
+            416
+          ]
+        }
       }
     },
     "site/badges/google-career-business-intelligence-study.png": {
@@ -6547,45 +6705,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-career-business-intelligence-study.png",
-      "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-      "sha256": "1f463b02a8edf80c63845277f160860f2bcddd350efbe5cad935180d2ba2bbe2",
-      "bytes": 131846,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "6445fd586f1cad99295d31af6da25adfb61c72a62a4393a156d0288b0423c09f",
+      "bytes": 131886,
       "dimensions": [
         356,
         332
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-career-teardrop",
-        "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          398,
-          89,
-          750,
-          417
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googlecareer-businessintelligence-marker.svg",
         "registry": {
@@ -6757,6 +6896,39 @@
           "asset": "site/badges/.review/google-career-business-intelligence.png",
           "sha256": "ec9d48ab417b425d082693ab40b32fdbcf175bec0959ee0496464db55890bde7"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "1f463b02a8edf80c63845277f160860f2bcddd350efbe5cad935180d2ba2bbe2",
+        "dimensions": [
+          356,
+          332
+        ],
+        "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-career-teardrop",
+          "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            398,
+            89,
+            750,
+            417
+          ]
+        }
       }
     },
     "site/badges/google-career-cybersecurity-study.png": {
@@ -6768,45 +6940,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-career-cybersecurity-study.png",
-      "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-      "sha256": "71080f68fdfe586f207abac7652b59d7ffc15286fe38c9c49372802c64a60938",
-      "bytes": 125690,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "ce06e67d20ee2ea6ba3cb151440707ee11be760e2087b28d82fa7d0783ca43fe",
+      "bytes": 125628,
       "dimensions": [
         356,
         331
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-career-teardrop",
-        "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          771,
-          89,
-          1123,
-          416
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googlecareer-cybersecurity-marker.svg",
         "registry": {
@@ -6976,6 +7129,39 @@
           "asset": "site/badges/.review/google-career-cybersecurity.png",
           "sha256": "953cebba28d32f5221c8a6a7ea1a998953dc8f605597f8e77761439538a31574"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "71080f68fdfe586f207abac7652b59d7ffc15286fe38c9c49372802c64a60938",
+        "dimensions": [
+          356,
+          331
+        ],
+        "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-career-teardrop",
+          "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            771,
+            89,
+            1123,
+            416
+          ]
+        }
       }
     },
     "site/badges/google-career-data-analytics-study.png": {
@@ -6987,45 +7173,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-career-data-analytics-study.png",
-      "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-      "sha256": "f07057b76ac8de0fce24d067d3a01dbe5a6b758c31f3223e0cd5a93a73118c9e",
-      "bytes": 127429,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "427d08bc6ef8121a538c904638dd1ac84970db86121175d9fd01094aa9e94041",
+      "bytes": 127463,
       "dimensions": [
         361,
         331
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-career-teardrop",
-        "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          3,
-          0
-        ],
-        "crop_box": [
-          1144,
-          89,
-          1501,
-          416
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googlecareer-dataanalytics-marker.svg",
         "registry": {
@@ -7195,6 +7362,39 @@
           "asset": "site/badges/.review/google-career-data-analytics.png",
           "sha256": "3ee151948aee48b0e60598ee60a42849a2eb8bc4d36b93db0e8984d9cbd4d49c"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "f07057b76ac8de0fce24d067d3a01dbe5a6b758c31f3223e0cd5a93a73118c9e",
+        "dimensions": [
+          361,
+          331
+        ],
+        "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-career-teardrop",
+          "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            3,
+            0
+          ],
+          "crop_box": [
+            1144,
+            89,
+            1501,
+            416
+          ]
+        }
       }
     },
     "site/badges/google-career-digital-marketing-ecommerce-study.png": {
@@ -7206,45 +7406,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-career-digital-marketing-ecommerce-study.png",
-      "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-      "sha256": "038a4e324f1fe73f143ce70c7d02749b56c10f046026fb7f820da60f8883a058",
-      "bytes": 141981,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "a677102dc7ecf4128e26463b77d42ca2e0ad1c5a34bc59f5f75175e38ec2c39b",
+      "bytes": 141975,
       "dimensions": [
         360,
         331
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-career-teardrop",
-        "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          23,
-          534,
-          379,
-          861
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googlecareer-digitalmarketingecommerce-marker.svg",
         "registry": {
@@ -7413,6 +7594,39 @@
         "audit_reference": {
           "asset": "site/badges/.review/google-career-digital-marketing-ecommerce.png",
           "sha256": "9bf4559639c0aee73422514d80453d8d1d8e1913d896b26d46e1d5a02f6e3f32"
+        }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "038a4e324f1fe73f143ce70c7d02749b56c10f046026fb7f820da60f8883a058",
+        "dimensions": [
+          360,
+          331
+        ],
+        "source_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-career-teardrop",
+          "atlas_sha256": "d90e56315596e9ca177de70d8f07c50cc0a37ce6f75d179e6130bab63e05ca1d",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            23,
+            534,
+            379,
+            861
+          ]
         }
       }
     },
@@ -7865,45 +8079,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-career-project-management-study.png",
-      "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-      "sha256": "9efde4d3e434a4fb143292ba812e1f3f6492f18708811394d6da2e695627f1f1",
-      "bytes": 124007,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "8927f19bd21e01ee9e0681f98d8f0aa79da96ef0976ae60d898b16d66b2093e3",
+      "bytes": 123798,
       "dimensions": [
         314,
         367
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-learning-pennant",
-        "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          795,
-          72,
-          1105,
-          435
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googlecareer-projectmanagement-marker.svg",
         "registry": {
@@ -8072,6 +8267,39 @@
         "audit_reference": {
           "asset": "site/badges/.review/google-career-project-management.png",
           "sha256": "c20a48492e82c5deb4209abe33f1ce91874f1b1724d5dd891d97d8ad50d44152"
+        }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "9efde4d3e434a4fb143292ba812e1f3f6492f18708811394d6da2e695627f1f1",
+        "dimensions": [
+          314,
+          367
+        ],
+        "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-learning-pennant",
+          "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            795,
+            72,
+            1105,
+            435
+          ]
         }
       }
     },
@@ -12500,45 +12728,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-ai-healthcare-professionals-study.png",
-      "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-      "sha256": "b8f76d3f24110e2bd3fdfd2ce1eabfa70080ec7fa4fffd1707e1f76ffa5f34e8",
-      "bytes": 128623,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "2937f62ea09a78167c14cafd5cbde652c69f8e3f10e50003aac6b48baf96dfaf",
+      "bytes": 128227,
       "dimensions": [
         321,
         369
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-learning-pennant",
-        "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          795,
-          534,
-          1112,
-          899
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleskills-aihealthcare-marker.svg",
         "registry": {
@@ -12706,6 +12915,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "b8f76d3f24110e2bd3fdfd2ce1eabfa70080ec7fa4fffd1707e1f76ffa5f34e8",
+        "dimensions": [
+          321,
+          369
+        ],
+        "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-learning-pennant",
+          "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            795,
+            534,
+            1112,
+            899
+          ]
+        }
       }
     },
     "site/badges/google-ai-professional-certificate-study.png": {
@@ -12938,45 +13180,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-prompting-essentials-study.png",
-      "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-      "sha256": "97ea0d0f3307c4095ec4da7d7ed2a69fcf871ffb349e84897508c7d493eb8d4b",
-      "bytes": 123592,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "98da41baf30a67117c721824fe61cd7a6c2300796a1b5796f42678dc6f43253e",
+      "bytes": 122958,
       "dimensions": [
         316,
         368
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-learning-pennant",
-        "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          72,
-          535,
-          384,
-          899
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleskills-promptingessentials-marker.svg",
         "registry": {
@@ -13146,6 +13369,39 @@
           "asset": "site/badges/.review/google-prompting-essentials.png",
           "sha256": "c14c36db49f8a8dddf4c5f669c6f425e4ded206a98b5b7404d38a4a16387b56c"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "97ea0d0f3307c4095ec4da7d7ed2a69fcf871ffb349e84897508c7d493eb8d4b",
+        "dimensions": [
+          316,
+          368
+        ],
+        "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-learning-pennant",
+          "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            72,
+            535,
+            384,
+            899
+          ]
+        }
       }
     },
     "site/badges/google-accelerate-job-search-ai-study.png": {
@@ -13157,45 +13413,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-accelerate-job-search-ai-study.png",
-      "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-      "sha256": "62efc23285cffe2a22019add183eb2b2923a8bda6517c18d966bf82febe80332",
-      "bytes": 130054,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "5a6e0b76ff9e876d27f3c0ca7064f1366ec6f2cdd5410c1f0a96f1dc05165f50",
+      "bytes": 129273,
       "dimensions": [
         320,
         369
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-learning-pennant",
-        "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          426,
-          534,
-          742,
-          899
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleskills-jobsearchwithai-marker.svg",
         "registry": {
@@ -13363,6 +13600,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "62efc23285cffe2a22019add183eb2b2923a8bda6517c18d966bf82febe80332",
+        "dimensions": [
+          320,
+          369
+        ],
+        "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-learning-pennant",
+          "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            426,
+            534,
+            742,
+            899
+          ]
+        }
       }
     },
     "site/badges/google-cloud-engineering-certificate-study.png": {
@@ -13595,45 +13865,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-developers-play-store-listing-study.png",
-      "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-      "sha256": "a383f1a39381d013c21042bf17c1d11194cd18c95c820613ec81e02f04caf6be",
-      "bytes": 121742,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "dc2250542c9d5f25998af580febeea988da8e3041468e41fb049444d6534dbba",
+      "bytes": 121224,
       "dimensions": [
         320,
         369
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-learning-pennant",
-        "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          2
-        ],
-        "cell": [
-          3,
-          1
-        ],
-        "crop_box": [
-          1154,
-          534,
-          1470,
-          899
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googledevelopers-playstorelisting-marker.svg",
         "registry": {
@@ -13801,6 +14052,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "a383f1a39381d013c21042bf17c1d11194cd18c95c820613ec81e02f04caf6be",
+        "dimensions": [
+          320,
+          369
+        ],
+        "source_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-learning-pennant",
+          "atlas_sha256": "41cf8f5706f1b4911260dfbc83986d62c870487510274c99ec60eed8b5cbb6f1",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            2
+          ],
+          "cell": [
+            3,
+            1
+          ],
+          "crop_box": [
+            1154,
+            534,
+            1470,
+            899
+          ]
+        }
       }
     },
     "site/badges/google-education-certified-coach-study.png": {
@@ -14674,45 +14958,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-education-educator-level1-study.png",
-      "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-      "sha256": "e26157ee73c53e509fe13cc5feb7cba41caf730d5dde39ea67a60621fc8a459a",
-      "bytes": 97065,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "856097660fd50ee484d61d06b0601a31950565a4981e08b229577b37bea30cc4",
+      "bytes": 97072,
       "dimensions": [
         271,
         274
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-education",
-        "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          3
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          65,
-          354,
-          332,
-          624
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleeducation-educatorlevel1-marker.svg",
         "registry": {
@@ -14880,6 +15145,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "e26157ee73c53e509fe13cc5feb7cba41caf730d5dde39ea67a60621fc8a459a",
+        "dimensions": [
+          271,
+          274
+        ],
+        "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-education",
+          "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            3
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            65,
+            354,
+            332,
+            624
+          ]
+        }
       }
     },
     "site/badges/google-education-educator-level2-study.png": {
@@ -14891,45 +15189,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-education-educator-level2-study.png",
-      "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-      "sha256": "ac311acf7d073f6d49ea43b59415475748ca23654302b6142dce39e0a7301f36",
-      "bytes": 95698,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "4ffad9c99f60749ebbd598d0e6d873dead2a380c36ad9540b98df2fb6c61467c",
+      "bytes": 95600,
       "dimensions": [
         270,
         275
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-education",
-        "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          3
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          437,
-          354,
-          703,
-          625
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleeducation-educatorlevel2-marker.svg",
         "registry": {
@@ -15097,6 +15376,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "ac311acf7d073f6d49ea43b59415475748ca23654302b6142dce39e0a7301f36",
+        "dimensions": [
+          270,
+          275
+        ],
+        "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-education",
+          "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            3
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            437,
+            354,
+            703,
+            625
+          ]
+        }
       }
     },
     "site/badges/google-education-gemini-educator-study.png": {
@@ -15108,45 +15420,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-education-gemini-educator-study.png",
-      "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-      "sha256": "1e9362bf46ab87e9c9325d759fdfcff7fe229e41d2ba4b7f3f9226baf2444dfe",
-      "bytes": 96967,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "1cd8db5570de4cd88c121afd3dfb2be6b0d3e0f041657984d2ab586c7adcef03",
+      "bytes": 97036,
       "dimensions": [
         275,
         274
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-education",
-        "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          3
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          814,
-          354,
-          1085,
-          624
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleeducation-geminieducator-marker.svg",
         "registry": {
@@ -15314,6 +15607,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "1e9362bf46ab87e9c9325d759fdfcff7fe229e41d2ba4b7f3f9226baf2444dfe",
+        "dimensions": [
+          275,
+          274
+        ],
+        "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-education",
+          "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            3
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            814,
+            354,
+            1085,
+            624
+          ]
+        }
       }
     },
     "site/badges/google-education-gemini-faculty-study.png": {
@@ -15325,45 +15651,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-education-gemini-faculty-study.png",
-      "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-      "sha256": "b3c012a8053968e958fca3ff2a3732c2dee284e27d91d0ea2a256ce55752367f",
-      "bytes": 94791,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "2bb32e3bcf25fa0a04780cf07e98c454688ed25d356d715ff5d2795c55626d54",
+      "bytes": 94864,
       "dimensions": [
         269,
         272
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-education",
-        "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          3
-        ],
-        "cell": [
-          3,
-          1
-        ],
-        "crop_box": [
-          1203,
-          354,
-          1468,
-          622
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleeducation-geminifaculty-marker.svg",
         "registry": {
@@ -15531,6 +15838,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "b3c012a8053968e958fca3ff2a3732c2dee284e27d91d0ea2a256ce55752367f",
+        "dimensions": [
+          269,
+          272
+        ],
+        "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-education",
+          "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            3
+          ],
+          "cell": [
+            3,
+            1
+          ],
+          "crop_box": [
+            1203,
+            354,
+            1468,
+            622
+          ]
+        }
       }
     },
     "site/badges/google-education-gemini-student-k12-study.png": {
@@ -15542,45 +15882,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-education-gemini-student-k12-study.png",
-      "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-      "sha256": "046bcb2d5a3fabb481015fb9413059dae97c6a4f6d42023b2508efda32875fc0",
-      "bytes": 96468,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "500d9b88084520726761ac0516baa779914d2d1292dc2b016a4c847b119c1cce",
+      "bytes": 96539,
       "dimensions": [
         270,
         275
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-education",
-        "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          3
-        ],
-        "cell": [
-          0,
-          2
-        ],
-        "crop_box": [
-          65,
-          674,
-          331,
-          945
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleeducation-geministudentk12-marker.svg",
         "registry": {
@@ -15748,6 +16069,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "046bcb2d5a3fabb481015fb9413059dae97c6a4f6d42023b2508efda32875fc0",
+        "dimensions": [
+          270,
+          275
+        ],
+        "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-education",
+          "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            3
+          ],
+          "cell": [
+            0,
+            2
+          ],
+          "crop_box": [
+            65,
+            674,
+            331,
+            945
+          ]
+        }
       }
     },
     "site/badges/google-education-gemini-university-student-study.png": {
@@ -15759,45 +16113,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-education-gemini-university-student-study.png",
-      "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-      "sha256": "5b8f9b444126061343bbf8047e26f8d3ff0590328f1e876ceb22a66d8d579e10",
-      "bytes": 98409,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "0604e1264f15b97a7fcf2f583636347d54d503609c04a52645a18ef5f0d1f4a3",
+      "bytes": 97988,
       "dimensions": [
         275,
         274
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-education",
-        "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          3
-        ],
-        "cell": [
-          1,
-          2
-        ],
-        "crop_box": [
-          432,
-          674,
-          703,
-          944
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleeducation-geminiuniversitystudent-marker.svg",
         "registry": {
@@ -15965,6 +16300,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "5b8f9b444126061343bbf8047e26f8d3ff0590328f1e876ceb22a66d8d579e10",
+        "dimensions": [
+          275,
+          274
+        ],
+        "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-education",
+          "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            3
+          ],
+          "cell": [
+            1,
+            2
+          ],
+          "crop_box": [
+            432,
+            674,
+            703,
+            944
+          ]
+        }
       }
     },
     "site/badges/google-education-trainer-skills-assessment-study.png": {
@@ -15976,45 +16344,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-education-trainer-skills-assessment-study.png",
-      "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-      "sha256": "1aba92d452b605ca321f48ff1a235a158649ea8a9445407eb9cb5521bf2811db",
-      "bytes": 104072,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "e1b02d0d6a050a13e8eb9389aacd4d3a25381fc382bece88ccc9e55e0cc015df",
+      "bytes": 104015,
       "dimensions": [
         275,
         274
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-education",
-        "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          4,
-          3
-        ],
-        "cell": [
-          2,
-          2
-        ],
-        "crop_box": [
-          814,
-          674,
-          1085,
-          944
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleeducation-trainerskillsassessment-marker.svg",
         "registry": {
@@ -16182,6 +16531,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "1aba92d452b605ca321f48ff1a235a158649ea8a9445407eb9cb5521bf2811db",
+        "dimensions": [
+          275,
+          274
+        ],
+        "source_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-education",
+          "atlas_sha256": "2ad9d71ce969c268706dd5a34b2b6e48b9ff0be6c9ffdd06df1bc43d1fe6ca92",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            4,
+            3
+          ],
+          "cell": [
+            2,
+            2
+          ],
+          "crop_box": [
+            814,
+            674,
+            1085,
+            944
+          ]
+        }
       }
     },
     "site/badges/google-skillshop-ads-apps-study.png": {
@@ -17485,45 +17867,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-skillshop-advanced-omnichannel-candidate-study.png",
-      "source_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
-      "sha256": "525418df89728eaabfe595f8684f86a254841a8e3fe1939938bc48b174f3ebe4",
-      "bytes": 91356,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "00ee1ffae7bfa540e1898807bbc81a0468c92716685c0cfb88030a8af90af0f3",
+      "bytes": 91317,
       "dimensions": [
         259,
         263
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": true,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-skillshop",
-        "atlas_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
-        "source_dimensions": [
-          1227,
-          1281
-        ],
-        "grid": [
-          4,
-          4
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          637,
-          332,
-          892,
-          591
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleskillshop-advancedomnichannel-marker.svg",
         "registry": {
@@ -17689,6 +18052,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "525418df89728eaabfe595f8684f86a254841a8e3fe1939938bc48b174f3ebe4",
+        "dimensions": [
+          259,
+          263
+        ],
+        "source_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-skillshop",
+          "atlas_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
+          "source_dimensions": [
+            1227,
+            1281
+          ],
+          "grid": [
+            4,
+            4
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            637,
+            332,
+            892,
+            591
+          ]
+        }
       }
     },
     "site/badges/google-skillshop-ai-performance-ads-study.png": {
@@ -17700,45 +18096,26 @@
       "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
       "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/google-skillshop-ai-performance-ads-study.png",
-      "source_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
-      "sha256": "eee2ccf3d9ec8623bd1996181221f36cb9194a6e6d1b56e431faa2840a45e45d",
-      "bytes": 88495,
+      "source_sha256": "ef43b7634a2d9cc16b7c4871ffdbb15bbc6e828b6c38ffdc6246b5d6b113e684",
+      "sha256": "a7091a59f68f6f92f75abee3fdcfd65a66d4bb134d13c79c67a78e7871cb6179",
+      "bytes": 87386,
       "dimensions": [
         259,
         263
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Google",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-google-skillshop",
-        "atlas_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
-        "source_dimensions": [
-          1227,
-          1281
-        ],
-        "grid": [
-          4,
-          4
-        ],
-        "cell": [
-          3,
-          1
-        ],
-        "crop_box": [
-          934,
-          332,
-          1189,
-          591
-        ]
+        "tool": "site/tools/study_pins/google.py",
+        "operation": "inset"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Moved or proportionally fitted the existing printed lettering in its own field. Preserved the original dimensions, alpha, marks and palette.",
       "replaces": {
         "asset": "site/badges/googleskillshop-aiperformanceads-marker.svg",
         "registry": {
@@ -17904,6 +18281,39 @@
         "unofficial": true,
         "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "eee2ccf3d9ec8623bd1996181221f36cb9194a6e6d1b56e431faa2840a45e45d",
+        "dimensions": [
+          259,
+          263
+        ],
+        "source_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-google-skillshop",
+          "atlas_sha256": "3e51cb02ccabc03c38409e61de2d7f7059922c0ce43bbf6b715120d81ab0bd0e",
+          "source_dimensions": [
+            1227,
+            1281
+          ],
+          "grid": [
+            4,
+            4
+          ],
+          "cell": [
+            3,
+            1
+          ],
+          "crop_box": [
+            934,
+            332,
+            1189,
+            591
+          ]
+        }
       }
     },
     "site/badges/google-skillshop-analytics-study.png": {
@@ -21402,48 +21812,29 @@
         "huggingface-agentscompletion"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Hugging Face publishes the standalone mark for project use at https://huggingface.co/brand. Provider identification only, not a course certificate or endorsement.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-agentscompletion-study.png",
-      "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-      "sha256": "086bf4e060eed88213fddad21be489cf39f90faf40d605677f1f55e7f4fb797c",
-      "bytes": 172021,
+      "source_sha256": "61869cfee8aadcccb78ca58ee6f80ad4ea195af871dfa7153c06ffaebcb1f20c",
+      "sha256": "f129a8304f736476a1f9698b1e4b0a549331934d5ea0190833fdf9754cd04145",
+      "bytes": 57804,
       "dimensions": [
-        576,
-        355
+        480,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Hugging Face",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-huggingface",
-        "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-        "source_dimensions": [
-          1491,
-          1055
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          110,
-          113,
-          682,
-          464
-        ]
+        "tool": "site/tools/study_pins/huggingface.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete smiling face and two open palms from the official logo sit above an original study plate; no issuer certificate is reproduced.",
       "replaces": {
         "asset": "site/badges/huggingface-agentscompletion-marker.svg",
         "registry": {
@@ -21607,14 +21998,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "completion-certificate-not-standalone-badge",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/huggingface-agentscompletion.png",
           "sha256": "39643568865504b7d816a498a4c6e41a5073d17c7752bcc6977555565de83d9d"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "086bf4e060eed88213fddad21be489cf39f90faf40d605677f1f55e7f4fb797c",
+        "dimensions": [
+          576,
+          355
+        ],
+        "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-huggingface",
+          "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+          "source_dimensions": [
+            1491,
+            1055
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            110,
+            113,
+            682,
+            464
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/hf-logo-512.png",
+        "sha256": "2cca63044fcf5633790dbc70a56fbfa1e6ace45877502db8a289fb107c7911df"
       }
     },
     "site/badges/huggingface-agentsfundamentals-study.png": {
@@ -21623,48 +22051,29 @@
         "huggingface-agentsfundamentals"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Hugging Face publishes the standalone mark for project use at https://huggingface.co/brand. Provider identification only, not a course certificate or endorsement.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-agentsfundamentals-study.png",
-      "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-      "sha256": "a213cbd97da133a7c339b70da22c73e39d93edaea8308a1b83b6a3396c5d6e80",
-      "bytes": 186498,
+      "source_sha256": "61869cfee8aadcccb78ca58ee6f80ad4ea195af871dfa7153c06ffaebcb1f20c",
+      "sha256": "ebb46c8401da4a7048ce72e8830b6e4875ea850f9bd33cd7e8f2ad89121bebe6",
+      "bytes": 60666,
       "dimensions": [
-        577,
-        355
+        480,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Hugging Face",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-huggingface",
-        "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-        "source_dimensions": [
-          1491,
-          1055
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          808,
-          113,
-          1381,
-          464
-        ]
+        "tool": "site/tools/study_pins/huggingface.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete smiling face and two open palms from the official logo sit above an original study plate; no issuer certificate is reproduced.",
       "replaces": {
         "asset": "site/badges/huggingface-agentsfundamentals-marker.svg",
         "registry": {
@@ -21828,14 +22237,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "completion-certificate-not-standalone-badge",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/huggingface-agentsfundamentals.png",
           "sha256": "d84d823c1cfb4ea6d8bbad632fa02c1488c0368b34f2d01a82a7d7e6fb9826b8"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "a213cbd97da133a7c339b70da22c73e39d93edaea8308a1b83b6a3396c5d6e80",
+        "dimensions": [
+          577,
+          355
+        ],
+        "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-huggingface",
+          "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+          "source_dimensions": [
+            1491,
+            1055
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            808,
+            113,
+            1381,
+            464
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/hf-logo-512.png",
+        "sha256": "2cca63044fcf5633790dbc70a56fbfa1e6ace45877502db8a289fb107c7911df"
       }
     },
     "site/badges/huggingface-mcpcompletion-study.png": {
@@ -21844,48 +22290,29 @@
         "huggingface-mcpcompletion"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Hugging Face publishes the standalone mark for project use at https://huggingface.co/brand. Provider identification only, not a course certificate or endorsement.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-mcpcompletion-study.png",
-      "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-      "sha256": "2f936fd3bf6b7940fad18e0d8bf130c1ef7ce378c004941518ece1acb4af418e",
-      "bytes": 178946,
+      "source_sha256": "61869cfee8aadcccb78ca58ee6f80ad4ea195af871dfa7153c06ffaebcb1f20c",
+      "sha256": "6e13a6b3012eb735d9a08671a8c03b8681541defb0b72796a15e5af3b330a03f",
+      "bytes": 54950,
       "dimensions": [
-        576,
-        362
+        480,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Hugging Face",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-huggingface",
-        "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-        "source_dimensions": [
-          1491,
-          1055
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          110,
-          572,
-          682,
-          930
-        ]
+        "tool": "site/tools/study_pins/huggingface.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete smiling face and two open palms from the official logo sit above an original study plate; no issuer certificate is reproduced.",
       "replaces": {
         "asset": "site/badges/huggingface-mcpcompletion-marker.svg",
         "registry": {
@@ -22049,10 +22476,47 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "completion-certificate-not-standalone-badge",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "2f936fd3bf6b7940fad18e0d8bf130c1ef7ce378c004941518ece1acb4af418e",
+        "dimensions": [
+          576,
+          362
+        ],
+        "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-huggingface",
+          "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+          "source_dimensions": [
+            1491,
+            1055
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            110,
+            572,
+            682,
+            930
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/hf-logo-512.png",
+        "sha256": "2cca63044fcf5633790dbc70a56fbfa1e6ace45877502db8a289fb107c7911df"
       }
     },
     "site/badges/huggingface-mcpfundamentals-study.png": {
@@ -22061,48 +22525,29 @@
         "huggingface-mcpfundamentals"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Hugging Face publishes the standalone mark for project use at https://huggingface.co/brand. Provider identification only, not a course certificate or endorsement.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-mcpfundamentals-study.png",
-      "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-      "sha256": "0049ff1c44384aa2e914f6d8799e27877f6f692fb557c2f8df515b87157723ca",
-      "bytes": 182610,
+      "source_sha256": "61869cfee8aadcccb78ca58ee6f80ad4ea195af871dfa7153c06ffaebcb1f20c",
+      "sha256": "4a972cbf19ccbf8482cb15f0b7e925db5dbf2ab91914d442ebd55ac6da5fe1e6",
+      "bytes": 57805,
       "dimensions": [
-        576,
-        362
+        480,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Hugging Face",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-huggingface",
-        "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
-        "source_dimensions": [
-          1491,
-          1055
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          808,
-          572,
-          1380,
-          930
-        ]
+        "tool": "site/tools/study_pins/huggingface.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "The complete smiling face and two open palms from the official logo sit above an original study plate; no issuer certificate is reproduced.",
       "replaces": {
         "asset": "site/badges/huggingface-mcpfundamentals-marker.svg",
         "registry": {
@@ -22266,14 +22711,51 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "completion-certificate-not-standalone-badge",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false,
         "audit_reference": {
           "asset": "site/badges/.review/huggingface-mcpfundamentals.png",
           "sha256": "624129a48b8ca976cf4a44c071a66142fe53b9781036d1cf322ae8d7dc6145c1"
         }
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "0049ff1c44384aa2e914f6d8799e27877f6f692fb557c2f8df515b87157723ca",
+        "dimensions": [
+          576,
+          362
+        ],
+        "source_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-huggingface",
+          "atlas_sha256": "bafe9bfbcdcd79faf1fd8deeba2b7a2425248ac036b0fdb548f83e728468e35c",
+          "source_dimensions": [
+            1491,
+            1055
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            808,
+            572,
+            1380,
+            930
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/hf-logo-512.png",
+        "sha256": "2cca63044fcf5633790dbc70a56fbfa1e6ace45877502db8a289fb107c7911df"
       }
     },
     "site/badges/ibm-aifundamentals-study.png": {
@@ -23596,48 +24078,29 @@
         "neo4j-certifiedprofessional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/neo4j-certifiedprofessional-study.png",
-      "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-      "sha256": "5427231d885c0cb3dec5c17dfa44273a6c3f227798b759add9b0af63a561e576",
-      "bytes": 227549,
+      "source_sha256": "d6af3fd5528aefd9fecc5ecebef6b0c0a35227981d0b213db272faeea2102809",
+      "sha256": "e64726c85d9ab7ba1e0e2bf1ef01001613f739eeaa5f9c265f6250ee8690b243",
+      "bytes": 114096,
       "dimensions": [
-        402,
-        601
+        464,
+        464
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Neo4j",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-neo4j-redis",
-        "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-        "source_dimensions": [
-          1024,
-          1536
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          77,
-          107,
-          475,
-          704
-        ]
+        "tool": "site/tools/study_pins/neo4j.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/neo4j-certifiedprofessional-marker.svg",
         "registry": {
@@ -23801,10 +24264,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "5427231d885c0cb3dec5c17dfa44273a6c3f227798b759add9b0af63a561e576",
+        "dimensions": [
+          402,
+          601
+        ],
+        "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-neo4j-redis",
+          "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+          "source_dimensions": [
+            1024,
+            1536
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            77,
+            107,
+            475,
+            704
+          ]
+        }
       }
     },
     "site/badges/neo4j-generativeai-study.png": {
@@ -23813,48 +24309,29 @@
         "neo4j-generativeai"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/neo4j-generativeai-study.png",
-      "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-      "sha256": "4087237acf639e5a5b2d4cdf22e07f7daf46c0906df757a4ce2db11439f506f9",
-      "bytes": 228518,
+      "source_sha256": "d6af3fd5528aefd9fecc5ecebef6b0c0a35227981d0b213db272faeea2102809",
+      "sha256": "84d6e3e17f7e03a45858cb473b7d89502a4891ae8eebdae2a68997fb3d1c03ee",
+      "bytes": 110783,
       "dimensions": [
-        403,
-        601
+        464,
+        464
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Neo4j",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-neo4j-redis",
-        "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-        "source_dimensions": [
-          1024,
-          1536
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          548,
-          107,
-          947,
-          704
-        ]
+        "tool": "site/tools/study_pins/neo4j.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/neo4j-generativeai-marker.svg",
         "registry": {
@@ -24016,10 +24493,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "4087237acf639e5a5b2d4cdf22e07f7daf46c0906df757a4ce2db11439f506f9",
+        "dimensions": [
+          403,
+          601
+        ],
+        "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-neo4j-redis",
+          "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+          "source_dimensions": [
+            1024,
+            1536
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            548,
+            107,
+            947,
+            704
+          ]
+        }
       }
     },
     "site/badges/neo4j-graphdatascience-study.png": {
@@ -24028,48 +24538,29 @@
         "neo4j-graphdatascience"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/neo4j-graphdatascience-study.png",
-      "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-      "sha256": "439c358dc043cc30414a47e2581faa4abdfcdc978ae7b3477f2617f09616db51",
-      "bytes": 223522,
+      "source_sha256": "d6af3fd5528aefd9fecc5ecebef6b0c0a35227981d0b213db272faeea2102809",
+      "sha256": "bbf0c34012c20c4630a67357eb5b1c982729fc6ebccc750b530a04a563785fc9",
+      "bytes": 108787,
       "dimensions": [
-        402,
-        602
+        464,
+        464
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Neo4j",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-neo4j-redis",
-        "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-        "source_dimensions": [
-          1024,
-          1536
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          77,
-          813,
-          475,
-          1411
-        ]
+        "tool": "site/tools/study_pins/neo4j.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/neo4j-graphdatascience-marker.svg",
         "registry": {
@@ -24233,10 +24724,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "439c358dc043cc30414a47e2581faa4abdfcdc978ae7b3477f2617f09616db51",
+        "dimensions": [
+          402,
+          602
+        ],
+        "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-neo4j-redis",
+          "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+          "source_dimensions": [
+            1024,
+            1536
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            77,
+            813,
+            475,
+            1411
+          ]
+        }
       }
     },
     "site/badges/confluent-certified-administrator-kafka-study.png": {
@@ -24679,48 +25203,29 @@
         "redis-getstarted"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/redis-getstarted-study.png",
-      "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-      "sha256": "78fa80f11bef1a29f3aa6215c85822e11b5ea6686ae02dee5576a9e5dd90ff7e",
-      "bytes": 238258,
+      "source_sha256": "ab41b2ced3d23cf3c8195316d5d6b5b354142d2d0385855818f210f9a77380ca",
+      "sha256": "ea613cb47468871202b0da07fa7c0310d0be5483918ac579a121596d0af2db7d",
+      "bytes": 122095,
       "dimensions": [
-        403,
-        603
+        464,
+        426
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Redis",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-neo4j-redis",
-        "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
-        "source_dimensions": [
-          1024,
-          1536
-        ],
-        "grid": [
-          2,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          548,
-          813,
-          947,
-          1412
-        ]
+        "tool": "site/tools/study_pins/redis.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/redis-getstarted-marker.svg",
         "registry": {
@@ -24884,10 +25389,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "78fa80f11bef1a29f3aa6215c85822e11b5ea6686ae02dee5576a9e5dd90ff7e",
+        "dimensions": [
+          403,
+          603
+        ],
+        "source_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-neo4j-redis",
+          "atlas_sha256": "0a2aa2588db7acef5ef5cec6f8c22e35bbb08f77e12a70bcabdc4c46b7e37665",
+          "source_dimensions": [
+            1024,
+            1536
+          ],
+          "grid": [
+            2,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            548,
+            813,
+            947,
+            1412
+          ]
+        }
       }
     },
     "site/badges/redhat-developer-ai-study.png": {
@@ -26218,48 +26756,29 @@
         "oracle-oci-ai-foundations"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-ai-foundations-study.png",
-      "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-      "sha256": "54ef81e4e368c5f010c48849209e8e818887c32210a0a77da1dc81f654fafd7d",
-      "bytes": 130789,
+      "source_sha256": "6495aa18998f5217e5d8b1cdaaa23837a8febdfaaac9e55ee1175f064c069fde",
+      "sha256": "ac9ebd28b42f0f7bb3a2b52cad3b33bc081160f91afb3c6b458252db808d5c43",
+      "bytes": 58301,
       "dimensions": [
-        322,
-        405
+        448,
+        468
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Oracle",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-oracle",
-        "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          166,
-          74,
-          484,
-          475
-        ]
+        "tool": "site/tools/study_pins/oracle.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/oracle-oci-ai-foundations-marker.svg",
         "registry": {
@@ -26423,10 +26942,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "54ef81e4e368c5f010c48849209e8e818887c32210a0a77da1dc81f654fafd7d",
+        "dimensions": [
+          322,
+          405
+        ],
+        "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-oracle",
+          "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            166,
+            74,
+            484,
+            475
+          ]
+        }
       }
     },
     "site/badges/oracle-oci-architect-associate-study.png": {
@@ -26435,48 +26987,29 @@
         "oracle-oci-architect-associate"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-architect-associate-study.png",
-      "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-      "sha256": "2e29ab2a9c5d714f3782012b34761babe8b2b0580f34d65674eb10ab8d8ea826",
-      "bytes": 130205,
+      "source_sha256": "6495aa18998f5217e5d8b1cdaaa23837a8febdfaaac9e55ee1175f064c069fde",
+      "sha256": "3faefb7a5eca14636d10b45ee2b40c916fac56a5f1527e882b7e1979cf5b068a",
+      "bytes": 58175,
       "dimensions": [
-        321,
-        405
+        448,
+        468
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Oracle",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-oracle",
-        "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          610,
-          74,
-          927,
-          475
-        ]
+        "tool": "site/tools/study_pins/oracle.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/oracle-oci-architect-associate-marker.svg",
         "registry": {
@@ -26640,10 +27173,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "2e29ab2a9c5d714f3782012b34761babe8b2b0580f34d65674eb10ab8d8ea826",
+        "dimensions": [
+          321,
+          405
+        ],
+        "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-oracle",
+          "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            610,
+            74,
+            927,
+            475
+          ]
+        }
       }
     },
     "site/badges/oracle-oci-architect-professional-study.png": {
@@ -26652,48 +27218,29 @@
         "oracle-oci-architect-professional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-architect-professional-study.png",
-      "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-      "sha256": "4e1478b38e2148f02bc51604f55f43dfdcb5f6da19a976cd97ef629d62d6c6f6",
-      "bytes": 129154,
+      "source_sha256": "6495aa18998f5217e5d8b1cdaaa23837a8febdfaaac9e55ee1175f064c069fde",
+      "sha256": "8ab818191ea087b7c66423eafa2f388941a01d360fbac61e993cc0f4527c4931",
+      "bytes": 52826,
       "dimensions": [
-        322,
-        405
+        448,
+        468
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Oracle",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-oracle",
-        "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          1053,
-          74,
-          1371,
-          475
-        ]
+        "tool": "site/tools/study_pins/oracle.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/oracle-oci-architect-professional-marker.svg",
         "registry": {
@@ -26857,10 +27404,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "4e1478b38e2148f02bc51604f55f43dfdcb5f6da19a976cd97ef629d62d6c6f6",
+        "dimensions": [
+          322,
+          405
+        ],
+        "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-oracle",
+          "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            1053,
+            74,
+            1371,
+            475
+          ]
+        }
       }
     },
     "site/badges/oracle-oci-data-science-professional-study.png": {
@@ -26869,48 +27449,29 @@
         "oracle-oci-data-science-professional"
       ],
       "admission": "excluded-research",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-data-science-professional-study.png",
-      "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-      "sha256": "acfadc75ce8215a559f3df517e4a1646552a8ab77a64a988854adf33ebaa4372",
-      "bytes": 137396,
+      "source_sha256": "6495aa18998f5217e5d8b1cdaaa23837a8febdfaaac9e55ee1175f064c069fde",
+      "sha256": "5be09211b7257c6f94f6f5325555bcc9de448a0f55397f776d17c27d7e804315",
+      "bytes": 61084,
       "dimensions": [
-        323,
-        407
+        448,
+        468
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Oracle",
         "research": true,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-oracle",
-        "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          166,
-          538,
-          485,
-          941
-        ]
+        "tool": "site/tools/study_pins/oracle.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/oracle-oci-data-science-professional-marker.svg",
         "registry": {
@@ -27074,10 +27635,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "acfadc75ce8215a559f3df517e4a1646552a8ab77a64a988854adf33ebaa4372",
+        "dimensions": [
+          323,
+          407
+        ],
+        "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-oracle",
+          "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            166,
+            538,
+            485,
+            941
+          ]
+        }
       }
     },
     "site/badges/oracle-oci-enterprise-ai-professional-study.png": {
@@ -27086,48 +27680,29 @@
         "oracle-oci-enterprise-ai-professional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-enterprise-ai-professional-study.png",
-      "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-      "sha256": "31ebf288b8293f872b6f79c47fb61819d28534c896f0046f03c1ddb94bfd0ab6",
-      "bytes": 135482,
+      "source_sha256": "6495aa18998f5217e5d8b1cdaaa23837a8febdfaaac9e55ee1175f064c069fde",
+      "sha256": "c75d21be5263f22677280bce333aa75b0155a6f8d2a2544e2b0251873744e1d6",
+      "bytes": 52424,
       "dimensions": [
-        321,
-        407
+        448,
+        468
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Oracle",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-oracle",
-        "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          610,
-          538,
-          927,
-          941
-        ]
+        "tool": "site/tools/study_pins/oracle.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/oracle-oci-enterprise-ai-professional-marker.svg",
         "registry": {
@@ -27291,10 +27866,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "31ebf288b8293f872b6f79c47fb61819d28534c896f0046f03c1ddb94bfd0ab6",
+        "dimensions": [
+          321,
+          407
+        ],
+        "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-oracle",
+          "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            610,
+            538,
+            927,
+            941
+          ]
+        }
       }
     },
     "site/badges/oracle-oci-foundations-study.png": {
@@ -27303,48 +27911,29 @@
         "oracle-oci-foundations"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study illustration; provider names remain their respective owners'",
+      "permission_basis": "Independently drawn educational artwork for this study or research entry, not an issuer award or an assertion of trademark clearance.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-foundations-study.png",
-      "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-      "sha256": "774a104f10ef51a81303e33614296150675c436d57b4578a6791de7e9b786f12",
-      "bytes": 132764,
+      "source_sha256": "6495aa18998f5217e5d8b1cdaaa23837a8febdfaaac9e55ee1175f064c069fde",
+      "sha256": "e29aea2e42d7c8ac347e057f3ed3d1a0ff7a38a39782322af2826852fef0ae17",
+      "bytes": 56742,
       "dimensions": [
-        322,
-        407
+        448,
+        468
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Oracle",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-oracle",
-        "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          1
-        ],
-        "crop_box": [
-          1053,
-          538,
-          1371,
-          941
-        ]
+        "tool": "site/tools/study_pins/oracle.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Individual offline render with a provider-specific outline, separate topic art and inset lettering. No issuer badge pixels used.",
       "replaces": {
         "asset": "site/badges/oracle-oci-foundations-marker.svg",
         "registry": {
@@ -27508,10 +28097,43 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared subject, label and silhouette with the study entry at inspection and tray sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "2c88fc570d73a28111ebaf7a3fa606f44e0055cf",
+        "sha256": "774a104f10ef51a81303e33614296150675c436d57b4578a6791de7e9b786f12",
+        "dimensions": [
+          322,
+          407
+        ],
+        "source_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-oracle",
+          "atlas_sha256": "3c835063dd44aaa556a27dc8b0a185f6e3ea19011acfe95565897f230fdfa9dc",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            1
+          ],
+          "crop_box": [
+            1053,
+            538,
+            1371,
+            941
+          ]
+        }
       }
     },
     "site/badges/databricks-machine-learning-associate-study.png": {

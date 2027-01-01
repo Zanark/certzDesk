@@ -442,6 +442,24 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABu1VW7g",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhXK3Oo",
       "last_verified_body_sha256": "25eff834d41d868e2163affd14caa8b4ea02c865ecb17259badfe3fb8a92e9cf"
+    },
+    {
+      "id": "certz-49-original-provider-pins",
+      "path": "TODO/49_ORIGINAL_PROVIDER_PINS.todo",
+      "issue_number": 49,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/49",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABu2NA5g",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXLpTw",
+      "last_verified_body_sha256": "3b0fd8861cedc5210103584fc24196f4bccb09a3689622fab8904168abd918ef"
+    },
+    {
+      "id": "certz-50-aws-google-padding",
+      "path": "TODO/50_AWS_GOOGLE_PADDING.todo",
+      "issue_number": 48,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/48",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABu2MyLg",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXLoAc",
+      "last_verified_body_sha256": "df7e63c166eb0ea125fba22548eec37cfaf0c76a0195a6c4f99964639d1ac2c0"
     }
   ],
   "last_verified_on": "2026-12-16"

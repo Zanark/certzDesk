@@ -117,9 +117,9 @@ badges and six excluded research entries. These are not official issuer badge
 images or proof of earning. The course catalogue has a separate artwork pipeline.
 
 The registry retains unresolved issuer dispositions and existing genuine,
-supplied and remaining shared references. For the 121 sheet-based illustrations,
-provenance binds each PNG to its generated sheet hash, complete silhouette crop
-and previous historical artwork record.
+supplied and remaining shared references. For the 121 illustrations that
+started as sheet crops, provenance retains the original sheet hash, crop
+and previous artwork. An edited face also records its immediate predecessor.
 Connected silhouettes avoid clipping or neighboring fragments when generated
 grid spacing drifts. No SVG study fallback is selected; historical sources
 remain available for provenance. PNGs preserve native resolution and use
@@ -129,9 +129,41 @@ the individual images and their hashes are verified.
 Reference quality for provider adaptations is explicit in each asset's `style_review`: a credential
 sample, a related programme, a course cover and a company-brand adaptation
 are not equivalent evidence. OpenAI follows the supplied blue/violet orbital
-family; AWS follows the supplied white/dark hexagon family. Where no exact
+family. The supplied AWS credentials keep their hexagons; original AWS
+studies use the owner's cloud reference. Where no exact
 badge reference is available, the illustration remains a labelled adaptation,
 not a claim to match official issuer artwork.
+
+### Original artwork or a close reproduction?
+
+![Original cloud, open-hand, graph, stacked and faceted study pins](docs/images/provider-study-faces.jpg)
+
+*The desktop case inspector shows 35 original studies. The upper image
+identifies the provider on AWS and Hugging Face pins. The bottom plate
+names the subject. The two purple Terraform pins are for course resources,
+not replacements for the credential artwork.*
+
+Start with the exact ID, not the company's name. The same provider may have
+an original course illustration, a study adaptation, and a supplied or
+issuer-matched reference. Keep direct or uncertain copies untouched even
+when the registry classifies the displayed image as a study fallback.
+In particular, the HashiCorp, The Open Group, ISC2, NVIDIA and Red Hat
+credential references were left alone.
+
+![Google study artwork with more consistent label clearance](docs/images/google-study-spacing.jpg)
+
+*These 24 admitted Google studies keep the existing designs. The blue
+circle, not the white corner carrying the G, determines the title center.
+The other two changed research illustrations are not part of either gallery.*
+
+`python site\tools\render_study_pins.py <new-directory>` recreates the 41
+updated credential and research PNGs from the recorded prior Git blobs.
+Use `--provider "Hugging Face"` for one family. This is an offline Windows
+authoring tool using Pillow and system Segoe UI fonts, not a runtime dependency.
+Inspect the candidates before replacing a selected file. A different font
+version can change the bytes. The course SVG generator instead reads its two
+approved local marks from the same Git snapshot as the course catalogue.
+See the [source and permissions notes](badges/README.md).
 
 ### Azure study shields and freeCodeCamp course pins
 

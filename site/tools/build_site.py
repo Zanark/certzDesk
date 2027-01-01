@@ -494,7 +494,8 @@ def build(root=ROOT, ref="HEAD"):
         study_entries = [item for _, rows in tracks.values() for item in rows]
         if {item["id"] for item in study_entries} & {e["id"] for e in entries + partial}:
             raise ValueError("Course study badge IDs must not be credential IDs")
-        study_art = course_badges.prepare(snapshot.json(course_badges.DATA_PATH), study_entries, snapshot.commit[:12])
+        study_art = course_badges.prepare(snapshot.json(course_badges.DATA_PATH), study_entries,
+                                         snapshot.commit[:12], read=snapshot.read)
         certifications, free_certifications = experience.certification_shelves(entries)
         documents, frozen, downloads = publication_paths(snapshot, required, entries, partial)
         snapshot.preload(documents | frozen | downloads | {"site/" + n for n in SITE_ASSETS})

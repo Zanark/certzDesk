@@ -76,20 +76,20 @@
       "kind": "study-fallback",
       "asset": "site/badges/aws-ai-practitioner-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-ai-practitioner-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified AI Practitioner",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified AI Practitioner",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-ai-practitioner/",
-      "asset_revision": "6278ece05530"
+      "asset_revision": "df8c57360167"
     },
     "aws-cloud-ops-engineer-associate": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/aws-cloud-ops-engineer-associate-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-cloud-ops-engineer-associate-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified CloudOps Engineer - Associate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified CloudOps Engineer - Associate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/",
-      "asset_revision": "c83703f10a81"
+      "asset_revision": "70764449932e"
     },
     "aws-cloud-practitioner": {
       "status": "verified",
@@ -105,50 +105,50 @@
       "kind": "study-fallback",
       "asset": "site/badges/aws-data-engineer-associate-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-data-engineer-associate-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified Data Engineer - Associate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified Data Engineer - Associate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-data-engineer-associate/",
-      "asset_revision": "9ae8d376d5ea"
+      "asset_revision": "6fe300db4db9"
     },
     "aws-dev-ops-engineer-professional": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/aws-dev-ops-engineer-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-dev-ops-engineer-professional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified DevOps Engineer - Professional",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified DevOps Engineer - Professional",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
-      "asset_revision": "cc2f8932b84a"
+      "asset_revision": "4234455eebe5"
     },
     "aws-generative-ai-developer-professional": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/aws-generative-ai-developer-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-generative-ai-developer-professional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified Generative AI Developer - Professional",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified Generative AI Developer - Professional",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
-      "asset_revision": "51e1fd8991f7"
+      "asset_revision": "8710fdea9262"
     },
     "aws-machine-learning-engineer-associate": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/aws-machine-learning-engineer-associate-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-machine-learning-engineer-associate-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified Machine Learning Engineer - Associate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified Machine Learning Engineer - Associate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
-      "asset_revision": "ab55c0efeb6e"
+      "asset_revision": "e14ca93d4fc2"
     },
     "aws-security-specialty": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/aws-security-specialty-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-security-specialty-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified Security - Specialty",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified Security - Specialty",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-security-specialty/",
-      "asset_revision": "87a13f04eddf"
+      "asset_revision": "b58e85cf8c92"
     },
     "aws-solutions-architect-associate": {
       "status": "verified",
@@ -164,10 +164,10 @@
       "kind": "study-fallback",
       "asset": "site/badges/aws-solutions-architect-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/aws-solutions-architect-professional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AWS Certified Solutions Architect - Professional",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AWS Certified Solutions Architect - Professional",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
-      "asset_revision": "7e2c1509e31d"
+      "asset_revision": "702d411dd2f3"
     },
     "cisco-introductiondatascience": {
       "status": "unresolved",
@@ -344,7 +344,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Accelerate Your Job Search with AI",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://grow.google/job-search-with-ai/",
-      "asset_revision": "62efc23285cf"
+      "asset_revision": "5a6e0b76ff9e"
     },
     "google-ai-essentials": {
       "status": "unresolved",
@@ -364,7 +364,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google AI for Healthcare Professionals Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://grow.google/intl/en_in/healthcare-professionals/",
-      "asset_revision": "b8f76d3f2411"
+      "asset_revision": "2937f62ea09a"
     },
     "google-ai-professional-certificate": {
       "status": "unresolved",
@@ -384,7 +384,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Advanced Data Analytics Professional Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
-      "asset_revision": "dc0e63a69046"
+      "asset_revision": "a74cb31af7fb"
     },
     "google-career-business-intelligence": {
       "status": "unresolved",
@@ -394,7 +394,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Business Intelligence Professional Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-business-intelligence",
-      "asset_revision": "1f463b02a8ed"
+      "asset_revision": "6445fd586f1c"
     },
     "google-career-cybersecurity": {
       "status": "unresolved",
@@ -404,7 +404,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Cybersecurity Professional Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
-      "asset_revision": "71080f68fdfe"
+      "asset_revision": "ce06e67d20ee"
     },
     "google-career-data-analytics": {
       "status": "unresolved",
@@ -414,7 +414,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Data Analytics Professional Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-data-analytics",
-      "asset_revision": "f07057b76ac8"
+      "asset_revision": "427d08bc6ef8"
     },
     "google-career-digital-marketing-ecommerce": {
       "status": "unresolved",
@@ -424,7 +424,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Digital Marketing & E-commerce Professional Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
-      "asset_revision": "038a4e324f1f"
+      "asset_revision": "a677102dc7ec"
     },
     "google-career-it-automation-python": {
       "status": "unresolved",
@@ -454,7 +454,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Project Management Professional Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://www.coursera.org/professional-certificates/google-project-management",
-      "asset_revision": "9efde4d3e434"
+      "asset_revision": "8927f19bd21e"
     },
     "google-career-ux-design": {
       "status": "unresolved",
@@ -664,7 +664,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Play Store Listing Certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://playacademy.withgoogle.com/certificate/",
-      "asset_revision": "a383f1a39381"
+      "asset_revision": "dc2250542c9d"
     },
     "google-education-certified-coach": {
       "status": "unresolved",
@@ -714,7 +714,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Certified Educator Level 1",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "asset_revision": "e26157ee73c5"
+      "asset_revision": "856097660fd5"
     },
     "google-education-educator-level2": {
       "status": "unresolved",
@@ -724,7 +724,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Certified Educator Level 2",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "asset_revision": "ac311acf7d07"
+      "asset_revision": "4ffad9c99f60"
     },
     "google-education-gemini-educator": {
       "status": "unresolved",
@@ -734,7 +734,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Gemini Certified Educator",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "asset_revision": "1e9362bf46ab"
+      "asset_revision": "1cd8db5570de"
     },
     "google-education-gemini-faculty": {
       "status": "unresolved",
@@ -744,7 +744,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Gemini Certified Faculty",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "asset_revision": "b3c012a80539"
+      "asset_revision": "2bb32e3bcf25"
     },
     "google-education-gemini-student-k12": {
       "status": "unresolved",
@@ -754,7 +754,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Gemini Certified Student (K-12, 13-17)",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "asset_revision": "046bcb2d5a3f"
+      "asset_revision": "500d9b880845"
     },
     "google-education-gemini-university-student": {
       "status": "unresolved",
@@ -764,7 +764,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Gemini Certified Student (University, 18+)",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://edu.google.com/intl/ALL_us/learning-center/certifications/",
-      "asset_revision": "5b8f9b444126"
+      "asset_revision": "0604e1264f15"
     },
     "google-education-trainer-skills-assessment": {
       "status": "unresolved",
@@ -774,7 +774,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Trainer Skills Assessment",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://support.google.com/googleforeducation/answer/17376341?hl=en",
-      "asset_revision": "1aba92d452b6"
+      "asset_revision": "e1b02d0d6a05"
     },
     "google-prompting-essentials": {
       "status": "unresolved",
@@ -784,7 +784,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Google Prompting Essentials",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://www.coursera.org/specializations/prompting-essentials-google",
-      "asset_revision": "97ea0d0f3307"
+      "asset_revision": "98da41baf30a"
     },
     "google-skillshop-ads-apps": {
       "status": "unresolved",
@@ -854,7 +854,7 @@
       "label": "AI-generated RESEARCH illustration - not issuer artwork or proof of earning: Advanced Omnichannel Certificate",
       "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
       "issuer_artwork_source_url": "https://skillshop.exceedlms.com/student/path/547898-advanced-omnichannel-certificate",
-      "asset_revision": "525418df8972"
+      "asset_revision": "00ee1ffae7bf"
     },
     "google-skillshop-ai-performance-ads": {
       "status": "unresolved",
@@ -864,7 +864,7 @@
       "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AI-Powered Performance Ads Certification",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://skillshop.docebosaas.com/learn/courses/8510/ai-powered-performance-ads-certification",
-      "asset_revision": "eee2ccf3d9ec"
+      "asset_revision": "a7091a59f68f"
     },
     "google-skillshop-analytics": {
       "status": "unresolved",
@@ -961,40 +961,40 @@
       "kind": "study-fallback",
       "asset": "site/badges/huggingface-agentscompletion-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-agentscompletion-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AI Agents Course - Certificate of completion",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AI Agents Course - Certificate of completion",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
-      "asset_revision": "086bf4e060ee"
+      "asset_revision": "f129a8304f73"
     },
     "huggingface-agentsfundamentals": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/huggingface-agentsfundamentals-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-agentsfundamentals-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: AI Agents Course - Fundamentals certificate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: AI Agents Course - Fundamentals certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
-      "asset_revision": "a213cbd97da1"
+      "asset_revision": "ebb46c8401da"
     },
     "huggingface-mcpcompletion": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/huggingface-mcpcompletion-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-mcpcompletion-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: MCP Course - Certificate of completion",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: MCP Course - Certificate of completion",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
-      "asset_revision": "2f936fd3bf6b"
+      "asset_revision": "6e13a6b3012e"
     },
     "huggingface-mcpfundamentals": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/huggingface-mcpfundamentals-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/huggingface-mcpfundamentals-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: MCP Course - Fundamentals certificate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: MCP Course - Fundamentals certificate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
-      "asset_revision": "0049ff1c4438"
+      "asset_revision": "4a972cbf19cc"
     },
     "ibm-aifundamentals": {
       "status": "unresolved",
@@ -1308,30 +1308,30 @@
       "kind": "study-fallback",
       "asset": "site/badges/neo4j-certifiedprofessional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/neo4j-certifiedprofessional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Neo4j Certified Professional",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Neo4j Certified Professional",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications",
-      "asset_revision": "5427231d885c"
+      "asset_revision": "e64726c85d9a"
     },
     "neo4j-generativeai": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/neo4j-generativeai-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/neo4j-generativeai-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Neo4j & Generative AI Certification",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Neo4j & Generative AI Certification",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications",
-      "asset_revision": "4087237acf63"
+      "asset_revision": "84d6e3e17f7e"
     },
     "neo4j-graphdatascience": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/neo4j-graphdatascience-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/neo4j-graphdatascience-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Neo4j Graph Data Science Certification",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Neo4j Graph Data Science Certification",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://graphacademy.neo4j.com/certifications",
-      "asset_revision": "439c358dc043"
+      "asset_revision": "bbf0c34012c2"
     },
     "nvidia-nca-aiio": {
       "status": "unresolved",
@@ -1395,60 +1395,60 @@
       "kind": "study-fallback",
       "asset": "site/badges/oracle-oci-ai-foundations-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-ai-foundations-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure AI Foundations Associate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure AI Foundations Associate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-ai-foundations-associate-1z0-1122-26/163544/271370",
-      "asset_revision": "54ef81e4e368"
+      "asset_revision": "ac9ebd28b42f"
     },
     "oracle-oci-architect-associate": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/oracle-oci-architect-associate-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-architect-associate-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Associate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Associate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-architect-associate-1z0-1072-26/162234/274067",
-      "asset_revision": "2e29ab2a9c5d"
+      "asset_revision": "3faefb7a5eca"
     },
     "oracle-oci-architect-professional": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/oracle-oci-architect-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-architect-professional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Professional",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Architect Professional",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-architect-professional-1z0-997-26/163295/161770/271322",
-      "asset_revision": "4e1478b38e21"
+      "asset_revision": "8ab818191ea0"
     },
     "oracle-oci-data-science-professional": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/oracle-oci-data-science-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-data-science-professional-study.png",
-      "label": "AI-generated RESEARCH illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Data Science Professional",
+      "label": "Original CertzDesk RESEARCH illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Data Science Professional",
       "issuer_artwork_label": "Excluded research credential; badge identity and reuse unresolved. No invented artwork.",
       "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-data-science-professional-1z0-1110-26/163295/161787/271323",
-      "asset_revision": "acfadc75ce82"
+      "asset_revision": "5be09211b725"
     },
     "oracle-oci-enterprise-ai-professional": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/oracle-oci-enterprise-ai-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-enterprise-ai-professional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Enterprise AI Professional",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Enterprise AI Professional",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-enterprise-ai-professional-1z0-1158-26/163295/161772/271326",
-      "asset_revision": "31ebf288b829"
+      "asset_revision": "c75d21be5263"
     },
     "oracle-oci-foundations": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/oracle-oci-foundations-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/oracle-oci-foundations-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Foundations Associate",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Oracle Cloud Infrastructure Foundations Associate",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://mylearn.oracle.com/ou/exam-unproctored/oracle-cloud-infrastructure-foundations-associate-1z0-1085-26/163541/271368",
-      "asset_revision": "774a104f10ef"
+      "asset_revision": "e29aea2e42d7"
     },
     "redhat-developer-ai": {
       "status": "unresolved",
@@ -1495,10 +1495,10 @@
       "kind": "study-fallback",
       "asset": "site/badges/redis-getstarted-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/redis-getstarted-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Get Started with Redis",
+      "label": "Original CertzDesk STUDY illustration - not issuer artwork or proof of earning: Get Started with Redis",
       "issuer_artwork_label": "Exact credential badge artwork or independent reuse permission unresolved; generated study artwork is not official issuer artwork.",
       "issuer_artwork_source_url": "https://redis.io/tutorials/university/",
-      "asset_revision": "78fa80f11bef"
+      "asset_revision": "ea613cb47468"
     },
     "security-aigp": {
       "status": "verified",

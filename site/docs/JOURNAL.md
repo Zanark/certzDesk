@@ -5,6 +5,30 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-02 - A smile is not a hug
+
+The first Hugging Face design had a cheerful face peering over the title.
+Its fingers curled down over the sign. That left space for the subject,
+but the owner pointed out what had disappeared: the hug. The open palms
+are the part that makes the expression recognizable. The four study faces
+and six course pins now show the complete symbol. The little robot, tool
+connector or course drawing moved to the plate underneath.
+
+AWS started as a spacing problem. We had already balanced the type on
+eight hexagons when the owner supplied a cloud with an orange smile. The
+desk already had a larger transparent copy of that design. It kept the
+white interior clear on dark glass without turning the screenshot's black
+background into a rectangle. The two supplied certification images kept
+their hexagons.
+
+There was a reason to check each pin rather than replace a whole company.
+Terraform had two original course illustrations and two credential images
+close enough to named examples to leave alone. Google's Cybersecurity
+lettering looked centered in the file but nearly touched one side of the
+blue circle. The projecting corner with the G had shifted the center of
+the picture. Moving the words inside the circle fixed that without
+redrawing the badge.
+
 ## 2027-01-02 - What the two circles on Defender showed
 
 The owner circled the lower corners of the Defender pin. The shield on

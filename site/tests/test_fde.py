@@ -97,7 +97,7 @@ class FdeTests(unittest.TestCase):
         self.assertNotIn('data-award-toggle', html)
         self.assertIn('assets/course-badges/' + resource["id"] + ".svg", html)
 
-    def test_artwork_covers_every_resource_and_keeps_marks_outside_badges(self):
+    def test_artwork_covers_every_resource_and_respects_mark_scope(self):
         resources = self.all_courses()
         art = badges.prepare(self.artwork, resources, "test")
         outputs = badges.assets(resources, art)
@@ -112,6 +112,11 @@ class FdeTests(unittest.TestCase):
             self.assertEqual(svg.attrib["viewBox"], "0 0 160 160")
             self.assertNotIn(b"fcc-glyph", data)
             self.assertNotIn(b"<script", data)
+            if item["provider"] in badges.INLINE_MARKS:
+                path, _ = badges.INLINE_MARKS[item["provider"]]
+                self.assertIn((ROOT / path).read_text("utf-8").strip(), data.decode())
+            else:
+                self.assertIsNone(svg.find("{http://www.w3.org/2000/svg}g/{http://www.w3.org/2000/svg}svg"))
             labels = [node.text for node in svg if node.tag.endswith("}text")]
             if item["provider"] == "freeCodeCamp":
                 self.assertEqual(labels, [art[item["id"]].label])
@@ -137,6 +142,8 @@ class FdeTests(unittest.TestCase):
         del altered["identities"]["IIT Madras"]
         with self.assertRaisesRegex(ValueError, "artwork reference"):
             badges.prepare(altered, resources, "test")
+        with self.assertRaisesRegex(ValueError, "Unreviewed course mark"):
+            badges.prepare(self.artwork, resources, "test", read=lambda _: b"<svg/>")
 
     def test_mba_requires_free_assessed_or_completion_award(self):
         resources = fde.validate(self.mba, "mba")
@@ -476,22 +483,28 @@ class FdeBrowserTests(unittest.TestCase):
             linked.locator(".badge-fastener").wait_for(state="attached")
             page.locator("#fde-filters [name=q]").fill("not-a-real-name-404")
             page.wait_for_function("() => !document.querySelector('.library-badge-spin')")
+            providers = page.locator("[data-fde-card]").evaluate_all(
+                "cards=>Object.fromEntries(cards.map(c=>[c.id, c.dataset.studyMetal]))")
+            padding = {"fcc": 3, "aws": 5, "google": 5, "google-cloud": 5,
+                       "hugging-face": 3, "hashicorp": 3}
             for name in sorted((directory / "assets" / "course-badges").glob("*.svg")):
-                if not name.name.startswith(("fde-fcc-", "ai-")):
+                provider = providers.get(name.stem)
+                if provider not in padding and not name.name.startswith("ai-"):
                     continue
                 page.goto(base + "assets/course-badges/" + name.name)
-                self.assertTrue(page.evaluate("""campfire => {
+                self.assertTrue(page.evaluate("""([campfire,pad]) => {
                     const text = document.querySelectorAll('svg text');
                     const rim = document.querySelector(campfire ? '#enamel-face path' : '#face path');
                     if (!rim || !text.length || (campfire && text.length !== 1)) return false;
-                    const inverse = rim.getCTM().inverse(), pad = campfire ? 3 : 1;
+                    const inverse = rim.getCTM().inverse();
                     return [...text].every(label => {
                         const {x, y, width, height} = label.getBBox();
+                        const transform = inverse.multiply(label.getCTM());
                         return [[x-pad,y-pad], [x+width+pad,y-pad],
                                 [x-pad,y+height+pad], [x+width+pad,y+height+pad]]
-                            .every(([a,b]) => rim.isPointInFill(new DOMPoint(a,b).matrixTransform(inverse)));
+                            .every(([a,b]) => rim.isPointInFill(new DOMPoint(a,b).matrixTransform(transform)));
                     });
-                }""", name.name.startswith("fde-fcc-")), name.name)
+                }""", [provider == "fcc", padding.get(provider, 1)]), name.name)
             page.close()
             context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
             page = context.new_page()

@@ -1,5 +1,42 @@
 # Roadmap review record
 
+## January 2, 2027 - Eleven provider checks, two different kinds of edit
+
+The comparison started at `2c88fc5`. The nine design reviews and two
+spacing reviews ran in parallel against isolated candidates. A separate
+course inventory prevented the credential decision from silently deciding
+what happened to a provider's course illustrations.
+
+- Preserved the two supplied AWS certification images and all 15
+  credential faces in the five protected reference families. Also kept
+  all 19 provider identity records, the original credential links, six
+  research exclusions and achievement IDs. No new issuer acquisition or
+  permission finding is implied.
+- Replaced the early face-gripping-a-plaque draft with the complete
+  open-handed Hugging Face symbol. All 125,275 fully opaque pixels of the
+  512px reference survive on each of the four PNGs. The six course fronts
+  use the same symbol in vector form. The later AWS cloud request replaced
+  the hexagon padding draft for eight original studies and six courses.
+- Google remained a spacing pass. The 19 edited PNGs retain the exact alpha
+  and dimensions of their predecessors. On Cybersecurity, a scan across
+  the blue disc above the title found the left/right imbalance fell from
+  15 source pixels to one. The six Google course imprints now clear the
+  inset test by at least six drawing units. Close or uncertain source
+  matches and already balanced prints were not redrawn.
+- Reproduced all 41 PNGs offline. The 41 PNGs and 20 affected course SVGs
+  together fell from 5,867,135 to 3,886,294 bytes. Individual course SVGs
+  can be larger because they carry complete symbols. This is the raw file
+  total, not a load-time measurement. The site uses the same number of
+  assets and no new runtime code or font requests.
+
+The local Edge preview checked all 61 Home faces, including the two on
+the research shelf. In both 1280/light and 390/dark views, the 39 admitted
+credential readers and 20 course cards used the selected versioned artwork.
+Each of the 59 admitted pins was lifted, viewed from front, back and side,
+and returned. No saved record changed. The galleries are individual
+inspector captures, not evidence of an earned award, physical-device
+performance, or human acceptance of the final artwork.
+
 ## January 2, 2027 - Reading the pin at two sizes
 
 The Azure change is limited to 19 Applied Skills PNGs. The Expert SVG

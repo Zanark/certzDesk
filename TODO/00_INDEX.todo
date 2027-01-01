@@ -54,6 +54,8 @@ Tasks:
 - 46_RAISED_FASTENER.todo: solid pin fittings, visible clearance and a side-on inspection control.
 - 47_AZURE_STUDY_FACES.todo: a consistent shield, curved nameplate and individual symbols for the 19 Azure Applied Skills study pins.
 - 48_FREECODECAMP_SILHOUETTES.todo: the parenthesized flame profile and one-word topic details for every freeCodeCamp course pin.
+- 49_ORIGINAL_PROVIDER_PINS.todo: nine provider artwork reviews, protecting official and replicated artwork before redesigning original studies.
+- 50_AWS_GOOGLE_PADDING.todo: supplied cloud silhouette on original AWS studies and text clearance only on Google.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

@@ -23,6 +23,18 @@ PROVENANCE = ART / "provenance.json"
 MAX_ASSET_BYTES = 2 * 1024 * 1024
 KINDS = {"issuer-art", "user-supplied", "study-fallback", "unavailable"}
 STATUSES = {"verified", "unresolved", "no-badge"}
+STUDY_EDITS = {
+    "Hugging Face": ("huggingface", "redraw"),
+    "Neo4j": ("neo4j", "redraw"),
+    "Redis": ("redis", "redraw"),
+    "Oracle": ("oracle", "redraw"),
+    "AWS": ("aws", "redraw"),
+    "Google": ("google", "inset"),
+}
+STUDY_MARKS = {
+    "Hugging Face": ("site/course-brand/hf-logo-512.png", "2cca63044fcf5633790dbc70a56fbfa1e6ace45877502db8a289fb107c7911df"),
+    "AWS": ("site/badges/provider-aws-user-reference.png", "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"),
+}
 
 
 def json_text(value):
@@ -175,6 +187,38 @@ def validate_azure_shield(asset, details):
         raise ValueError("Azure study shield requires its earlier raster and issuer reference")
 
 
+def validate_study_edit(asset, details):
+    """Separate an original face redesign from a lettering-only edit of a reviewed print."""
+    profile = details["original_design"].get("provider_profile")
+    recipe, operation = STUDY_EDITS.get(profile, (None, None))
+    ids = details.get("credential_ids", [])
+    if (not recipe or not isinstance(ids, list) or len(ids) != 1
+            or not isinstance(ids[0], str) or not ids[0].startswith(recipe + "-")
+            or asset != f"site/badges/{ids[0]}-study.png"
+            or details.get("generation") != {"tool": f"site/tools/study_pins/{recipe}.py", "operation": operation}
+            or not re.fullmatch(r"[0-9a-f]{64}", details.get("source_sha256", ""))
+            or details.get("visual_review") != "reviewed-study-face-and-insets"):
+        raise ValueError("Invalid provider study artwork recipe or scope")
+    basis = details.get("style_review", {}).get("reference_basis")
+    expected_basis = {
+        "AWS": "user-supplied-family",
+        "Hugging Face": "completion-certificate-not-standalone-badge",
+    }.get(profile, "provider-brand-adaptation-no-exact-badge-reference")
+    if not basis or (operation == "redraw" and basis != expected_basis):
+        raise ValueError("Do not redraw an issuer badge or a reference-family replica")
+    if profile in STUDY_MARKS:
+        path, digest = STUDY_MARKS[profile]
+        if details.get("identity_mark") != {"asset": path, "sha256": digest}:
+            raise ValueError("Provider identity must match the approved mark")
+    previous = details.get("previous_raster", {})
+    if (not re.fullmatch(r"[0-9a-f]{40}", previous.get("source_commit", ""))
+            or not re.fullmatch(r"[0-9a-f]{64}", previous.get("sha256", ""))
+            or previous.get("sha256") == details.get("sha256")
+            or (operation == "inset" and previous.get("dimensions") != details.get("dimensions"))):
+        raise ValueError("Study edits require the previous print and padding must preserve its size")
+    return previous
+
+
 def validate_study_design(asset, details):
     revision = details.get("original_design", {}).get("revision")
     if details.get("kind") != "study-fallback":
@@ -185,18 +229,20 @@ def validate_study_design(asset, details):
         return
     if revision == "azure-study-png-v2":
         return validate_azure_shield(asset, details)
-    generation = details.get("generation", {})
-    if (revision != "photoreal-png-v1" or not asset.endswith("-study.png")
+    # The atlas bounds describe the native crop, not a later independently rendered face.
+    crop = validate_study_edit(asset, details) if revision == "provider-study-png-v2" else details
+    generation = crop.get("generation", {})
+    if (revision not in {"photoreal-png-v1", "provider-study-png-v2"} or not asset.endswith("-study.png")
             or generation.get("tool") != "image_generation"
             or not re.fullmatch(r"[a-z0-9-]+", generation.get("batch", ""))
             or not re.fullmatch(r"[0-9a-f]{64}", generation.get("atlas_sha256", ""))
-            or details.get("source_sha256") != generation.get("atlas_sha256")
+            or crop.get("source_sha256") != generation.get("atlas_sha256")
             or not details.get("replaces", {}).get("registry")
-            or details.get("visual_review") != "reviewed-generated-sheet-and-transparent-crop"):
+            or crop.get("visual_review") != "reviewed-generated-sheet-and-transparent-crop"):
         raise ValueError("Generated fallback requires reviewed raster-generation provenance")
+    dimensions = crop.get("dimensions")
     grid, cell = generation.get("grid"), generation.get("cell")
     source, box = generation.get("source_dimensions"), generation.get("crop_box")
-    dimensions = details.get("dimensions")
     for values, length in ((grid, 2), (cell, 2), (source, 2), (box, 4), (dimensions, 2)):
         if not isinstance(values, list) or len(values) != length or any(type(v) is not int for v in values):
             raise ValueError("Generated fallback requires integer crop geometry")

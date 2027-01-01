@@ -138,7 +138,7 @@ class BadgeRegistryTests(unittest.TestCase):
                 self.assertEqual(details["replaces"]["registry"]["kind"], "issuer-art")
                 self.assertNotIn("alpha_cleanup", details)
                 continue
-            if details.get("original_design", {}).get("revision") == "photoreal-png-v1":
+            if details.get("original_design", {}).get("revision") in {"photoreal-png-v1", "provider-study-png-v2"}:
                 self.assertTrue(asset.endswith("-study.png"))
                 self.assertEqual(details["credential_ids"], [identifier])
                 self.assertEqual(details["replaces"]["registry"]["kind"], "study-fallback")
@@ -177,6 +177,7 @@ class BadgeRegistryTests(unittest.TestCase):
             with self.subTest(identifier=identifier):
                 details = provenance["assets"][record["asset"]]
                 revision = ("azure-study-png-v2" if identifier.startswith("microsoft-applied-skills-")
+                            else "provider-study-png-v2" if "previous_raster" in details
                             else "photoreal-png-v1")
                 self.assertEqual(details["original_design"]["revision"], revision)
                 self.assertEqual(details["original_design"]["research"], identifier in self.excluded)
@@ -313,7 +314,8 @@ class BadgeRegistryTests(unittest.TestCase):
                     predecessor = details["supersedes"]["provenance"]
                     self.assertEqual(predecessor["kind"], "study-fallback")
                     self.assertNotEqual(details["sha256"], predecessor["sha256"])
-                    self.assertNotEqual(details["generation"]["atlas_sha256"],
+                    sheet = details.get("previous_raster", details)["generation"]
+                    self.assertNotEqual(sheet["atlas_sha256"],
                                         predecessor["generation"]["atlas_sha256"])
                     self.assertEqual(predecessor["replaces"], details["replaces"])
                     self.assertTrue(style["unofficial"])
