@@ -1,8 +1,48 @@
 # The certzDesk documentation notebook
 
-Newest entries first. This story covers the December 12-14, 2026 library and website
-work and subsequent case and repository-layout corrections, not the owner's earlier study history or certification results.
+Newest entries first. This story covers the December2026 library and website
+work, subsequent case/repository corrections and January2027 FDE learning map,
+not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
+
+## 2027-01-01 - Courses are not another tray of earned badges
+
+The owner asks for deep research into online courses and certifications in India
+and abroad, primarily free, for a forward deployed engineer. The useful shift
+is from collecting credentials to learning how to carry a customer's problem
+through discovery, implementation and production. A separate FDE page keeps
+that learning map from changing the existing badge registry or recorded awards.
+
+The research exposes why a single "free" flag would be misleading. Free videos
+can hide paid labs or certificates; self-paced projects can have certificates
+available only in a live cohort. Indian programme reimbursements have conditions,
+and public cloud exam fees are not necessarily an Indian checkout quote.
+The catalogue therefore separates study and credential costs and keeps the
+provider's caveats and checked date with every entry.
+
+Two research threads return structured evidence, but cannot write the requested
+artifacts directly. Their returned JSON is assembled with the cloud/reliability
+research into81entries,72with free learning, across38provider labels.
+The first test pass finds six new checks passing and22website checks passing;
+one full-corpus rehearsal hits the existing Windows long-path limit in the deep
+retained clone. It is not recorded as a successful full run.
+
+The beginner route carries a synthetic support workflow across eight stages
+and makes the learner recall the previous stage before adding another one.
+This is a proposed study method, not measured learning efficacy or user
+acceptance. Local implementation and validation are distinct from publishing;
+no new deployment or earned credential is implied by this entry.
+
+Extended-length local paths resolve the full-corpus rehearsal without changing
+the shared machine's Windows policy. All23website checks pass. The new Edge
+test then exposes its own string-evaluation wait under the existing strict
+content policy; using a function fixes the test without weakening that policy.
+Seven FDE checks pass, including three size/theme profiles and a phone with
+JavaScript off. The exact candidate builds916files and retains193credentials,
+46FREEentries and six excluded research records. Mobile/desktop hero captures
+are reviewed; the affected link check passes again after the final research
+reader link. The feature remains local rather than silently publishing a
+new website during a research request.
 
 ## 2026-12-17 - One information button, not another banner
 

@@ -1,5 +1,26 @@
 # certzDesk static website
 
+## Forward deployed engineering resources
+
+`fde.html` is a separate course/reference/certification discovery page, reached
+through the shared **FDE resources** navigation. Its maintained source is
+`site\data\fde-resources.json`; the public download is `fde-resources.json`.
+`site\docs\FDE_RESEARCH.md` records research scope, official evidence, India
+access caveats, pricing distinctions, exclusions and update rules.
+
+The page prioritizes free learning, independently filters credential cost and
+provides eight practical stages with recall/revision. Provider catalogues count
+as single discovery entries. Course discovery does not admit new credentials
+to the badge registry, change the FREE count or save achievement records.
+`site\tools\fde_resources.py` validates and renders the data; `site\fde.js`
+filters only local HTML. All records remain readable without JavaScript.
+
+Run `python -m unittest discover -s site\tests -p test_fde.py -v`.
+Optional actual-Edge browser checks use `FDE_SITE_ROOT` pointing to an exact
+generated `site\_site` directory. The builder reads committed Git blobs, so
+commit reviewed changes before building; do not mistake an old HEAD build for
+validation of new working-tree data.
+
 ## Repository showcase and catalogue
 
 The root `README.md` is an image-first GitHub showcase. Its editable banner

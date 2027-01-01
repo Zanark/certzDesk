@@ -171,6 +171,22 @@ class WebsiteTests(unittest.TestCase):
             }],
         }
         cls.write(site.flows.DATA_PATH, json.dumps(cls.flow_model))
+        cls.write(site.fde.DATA_PATH, json.dumps({
+            "schema_version": 1, "reviewed_on": "2026-12-12",
+            "scope": "Synthetic FDE fixture, not an actual provider.",
+            "resources": [{
+                "id": "fde-fixture", "title": "Fixture course", "provider": "Example",
+                "category": "foundations", "type": "course",
+                "learning_cost": "free", "credential_cost": "paid",
+                "access": "global-online", "level": "beginner",
+                "description": "Synthetic course", "fde_use": "Test delivery",
+                "practice": "Build a test", "prerequisites": "None",
+                "source_url": "https://example.org/course",
+                "cost_url": "https://example.org/fees",
+                "notes": "Free study, paid credential.",
+                "verified_date": "2026-12-12",
+            }],
+        }))
         cls.write("README.md", """# Library
 
 ## Read next
@@ -587,6 +603,8 @@ assert.equal(matches({...c,cost:'unverified'},{cost:'always_free'}),false);
         flow_data = fixture / Path(site.flows.DATA_PATH)
         flow_data.parent.mkdir(exist_ok=True)
         flow_data.write_bytes((ROOT / Path(site.flows.DATA_PATH)).read_bytes())
+        fde_data = fixture / Path(site.fde.DATA_PATH)
+        fde_data.write_bytes((ROOT / Path(site.fde.DATA_PATH)).read_bytes())
         command(fixture, "init", "-q")
         command(fixture, "config", "user.name", "Offline corpus fixture")
         command(fixture, "config", "user.email", "fixture@example.invalid")

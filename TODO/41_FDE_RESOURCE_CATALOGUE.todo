@@ -1,0 +1,42 @@
+certzDesk forward deployed engineer resource catalogue
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/40
+Milestone: Source-backed India/global free-first learning and assessed-credential discovery
+Dependencies: Official provider sources, existing committed-snapshot builder and public-safe source clone
+Purpose: Help a learner find practical FDE resources without confusing free study, completion certificates and paid certifications.
+
+Tasks:
+- Research programming, full-stack/API, AI/evaluation, data, cloud, delivery, customer and security learning.
+- Include India-focused platforms and global online offerings with explicit admission/access limits.
+- Preserve separate learning and credential prices, source dates and provider evidence links.
+- Add a searchable static FDE resource page and downloadable maintained JSON catalogue.
+- Explain a beginner route with carry-forward projects and recurring revision.
+- Validate the dataset, real snapshot publication, combined filters and no-JavaScript fallback.
+- Mirror this workstream to one GitHub issue and its existing Project.
+
+Acceptance criteria:
+- Every admitted resource has an official source, cost/access evidence, checked date and concrete FDE relevance.
+- Unknown fees, bounded free tiers, paid exams, retired courses and cohort-only certificates are not advertised as standing free credentials.
+- The catalogue states its finite scope and does not claim all worldwide courses or a universal FDE certification.
+- Existing 193/46 credential and achievement semantics remain unchanged.
+- All resources remain readable without JavaScript; filters compose without remote network requests.
+- Actual source/build/browser checks are distinguished from user acceptance and live deployment.
+
+Completion evidence:
+- 81 official-source records / 38 provider labels / 72 free-learning entries across all eight areas; price/access/credential caveats and source dates retained.
+- Separate searchable FDE page, downloadable exact JSON and eight-stage recall/revision route implemented without badge admission or achievement writes.
+- 23 existing website tests pass, including the193/46 full-corpus rehearsal and source/asset/link/privacy checks.
+- Seven focused FDE checks pass: structural admission, escaped output, independent costs, pure Node filtering and actual Edge320/dark,390/light,1280/dark plus320/no-JavaScript behavior.
+- The exact candidate produces916files; affected generated links are rechecked after the final research-page link refinement.
+- Actual mobile and desktop hero captures reviewed; controls, reset, no-match feedback, filtered route anchors, local storage preservation, native details and horizontal bounds tested.
+- Managed credential/artwork/roadmap generators and diff whitespace checks pass; existing193reviewed/46FREE/6excluded entries remain.
+- One public issue and its actual Project21item mirror local completion. Implementation is local; source push, Pages deployment and human acceptance are not claimed.
+
+Completion log:
+- 2027-01-01: Owner requests deep India/international FDE learning research, primarily free with paid options too, integrated into the website.
+- 2027-01-01: Existing public source is clean at fbba59a before changes; private recovery data remains outside publication.
+- 2027-01-01: Research agents return structured JSON after direct artifact writing is unavailable; assemble their evidence without claiming a file they did not create.
+- 2027-01-01: Initial full-corpus check hits Windows MAX_PATH in the deep retained clone. Extended-length local validation resolves it without changing shared machine policy or creating a new checkout.
+- 2027-01-01: Actual Edge exposes the test runner's string-evaluation wait violating CSP. Replace that wait with a function, not relaxed CSP; all FDE profiles subsequently pass.
+- 2027-01-01: Required MeshBoard check-in cannot resolve C:\devdesk to a designated base; do not create a duplicate store, adopt a peer or claim thread publication.

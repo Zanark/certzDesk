@@ -370,6 +370,15 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABp30k7A",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhSyUrw",
       "last_verified_body_sha256": "86fa312e95312e571bc1037eb3c7dba7551272d8c6a6d37ee7b36bf047d0cd19"
+    },
+    {
+      "id": "certz-41-fde-resources",
+      "path": "TODO/41_FDE_RESOURCE_CATALOGUE.todo",
+      "issue_number": 40,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/40",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABuskxuA",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXDZrE",
+      "last_verified_body_sha256": "03d32fc464cfdb098272d3a589ef7a66c267e77ae43a51fd295c32fd6cddec25"
     }
   ],
   "last_verified_on": "2026-12-16"

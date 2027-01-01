@@ -35,6 +35,9 @@ CASE_SPEC.loader.exec_module(cases)
 ARTWORK_SPEC = importlib.util.spec_from_file_location("badge_artwork", ROOT / "site" / "tools" / "prepare_badges.py")
 artwork = importlib.util.module_from_spec(ARTWORK_SPEC)
 ARTWORK_SPEC.loader.exec_module(artwork)
+FDE_SPEC = importlib.util.spec_from_file_location("fde_resources", ROOT / "site" / "tools" / "fde_resources.py")
+fde = importlib.util.module_from_spec(FDE_SPEC)
+FDE_SPEC.loader.exec_module(fde)
 PUBLIC_DOCS = (
     "README.md", "certz/catalogue/README.md", "certz/ARCHITECT_PATH.md", "certz/Azure/00_START_HERE.md",
     "certz/Azure/REVISION_SYSTEM.md", "certz/FreeLearning/GAPS.md",
@@ -43,7 +46,7 @@ PUBLIC_DOCS = (
     "site/docs/JOURNAL.md", "certz/2027/README.md", "certz/2027/REPORT.md",
     "certz/2027/EVIDENCE.md", "certz/2027/PRODUCTION.md",
     "certz/Google/README.md", "certz/Google/ROADMAP.md", "certz/Google/SOURCES.md",
-    "site/badges/README.md",
+    "site/badges/README.md", "site/docs/FDE_RESEARCH.md",
 )
 FROZEN_ASSETS = (
     "certz/2027/editions/2026-12-12/report.html",
@@ -51,7 +54,7 @@ FROZEN_ASSETS = (
 )
 MAINTAINED_REFERENCES = ("certz/2027/report.pdf",)
 SITE_ASSETS = ("site.css", "studio.css", "collection.css", "typography.css", "brand.svg",
-               "site.js", "collection.js", "tour.js", "favicon.svg")
+               "site.js", "collection.js", "tour.js", "favicon.svg", "fde.css", "fde.js")
 SOURCE_FILES = ("README.md", "ROADMAP.md", "SOURCES.md")
 
 
@@ -306,12 +309,18 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
     prefix = "" if prefix == "." else prefix + "/"
     nav = (
         ("index.html", "Explore"), ("free.html", "FREE credentials"),
+        ("fde.html", "FDE resources"),
         (document_url("certz/ARCHITECT_PATH.md"), "Roadmaps"),
         ("collection.html", "Badge cases"),
     )
     links = "".join(f'<a href="{prefix}{url}"'
                     f'{" aria-current=page" if current == url else ""}>{label}</a>'
                     for url, label in nav)
+    fde_assets = (
+        f'<link rel="stylesheet" href="{prefix}assets/fde.css?v={commit[:12]}">'
+        f'<script src="{prefix}assets/fde.js?v={commit[:12]}" defer></script>'
+        if current == "fde.html" else ""
+    )
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -324,6 +333,7 @@ def shell(title, body, current, commit, tour_example="read/Azure/AZ900/ROADMAP.h
 <link rel="stylesheet" href="{prefix}assets/studio.css?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/collection.css?v={commit[:12]}">
 <link rel="stylesheet" href="{prefix}assets/typography.css">
+{fde_assets}
 <script src="{prefix}assets/site.js" defer></script>
 <script src="{prefix}assets/collection-data.js" defer></script>
 <script src="{prefix}assets/collection.js?v={commit[:12]}" defer></script>
@@ -478,6 +488,8 @@ def build(root=ROOT, ref="HEAD"):
         artworks, artwork_assets = load_artwork(snapshot, entries + partial)
         required.update(("site/data/badge-artwork.json", "site/badges/provenance.json"))
         flow_model = snapshot.json(flows.DATA_PATH)
+        fde_model = snapshot.json(fde.DATA_PATH)
+        fde_entries = fde.validate(fde_model)
         documents, frozen, downloads = publication_paths(snapshot, required, entries, partial)
         snapshot.preload(documents | frozen | downloads | {"site/" + n for n in SITE_ASSETS})
         routes = {p: document_url(p) for p in documents}
@@ -617,6 +629,10 @@ def build(root=ROOT, ref="HEAD"):
         generated["collection.html"] = shell(
             "Your badge cases", cases.render_collection(entries, artworks),
             "collection.html", snapshot.commit, tour_example).encode()
+        generated["fde.html"] = shell(
+            "Forward deployed engineer resources", fde.render(fde_model),
+            "fde.html", snapshot.commit, tour_example).encode()
+        generated["fde-resources.json"] = snapshot.read(fde.DATA_PATH)
         generated["assets/collection-data.js"] = (
             '"use strict";window.CertzCollectionCatalogue = Object.freeze('
             + json.dumps(sorted(e["id"] for e in entries)) + ');\n'
@@ -665,6 +681,8 @@ def build(root=ROOT, ref="HEAD"):
             "reviewed_entries": len(entries),
             "reviewed_guides": len({e["roadmap"] for e in entries}),
             "free_entries": sum(e["free_status"] == "always_free" for e in entries),
+            "fde_resources": len(fde_entries),
+            "fde_free_learning": sum(e["learning_cost"] == "free" for e in fde_entries),
             "partial_entries": len(partial),
             "visual_roadmaps": len(roadmap_sections),
             "badge_artwork": dict(sorted(Counter(
