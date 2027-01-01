@@ -5,6 +5,32 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-01 - The back of a pin should explain how it fastens
+
+The owner pointed out that the two highlights on the back looked like
+bumps. There was a reason: they were just two circles. The compact cards
+didn't show hardware at all. A real pin has a hinge, a stem you can follow
+with your eye and a hook with an opening. All three now sit on a separate
+plane, so the stem stays intact even across the gaps in a wheel-shaped badge.
+The tint comes from the provider, with a much quieter reflection than before.
+One piece still read backwards: the letters on the KCNA badge were holes
+in the source drawing. An inner plate now fills the space behind those
+letters without editing the front or closing the other wheels' open spokes.
+
+The fronts needed two different treatments. The approved credential images
+already carried the issuer detail, so the new rim follows their silhouettes
+without repainting them. The course artwork had a provider mark underneath
+the topic drawing. Separating them made space for the course symbol and a
+legible name, from the red lamp on the IIT Madras medallion to the blue gear
+and circuit tree on the IIT Kharagpur piece. The six freeCodeCamp faces kept
+their short labels.
+
+Looking across the whole shelf also exposed a layout issue. A long certificate
+condition wrapped to another line and moved one card's controls below its
+neighbors. Shared rows now align the prices and disclosure controls without
+cutting off the wording. The business introduction and cost explanation moved
+below the routes so the catalogue comes first.
+
 ## 2027-01-01 - Teach the business decision, not just the build
 
 The owner asked what a working technologist could learn from an executive MBA

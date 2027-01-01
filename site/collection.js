@@ -401,9 +401,9 @@
     }
     function liftBadge(slot) {
       const box = currentBox();
-      const code = study ? slot.querySelector(".pin-code").textContent : slot.dataset.pinDirectory.split("/").pop();
+      const code = slot.querySelector(".pin-code").textContent;
       renderMetalBadge(spin, slot.querySelector(".pin-art"), code, box.dataset.caseProvider, box.dataset.studyMetal);
-      find("inspection-name").textContent = slot.querySelector(".pin-code").textContent;
+      find("inspection-name").textContent = code;
       delete inspection.dataset.manual;
       inspection.dataset.paused = String(motion.matches);
       find("auto").textContent = motion.matches ? "Start turn" : "Pause turn";
@@ -525,6 +525,8 @@
       if (!box) return;
       const profile = Array.from(box.classList).find(name => name.startsWith("case-") && name !== "case-shell");
       model.className = "cabinet-case " + (profile || "case-custom");
+      model.dataset.badgeProvider = box.dataset.caseProvider;
+      if (study) model.dataset.studyMetal = box.dataset.studyMetal;
       const form = box.dataset.caseForm;
       const columns = Number(box.dataset.caseColumns), rows = Number(box.dataset.caseRows);
       const pageSize = columns * rows;
@@ -780,6 +782,7 @@
     spin.replaceChildren();
     spin.dataset.badgeProvider = provider;
     if (studyMetal) spin.dataset.studyMetal = studyMetal;
+    else delete spin.dataset.studyMetal;
     spin.style.setProperty("--badge-mask", art ? "url(" + JSON.stringify(art.src) + ")" : "none");
     const compact = spin.classList.contains("library-badge-spin");
     const halfDepth = compact ? 2 : 4;
@@ -801,30 +804,26 @@
     front.className = "badge-face badge-front";
     back.className = "badge-face badge-back";
     back.setAttribute("role", "img");
-    back.setAttribute("aria-label", "Illustrative " + provider + "-tinted brushed-metal reverse, not issuer artwork");
+    back.setAttribute("aria-label", "Illustrative " + provider + "-tinted brushed-metal reverse with a hinged pin and open hook, not issuer artwork");
     if (art) {
       const image = art.cloneNode();
       image.className = "badge-face-art";
       image.loading = "eager";
       front.append(image);
     } else front.textContent = "Artwork unavailable";
-    const code = doc.createElement("span");
-    code.className = "badge-back-code";
-    code.textContent = identifier;
-    if (!compact) {
-      const engraving = doc.createElement("span");
-      engraving.className = "badge-engraving";
-      engraving.textContent = "CERTZDESK";
-      for (let index = 0; index < 2; index++) {
-        const clasp = doc.createElement("i");
-        clasp.className = "badge-clasp";
-        clasp.setAttribute("aria-hidden", "true");
-        back.append(clasp);
-      }
-      back.append(engraving);
-    }
-    back.append(code);
-    spin.append(front, back);
+    const stamp = doc.createElement("span");
+    stamp.className = "badge-back-code";
+    const maxLetters = compact ? 9 : 15;
+    const mark = [identifier, provider, "certzDesk"].find(text => text && text.length <= maxLetters);
+    stamp.textContent = mark;
+    stamp.style.setProperty("--letters", mark.length);
+    back.append(stamp);
+
+    // The pin spans openwork (e.g. a wheel's spokes), not just painted pixels.
+    const fastener = doc.createElement("span");
+    fastener.className = "badge-fastener";
+    fastener.setAttribute("aria-hidden", "true");
+    spin.append(front, back, fastener);
   }
   const spinControls = new Map();
   const spinVisibility = root.IntersectionObserver ? new root.IntersectionObserver(entries => {
@@ -878,18 +877,13 @@
   }
   function initLibraryBadges() {
     if (!spinVisibility) return;
-    all(".credential-card .sticker-stage").forEach(stage => {
+    all(".credential-card .sticker-stage, .course-sticker").forEach(stage => {
       const art = stage.querySelector("img");
       if (!art || stage.tagName !== "A") return;
-      const card = stage.closest(".credential-card");
-      const button = doc.createElement("button"), spin = doc.createElement("span");
-      button.type = "button";
-      button.className = stage.className;
-      button.setAttribute("aria-label", "Spin badge: " + card.dataset.title);
+      const card = stage.closest(".credential-card, .fde-card");
+      const spin = doc.createElement("span");
       spin.className = "badge-spin library-badge-spin";
-      button.append(...stage.childNodes);
-      stage.replaceWith(button);
-      attachSpinMomentum(button, spin, visible => {
+      function showModel(visible) {
         if (visible === spin.isConnected) return;
         if (visible) {
           renderMetalBadge(spin, art, card.dataset.code, card.dataset.provider, card.dataset.studyMetal);
@@ -899,7 +893,20 @@
           spin.replaceWith(art);
           spin.replaceChildren();
         }
-      });
+      }
+      if (stage.classList.contains("course-sticker")) {
+        // A course badge remains a direct link to its case, even with motion off.
+        spinControls.set(stage, {visible: false, sync() { showModel(this.visible && !doc.hidden); }});
+        spinVisibility.observe(stage);
+        return;
+      }
+      const button = doc.createElement("button");
+      button.type = "button";
+      button.className = stage.className;
+      button.setAttribute("aria-label", "Spin badge: " + card.dataset.title);
+      button.append(...stage.childNodes);
+      stage.replaceWith(button);
+      attachSpinMomentum(button, spin, showModel);
     });
   }
   function initReaderBadges() {

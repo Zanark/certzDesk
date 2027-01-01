@@ -180,7 +180,8 @@ def build_ui_preview(testcase):
     # Explicit preview: committed catalogue, current generator/UI/artwork inputs.
     registry = json.loads((ROOT / "site" / "data" / "badge-artwork.json").read_text("utf-8"))
     preview_paths = {"site/" + name for name in site.SITE_ASSETS}
-    preview_paths.update(("site/data/badge-artwork.json", "site/badges/provenance.json"))
+    preview_paths.update(("site/data/badge-artwork.json", "site/badges/provenance.json",
+                          site.course_badges.DATA_PATH, site.fde.DATA_PATH, site.fde.MBA_PATH))
     preview_paths.update(record["asset"] for group in ("badges", "providers")
                          for record in registry[group].values() if record.get("asset"))
     for path in preview_paths:
@@ -204,8 +205,8 @@ def check_raised_badge(testcase, spin, compact=False):
         lightingMask:getComputedStyle(front,'::before').maskImage,
         lighting:getComputedStyle(front,'::before').backgroundImage,
         lightingZ:getComputedStyle(front,'::before').zIndex,
-        clasps:n.querySelectorAll('.badge-clasp').length,
-        engraving:n.querySelectorAll('.badge-engraving').length
+        fastener:getComputedStyle(n.querySelector('.badge-fastener')).backgroundImage,
+        stamp:n.querySelector('.badge-back-code').textContent
       };
     }""")
     if compact:
@@ -222,8 +223,8 @@ def check_raised_badge(testcase, spin, compact=False):
         testcase.assertGreater(surface["z"], previous["z"])
         testcase.assertLess(surface["scale"], previous["scale"])
         previous = surface
-    testcase.assertEqual(model["clasps"], 0 if compact else 2)
-    testcase.assertEqual(model["engraving"], 0 if compact else 1)
+    testcase.assertIn("badge-fastener.svg", model["fastener"])
+    testcase.assertTrue(model["stamp"])
     return model
 
 
@@ -284,7 +285,7 @@ def check_library_refresh(testcase, browser, base, width, theme, output=None):
         testcase.assertTrue(page.locator(".library-badge-spin").evaluate_all("""ns=>ns.every(n=>
           n.querySelectorAll('.badge-edge').length===3 &&
           n.querySelectorAll('.badge-bevel').length===2 &&
-          !n.querySelector('.badge-clasp,.badge-engraving'))"""))
+          n.querySelectorAll('.badge-fastener').length===1)"""))
         button.scroll_into_view_if_needed()
         page.wait_for_function("n=>!n.disabled", arg=button.element_handle())
         model = spin.element_handle()
@@ -589,7 +590,11 @@ def check_provider_metal_backs(testcase, browser, base, width, theme, output=Non
         source:n.querySelector('.badge-face-art').src,
         edgeCount:n.querySelectorAll('.badge-edge').length,
         bevelCount:n.querySelectorAll('.badge-bevel').length,
-        clasps:n.querySelectorAll('.badge-clasp').length,
+        fasteners:n.querySelectorAll(':scope > .badge-fastener').length,
+        pin:getComputedStyle(n.querySelector('.badge-fastener')).backgroundImage,
+        hiddenFront:getComputedStyle(n.querySelector('.badge-fastener')).backfaceVisibility,
+        raised:(new DOMMatrix(getComputedStyle(n.querySelector('.badge-fastener')).transform)).m43 <
+               (new DOMMatrix(getComputedStyle(n.querySelector('.badge-back')).transform)).m43,
         masked:getComputedStyle(n.querySelector('.badge-back')).maskImage!=='none',
         motion:getComputedStyle(n).animationPlayState,
         shimmer:getComputedStyle(n.querySelector('.badge-back'),'::after').animationName})"""
@@ -622,7 +627,10 @@ def check_provider_metal_backs(testcase, browser, base, width, theme, output=Non
             testcase.assertIn("conic-gradient", finish["background"])
             testcase.assertIn(name, finish["label"])
             testcase.assertIn("not issuer artwork", finish["label"])
-            testcase.assertEqual((finish["edgeCount"], finish["bevelCount"], finish["clasps"]), (9, 3, 2))
+            testcase.assertEqual((finish["edgeCount"], finish["bevelCount"], finish["fasteners"]), (9, 3, 1))
+            testcase.assertIn("badge-fastener.svg", finish["pin"])
+            testcase.assertEqual(finish["hiddenFront"], "hidden")
+            testcase.assertTrue(finish["raised"])
             testcase.assertTrue(finish["masked"])
             testcase.assertEqual((finish["motion"], finish["shimmer"]), ("paused", "none"))
             rotation = page.locator("[data-cabinet-rotation]")
@@ -643,7 +651,9 @@ def check_provider_metal_backs(testcase, browser, base, width, theme, output=Non
             compact = card.locator(".library-badge-spin").evaluate(sample)
             testcase.assertEqual(compact["provider"], name)
             testcase.assertEqual(compact["background"], finishes[name]["background"])
-            testcase.assertEqual((compact["edgeCount"], compact["bevelCount"], compact["clasps"]), (3, 2, 0))
+            testcase.assertEqual((compact["edgeCount"], compact["bevelCount"], compact["fasteners"]), (3, 2, 1))
+            testcase.assertEqual(compact["pin"], finishes[name]["pin"])
+            testcase.assertTrue(compact["raised"])
             routes.append((name, card.locator(".explore-credential").get_attribute("href")))
         testcase.assertLess(page.locator(".library-badge-spin").count(), page.locator("[data-card]").count())
         for name, route in routes:
@@ -654,7 +664,9 @@ def check_provider_metal_backs(testcase, browser, base, width, theme, output=Non
                 finish = figure.locator(".reader-badge-spin").evaluate(sample)
                 testcase.assertEqual(finish["provider"], reader_provider)
                 testcase.assertEqual(finish["background"], finishes[reader_provider]["background"])
-                testcase.assertEqual((finish["edgeCount"], finish["bevelCount"], finish["clasps"]), (9, 3, 2))
+                testcase.assertEqual((finish["edgeCount"], finish["bevelCount"], finish["fasteners"]), (9, 3, 1))
+                testcase.assertEqual(finish["pin"], finishes[reader_provider]["pin"])
+                testcase.assertTrue(finish["raised"])
             testcase.assertIn(name, page.locator("[data-reader-badge]").evaluate_all(
                 "ns=>ns.map(n=>n.dataset.provider)"))
         testcase.assertEqual(page.evaluate("localStorage.getItem('certzdesk.collection.v2')"), raw)

@@ -1,0 +1,45 @@
+certzDesk badge faces, satin metal and working pin details
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/43
+Milestone: Provider-led badge artwork and a recognizable reverse at every model size
+Dependencies: Artwork registry and provenance, raised badge renderer (32), branded reverses (38), course collections (42-43)
+Purpose: Make each badge look like a small, well-made enamel pin. The reverse should show how the pin fastens, not two round studs.
+
+Tasks:
+- Inspect every credential and course face, including the separate research shelf.
+- Preserve approved issuer, supplied and study originals, their identities, contours and disclosure boundaries.
+- Refine course silhouettes, type, topic drawings and colors against their provider references.
+- Fit an open hook, hinge and tapered pin across the backs of the models, including compact cards.
+- Align badge, price, description and disclosure rows on course cards; move the business introduction and course help to the bottom.
+- Verify real rendered hardware, light and dark surfaces, motion controls, storage and published input boundaries.
+
+Acceptance criteria:
+- Provider finishes improve the presentation of all credential art without recoloring source images, inventing issuer awards or changing recorded state.
+- Every course retains distinct subject art. The six freeCodeCamp pieces still have one contained short word per face.
+- The metal has fine directional grain and restrained highlights, with recognizable hardware even over cut-outs and on small screens.
+- Card, reader and inspection models share the finish. Offscreen release, accessible links, reduced motion and manual inspection continue to work.
+- Course cards line up across each row without hiding longer titles or prices. Both routes, the business filter link and cost notes remain usable.
+
+Completion evidence:
+- Front/back browser contact sheets cover 193 released credentials, all 109
+  study badges and the six excluded research entries. The study artwork has
+  45 provider treatments, 35 die shapes and 109 distinct topic drawings.
+  All six freeCodeCamp labels fit within the enamel with clearance in Edge.
+- The separate hinge, tapered stem and open hook bridge transparent shapes.
+  The KCNA reverse has an internal plate behind its cut-out letters to avoid
+  mirrored text. No approved credential image or provenance was replaced.
+- All 60 site, studio, collection and artwork checks passed, as did 12 course
+  checks. Four case/reader scenarios passed. One narrow reader momentum wait
+  timed out in the concurrent run; the complete scenario then passed alone
+  at 320, 800 and 1280 pixels. The cause of the timeout was not established.
+  The reverse-material scenario also passed after the KCNA refinement.
+- Checked aligned rows, an expanded card, track links, phone and desktop
+  controls, no-script fallback, reduced motion and unchanged saved records.
+  Technical and visual review are not owner acceptance.
+
+Completion log:
+- 2027-01-01: The owner requests a visual pass on every badge, a closer match to each provider, and clean metal backs with actual hook shapes.
+- 2027-01-01: The owner points out staggered course-card bottoms and asks for the business introduction and notes after the main content.
+- 2027-01-01: Reviewed the full shelf, tuned type, softened the metal grain
+  and corrected mirrored lettering found in the openwork contact sheet.

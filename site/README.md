@@ -10,7 +10,9 @@ remains reachable through Home's Cost filter.
 
 **Courses** (`courses.html`) combines the FDE and executive MBA-style tracks.
 Choose a Study track to narrow the list. Its header uses the ordinary studio
-layout; the art stays on the course cards and in provider cases. `fde.html`
+layout; the art stays on the course cards and in provider cases. The cards
+share row boundaries for the badge, prices, description and disclosure.
+The business introduction and cost notes follow the routes. `fde.html`
 still opens the FDE track and its existing section anchors. The FDE download
 stays `fde-resources.json`, and the business download is `mba-resources.json`.
 `site\docs\FDE_RESEARCH.md` records research scope, official evidence, India
@@ -146,11 +148,17 @@ CSS relief and lighting, not a curved 3D mesh or new issuer artwork. The same
 static face lighting follows the case pins' alpha contours and remains
 available when decorative motion is paused.
 
-Front-page cards use a minimal construction: three side slices, two bevel
-shoulders and a plain illustrative metal reverse with the credential code.
-Readers and enlarged inspection retain nine side slices, three shoulders
-and their fuller illustrative reverse. No additional image, rendering
-dependency or per-badge animation loop is needed for this relief.
+Cards use three side slices and two bevel shoulders; readers and enlarged
+inspection retain nine side slices and three shoulders. All reverses have
+provider-tinted satin metal, a short stamp and one local `badge-fastener.svg`
+with a hinge, needle and open catch. It sits above the back, outside the
+alpha mask so it can bridge gaps in openwork badges. The reverse mirrors
+the shape, not the stamp. The hardware is illustrative, not issuer artwork.
+
+In Courses, hover or keyboard-focus a study badge to see its back with
+motion enabled. The link still opens its provider case. For a still view
+use the case's Front and Back controls, including with reduced motion.
+Static study trays show their faces without needing an achievement.
 
 Library relief is instantiated only while its button intersects the viewport.
 Leaving the viewport, filtering a card out or hiding the tab releases those

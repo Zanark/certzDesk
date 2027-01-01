@@ -18,33 +18,58 @@
 .fde-page .filters select { min-height: 44px; }
 .fde-page .filters .search-label { grid-column: span 2; }
 .fde-page .filters input[type=search] { padding-right: .9rem; }
-.fde-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.fde-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: stretch; }
 .fde-card {
+  display: flex;
+  flex-direction: column;
+  gap: .85rem;
   min-width: 0;
   border: 1px solid var(--line);
   border-radius: 6px 17px 6px 6px;
-  padding: clamp(.8rem, 1.5vw, 1.25rem);
+  padding: clamp(.9rem, 1.5vw, 1.25rem);
   background: linear-gradient(140deg, var(--panel), var(--panel-soft));
   box-shadow: var(--shadow);
   overflow-wrap: anywhere;
 }
-.course-card-head { display: grid; grid-template-columns: minmax(76px, 104px) minmax(0, 1fr); align-items: center; gap: .8rem; min-height: 112px; }
-.course-card-head .eyebrow { font-size: .61rem; letter-spacing: .10em; margin: 0; }
-.course-sticker { display: grid; place-items: center; border-radius: 8px; background: radial-gradient(ellipse, var(--glow), transparent 70%); }
-.course-sticker img { display: block; width: 100%; height: auto; filter: drop-shadow(0 5px 5px #05142348); }
-.fde-card h3 { font-size: 1.03rem; line-height: 1.32; letter-spacing: -.02em; margin: .4rem 0 .35rem; }
-.fde-card h3 a { color: var(--ink); }
+.fde-card[hidden] { display: none; }
+.course-card-head { display: grid; grid-template-columns: min(31%, 108px) minmax(0, 1fr); align-items: center; gap: .9rem; }
+.course-card-head > div { display: flex; flex-direction: column; align-self: stretch; justify-content: center; }
+.course-card-head .eyebrow { font-size: .65rem; letter-spacing: .09em; margin: 0; line-height: 1.4; }
+.course-sticker { display: grid; place-items: center; width: 100%; aspect-ratio: 1; border-radius: 8px; perspective: 800px; }
+.course-sticker > img { width: 100%; height: auto; filter: drop-shadow(0 4px 3px #05142342); }
+.course-sticker .library-badge-spin { transform: none; animation: none; }
+.course-sticker .badge-face::after { animation: none; }
+.motion-on .course-sticker .library-badge-spin { transition: transform .55s ease; }
+.motion-on .course-sticker:focus-visible .library-badge-spin { transform: rotateY(180deg); }
+@media (hover: hover) {
+  .motion-on .course-sticker:hover .library-badge-spin { transform: rotateY(180deg); }
+}
+.fde-card h3 { font-size: 1.03rem; line-height: 1.32; letter-spacing: -.02em; margin: .36rem 0; }
+.fde-card h3 a { color: var(--ink); text-decoration-color: var(--line); }
+.fde-card h3 a:hover, .fde-card h3 a:focus-visible { color: var(--accent); text-decoration-color: currentColor; }
 .fde-card p, .fde-card details { font-size: .85rem; }
-.fde-card .fde-meta, .fde-card .course-study-label { color: var(--muted); font-size: .72rem; line-height: 1.35; margin: .25rem 0; }
-.fde-costs { display: flex; flex-wrap: wrap; gap: .35rem; margin: .7rem 0; font-size: .71rem; font-weight: 650; }
-.fde-costs span, .course-library-card .course-chip { padding: .27rem .5rem; border: 1px solid var(--line); border-radius: 4px; background: var(--glass-clear); }
+.fde-card > p { margin: 0; line-height: 1.55; }
+.fde-card .fde-meta, .fde-card .course-study-label { color: var(--muted); font-size: .74rem; line-height: 1.45; margin: 0; }
+.fde-costs { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; min-height: 3.9em; padding-block: .42rem; background: var(--glass-clear); border: 1px solid var(--line); border-radius: 6px; font-size: .74rem; line-height: 1.4; font-weight: 600; }
+.fde-costs span { padding-inline: .65rem; }
+.fde-costs span + span { border-left: 1px solid var(--line); }
 .fde-card[data-learning=free] .fde-costs span:first-child, .course-library-card[data-cost=course-free] .course-chip { color: var(--accent); }
-.fde-card details { border-top: 1px solid var(--line); }
-.fde-card summary { min-height: 44px; padding: .6rem 0; color: var(--accent); font-weight: 650; }
+.fde-card details { border-top: 1px solid var(--line); margin-top: auto; }
+.fde-card summary { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 44px; padding: .55rem 0; color: var(--accent); font-weight: 650; line-height: 1.4; }
+.fde-card summary::-webkit-details-marker { display: none; }
+.fde-card summary::after { content: "+"; font-size: 1.1rem; font-weight: 500; }
+.fde-card details[open] summary::after { content: "−"; }
 .fde-card dd { margin-left: 0; }
-.course-card-kind { color: var(--muted); font-size: .66rem; }
+@supports (grid-template-rows: subgrid) {
+  /* Line up the four bands within each row; opening one card never resizes the entire catalogue. */
+  .fde-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+  .fde-card details { margin-top: 0; }
+}
+@media (min-width: 681px) {
+  .fde-card h3 { flex: 1; min-height: 2lh; }
+  .fde-card > p { min-height: 3lh; }
+}
 .course-library-card .credential-code { letter-spacing: .025em; }
-.badge-spin[data-study-metal="fcc"] .badge-engraving { display: none; }
 .fde-route { padding: 2rem 0 1rem; }
 .fde-route > p { max-width: 80ch; }
 .fde-route > ol { list-style: none; padding: 0; max-width: 82ch; }
@@ -60,9 +85,6 @@
 .course-collection .case-lid { border-bottom-color: var(--case-metal); }
 .course-collection .case-cushion { border-color: var(--case-metal); }
 .course-showroom-link { color: #eef4fa; background: #1b2b3d; border-color: #8c9fb4; margin: .15rem 0 .3rem; min-height: 44px; }
-.course-collection .pin-slot .pin-enamel { opacity: 1; filter: none; }
-.course-collection .pin-slot .pin-art { filter: drop-shadow(0 3px 4px #0008); }
-.course-collection .cabinet-pin .cabinet-badge-art { opacity: 1; filter: drop-shadow(0 1px 2px #000a); }
 .course-collection .cabinet-pin:focus-visible { outline-color: #e3eaf7; }
 .course-brand-mark { margin: .65rem 0; }
 .course-brand-mark > div { display: grid; place-items: center; width: fit-content; padding: 50px; background: #0a0a23; }
@@ -77,6 +99,6 @@
   .course-collection .collection-intro h1 { flex: 1 0 100%; }
 }
 @media print {
-  .fde-grid { display: block; }
+  .fde-grid, .fde-card { display: block; }
   .fde-card, .fde-route li { break-inside: avoid; margin-bottom: 1rem; }
 }

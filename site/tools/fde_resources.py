@@ -189,14 +189,16 @@ def card(item, art):
         "access": item["access"], "level": item["level"], "track": track,
     }
     attrs = " ".join(f'data-{key}="{e(value)}"' for key, value in attributes.items())
-    assessment = ("Programme fee" if item.get("price_label") else
-                  "Exam / assessment" if item["type"] == "certification" else "Credential")
+    price = cost_label(item)
+    if item.get("price_label"):
+        price = "Programme fee: " + price
     award = (f"<dt>How to earn it</dt><dd>{e(item['requirements'])}</dd>"
              if "requirements" in item else "")
     time = f" · {e(item['study_time'])}" if item.get("study_time") else ""
     application_label = ("Where this helps in a tech role" if track == "mba" else
                          "How you might use it on a customer project")
-    return f"""<article class="fde-card" id="{e(item['id'])}" data-fde-card {attrs}>
+    return f"""<article class="fde-card" id="{e(item['id'])}" data-fde-card {attrs}
+data-title="{e(item['title'])}" data-code="{e(art.label)}" data-study-metal="{e(art.provider.key)}">
 <header class="course-card-head">
 <a class="course-sticker" href="{e(art.case_url)}" aria-label="Find the {e(item['title'])} study badge in its provider case">{badge_image(art)}</a>
 <div><p class="eyebrow">{e(item['provider'])}</p>
@@ -204,7 +206,7 @@ def card(item, art):
 <p class="fde-meta">{e(TYPES[item['type']])} · {e(item['level'].title())}{time}</p>
 <p class="course-study-label">Study badge · not an award</p></div></header>
 <div class="fde-costs"><span>{e(LEARNING_COSTS[item['learning_cost']])}</span>
-<span>{assessment}: {e(cost_label(item))}</span></div>
+<span>{e(price)}</span></div>
 <p>{e(item['description'])}</p>
 <details><summary>Practice, prerequisites &amp; cost evidence</summary><dl>
 <dt>{application_label}</dt><dd>{e(application)}</dd>{award}
@@ -289,18 +291,6 @@ explain a prior choice, revisit its stage before adding a new one.</p>
 <div class="studio-stats"><span><strong>{len(all_resources)}</strong> resources</span>
 <span><strong>{free}</strong> free to study</span>
 <a href="course-cases.html"><strong>{len(providers)}</strong> provider cases</a></div></section>
-{mba_intro}
-<details class="course-scope"><summary>About these courses &amp; what free means</summary>
-<div>
-<p><strong>A maintained catalogue, not everything on the internet.</strong> {escape(model['scope'])}</p>
-<p><strong>Free learning is not a free certification.</strong> A course completion certificate, lab badge,
-job simulation, university qualification and proctored certification are different outcomes.
-Cloud usage, API tokens, hardware, subscriptions, tax, retakes and prerequisite exams can cost extra.
-None of these resources is a universal FDE licence or a hiring guarantee.</p>
-<p>India-focused platforms are marked separately. Global online links are intended for India and
-international discovery; admission, regional payments, languages, age, identity and exam-delivery rules
-must be checked with the provider. Evidence cutoff: <time>{escape(model['reviewed_on'])}</time>.</p>
-<p><a href="read/docs/FDE_RESEARCH.html">Read the research, exclusions and maintenance rules</a>.</p></div></details>
 <section id="fde-catalogue" class="library"><div class="course-section-head"><div><h2>Browse the catalogue</h2>
 <p>Free study first. Where a certificate or exam costs extra, the card says so.</p></div>
 <div class="course-track-links"><a href="fde-resources.json" download>FDE resources (JSON)</a>{mba_download}</div></div>
@@ -319,4 +309,17 @@ When returning after a break, explain the previous stage without notes before ad
 <ol>{route}</ol><p class="notice">After one day, rebuild the last step without notes. After one week, explain its trade-offs.
 After one month, repeat it on a different practice problem. If recall fails, revisit that stage.</p>
 <p class="evidence">Role evidence: {role_sources}. This is a suggested study route, not an employer-approved syllabus.</p></section>
-{mba_route}</main>"""
+{mba_route}
+{mba_intro}
+<details class="course-scope"><summary>About these courses &amp; what free means</summary>
+<div>
+<p><strong>A maintained catalogue, not everything on the internet.</strong> {escape(model['scope'])}</p>
+<p><strong>Free learning is not a free certification.</strong> A course completion certificate, lab badge,
+job simulation, university qualification and proctored certification are different outcomes.
+Cloud usage, API tokens, hardware, subscriptions, tax, retakes and prerequisite exams can cost extra.
+None of these resources is a universal FDE licence or a hiring guarantee.</p>
+<p>India-focused platforms are marked separately. Global online links are intended for India and
+international discovery; admission, regional payments, languages, age, identity and exam-delivery rules
+must be checked with the provider. Evidence cutoff: <time>{escape(model['reviewed_on'])}</time>.</p>
+<p><a href="read/docs/FDE_RESEARCH.html">Read the research, exclusions and maintenance rules</a>.</p></div></details>
+</main>"""

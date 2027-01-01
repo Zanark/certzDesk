@@ -41,7 +41,8 @@
 /* The same source alpha, contain scaling and centred bounds define both layers. */
 .pin-silhouette{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;filter:brightness(0);opacity:.65}
 .pin-enamel{display:none;position:absolute;inset:0;align-items:center;justify-content:center}
-.pin-earned .pin-enamel{display:flex}
+.pin-earned .pin-enamel,[data-course-pin] .pin-enamel{display:flex}
+.case-shell .pin-enamel{filter:drop-shadow(0 1px 0 var(--case-metal)) drop-shadow(0 3px 2px #03091288)}
 .pin-art{display:block;height:100%;width:100%;object-fit:contain;object-position:center}.pin-art-link{display:block;width:100%;height:100%}
 .pin-art-unavailable{display:grid;place-items:center;height:95px;max-width:104px;margin:0 auto .4rem;font-size:.65rem;color:#c3d5e7}
 .credential-art-unavailable{display:block;max-width:190px;text-align:center;font-size:.78rem;line-height:1.4;color:var(--muted,#526477)}
@@ -160,7 +161,7 @@
 .cabinet-pins-dense .cabinet-pin-code{font-size:clamp(.24rem,.45vw,.4rem)}
 .cabinet-pin{min-width:0;min-height:44px;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;padding:4px;border:0;border-radius:12px;box-shadow:none;color:#f2f4f8;cursor:pointer;background:transparent;transform-style:preserve-3d;pointer-events:auto}
 .cabinet-pin:hover,.cabinet-pin[aria-pressed=true]{background:radial-gradient(ellipse,#ffffff18,transparent 75%)}
-.cabinet-badge-surface{display:block;position:relative;min-height:0;max-height:70%;width:82%;flex:1;filter:drop-shadow(1px 2px 0 #b0b8bf) drop-shadow(2px 5px 3px #000b);transform:translateZ(5px);transition:transform .2s ease-out;pointer-events:none}
+.cabinet-badge-surface{display:block;position:relative;min-height:0;max-height:70%;width:82%;flex:1;filter:drop-shadow(0 1px 0 var(--rim-light)) drop-shadow(0 1px 0 var(--rim-dark)) drop-shadow(1px 4px 3px #0209138c);transform:translateZ(5px);transition:transform .2s ease-out;pointer-events:none}
 .cabinet-badge-surface .cabinet-badge-art{display:block;position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;pointer-events:none}
 .cabinet-pin:hover .cabinet-badge-surface{transform:translateZ(14px) translateY(-2px)}
 .cabinet-pin-code{display:block;position:relative;max-width:100%;font:600 clamp(.38rem,.7vw,.63rem)/1.2 Consolas,monospace;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -206,54 +207,103 @@
 .badge-spin{transform:rotateX(-9deg) rotateY(var(--badge-y,-18deg));animation:badge-revolve 28s ease-in-out infinite}
 .badge-inspection[data-paused=true] .badge-spin{animation-play-state:paused}
 .badge-inspection[data-manual=true] .badge-spin{animation:none}
-.badge-face,.badge-edge,.badge-bevel{position:absolute;inset:0;mask:var(--badge-mask,none) center/contain no-repeat;background:linear-gradient(125deg,#d9e2e8,#707d8b 18%,#f7f0dd 32%,#8d9ba9 42%,#e0ebf4 57%,#53606c 78%,#b5c3cb);pointer-events:none}
-.badge-edge{background:linear-gradient(100deg,#667786,#e6dcc0 30%,#33414e 55%,#c9d2d7 75%,#728594)}
-.badge-bevel{background:linear-gradient(145deg,#fff8e6 0%,#dcecf2 20%,#829aa9 38%,#e7edf0 49%,#677f90 66%,#304659 85%,#a7bac5)}
+.badge-face,.badge-edge,.badge-bevel{position:absolute;inset:0;mask:var(--badge-mask,none) center/contain no-repeat;pointer-events:none}
+.badge-edge{background:linear-gradient(105deg,var(--rim-dark),var(--rim-light) 21%,var(--rim-dark) 46%,var(--rim-light) 75%,var(--rim-dark))}
+.badge-bevel{background:var(--bezel,linear-gradient(143deg,var(--rim-light),var(--rim-dark) 43%,var(--rim-light) 77%,var(--rim-dark)))}
+.badge-bevel:has(+ .badge-front){background:linear-gradient(152deg,#fffcf5,var(--rim-light) 30%,var(--rim-dark) 52%,var(--rim-light) 73%,#334451)}
 .badge-face{backface-visibility:hidden}
 .badge-front{transform:translateZ(var(--badge-front-depth,8px)) scale(var(--badge-front-scale,.96))}
-.cabinet-badge-surface::before,.badge-front::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 30% 18%,#ffffff52,transparent 52%),radial-gradient(ellipse at 50% 35%,transparent 42%,#071b3652 100%),linear-gradient(150deg,#ffffff38,transparent 28% 68%,#03132940);pointer-events:none}
+.cabinet-badge-surface::before,.badge-front::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 42% 40%,transparent 47%,#0b182b0a 66%,#0515243d),linear-gradient(148deg,#fffef960 1%,#ffffff0d 26%,transparent 35% 70%,#06112024 88%,#ffffff29 93%);pointer-events:none}
 .cabinet-badge-surface::before{mask:var(--badge-mask) center/contain no-repeat}
-.cabinet-badge-surface::after,.badge-face::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 37%,#b5e9ff18 44%,#fff9 49%,#fff5 51%,#bceaff20 56%,transparent 63%);background-size:280% 100%;background-position:100% 0;opacity:0;pointer-events:none}
+.cabinet-badge-surface::after,.badge-face::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 37%,#fffef917 45%,#fffefa60 49%,#fffefa28 51%,transparent 61%);background-size:280% 100%;background-position:100% 0;opacity:0;pointer-events:none}
 .cabinet-badge-surface::after,.badge-front::after{z-index:2}
 .cabinet-badge-surface::after{mask:var(--badge-mask) center/contain no-repeat}
 .motion-on .cabinet-badge-surface::after,.motion-on .badge-face::after{animation:badge-shimmer 11s ease-in-out infinite;animation-delay:var(--badge-shimmer-delay,0s);animation-play-state:var(--badge-play-state,running)}
 .badge-back::after{--badge-shimmer-delay:-3.2s}
 .badge-inspection[data-paused=true] .badge-face::after,.cabinet-inspecting .cabinet-badge-surface::after,.decorative-paused .cabinet-badge-surface::after,.decorative-paused .badge-face::after{animation-play-state:paused}
 .badge-face-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.badge-spin{--badge-back-tint:#657b8c;--badge-back-accent:#c7dce5;--badge-back-angle:25deg}
-.badge-spin[data-badge-provider="Azure"]{--badge-back-tint:#1679c7;--badge-back-accent:#57d5f5;--badge-back-angle:18deg}
-.badge-spin[data-badge-provider="AWS"]{--badge-back-tint:#a45d16;--badge-back-accent:#ffb347;--badge-back-angle:32deg}
-.badge-spin[data-badge-provider="Google"]{--badge-back-tint:#4285f4;--badge-back-accent:#34a853;--badge-back-angle:45deg;--badge-back-alloy:conic-gradient(from 45deg at 45% 45%,#376cad,#e4edff 12%,#9e4545 26%,#f8ce81 43%,#48866a 62%,#dcf0df 78%,#376cad)}
-.badge-spin[data-badge-provider="Anthropic"]{--badge-back-tint:#b07859;--badge-back-accent:#e9c5a5;--badge-back-angle:8deg}
-.badge-spin[data-badge-provider="Hugging Face"]{--badge-back-tint:#d6a11c;--badge-back-accent:#fbe773;--badge-back-angle:62deg}
-.badge-spin[data-badge-provider="IBM SkillsBuild"]{--badge-back-tint:#285fb3;--badge-back-accent:#9ddaff;--badge-back-angle:0deg}
-.badge-spin[data-badge-provider="Neo4j"]{--badge-back-tint:#168b76;--badge-back-accent:#75c6ed;--badge-back-angle:38deg}
-.badge-spin[data-badge-provider="Redis"]{--badge-back-tint:#b83144;--badge-back-accent:#ff9b72;--badge-back-angle:12deg}
-.badge-spin[data-badge-provider="Cisco"]{--badge-back-tint:#087ba8;--badge-back-accent:#72dce3;--badge-back-angle:90deg}
-.badge-spin[data-badge-provider="OpenAI"]{--badge-back-tint:#18846f;--badge-back-accent:#afe6ce;--badge-back-angle:54deg}
-.badge-spin[data-badge-provider="Linux Foundation / CNCF"]{--badge-back-tint:#3e6ba2;--badge-back-accent:#e3c36a;--badge-back-angle:24deg}
-.badge-spin[data-badge-provider="HashiCorp"]{--badge-back-tint:#6d55a1;--badge-back-accent:#cec1f1;--badge-back-angle:70deg}
-.badge-spin[data-badge-provider="The Open Group"]{--badge-back-tint:#2f6591;--badge-back-accent:#acd5e1;--badge-back-angle:104deg}
-.badge-spin[data-badge-provider="Cloud Security Alliance"]{--badge-back-tint:#306c9b;--badge-back-accent:#85bde7;--badge-back-angle:146deg}
-.badge-spin[data-badge-provider="ISC2"]{--badge-back-tint:#368049;--badge-back-accent:#b8d981;--badge-back-angle:42deg}
-.badge-spin[data-badge-provider="IAPP"]{--badge-back-tint:#775e38;--badge-back-accent:#e2c285;--badge-back-angle:112deg}
-.badge-spin[data-badge-provider="FinOps Foundation"]{--badge-back-tint:#347c94;--badge-back-accent:#e4c66b;--badge-back-angle:78deg}
-.badge-spin[data-badge-provider="Oracle"]{--badge-back-tint:#a93940;--badge-back-accent:#f4a19a;--badge-back-angle:6deg}
-.badge-spin[data-badge-provider="Databricks"]{--badge-back-tint:#bd523c;--badge-back-accent:#ffb18a;--badge-back-angle:154deg}
-.badge-spin[data-badge-provider="Snowflake"]{--badge-back-tint:#3899c0;--badge-back-accent:#c6f4ff;--badge-back-angle:126deg}
-.badge-spin[data-badge-provider="MongoDB"]{--badge-back-tint:#25804e;--badge-back-accent:#a2dc8a;--badge-back-angle:58deg}
-.badge-spin[data-badge-provider="NVIDIA"]{--badge-back-tint:#60991c;--badge-back-accent:#c6ed67;--badge-back-angle:138deg}
-.badge-spin[data-badge-provider="Red Hat"]{--badge-back-tint:#a92d46;--badge-back-accent:#ee8b7b;--badge-back-angle:96deg}
-.badge-spin[data-badge-provider="Confluent"]{--badge-back-tint:#c56e39;--badge-back-accent:#58c4d7;--badge-back-angle:164deg}
-.badge-spin[data-badge-provider="GitHub"]{--badge-back-tint:#53516d;--badge-back-accent:#baa5e3;--badge-back-angle:118deg}
-.badge-spin[data-badge-provider="CompTIA"]{--badge-back-tint:#aa4843;--badge-back-accent:#efb18a;--badge-back-angle:172deg}
-.badge-spin[data-badge-provider="ISACA"]{--badge-back-tint:#24677b;--badge-back-accent:#8ac9d1;--badge-back-angle:84deg}
-.badge-spin[data-badge-provider="Microsoft"]{--badge-back-tint:#087fc5;--badge-back-accent:#7dbb35;--badge-back-angle:132deg;--badge-back-alloy:conic-gradient(from 132deg at 45% 45%,#287aaf,#d9effc 12%,#73a154 28%,#f5da94 45%,#bd7051 63%,#f9ded4 78%,#287aaf)}
-.badge-back{transform:rotateY(180deg) translateZ(var(--badge-back-depth,5px));background:repeating-linear-gradient(var(--badge-back-angle),#ffffff16 0 .6px,#0000000a .6px 1.4px),radial-gradient(ellipse at 30% 20%,#ffffff45,transparent 58%),var(--badge-back-alloy,conic-gradient(from var(--badge-back-angle) at 45% 45%,color-mix(in srgb,var(--badge-back-tint) 62%,#33434c),color-mix(in srgb,var(--badge-back-accent) 32%,#f0f3f2) 15%,color-mix(in srgb,var(--badge-back-tint) 70%,#53616b) 30%,color-mix(in srgb,var(--badge-back-accent) 50%,#dce4e8) 48%,color-mix(in srgb,var(--badge-back-tint) 64%,#46565f) 65%,color-mix(in srgb,var(--badge-back-accent) 24%,#f2eee4) 80%,color-mix(in srgb,var(--badge-back-tint) 60%,#526472)));display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:color-mix(in srgb,var(--badge-back-tint) 24%,#172633);text-shadow:0 1px #ffffffb8,0 -1px #1118;border-radius:4px}
-.badge-engraving{font:700 clamp(.55rem,1.3vw,.78rem)/1.4 system-ui,sans-serif;letter-spacing:.24em;margin-top:24%;max-width:70%}
-.badge-back-code{max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:600 .6rem/1.5 Consolas,monospace;letter-spacing:.08em}
-.badge-clasp{position:absolute;top:31%;left:33%;width:13%;height:13%;border-radius:50%;background:radial-gradient(circle at 36% 30%,#fff9e8 0 10%,color-mix(in srgb,var(--badge-back-accent) 35%,#a6a99f) 22%,color-mix(in srgb,var(--badge-back-tint) 42%,#49535b) 39%,#e4e6dc 46%,color-mix(in srgb,var(--badge-back-tint) 36%,#68737b) 62%,color-mix(in srgb,var(--badge-back-accent) 40%,#d1d2bc) 72%,#57636b 78%);box-shadow:1px 4px 3px #14212c80,inset 0 1px #fff9}
-.badge-clasp:nth-child(2){left:auto;right:33%}
+.badge-spin,.cabinet-case{
+  --badge-back-tint:#657b8c;--badge-back-accent:#c7dce5;--badge-back-angle:25deg;
+  --rim-light:color-mix(in srgb,var(--badge-back-accent) 42%,#f5f3eb);
+  --rim-dark:color-mix(in srgb,var(--badge-back-tint) 48%,#293744);
+}
+[data-badge-provider="Azure"]{--badge-back-tint:#126bb7;--badge-back-accent:#73c9fc;--badge-back-angle:18deg;--bezel:linear-gradient(165deg,#9cdcff,#d4efff 22%,#0a509a 47%,#093169 78%,#7ccdfa)}
+[data-badge-provider="AWS"]{--badge-back-tint:#a45d16;--badge-back-accent:#ffb347;--badge-back-angle:32deg;--bezel:linear-gradient(35deg,#18283e 25%,#ec9d38 26% 57%,#46546a 58%)}
+[data-badge-provider="Google"]{--badge-back-tint:#366dc3;--badge-back-accent:#72b89a;--badge-back-angle:45deg;--bezel:conic-gradient(#cf5145 24%,#dfa935 25% 49%,#33855a 50% 74%,#487bd1 75%)}
+[data-badge-provider="Anthropic"]{--badge-back-tint:#ad664d;--badge-back-accent:#eac2a1;--badge-back-angle:8deg}
+[data-badge-provider="Hugging Face"]{--badge-back-tint:#b88827;--badge-back-accent:#ffda71;--badge-back-angle:62deg}
+[data-badge-provider="IBM SkillsBuild"]{--badge-back-tint:#285fb3;--badge-back-accent:#9ddaff;--badge-back-angle:0deg;--bezel:repeating-linear-gradient(#21477d 0 2px,#85caff 2px 4px)}
+[data-badge-provider="Neo4j"]{--badge-back-tint:#168b76;--badge-back-accent:#75c6ed;--badge-back-angle:38deg}
+[data-badge-provider="Redis"]{--badge-back-tint:#b83144;--badge-back-accent:#ff9b72;--badge-back-angle:12deg}
+[data-badge-provider="Cisco"]{--badge-back-tint:#087ba8;--badge-back-accent:#72dce3;--badge-back-angle:90deg}
+[data-badge-provider="OpenAI"]{--badge-back-tint:#525cbb;--badge-back-accent:#8bddfc;--badge-back-angle:54deg}
+[data-badge-provider="Linux Foundation / CNCF"]{--badge-back-tint:#355eb1;--badge-back-accent:#7fcce9;--badge-back-angle:24deg}
+[data-badge-provider="HashiCorp"]{--badge-back-tint:#6843a7;--badge-back-accent:#c8b1ee;--badge-back-angle:70deg}
+[data-badge-provider="The Open Group"]{--badge-back-tint:#116575;--badge-back-accent:#95cce1;--badge-back-angle:104deg}
+[data-badge-provider="Cloud Security Alliance"]{--badge-back-tint:#27639b;--badge-back-accent:#85bde7;--badge-back-angle:146deg}
+[data-badge-provider="ISC2"]{--badge-back-tint:#1e797b;--badge-back-accent:#b0d970;--badge-back-angle:42deg}
+[data-badge-provider="IAPP"]{--badge-back-tint:#2c4e76;--badge-back-accent:#d88a83;--badge-back-angle:112deg}
+[data-badge-provider="FinOps Foundation"]{--badge-back-tint:#355369;--badge-back-accent:#efc55b;--badge-back-angle:78deg}
+[data-badge-provider="Oracle"]{--badge-back-tint:#ab3738;--badge-back-accent:#edaca4;--badge-back-angle:6deg}
+[data-badge-provider="Databricks"]{--badge-back-tint:#bd523c;--badge-back-accent:#ffb18a;--badge-back-angle:154deg}
+[data-badge-provider="Snowflake"]{--badge-back-tint:#2787ac;--badge-back-accent:#c6f4ff;--badge-back-angle:126deg}
+[data-badge-provider="MongoDB"]{--badge-back-tint:#147152;--badge-back-accent:#94d7a6;--badge-back-angle:58deg}
+[data-badge-provider="NVIDIA"]{--badge-back-tint:#51811b;--badge-back-accent:#b4dd6e;--badge-back-angle:138deg;--bezel:linear-gradient(125deg,#253027,#85b835 40%,#293724 72%)}
+[data-badge-provider="Red Hat"]{--badge-back-tint:#a12b38;--badge-back-accent:#ee8b7b;--badge-back-angle:96deg}
+[data-badge-provider="Confluent"]{--badge-back-tint:#1b5786;--badge-back-accent:#f99b62;--badge-back-angle:164deg}
+[data-badge-provider="GitHub"]{--badge-back-tint:#47495b;--badge-back-accent:#acb5d3;--badge-back-angle:118deg}
+[data-badge-provider="CompTIA"]{--badge-back-tint:#bc333d;--badge-back-accent:#efac94;--badge-back-angle:172deg}
+[data-badge-provider="ISACA"]{--badge-back-tint:#31506c;--badge-back-accent:#aad273;--badge-back-angle:84deg}
+[data-badge-provider="Microsoft"]{--badge-back-tint:#087fc5;--badge-back-accent:#7dbb35;--badge-back-angle:132deg}
+.badge-back {
+  /* Match asymmetrical dies when viewed from behind. Only the lettering reads forwards. */
+  transform: rotateY(180deg) translateZ(var(--badge-back-depth,5px)) scaleX(-1);
+  container-type: size;
+  --satin: color-mix(in srgb,var(--badge-back-tint) 38%,#a3acb1);
+  --glint: color-mix(in srgb,var(--badge-back-accent) 28%,#e3e6e5);
+  background:
+    repeating-linear-gradient(2deg,#ffffff0d 0 .65px,#15212a08 .65px 1.5px,transparent 1.5px 3px),
+    linear-gradient(149deg,#121f2d2b,transparent 19%,#ffffff29 38%,transparent 52%,#1b26333d 98%),
+    conic-gradient(from var(--badge-back-angle) at 32% -12%,var(--satin),var(--glint) 19%,var(--satin) 34%,
+      var(--glint) 58%,var(--satin) 77%,var(--glint) 91%,var(--satin));
+}
+.badge-back::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mask: var(--badge-mask) center/contain no-repeat;
+  transform: scale(.965);
+  background: linear-gradient(149deg,#25364735,transparent 55%,#ffffff48);
+}
+/* This issuer SVG cuts the words out of the enamel. Back the lettering, not the outer gaps. */
+.badge-spin:has(.badge-face-art[src*="linuxfoundation-kcna-issuer.svg"]) .badge-back {
+  mask: var(--badge-mask) center/contain no-repeat,
+        radial-gradient(ellipse 35% 34% at 50% 56%,#000 99%,transparent);
+}
+.badge-spin:has(.badge-face-art[src*="linuxfoundation-kcna-issuer.svg"]) .badge-back::before {
+  mask: inherit;
+}
+.badge-back-code {
+  position: absolute;
+  top: calc(50% + 11cqmin);
+  left: 50%;
+  transform: translate(-50%,-50%) scaleX(-1);
+  white-space: nowrap;
+  color: color-mix(in srgb,var(--badge-back-tint) 28%,#202a33);
+  text-shadow: 0 .32cqmin .18cqmin #ffffff9e;
+  font: 700 min(6.2cqmin,calc(67cqmin / var(--letters)))/1.25 Consolas,monospace;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.badge-fastener {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  backface-visibility: hidden;
+  background: url("badge-fastener.svg") center/contain no-repeat;
+  transform: rotateY(180deg) translateZ(calc(var(--badge-back-depth,5px) + var(--pin-rise,2.5px)));
+}
+.badge-spin[data-badge-provider="Linux Foundation / CNCF"]:not([data-study-metal]) .badge-fastener { translate: 0 -7%; }
 .badge-display-shadow{position:absolute;bottom:2%;left:28%;width:44%;height:8%;border-radius:50%;background:#0009;filter:blur(13px);pointer-events:none}
 .badge-inspection-controls{display:flex;flex-direction:column;align-items:center;gap:.45rem}
 .badge-turn-buttons{display:flex;justify-content:center;gap:.5rem}
@@ -263,10 +313,10 @@
 @keyframes badge-rise{from{transform:translate3d(var(--badge-from-x,0px),var(--badge-from-y,100px),-100px) scale(var(--badge-from-scale,.2))}to{transform:translate3d(0,0,0) scale(1)}}
 @keyframes badge-hover{0%,100%{transform:translateY(-5px)}50%{transform:translateY(4px)}}
 @keyframes badge-revolve{0%,10%,100%{transform:rotateX(-9deg) rotateY(-18deg)}44%,60%{transform:rotateX(-9deg) rotateY(198deg)}}
-@keyframes badge-shimmer{0%,65%{background-position:100% 0;opacity:0}70%{opacity:.7}90%,100%{background-position:0 0;opacity:0}}
+@keyframes badge-shimmer{0%,65%{background-position:100% 0;opacity:0}70%{opacity:.42}90%,100%{background-position:0 0;opacity:0}}
 @media(max-width:600px){.cabinet-badge-surface{width:90%;max-height:66%}}
 @media(prefers-reduced-motion:reduce){.cabinet-badge-surface::after,.badge-face::after{animation:none!important;opacity:0}}
-@media(max-width:600px){.badge-inspection{padding:.7rem}.badge-inspection-header{font-size:.62rem;gap:.5rem}.badge-inspection button{font-size:.63rem!important;padding:.5rem .65rem!important}.badge-lift{max-height:88%}.badge-engraving{letter-spacing:.13em;font-size:.62rem}.badge-inspection-controls p{font-size:.55rem}}
+@media(max-width:600px){.badge-inspection{padding:.7rem}.badge-inspection-header{font-size:.62rem;gap:.5rem}.badge-inspection button{font-size:.63rem!important;padding:.5rem .65rem!important}.badge-lift{max-height:88%}.badge-inspection-controls p{font-size:.55rem}}
 @media(prefers-reduced-motion:reduce){.badge-inspection .badge-spin{animation:badge-revolve 28s ease-in-out infinite!important;animation-play-state:paused!important}.badge-inspection[data-paused=false]:not([data-manual=true]) .badge-spin{animation-play-state:running!important}.badge-inspection[data-manual=true] .badge-spin{animation:none!important}}
 @media(prefers-reduced-transparency:reduce){.badge-inspection{background:#101c2b}}
 .cabinet-architecture{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}

@@ -353,8 +353,10 @@ earned records.
 Each provider design links to a public visual reference. The face pairs
 name lettering, provider-inspired geometry and an original topic drawing.
 IIT Madras uses a circular maroon-and-gold medallion and a separately drawn
-lamp rather than republishing the institute seal. IIT Kharagpur uses a
-campus engraving. Reference links document the visual source, not a grant
+lamp rather than republishing the institute seal. IIT Kharagpur uses a blue
+gear around a circuit tree and an open book. The provider imprint and subject
+glyph occupy separate areas so the two drawings don't obscure each other.
+Reference links document the visual source, not a grant
 of logo or seal rights. Cleared standalone identity artwork is labelled
 separately; the course artwork never represents issuer verification.
 

@@ -136,6 +136,17 @@ class FdeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "artwork reference"):
             badges.prepare(altered, resources, "test")
 
+    def test_pin_fitting_is_a_self_contained_drawing_with_an_open_catch(self):
+        svg = ET.parse(ROOT / "site" / "badge-fastener.svg")
+        hook = svg.find(".//*[@id='hook']")
+        self.assertNotEqual(hook.get("d")[-1].lower(), "z")
+        self.assertIsNotNone(svg.find(".//*[@id='needle']"))
+        ids = {node.get("id") for node in svg.iter() if "id" in node.attrib}
+        for node in svg.iter():
+            self.assertNotIn(node.tag.split("}")[-1], {"image", "script", "animate", "foreignObject"})
+            if "href" in node.attrib:
+                self.assertIn(node.get("href"), {"#" + key for key in ids})
+
     def test_mba_requires_free_assessed_or_completion_award(self):
         resources = fde.validate(self.mba, "mba")
         self.assertEqual({item["category"] for item in resources}, set(fde.MBA_CATEGORIES))
@@ -279,6 +290,29 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertEqual(0, page.locator("[data-award-toggle]").count())
                     self.assertEqual(0, page.locator(".studio-hero img").count())
                     self.assertEqual(report["course_resources"], page.locator("[data-fde-card]:visible").count())
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+                    if width == 1280:
+                        self.assertEqual(page.locator("[data-fde-card]").evaluate_all("""cards => {
+                          const rows = new Map(), errors = [];
+                          for (const card of cards) {
+                            const box = card.getBoundingClientRect();
+                            const positions = ['.course-sticker','.fde-costs','> p','summary'].map(selector =>
+                              Math.round(card.querySelector(':scope ' + selector).getBoundingClientRect().top));
+                            positions.push(Math.round(box.bottom));
+                            const top = Math.round(box.top);
+                            if (rows.has(top) && !positions.every((pos,i) => Math.abs(pos-rows.get(top)[i]) <= 1))
+                              errors.push(card.id);
+                            rows.set(top, positions);
+                          }
+                          return errors;
+                        }"""), [])
+                        first = page.locator("[data-fde-card]").first
+                        next_row = page.locator("[data-fde-card]").nth(3)
+                        before = next_row.bounding_box()["height"]
+                        first.locator("summary").click()
+                        self.assertTrue(first.locator("dl").is_visible())
+                        self.assertAlmostEqual(before, next_row.bounding_box()["height"], delta=1)
+                        first.locator("summary").click()
                     page.get_by_role("link", name="Browse business courses").click()
                     self.assertEqual("mba", page.locator('[name="track"]').input_value())
                     self.assertEqual(report["mba_resources"], page.locator("[data-track=mba]:visible").count())
@@ -300,11 +334,14 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertEqual("freeCodeCamp", page.locator("[data-cabinet-provider]").input_value())
                     self.assertTrue(page.locator("[data-cabinet-single-view]").is_checked())
                     self.assertEqual(6, page.locator(".cabinet-pin").count())
+                    self.assertEqual(6, page.locator("#course-case-fcc .pin-art:visible").count())
                     self.assertFalse(page.locator("[data-cabinet-next]").is_visible())
                     page.locator("#course-case-fcc [data-study-showroom]").click()
                     page.locator('[data-cabinet-pin="fde-fcc-web-design"]').click()
                     page.locator("[data-cabinet-back]").click()
                     self.assertEqual("fcc", page.locator("[data-cabinet-spin]").get_attribute("data-study-metal"))
+                    self.assertEqual(1, page.locator("[data-cabinet-spin] > .badge-fastener").count())
+                    self.assertEqual("WEB", page.locator("[data-cabinet-spin] .badge-back-code").inner_text())
                     self.assertIn("not an award", page.locator(".cabinet-inspector-state").inner_text())
                     self.assertEqual(raw, page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
                     page.locator("[data-cabinet-return]").click()
@@ -313,7 +350,18 @@ class FdeBrowserTests(unittest.TestCase):
                     self.assertTrue(fcc.is_visible())
                     self.assertFalse(errors, errors)
                     context.close()
-            page = browser.new_page()
+            page = browser.new_page(viewport={"width": 1280, "height": 900})
+            page.goto(base + "courses.html")
+            linked = page.locator("#fde-fcc-web-design .course-sticker")
+            linked.scroll_into_view_if_needed()
+            linked.locator(".badge-fastener").wait_for(state="attached")
+            linked.hover()
+            page.wait_for_function("""el => new DOMMatrix(getComputedStyle(el).transform).m33 < -.99""",
+                                   arg=linked.locator(".library-badge-spin").element_handle())
+            page.emulate_media(reduced_motion="reduce")
+            self.assertEqual(linked.locator(".library-badge-spin").evaluate("n=>getComputedStyle(n).transform"), "none")
+            page.locator("#fde-filters [name=q]").fill("not-a-real-name-404")
+            page.wait_for_function("() => !document.querySelector('.library-badge-spin')")
             for name in sorted((directory / "assets" / "course-badges").glob("fde-fcc-*.svg")):
                 page.goto(base + "assets/course-badges/" + name.name)
                 self.assertTrue(page.evaluate("""() => {
@@ -333,6 +381,7 @@ class FdeBrowserTests(unittest.TestCase):
             panel = page.locator('#course-case-fcc')
             self.assertTrue(panel.is_visible())
             self.assertEqual(6, panel.locator("[data-course-pin]:visible").count())
+            self.assertEqual(6, panel.locator(".pin-art:visible").count())
             self.assertFalse(page.locator("[data-cabinet-showroom]").is_visible())
             self.assertFalse(page.locator("[data-study-showroom]").first.is_visible())
             self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 320)
