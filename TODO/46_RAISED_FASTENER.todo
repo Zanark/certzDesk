@@ -37,6 +37,12 @@ Completion evidence:
   desktop and 719 vs 719 ms at phone width. Against the same-catalogue
   flat version, phone load was 37 ms higher. These are local browser runs,
   not an all-device guarantee or visual acceptance. See site/docs/REVIEW.md.
+- Follow-up: the earlier comparison reused the browser process and sampled
+  idle motion before scroll. Across 18 fresh-process visits, one-sided
+  previews improved median first-scroll callbacks/s from 29.4 to 46.6 at
+  390px and from 25.5 to 41.0 at 1280px against 92f973a. The matching flat
+  version measured 42.7 and 34.3. The first paint and load measurements
+  varied; the narrow first paint was 52 ms later than 92f973a.
 
 Completion log:
 - 2027-01-01: The owner reports that the raised SVG still looks printed and requests actual three-dimensional hardware.
@@ -44,3 +50,6 @@ Completion log:
 - 2027-01-02: Rejected the all-mesh prototype. Reuse a single assembly in
   inspection; make the smaller fitting from two elements. Defer course
   previews until interaction and avoid distant blur and initial reordering.
+- 2027-01-02: Pages 53186798920 published 92f973a. A slower first live
+  scroll led to a fresh-process comparison and preview-only back-face
+  culling. Confirmed the rear previews and the solid Side view separately.

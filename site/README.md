@@ -178,7 +178,9 @@ Leaving the viewport, filtering a card out or hiding the tab releases those
 planes and restores the original lazy image; returning rebuilds a normal-speed
 model. One shared observer controls this lifecycle. Browsers without that
 observer retain original images and credential links. Cards and readers
-use a raised needle and tilted catch without the inspection mesh. Separately,
+use a raised needle and tilted catch without the inspection mesh. Keep
+the preview planes and their pseudo-elements one-sided: even hidden behind
+the face, a two-sided fitting made the first scroll more expensive. Separately,
 the library enables backdrop blur only within 800px of the viewport, so a
 large catalogue need not retain a compositor layer per distant glass card.
 No new rendering library, image request or per-frame script drives the pin.

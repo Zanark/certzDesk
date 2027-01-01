@@ -5,6 +5,20 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-02 - The first scroll was different
+
+The shelf looked smooth on the way back up. On the first trip down, it
+sometimes caught. Our earlier check gave each page a new tab but kept the
+browser running and watched the badges turn before it started scrolling.
+It had missed the very moment a new visitor would notice.
+
+Starting a new browser for each visit exposed the cost of the little
+fittings, even with the detailed model safely inside the case. Changing
+the shape of the hook or removing its shadow barely helped. Telling the
+browser not to draw the backs of the preview pieces did. The needle and
+hook still appear when the badge turns over, and the full model still
+stands clear of the metal in Side view.
+
 ## 2027-01-02 - Turn the badge sideways
 
 The owner saw the new hook and still called it printed. Turning it sideways

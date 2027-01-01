@@ -17,6 +17,10 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2027-01-02: Pages 53186798920 published b4fe2f4 and 92f973a. The 161
+  checked public files matched, including all 140 study badges. First-scroll
+  testing in newly launched browsers then exposed work behind front-facing
+  badges. Workstream 46 records the correction and the separate cold results.
 - 2027-01-02: The owner's depth and performance correction follows the new
   study track at b4fe2f4. Workstream 46 replaces the SVG with solid inspection
   parts, lightweight previews and an explicit Side view. The first all-mesh

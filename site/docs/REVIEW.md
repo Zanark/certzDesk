@@ -47,6 +47,33 @@ the separate case comparison measured about 60 callbacks/s while turning
 one pin at both widths. These are local samples, not measurements of
 physical phone GPUs, public network latency or frames actually displayed.
 
+### First scroll in a new browser process
+
+The figures above used a fresh context but reused the browser process and
+measured idle animation **before** scrolling. A slower first pass on the
+public site prompted a second comparison. This time each visit launched a
+new Edge process. After load and first contentful paint, bring the grid
+into view, wait 500 ms, then scroll at 2 CSS pixels/ms for 1.8 seconds
+**before** sampling idle animation. Rotate the order of the three builds.
+Keep the same 333 cards, viewport height, scale and network settings.
+
+| Width | Version | First paint | Load | First scroll callbacks/s | 95th percentile frame interval |
+|---|---|---:|---:|---:|---:|
+| 390 | Flat `b4fe2f4` | 1168 ms | 1043 ms | 42.7 | 33.5 ms |
+| 390 | Raised `92f973a` | 1144 ms | 931 ms | 29.4 | 150.3 ms |
+| 390 | One-sided preview | 1196 ms | 930 ms | 46.6 | 33.3 ms |
+| 1280 | Flat `b4fe2f4` | 1608 ms | 2033 ms | 34.3 | 50.1 ms |
+| 1280 | Raised `92f973a` | 1340 ms | 1942 ms | 25.5 | 100.1 ms |
+| 1280 | One-sided preview | 1260 ms | 1874 ms | 41.0 | 50.1 ms |
+
+These are three-run medians per layout and version, using local builds
+of the two commits and a working preview of the correction. Hiding only
+the backs of the preview planes, including their pseudo-elements, improved
+first-scroll cadence without removing the fitting on a turn. The narrow
+first paint was 52 ms later than the raised version, even though median
+load was effectively unchanged. Individual frames still varied. A near-60
+idle result is not a first-scroll or physical-device guarantee.
+
 ## December 17 consolidated library information
 
 The owner explicitly supersedes the earlier FREE-strip placement: remove

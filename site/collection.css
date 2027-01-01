@@ -347,6 +347,11 @@
   width: 10cqmin;
   height: 6cqmin;
 }
+/* Preview planes are one-sided. The solid case fitting must remain visible edge-on. */
+.pin-preview, .pin-preview::before, .pin-preview::after,
+.pin-preview .pin-needle, .pin-preview .pin-needle::before, .pin-preview .pin-needle::after {
+  backface-visibility: hidden;
+}
 .pin-preview::before,.pin-preview::after {
   width: 5.5cqmin;
   height: 10cqmin;

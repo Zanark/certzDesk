@@ -209,6 +209,8 @@ def check_raised_badge(testcase, spin, compact=False):
         needle:depth('.pin-needle'),
         facets:n.querySelectorAll('.pin-part i').length,
         inspection:n.hasAttribute('data-cabinet-spin'),
+        previewFaces:[...n.querySelectorAll('.pin-preview, .pin-preview .pin-needle')].flatMap(part=>
+          [null,'::before','::after'].map(face=>getComputedStyle(part,face).backfaceVisibility)),
         width:Math.min(n.offsetWidth,n.offsetHeight),
         stamp:n.querySelector('.badge-back-code').textContent
       };
@@ -229,6 +231,7 @@ def check_raised_badge(testcase, spin, compact=False):
         previous = surface
     testcase.assertGreater(model["needle"], model["width"] * .06)
     testcase.assertEqual(model["facets"] > 0, model["inspection"])
+    testcase.assertEqual(model["previewFaces"], [] if model["inspection"] else ["hidden"] * 6)
     testcase.assertTrue(model["stamp"])
     return model
 
