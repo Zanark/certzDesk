@@ -17,6 +17,11 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2027-01-02: Candidate 42ab685 passed the visual checks, but a cold
+  desktop scroll exposed a repeatable pause near the fast.ai courses.
+  Fitting the stripe directly instead of clipping it recovered most of
+  the difference without a script, a reduced-resolution preview or an
+  artwork rollback. The controlled comparison is in site/docs/REVIEW.md.
 - 2027-01-02: 833b9ef shipped through Pages 53230751596. The owner then
   identified Anthropic course cards as distinct from Academy credentials,
   pointed to the AI Foundations orbit and asked for every remaining course

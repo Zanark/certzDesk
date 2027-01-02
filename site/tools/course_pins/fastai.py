@@ -5,6 +5,9 @@ def render(item, badge):
     # The stepped F and the round subject lens meet below the two teal bars.
     die = ("M24 6H66L70 10V28L66 32H64V49H79A37 37 0 1 1 135 75Q132 95 123 106"
            "H145L152 113V129L145 136H124L114 154H46L36 136H15L8 129V113L14 106V20L18 16H24Z")
+    # Follow the beveled edges directly. Clipping this row against the whole
+    # compound silhouette caused a visible hitch on the first library scroll.
+    stripe = "M8.86 112H151L152 113V129L147 134H13L8 129V113Z"
     practical = item["id"] == "fde-fastai-practical-deep-learning"
     if practical:
         subject = '''<path d="M10 20V12H18M42 12H50V20M10 40V48H18M42 48H50V40"
@@ -45,7 +48,7 @@ def render(item, badge):
 </defs>
 <use href="#die" fill="#041824" stroke="#041824" stroke-width="7"/>
 <use href="#die" fill="url(#enamel)" stroke="url(#nickel)" stroke-width="4.5"/>
-<g clip-path="url(#face)">
+<g>
   <path d="M28 13h6.5v6.5H28ZM36 13h6.5v6.5H36ZM20 21h6.5v6.5H20ZM36 21h6.5v6.5H36Z
     M28 29h6.5v6.5H28ZM20 37h6.5v6.5H20ZM28 37h6.5v6.5H28ZM36 45h6.5v6.5H36Z
     M20 53h6.5v6.5H20ZM28 53h6.5v6.5H28ZM36 53h6.5v6.5H36ZM36 61h6.5v6.5H36Z
@@ -56,7 +59,8 @@ def render(item, badge):
     <circle cx="30" cy="30" r="32" fill="#0d3646" stroke="url(#nickel)" stroke-width="2.4"/>
     {subject}
   </g>
-  <path d="M4 112H156V134H4Z" fill="url(#pearl)" stroke="url(#nickel)" stroke-width="2"/>
+  <path d="{stripe}" fill="url(#pearl)"/>
+  <path d="M9.8 112H150M14 134H146" stroke="url(#nickel)" stroke-width="2"/>
   <path d="M44 142H51M109 142H116" stroke="#54a4a2" stroke-width="2"/>
 </g>
 <text x="50.5" y="95" font-size="22" fill="#86d1d7">{escape(badge.provider.imprint)}</text>

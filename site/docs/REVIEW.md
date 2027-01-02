@@ -35,10 +35,27 @@ seeded collection was unchanged. All 140 native pins also decoded at
 320px without page JavaScript. These are browser viewports, not physical
 devices or owner approval.
 
-The combined SVGs went from 646,289 to 622,610 raw bytes. Individual
-local gzip estimates rose from 242,409 to 258,775 bytes for the entire
+The combined SVGs went from 646,289 to 622,700 raw bytes. Individual
+local gzip estimates rose from 242,409 to 258,796 bytes for the entire
 set. Neither figure is a page-load time. No new browser script, font
 download or request for a separate mark is needed.
+
+**First-scroll correction.** Three fresh Edge processes per configuration
+at each of two widths exposed an extra pause on desktop Home filtered
+to courses. Swapping the old and new clasp rules did not remove it.
+Restoring the earlier fast.ai drawings did. Clipping only their title
+stripe still reproduced the pause; drawing the stripe to fit the beveled
+corners removed the need for the large clip. At 4x scale, both silhouettes
+and the pictures above the stripe matched the first candidate pixel for pixel.
+
+On the 1280px course filter, the follow-up compared the original release,
+first candidate, stripe-only clip and fitted stripe (three fresh visits
+each, DPR 2, 35 ms added latency, 1.5 MB/s). Median animation callbacks
+during the 1.8-second first scroll were 54.9, 44.9, 43.8 and 54.4 per
+second respectively. Median longest gaps for the original and fitted
+versions were both about 117 ms. The fitted version still used 34 median
+requests and no initial solid inspection parts. This isolates a cost in
+that browser workload, not a general frame-rate or network guarantee.
 
 ## January 2, 2027 - Two catalogues, one Academy exclusion
 

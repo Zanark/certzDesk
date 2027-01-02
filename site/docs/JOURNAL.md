@@ -32,6 +32,13 @@ narrow sign could be centered and still peek out from behind the logo.
 Moving it down onto the wider plate left both feet on metal, without
 adding anything for the browser to animate.
 
+The last surprise was a pause while scrolling past fast.ai. The picture
+was smaller than several of its neighbors. Restoring the old fast.ai
+faces removed the pause, but moving the clipping mask from the picture
+to just the nameplate did not. The white stripe only needed two beveled
+ends. Drawing those ends directly kept the bird and the mountain scene
+intact and brought the first scroll back close to the previous pace.
+
 ## 2027-01-02 - The nine pins that stayed put
 
 The new Anthropic picture came with four overlapping profiles, a white

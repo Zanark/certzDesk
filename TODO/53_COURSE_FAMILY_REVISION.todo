@@ -25,9 +25,11 @@ Completion evidence:
 - All 41 revised groups have distinct silhouettes. The two IIT profiles were compared at equal height to their respective references. The complete inspector gallery is site/docs/images/all-course-pins.jpg.
 - All text passed the inset checks. The overlap review caught seven narrow profiles with exposed hardware; the full hinge and socket now sit on the shared plate. Verified 208 support footprints on 52 pins at two sizes.
 - Home, Courses and all 51 trays decoded all 140 images at 1280/light and 390/dark. Checked 243 actual inspector interactions, 140 native fallbacks at 320px and unchanged saved records. See site/docs/REVIEW.md for measurement limits.
+- In a matched desktop first-scroll comparison, fitting the fast.ai title stripe directly restored the median from 44.9 to 54.4 animation callbacks per second, versus 54.9 before the redesign. No extra script or font requests.
 
 Completion log:
 - 2027-01-02: The owner circled two Anthropic course cards. This corrects the earlier decision to exclude courses based on the Academy hostname. The digital badges remain excluded from changes.
 - 2027-01-02: The owner expanded the request to all courses not yet revised, with particular attention to university logos and consistency.
 - 2027-01-02: The owner specifically requested another pass on the shape of both IIT pins. These two supersede the earlier artwork selection in workstream 51.
 - 2027-01-02: Integrated the provider designs, corrected letter clearance, seated the fittings on solid metal and verified the complete local catalogue. No human acceptance or issuer endorsement implied.
+- 2027-01-02: Isolated the first-scroll regression after the initial candidate. Fitted the fast.ai stripe without clipping the whole die. Both prior alpha silhouettes and the drawings above the stripe matched at 4x.
