@@ -17,6 +17,10 @@ Completion evidence:
 - Existing publication/review story: site/docs/JOURNAL.md and site/docs/REVIEW.md.
 
 Completion log:
+- 2027-01-02: 7178203 shipped through Pages 53243824555. All 366 checked
+  public responses matched, including the 140 versioned course faces.
+  The standalone grid exposed the same clipping cost on Kaggle that
+  the filtered library exposed on fast.ai. Fitted those two bands too.
 - 2027-01-02: Candidate 42ab685 passed the visual checks, but a cold
   desktop scroll exposed a repeatable pause near the fast.ai courses.
   Fitting the stripe directly instead of clipping it recovered most of

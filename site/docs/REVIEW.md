@@ -35,8 +35,8 @@ seeded collection was unchanged. All 140 native pins also decoded at
 320px without page JavaScript. These are browser viewports, not physical
 devices or owner approval.
 
-The combined SVGs went from 646,289 to 622,700 raw bytes. Individual
-local gzip estimates rose from 242,409 to 258,796 bytes for the entire
+The combined SVGs went from 646,289 to 622,778 raw bytes. Individual
+local gzip estimates rose from 242,409 to 258,812 bytes for the entire
 set. Neither figure is a page-load time. No new browser script, font
 download or request for a separate mark is needed.
 
@@ -56,6 +56,16 @@ second respectively. Median longest gaps for the original and fitted
 versions were both about 117 ms. The fitted version still used 34 median
 requests and no initial solid inspection parts. This isolates a cost in
 that browser workload, not a general frame-rate or network guarantee.
+
+The released `7178203` matched the earlier 54.9 callbacks per second on
+the desktop course filter in a separate comparison. The standalone Courses
+grid still paused as the two Kaggle notebooks entered. In an isolated
+desktop comparison, swapping back the Microsoft art did not remove that
+difference. Fitting the Kaggle stripe directly gave 43.3 callbacks per
+second against 38.8 with the clip and 42.4 before the artwork pass (two
+visits each). The 4x alpha masks and everything above the nameplate
+matched. Earlier pauses on both versions remain; these small local samples
+are not physical phone results.
 
 ## January 2, 2027 - Two catalogues, one Academy exclusion
 

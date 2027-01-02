@@ -52,7 +52,7 @@ def render(item, badge):
 </defs>
 <use href="#die" transform="translate(0 1)" stroke="#071728" stroke-width="8"/>
 <use href="#die" fill="url(#ink)" stroke="url(#steel)" stroke-width="5"/>
-<g clip-path="url(#face)">
+<g>
   <path d="{initial}" fill="url(#cyan)" stroke="#00263f" stroke-width="2.4" paint-order="stroke"/>
   <path d="M18 54V13H28M34 57L53 38H65M18 90H28M54 90H67" stroke="{p.metal}" stroke-width="1.5" fill="none"/>
   <g stroke-linecap="round">
@@ -62,7 +62,8 @@ def render(item, badge):
     <path d="M132 93V81H144Z" fill="#8cdcff" stroke="{p.enamel}" stroke-width="1.5"/>
     {experiment}
   </g>
-  <path d="M7 97H153V129H7Z" fill="url(#paper)" stroke="url(#steel)" stroke-width="2.5"/>
+  <path d="M10 97H150L152 99V124L147 129H13L8 124V99Z" fill="url(#paper)"/>
+  <path d="M11 97H149M14 129H146" stroke="url(#steel)" stroke-width="2.5"/>
   <path d="M42 140H50M110 140H118" stroke="#20beff" stroke-width="2.2"/>
 </g>
 <use href="#die" stroke="#10334b" stroke-width="1.2" fill="none"/>

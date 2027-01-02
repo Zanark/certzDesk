@@ -38,6 +38,10 @@ faces removed the pause, but moving the clipping mask from the picture
 to just the nameplate did not. The white stripe only needed two beveled
 ends. Drawing those ends directly kept the bird and the mountain scene
 intact and brought the first scroll back close to the previous pace.
+The same problem appeared a few rows later on the separate Courses page.
+That grid fits three cards across instead of four. This time the two
+Kaggle notebooks were coming into view, and the same fix worked on their
+nameplates without changing the charts.
 
 ## 2027-01-02 - The nine pins that stayed put
 
