@@ -27,13 +27,17 @@ def original(path):
 class RepositoryLayoutTests(unittest.TestCase):
     def test_provider_edits_preserve_originals_and_limit_insets_to_existing_prints(self):
         original = site.Snapshot(ROOT, "2c88fc570d73a28111ebaf7a3fa606f44e0055cf")
+        before_exams = site.Snapshot(ROOT, "234bfb7a089df8a6251097f84fc1ea339f320ebd")
         records = original.json("site/data/badge-artwork.json")["badges"]
         source = original.json("site/badges/provenance.json")["assets"]
+        exam_source = before_exams.json("site/badges/provenance.json")["assets"]
         current = json.loads(site.artwork.PROVENANCE.read_text("utf-8"))["assets"]
         protected = {"HashiCorp", "The Open Group", "ISC2", "NVIDIA", "Red Hat"}
         edits = {path: entry for path, entry in current.items()
                  if entry.get("original_design", {}).get("revision") == "provider-study-png-v2"}
-        original.preload(edits)
+        exam_paths = {path for path in edits if path.startswith("site/badges/anthropic-")}
+        before_exams.preload(exam_paths)
+        original.preload(edits.keys() - exam_paths)
         marks = {}
         for provider, (path, digest) in site.artwork.STUDY_MARKS.items():
             data = (ROOT / path).read_bytes()
@@ -46,8 +50,10 @@ class RepositoryLayoutTests(unittest.TestCase):
                 self.assertEqual(current[path], entry, path)
         for path, entry in edits.items():
             with self.subTest(asset=path):
-                prior, receipt = source[path], entry["previous_raster"]
-                self.assertEqual(receipt["source_commit"], original.commit)
+                previous = before_exams if path in exam_paths else original
+                prior = exam_source[path] if path in exam_paths else source[path]
+                receipt = entry["previous_raster"]
+                self.assertEqual(receipt["source_commit"], previous.commit)
                 self.assertEqual(prior["kind"], "study-fallback")
                 self.assertEqual(prior["credential_ids"], entry["credential_ids"])
                 self.assertEqual(records[entry["credential_ids"][0]]["asset"], path)
@@ -56,12 +62,17 @@ class RepositoryLayoutTests(unittest.TestCase):
                 for key in ("admission", "supersedes", "replaces"):
                     self.assertEqual(entry[key], prior[key])
                 self.assertEqual(entry["style_review"]["reference_basis"], prior["style_review"]["reference_basis"])
-                self.assertEqual(site.artwork.sha256(original.read(path)), prior["sha256"])
+                self.assertEqual(site.artwork.sha256(previous.read(path)), prior["sha256"])
                 tool = ROOT / entry["generation"]["tool"]
                 self.assertEqual(site.artwork.sha256(tool.read_text("utf-8").encode()), entry["source_sha256"])
                 after = Image.open(ROOT / path).convert("RGBA")
                 profile = entry["original_design"]["provider_profile"]
-                if profile in marks:
+                if profile == "Anthropic":
+                    # The profiles, white spokes and lettering all fit above the nameplate.
+                    supplied = marks[profile].resize((312, 312), Image.Resampling.LANCZOS, box=(57, 14, 457, 414))
+                    printed = after.crop((64, 29, 376, 341))
+                    self.assertIsNone(ImageChops.difference(supplied.convert("RGB"), printed.convert("RGB")).getbbox())
+                elif profile in marks:
                     # A word or icon over the smile or hands would damage the opaque reference pixels.
                     mark = marks[profile]
                     left, top, right, _ = after.getbbox()
@@ -73,7 +84,7 @@ class RepositoryLayoutTests(unittest.TestCase):
                     delta = ImageChops.difference(mark.convert("RGB"), painted.convert("RGB"))
                     self.assertIsNone(ImageChops.multiply(delta.convert("L"), solid).getbbox())
                 if entry["generation"]["operation"] == "inset":
-                    before = Image.open(BytesIO(original.read(path))).convert("RGBA")
+                    before = Image.open(BytesIO(previous.read(path))).convert("RGBA")
                     self.assertEqual(before.size, after.size)
                     self.assertIsNone(ImageChops.difference(before.getchannel("A"), after.getchannel("A")).getbbox())
                     diff = ImageChops.difference(before.convert("RGB"), after.convert("RGB"))
@@ -82,6 +93,26 @@ class RepositoryLayoutTests(unittest.TestCase):
                     changed = ImageChops.lighter(red, ImageChops.lighter(green, blue))
                     self.assertLess(sum(changed.histogram()[1:]), after.width * after.height // 4)
                     self.assertIsNone(diff.crop((0, 0, after.width, 80)).getbbox())
+
+    def test_anthropic_profile_is_exam_only_and_does_not_replace_academy_badges(self):
+        before = site.Snapshot(ROOT, "234bfb7a089df8a6251097f84fc1ea339f320ebd")
+        old = before.json("site/data/badge-artwork.json")["badges"]
+        prior_assets = before.json("site/badges/provenance.json")["assets"]
+        current = json.loads(site.artwork.REGISTRY.read_text("utf-8"))["badges"]
+        assets = json.loads(site.artwork.PROVENANCE.read_text("utf-8"))["assets"]
+        for entry in before.json("certz/Anthropic/catalogue.json")["credentials"]:
+            identifier = entry["id"]
+            asset = old[identifier]["asset"]
+            with self.subTest(credential=identifier):
+                self.assertEqual(current[identifier]["asset"], asset)
+                if urlsplit(entry["official_url"]).hostname == "academy.claude.com":
+                    self.assertEqual(current[identifier], old[identifier])
+                    self.assertEqual((ROOT / asset).read_bytes(), before.read(asset))
+                    self.assertEqual(assets[asset], prior_assets[asset])
+                else:
+                    self.assertEqual(entry["credential_kind"], "professional_certification")
+                    self.assertIn("identity_mark", assets[asset])
+                    self.assertEqual(current[identifier]["kind"], "study-fallback")
 
     def test_google_cybersecurity_centers_type_on_the_blue_disc_not_the_ear(self):
         image = Image.open(ROOT / "site/badges/google-career-cybersecurity-study.png").convert("RGB")

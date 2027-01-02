@@ -1,8 +1,9 @@
 """Original course enamel artwork. These IDs are not issued credentials."""
 
+from functools import cache
 from hashlib import sha256
 from html import escape
-from math import cos, sin, tau
+import importlib.util
 from pathlib import Path
 import re
 from typing import NamedTuple
@@ -34,13 +35,26 @@ def provider_identity(name, profile):
 The parentheses and open flame inspired the shape of these course pins. The pins are not official marks or awards.
 <a href="{ASSET_DIR}LICENSE-freecodecamp.txt">Design source license</a>.</figcaption></figure>'''
 
-def gear_outline():
-    points = []
-    for tooth in range(18):
-        for offset, radius in ((-.35, 67), (-.25, 74), (.25, 74), (.35, 67)):
-            angle = (tooth + offset) * tau / 18
-            points.append(f"{80 + radius * sin(angle):.2f} {78 - radius * cos(angle):.2f}")
-    return "M" + "L".join(points) + "Z"
+
+CUSTOM_DIES = {
+    "book-shield": "harvard",
+    "letterpress": "mit",
+    "orbits": "nptel",
+    "lamp": "iit_madras",
+    "gear": "iit_kharagpur",
+    "helm-horns": "odin",
+}
+
+
+@cache
+def die_renderer(shape):
+    # The builder and standalone tests load this file by path, not as a package.
+    name = CUSTOM_DIES[shape]
+    path = Path(__file__).with_name("course_pins") / (name + ".py")
+    spec = importlib.util.spec_from_file_location("course_pins." + name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.render
 
 
 SHAPES = {
@@ -60,15 +74,12 @@ SHAPES = {
     "corner": "M16 17H134L145 28V116H135V142H30L16 128Z",
     "facet": "M80 6L143 34V123L80 151L17 123V34Z",
     "folio": "M36 16H136Q145 16 145 26V133Q145 143 136 143H36Q15 143 15 123V36Q15 16 36 16Z",
-    "gear": gear_outline(),
     "guard": "M80 8Q115 24 146 22V83Q146 125 80 152Q14 125 14 83V22Q45 24 80 8Z",
     "helm": "M80 6L136 32L151 91L112 143H48L9 91L24 32Z",
-    "helm-horns": "M10 13Q20 27 40 24Q80 5 120 24Q140 27 150 13Q154 40 139 52L145 112L80 151L15 112L21 52Q6 40 10 13Z",
     "hexagon": "M80 5L146 42V116L80 153L14 116V42Z",
     "hub": "M80 8A71 71 0 0 1 151 79V120L132 139H28L9 120V79A71 71 0 0 1 80 8Z",
     "ice": "M80 6L138 21L150 61L135 118L80 151L25 118L10 61L22 21Z",
     "instrument": "M31 14H129L145 30V57H152V98H145V129L129 144H31L15 129V98H8V57H15V30Z",
-    "letterpress": "M17 15H130V24H143V143H30V134H17Z",
     "links": "M21 79C-4 37 36 1 80 20C125 1 164 37 139 79C164 121 125 157 80 138C36 157-4 121 21 79Z",
     "mainframe": "M16 17H144V127L129 142H16Z",
     "manual": "M29 13H117L143 39V143H29Q16 143 16 130V26Q16 13 29 13Z",
@@ -166,7 +177,8 @@ def prepare(model, resources, revision, *, read=None):
             raise ValueError(f"Incomplete provider artwork reference: {name}")
         profile = Provider(*row, *identity)
         url = urlsplit(profile.reference)
-        if (not KEY.fullmatch(profile.key) or profile.key in keys or profile.shape not in SHAPES
+        if (not KEY.fullmatch(profile.key) or profile.key in keys
+                or (profile.shape not in SHAPES and profile.shape not in CUSTOM_DIES)
                 or profile.form not in FORMS or not profile.design.strip() or profile.design in designs
                 or url.scheme != "https" or not url.hostname or "." not in url.hostname
                 or url.username or url.password or url.port not in (443, None)
@@ -245,8 +257,6 @@ PORCELAIN = {
     "google-cloud": ("#f7fbff", "#203550", "#286bd1"),
     "hubspot": ("#fff6ee", "#183953", "#bd401e"),
     "kaggle": ("#e8faff", "#14415b", "#036e9c"),
-    "mit": ("#f8f8f6", "#30313b", "#991a40"),
-    "nptel": ("#fff0d5", "#59231e", "#a73521"),
     "helsinki": ("#f3fafb", "#162a3e", "#206285"),
     "skillup": ("#fffdf8", "#173360", "#1356b1"),
 }
@@ -265,12 +275,10 @@ INLAYS = {
     "linux": '<path d="M18 56V22h32m60 115h29v-33" stroke-width="7"/>',
     "cncf": '<path d="M23 66V42l22-22h24m68 72v24l-22 22H91" stroke-width="4"/>',
     "made-ml": '<path d="M26 32v62m9-45v45m9-45v45m72-45v45m9-45v45m9-62v62M18 57h31m-31 14h31M18 85h31m62-28h31m-31 14h31m-31 14h31" opacity=".63"/>',
-    "mit": '<path d="M18 28h10v60H18zM31 28h4v36h-4zM117 127h27v7h-27z" fill="currentColor" stroke="none"/>',
     "microsoft": '<path d="M10 52h140" stroke-width="3" stroke-dasharray="33 4" opacity=".8"/>',
     "n8n": '<path d="M35 27v34l-12 18 12 18v34m90-104v34l12 18-12 18v34" stroke-width="2.4"/>' +
            "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#ff7899" stroke="#36152f" stroke-width="1.5"/>'
                    for x in (35, 125) for y in (27, 61, 97, 131)),
-    "nptel": '<path d="M18 78a62 62 0 0 1 124 0M28 111a62 62 0 0 0 104 0" stroke="#d89943" stroke-width="3"/>',
     "openai": '<circle cx="80" cy="79" r="62"/><circle cx="80" cy="79" r="56" stroke-dasharray="31 56"/>',
     "openlearn": '<path d="M17 26q32-12 63 0 31-12 63 0M20 126q29-4 60 13 31-17 60-13"/>',
     "opentelemetry": '<path d="M13 86h15l5-26 6 24 4-8h8m58 0h8l4-10 6 22 6-25 5 23h16" stroke-width="2.5"/>',
@@ -282,12 +290,10 @@ INLAYS = {
     "saylor": '<path d="M27 92V55M32 92V55M128 92V55M133 92V55M22 52h15m86 0h15" stroke-width="1.6"/>',
     "skillup": '<path d="M90 149l37-29h26M10 99l20-17" stroke="#f48a32" stroke-width="8"/>',
     "snowflake": '<path d="M20 50l22 22-22 22M140 50l-22 22 22 22M9 72h33m76 0h33" stroke-width="2"/>',
-    "odin": '<path d="M12 22l16 36-6 53 37 25m89-114-16 36 6 53-37 25" stroke-width="3"/>',
     "hp-life": '<path d="M9 101l32-82m-19 82 32-82m52 121 32-82m-19 82 32-82" stroke-width="4"/>',
     "dbt": '<path d="M12 42l23 30-23 30M148 42l-23 30 23 30" stroke="#ff8067" stroke-width="4"/>',
     "fastai": '<path d="M10 64h23M10 73h32M10 82h23M148 64h-23m23 9h-32m32 9h-23" stroke-width="3"/>',
     "kubernetes": '<path d="M40 55q-8 17 0 34M120 55q8 17 0 34" stroke-width="10" stroke-dasharray="3 7"/>',
-    "harvard": '<path d="M14 23h132M19 27h122M34 117l46 26 46-26" stroke-width="1.3"/>',
     "yc": '<path d="M15 21h130M15 135h130" stroke-width="4"/>',
     "futureskills": '<path d="M15 116l19-19m92-38 19-19" stroke-width="6"/>',
 }
@@ -329,8 +335,8 @@ def svg(item, badge):
         return hashicorp_svg(item, badge)
     if profile.mark:
         return marked_course_svg(item, badge)
-    if profile.key in {"iit-madras", "iit-kharagpur"}:
-        return institute_medallion(item, badge)
+    if profile.shape in CUSTOM_DIES:
+        return die_renderer(profile.shape)(item, badge)
     shape = SHAPES[profile.shape]
     paper = profile.key in PORCELAIN
     field, ink, accent = PORCELAIN.get(profile.key, (profile.enamel, "#fffdf8", profile.metal))
@@ -453,50 +459,6 @@ def hashicorp_svg(item, badge):
 <text x="80" y="40" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".45" text-anchor="middle">{escape(p.imprint)}</text>
 <text x="80" y="{112 if tutorial else 111.5}" fill="#271743" font-family="Segoe UI,Arial,sans-serif" font-size="{16 if tutorial else 13.5}" font-weight="700" text-anchor="middle">{escape(badge.label)}</text>
 <text x="80" y="135" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" text-anchor="middle">STUDY</text>
-</svg>'''.encode()
-
-
-def institute_medallion(item, badge):
-    p = badge.provider
-    shape = SHAPES[p.shape]
-    if p.key == "iit-madras":
-        field = "#dca94f"
-        emblem = f'''<g stroke="#391d19" stroke-linejoin="round" stroke-width="1.8">
-  <path d="M80 36C75 52 58 61 73 79H87C102 61 83 52 80 36Z" fill="#fff8ec"/>
-  <path d="M80 51C77 58 71 63 80 70C89 63 83 58 80 51Z" fill="#cd351d"/>
-  <path d="M80 70V81" stroke-width="3"/>
-  <path d="M43 75Q49 68 80 76Q111 68 117 75Q80 88 43 75Z" fill="#fff9ea"/>
-  <path d="{p.motif}" transform="translate(35 22.5) scale(1.875)" fill="{p.enamel}" stroke-width="1.1"/>
-</g>'''
-    else:
-        field = "#f6f5ec"
-        emblem = f'''<g transform="translate(44 32) scale(1.5)" stroke="{p.enamel}" stroke-width="2.4" stroke-linejoin="round" fill="none">
-  <path d="{p.motif}"/>
-  <circle cx="24" cy="6" r="2"/><circle cx="9" cy="14" r="2"/><circle cx="39" cy="14" r="2"/>
-  <circle cx="16" cy="8" r="2"/><circle cx="32" cy="8" r="2"/>
-</g>'''
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
-<title>{escape(item["title"])} - original CertzDesk study badge</title>
-<defs>
-  <linearGradient id="edge" x2=".64" y2="1"><stop stop-color="#f7f3df"/>
-    <stop offset=".25" stop-color="{p.metal}"/><stop offset=".54" stop-color="{p.lining}"/>
-    <stop offset=".79" stop-color="{p.metal}"/><stop offset="1" stop-color="#737674"/></linearGradient>
-  <radialGradient id="field" cx=".35" cy=".28" r=".82"><stop stop-color="#fff9ee"/>
-    <stop offset=".65" stop-color="{field}"/><stop offset="1" stop-color="{field}"/></radialGradient>
-  <path id="top" d="M26 79a54 54 0 0 1 108 0"/>
-  <path id="bottom" d="M18 79a62 62 0 0 0 124 0"/>
-</defs>
-<path d="{shape}" fill="{p.enamel}" stroke="url(#edge)" stroke-width="3.5" stroke-linejoin="round"/>
-<circle cx="80" cy="79" r="66" fill="none" stroke="{p.metal}"/>
-<circle cx="80" cy="79" r="49" fill="url(#field)" stroke="#fff7e9" stroke-width="2"/>
-<g text-anchor="middle" fill="#fffaed" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.3">
-  <text font-size="12"><textPath href="#top" startOffset="50%">{escape(p.imprint)}</textPath></text>
-  <text font-size="10.5"><textPath href="#bottom" startOffset="50%">{escape(badge.label)}</textPath></text>
-</g>
-<circle cx="22" cy="79" r="2.5" fill="{p.metal}"/><circle cx="138" cy="79" r="2.5" fill="{p.metal}"/>
-{emblem}
-<path d="{badge.path}" transform="translate(68 95) scale(.5)" fill="none" stroke="{p.enamel}" stroke-width="3" stroke-linecap="round"/>
-<text x="80" y="121" fill="{p.lining}" text-anchor="middle" font-family="monospace" font-size="7" letter-spacing="1.5">STUDY</text>
 </svg>'''.encode()
 
 

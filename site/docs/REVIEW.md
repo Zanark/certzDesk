@@ -1,5 +1,29 @@
 # Roadmap review record
 
+## January 2, 2027 - Two catalogues, one Academy exclusion
+
+Compared the selected files and generated course images against `234bfb7`.
+Only five credential studies and 13 course illustrations changed. All
+194 other credential records, the 19 provider identity assets and 127
+other course images were preserved. The nine Claude Academy images
+matched their previous bytes, including the four generated course SVGs.
+The supplied graphic is an input to the exam renderer only.
+
+For the five Claude Certified studies, compare the printed panel to the
+resampled source crop, rather than checking only a generic orange background.
+All five regenerated PNGs matched. The crop removes plain margins and
+preserves the lettering and network. The 13 course illustrations have
+connected silhouettes and opaque metal under the mounting positions.
+The smallest measured clearance around a course text box was 3.5 units
+in a 160-unit drawing. A small tray is a locator, not a guarantee that
+every line is readable without lifting the pin.
+
+Edge at 1280/light and 390/dark checked all 18 on Home, the five exam
+roadmaps, 13 course cards, both kinds of cases and 36 complete
+Front/Back/Side/return interactions. The saved collection stayed unchanged.
+The 18 images total 789,187 bytes instead of 941,425. This is a file-size
+comparison, not a network benchmark. No runtime scripts or fonts were added.
+
 ## January 2, 2027 - Eleven provider checks, two different kinds of edit
 
 The comparison started at `2c88fc5`. The nine design reviews and two

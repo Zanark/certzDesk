@@ -136,6 +136,19 @@ not a claim to match official issuer artwork.
 
 ### Original artwork or a close reproduction?
 
+![Thirteen academic and Odin course faces and five exam study faces](docs/images/academic-and-exam-pins.jpg)
+
+*Desktop inspector captures, January 2, 2027. Each CS50 subject has its own
+symbol. The lamp and the gear distinguish IIT Madras and IIT Kharagpur.
+The five terracotta pins show the Claude Certified role and level below
+the supplied profile illustration. Claude Academy is not part of this set.*
+
+For a custom course silhouette, `CUSTOM_DIES` in `site\tools\course_badges.py`
+maps a reviewed shape key to a renderer in `site\tools\course_pins`. Keep the
+inner contour in `#face` so the browser test can check the actual letter bounds.
+The provider's case hardware and the course's URL, subject label and title
+are independent of that drawing.
+
 ![Original cloud, open-hand, graph, stacked and faceted study pins](docs/images/provider-study-faces.jpg)
 
 *The desktop case inspector shows 35 original studies. The upper image
@@ -156,10 +169,11 @@ credential references were left alone.
 circle, not the white corner carrying the G, determines the title center.
 The other two changed research illustrations are not part of either gallery.*
 
-`python site\tools\render_study_pins.py <new-directory>` recreates the 41
-updated credential and research PNGs from the recorded prior Git blobs.
-Use `--provider "Hugging Face"` for one family. This is an offline Windows
-authoring tool using Pillow and system Segoe UI fonts, not a runtime dependency.
+`python site\tools\render_study_pins.py <new-directory>` recreates the 46
+updated provider-study PNGs from the recorded prior Git blobs.
+Use `--provider Anthropic` for the five exam illustrations only. This is an
+offline Windows authoring tool using Pillow, Georgia and Segoe UI fonts,
+not a runtime dependency.
 Inspect the candidates before replacing a selected file. A different font
 version can change the bytes. The course SVG generator instead reads its two
 approved local marks from the same Git snapshot as the course catalogue.

@@ -3426,48 +3426,29 @@
         "anthropic-claude-certified-associate-foundations"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study nameplate with user-supplied Anthropic artwork; underlying rights remain with their respective owners.",
+      "permission_basis": "The owner supplied this illustration and requested its use for the five Claude Certified study pins. Not an authenticated issuer badge, endorsement, or a general reuse licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-associate-foundations-study.png",
-      "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-      "sha256": "c14dabb41673376e6ba78af224d4928fcfc81871e4f148a147ce814f9f8cf376",
-      "bytes": 179766,
+      "source_sha256": "5da882b02489731d4781609462ca73d24f43a04863f3f124cd53d153f8fcc581",
+      "sha256": "3d60a70f142298566d107bb69ae9d9dea4c49b9683e3a77869f4ebadcf55e84e",
+      "bytes": 148177,
       "dimensions": [
-        371,
-        456
+        440,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Anthropic",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-claude-professional",
-        "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          0
-        ],
-        "crop_box": [
-          139,
-          42,
-          506,
-          494
-        ]
+        "tool": "site/tools/study_pins/anthropic.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Centered the full profiles, network and wordmark from the supplied image by trimming plain terracotta margins. Resampled once above a separate role, level and STUDY plate.",
       "replaces": {
         "asset": "site/badges/anthropic-claude-certified-associate-foundations-marker.svg",
         "registry": {
@@ -3641,10 +3622,47 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared the printed area to the supplied reference and checked role, level and nameplate clearance at inspection and shelf sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "234bfb7a089df8a6251097f84fc1ea339f320ebd",
+        "sha256": "c14dabb41673376e6ba78af224d4928fcfc81871e4f148a147ce814f9f8cf376",
+        "dimensions": [
+          371,
+          456
+        ],
+        "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-claude-professional",
+          "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "crop_box": [
+            139,
+            42,
+            506,
+            494
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/anthropic-profiles.png",
+        "sha256": "635bc6b1d76d33762b63e13efc8f363b7739bcbe44bde0ae79800b04d9b0426b"
       }
     },
     "site/badges/anthropic-claude-certified-architect-foundations-study.png": {
@@ -3653,48 +3671,29 @@
         "anthropic-claude-certified-architect-foundations"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study nameplate with user-supplied Anthropic artwork; underlying rights remain with their respective owners.",
+      "permission_basis": "The owner supplied this illustration and requested its use for the five Claude Certified study pins. Not an authenticated issuer badge, endorsement, or a general reuse licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-foundations-study.png",
-      "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-      "sha256": "40df00c5f04052ccc1d78e6f0ee50eb9c2d4b2a874de4f41883d48329b32769a",
-      "bytes": 182295,
+      "source_sha256": "5da882b02489731d4781609462ca73d24f43a04863f3f124cd53d153f8fcc581",
+      "sha256": "5037d97303afbd25562063d81521b8f8236b5a640f4e18ca4765989fba939776",
+      "bytes": 145947,
       "dimensions": [
-        388,
-        456
+        440,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Anthropic",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-claude-professional",
-        "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          0
-        ],
-        "crop_box": [
-          576,
-          42,
-          960,
-          494
-        ]
+        "tool": "site/tools/study_pins/anthropic.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Centered the full profiles, network and wordmark from the supplied image by trimming plain terracotta margins. Resampled once above a separate role, level and STUDY plate.",
       "replaces": {
         "asset": "site/badges/anthropic-claude-certified-architect-foundations-marker.svg",
         "registry": {
@@ -3868,10 +3867,47 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared the printed area to the supplied reference and checked role, level and nameplate clearance at inspection and shelf sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "234bfb7a089df8a6251097f84fc1ea339f320ebd",
+        "sha256": "40df00c5f04052ccc1d78e6f0ee50eb9c2d4b2a874de4f41883d48329b32769a",
+        "dimensions": [
+          388,
+          456
+        ],
+        "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-claude-professional",
+          "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            0
+          ],
+          "crop_box": [
+            576,
+            42,
+            960,
+            494
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/anthropic-profiles.png",
+        "sha256": "635bc6b1d76d33762b63e13efc8f363b7739bcbe44bde0ae79800b04d9b0426b"
       }
     },
     "site/badges/anthropic-claude-certified-architect-professional-study.png": {
@@ -3880,48 +3916,29 @@
         "anthropic-claude-certified-architect-professional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study nameplate with user-supplied Anthropic artwork; underlying rights remain with their respective owners.",
+      "permission_basis": "The owner supplied this illustration and requested its use for the five Claude Certified study pins. Not an authenticated issuer badge, endorsement, or a general reuse licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-professional-study.png",
-      "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-      "sha256": "29b5808e3a8b2ae635e3a46b733f3c5e9ae5d6a7f83e398ecd0e3f45fae74caf",
-      "bytes": 178188,
+      "source_sha256": "5da882b02489731d4781609462ca73d24f43a04863f3f124cd53d153f8fcc581",
+      "sha256": "2a840ccb5d4876873163f8786c6f8bbef99b37ae3749f43a59b42ab0095ac718",
+      "bytes": 146929,
       "dimensions": [
-        373,
-        456
+        440,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Anthropic",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-claude-professional",
-        "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          2,
-          0
-        ],
-        "crop_box": [
-          1030,
-          42,
-          1399,
-          494
-        ]
+        "tool": "site/tools/study_pins/anthropic.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Centered the full profiles, network and wordmark from the supplied image by trimming plain terracotta margins. Resampled once above a separate role, level and STUDY plate.",
       "replaces": {
         "asset": "site/badges/anthropic-claude-certified-architect-professional-marker.svg",
         "registry": {
@@ -4095,10 +4112,47 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared the printed area to the supplied reference and checked role, level and nameplate clearance at inspection and shelf sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "234bfb7a089df8a6251097f84fc1ea339f320ebd",
+        "sha256": "29b5808e3a8b2ae635e3a46b733f3c5e9ae5d6a7f83e398ecd0e3f45fae74caf",
+        "dimensions": [
+          373,
+          456
+        ],
+        "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-claude-professional",
+          "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            2,
+            0
+          ],
+          "crop_box": [
+            1030,
+            42,
+            1399,
+            494
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/anthropic-profiles.png",
+        "sha256": "635bc6b1d76d33762b63e13efc8f363b7739bcbe44bde0ae79800b04d9b0426b"
       }
     },
     "site/badges/anthropic-claude-certified-developer-foundations-study.png": {
@@ -4107,48 +4161,29 @@
         "anthropic-claude-certified-developer-foundations"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study nameplate with user-supplied Anthropic artwork; underlying rights remain with their respective owners.",
+      "permission_basis": "The owner supplied this illustration and requested its use for the five Claude Certified study pins. Not an authenticated issuer badge, endorsement, or a general reuse licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-foundations-study.png",
-      "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-      "sha256": "401d6bda0ab6cd8eebb5e9a6fea40c8e6024005109450765e7f40597646f15a7",
-      "bytes": 178153,
+      "source_sha256": "5da882b02489731d4781609462ca73d24f43a04863f3f124cd53d153f8fcc581",
+      "sha256": "386d81d8951fe3a0e44114d95ee6f95a6f4876634c886c78c331ae1600b885e0",
+      "bytes": 147013,
       "dimensions": [
-        371,
-        457
+        440,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Anthropic",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-claude-professional",
-        "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          0,
-          1
-        ],
-        "crop_box": [
-          139,
-          523,
-          506,
-          976
-        ]
+        "tool": "site/tools/study_pins/anthropic.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Centered the full profiles, network and wordmark from the supplied image by trimming plain terracotta margins. Resampled once above a separate role, level and STUDY plate.",
       "replaces": {
         "asset": "site/badges/anthropic-claude-certified-developer-foundations-marker.svg",
         "registry": {
@@ -4322,10 +4357,47 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared the printed area to the supplied reference and checked role, level and nameplate clearance at inspection and shelf sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "234bfb7a089df8a6251097f84fc1ea339f320ebd",
+        "sha256": "401d6bda0ab6cd8eebb5e9a6fea40c8e6024005109450765e7f40597646f15a7",
+        "dimensions": [
+          371,
+          457
+        ],
+        "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-claude-professional",
+          "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            0,
+            1
+          ],
+          "crop_box": [
+            139,
+            523,
+            506,
+            976
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/anthropic-profiles.png",
+        "sha256": "635bc6b1d76d33762b63e13efc8f363b7739bcbe44bde0ae79800b04d9b0426b"
       }
     },
     "site/badges/anthropic-claude-certified-developer-professional-study.png": {
@@ -4334,48 +4406,29 @@
         "anthropic-claude-certified-developer-professional"
       ],
       "admission": "admitted",
-      "owner": "Original AI-generated certzDesk study artwork; provider names remain their respective owners'",
-      "permission_basis": "Explicit user request on 2026-12-16 for realistic AI-generated raster study artwork following each provider's visual theme. Original generated educational collectibles, not issuer-issued badge images, trademark clearance or proof of earning.",
+      "owner": "Original CertzDesk study nameplate with user-supplied Anthropic artwork; underlying rights remain with their respective owners.",
+      "permission_basis": "The owner supplied this illustration and requested its use for the five Claude Certified study pins. Not an authenticated issuer badge, endorsement, or a general reuse licence.",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-professional-study.png",
-      "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-      "sha256": "9e8a109a8e0e889324b54e4d69f744983e3387b4bbbd36b009e7fc90e38335e1",
-      "bytes": 185879,
+      "source_sha256": "5da882b02489731d4781609462ca73d24f43a04863f3f124cd53d153f8fcc581",
+      "sha256": "42f95c839acf1193287888b088a43565ac0ea5ef73fcfb37ee153f2aa330d14d",
+      "bytes": 147986,
       "dimensions": [
-        387,
-        457
+        440,
+        540
       ],
-      "reviewed_on": "2026-12-16",
-      "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+      "reviewed_on": "2027-01-02",
+      "visual_review": "reviewed-study-face-and-insets",
       "original_design": {
-        "revision": "photoreal-png-v1",
+        "revision": "provider-study-png-v2",
         "provider_profile": "Anthropic",
         "research": false,
         "label_basis": "original-study-collectible-not-official-credential-art"
       },
       "generation": {
-        "tool": "image_generation",
-        "batch": "reference-style-claude-professional",
-        "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
-        "source_dimensions": [
-          1536,
-          1024
-        ],
-        "grid": [
-          3,
-          2
-        ],
-        "cell": [
-          1,
-          1
-        ],
-        "crop_box": [
-          577,
-          523,
-          960,
-          976
-        ]
+        "tool": "site/tools/study_pins/anthropic.py",
+        "operation": "redraw"
       },
-      "transformation": "New reference-guided generated raster, not an alpha-only edit of the superseded medal. Closed complete outer contour filled with opaque face; enclosed whites/native RGB retained; two transparent edge pixels added; lossless PNG optimization, no upscaling.",
+      "transformation": "Centered the full profiles, network and wordmark from the supplied image by trimming plain terracotta margins. Resampled once above a separate role, level and STUDY plate.",
       "replaces": {
         "asset": "site/badges/anthropic-claude-certified-developer-professional-marker.svg",
         "registry": {
@@ -4549,10 +4602,47 @@
       "style_review": {
         "revision": "reference-shaped-raster-v1",
         "reference_basis": "provider-brand-adaptation-no-exact-badge-reference",
-        "reviewed_on": "2026-12-16",
+        "reviewed_on": "2027-01-02",
         "unofficial": true,
-        "method": "Reviewed source sheet, title mapping and transparent native-pixel contour on dark background; restrained edge metal, not replacement topic sculptures.",
+        "method": "Compared the printed area to the supplied reference and checked role, level and nameplate clearance at inspection and shelf sizes.",
         "exact_issuer_artwork_claimed": false
+      },
+      "previous_raster": {
+        "source_commit": "234bfb7a089df8a6251097f84fc1ea339f320ebd",
+        "sha256": "9e8a109a8e0e889324b54e4d69f744983e3387b4bbbd36b009e7fc90e38335e1",
+        "dimensions": [
+          387,
+          457
+        ],
+        "source_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+        "visual_review": "reviewed-generated-sheet-and-transparent-crop",
+        "generation": {
+          "tool": "image_generation",
+          "batch": "reference-style-claude-professional",
+          "atlas_sha256": "7202dfd480719ee9e5e9a51c9db264a57330ec24d1d6f1f8fd152c140ac6ffba",
+          "source_dimensions": [
+            1536,
+            1024
+          ],
+          "grid": [
+            3,
+            2
+          ],
+          "cell": [
+            1,
+            1
+          ],
+          "crop_box": [
+            577,
+            523,
+            960,
+            976
+          ]
+        }
+      },
+      "identity_mark": {
+        "asset": "site/course-brand/anthropic-profiles.png",
+        "sha256": "635bc6b1d76d33762b63e13efc8f363b7739bcbe44bde0ae79800b04d9b0426b"
       }
     },
     "site/badges/aws-ai-practitioner-study.png": {

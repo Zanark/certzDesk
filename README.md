@@ -17,6 +17,14 @@
 *Turn, explore, collect. Study artwork is a catalogue preview, not an earned award.*
 
 <p align="center">
+  <a href="site/docs/images/academic-and-exam-pins.jpg"><img src="site/docs/images/academic-and-exam-pins.jpg" width="880" alt="Harvard, MIT, IIT Madras, IIT Kharagpur, NPTEL and The Odin Project course pins alongside five Claude Certified exam studies"></a>
+</p>
+
+*Explore the [course cases](https://zanark.github.io/certzDesk/course-cases.html#course-case-harvard)
+or compare the [five Claude Certified study pins](https://zanark.github.io/certzDesk/index.html?provider=Anthropic&amp;kind=professional_certification#badge-library).
+The terracotta profiles identify the exam studies, not Claude Academy.*
+
+<p align="center">
   <a href="site/docs/images/provider-study-faces.jpg"><img src="site/docs/images/provider-study-faces.jpg" width="880" alt="35 original study pins: AWS clouds, Hugging Face open hands, Neo4j graphs, Redis layers, OCI subjects and Terraform courses"></a>
 </p>
 

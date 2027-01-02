@@ -460,6 +460,24 @@
       "issue_node_id": "I_kwDOWQ0i5s8AAAABu2MyLg",
       "item_id": "PVTI_lAHOAe2wCs4BvndjzhXLoAc",
       "last_verified_body_sha256": "df7e63c166eb0ea125fba22548eec37cfaf0c76a0195a6c4f99964639d1ac2c0"
+    },
+    {
+      "id": "certz-51-academic-course-pins",
+      "path": "TODO/51_ACADEMIC_COURSE_PINS.todo",
+      "issue_number": 50,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/50",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABu3sCUg",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXM5tk",
+      "last_verified_body_sha256": "9cf4be0fe48ccc3704119b8e61aa5c1de6438d608184c8291dbf1c2f868ec7d7"
+    },
+    {
+      "id": "certz-52-anthropic-study-pins",
+      "path": "TODO/52_ANTHROPIC_STUDY_PINS.todo",
+      "issue_number": 51,
+      "issue_url": "https://github.com/Zanark/certzDesk/issues/51",
+      "issue_node_id": "I_kwDOWQ0i5s8AAAABu3sD5w",
+      "item_id": "PVTI_lAHOAe2wCs4BvndjzhXM55E",
+      "last_verified_body_sha256": "e9ce3e1e7181c642d89b80962e1cb6aa69d0d7ddf309fcd66859242d0d0678a4"
     }
   ],
   "last_verified_on": "2026-12-16"

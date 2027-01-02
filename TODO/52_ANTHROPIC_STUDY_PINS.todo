@@ -1,0 +1,28 @@
+certzDesk Claude Certified exam study faces
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/51
+Milestone: Use the supplied terracotta profile artwork on the five Claude Certified exam studies only
+Dependencies: Reference classification (28), course illustrations (42), original provider studies (49)
+Purpose: Make the partner exam studies recognizable while keeping the role, level and study status separate from the supplied illustration.
+
+Tasks:
+- Bind the supplied black profiles, white node network and wordmark to the five professional exam study illustrations.
+- Protect all five Academy credential images and four separate Academy course pins, including their source records.
+- Preserve each selected path, exact issuer evidence, prior print lineage and versioned links.
+- Review the shelf, course, reader and case views at desktop and narrow widths.
+
+Acceptance criteria:
+- Preserve the supplied graphic, not a generic starburst or an invented issuer badge. Render all nine Claude Academy images byte-identically.
+- All subjects are distinct and study-labelled; no wordmark, node or subject lettering is clipped.
+- No unrelated brand or issuer changes, new runtime dependency or writes to a visitor's collection.
+
+Completion evidence:
+- All five role and level PNGs use the supplied profiles, network and wordmark above the label. The five PNGs reproduced exactly offline. The original issuer and prior artwork records are preserved.
+- All five Academy credential images and all four Academy course images matched the prior hashes at 1280/light and 390/dark. No Anthropic course design, case mark or programme status changed.
+- Reviewed all five new faces on the shelf, in their roadmap readers and in the turning case. See site/docs/REVIEW.md and site/docs/images/academic-and-exam-pins.jpg. These are not issuer-issued badges.
+
+Completion log:
+- 2027-01-02: The owner supplied the specific Anthropic graphic for this artwork pass. The provider case identity is a separate asset, not a replacement target.
+- 2027-01-02: The owner explicitly excluded Claude Academy. This applies to every academy.claude.com resource, including the four course entries.
+- 2027-01-02: Dropped the wider course draft before publication and bound the final renderer to the five existing professional study IDs only.

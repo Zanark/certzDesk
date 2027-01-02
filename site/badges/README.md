@@ -5,6 +5,32 @@ original study fallbacks never prove earning or issuer verification. Provider
 identity is separate from an issued badge, even where a study illustration
 includes an identified provider mark.
 
+## January 2, 2027 - Course families and Claude Certified exam studies
+
+The supplied terracotta illustration belongs to **five Claude Certified
+exam studies only**. These are the Associate Foundations, Architect
+Foundations and Professional, and Developer Foundations and Professional
+entries. The original `site/course-brand/anthropic-profiles.png` is an
+authoring input, not a new case logo or an issuer-authenticated badge.
+The study renderer trims plain background around the full mark, centers
+the profiles, white spokes and wordmark, and puts the role and level on
+their own panel. Its input and prior raster are recorded separately.
+
+Do not select by provider alone. Five `academy.claude.com` credential
+illustrations and four course pins share the Anthropic name but keep
+their previous artwork. The first five use the credential registry;
+the other four are built from the independent course data. A new exam
+illustration must not change either set.
+
+Thirteen original course pins use six silhouettes. The Harvard CS50
+shield frames a subject with two books and opens a third into a nameplate.
+MIT places code on an open book below three letterpress blocks. NPTEL
+pairs interlocking orbits with a lecture book or a gauge. IIT Madras
+uses a brass lamp; IIT Kharagpur uses a blue gear, circuit tree and book.
+The Odin Project's helmets carry mountain, braces and ruby inlays.
+These are independent course illustrations, not institutional seals or
+certificates.
+
 ## January 2, 2027 - Provider study artwork and spacing
 
 The selection rule is deliberately narrower than `kind: study-fallback`.

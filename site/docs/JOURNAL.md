@@ -5,6 +5,28 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-02 - The nine pins that stayed put
+
+The new Anthropic picture came with four overlapping profiles, a white
+network and a wordmark. It also came with a boundary: leave Claude Academy
+alone. At first that seemed to mean the five cream-colored badges beside
+the five exam studies. Then the course links turned up four more Academy
+entries, in a different part of the library. The draft that would have
+put the picture there never shipped.
+
+The five exam pins have the supplied picture above a dark plate. Its
+white lines no longer have to share space with the words “Architect” or
+“Professional.” To check the other nine, the useful question was not
+whether they looked similar. It was whether the browser received the
+same images it did before.
+
+The new course pins needed the opposite treatment. Five crimson CS50
+shields should look like a family without making Python and SQL hard to
+tell apart. Two books frame a different symbol on each shield; the
+third opens into a space for the name. The same idea took different
+forms elsewhere: a lamp for Madras, a gear for Kharagpur, and three
+small illustrations fitted into the brow of a horned helmet for Odin.
+
 ## 2027-01-02 - A smile is not a hug
 
 The first Hugging Face design had a cheerful face peering over the title.

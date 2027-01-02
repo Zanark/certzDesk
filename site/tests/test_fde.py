@@ -1,6 +1,7 @@
 """FDE resource admission, safe rendering and combined progressive filters."""
 import copy
 from datetime import date, timedelta
+from hashlib import sha256
 import importlib.util
 import json
 import os
@@ -10,6 +11,7 @@ import functools
 import http.server
 import threading
 import unittest
+from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -123,6 +125,11 @@ class FdeTests(unittest.TestCase):
                 self.assertRegex(labels[0], r"^[A-Z]{2,6}$")
             else:
                 self.assertIn("STUDY", labels)
+            if item["provider"] in {"Harvard University", "MIT", "NPTEL", "IIT Madras",
+                                    "IIT Kharagpur", "The Odin Project"}:
+                self.assertIn(art[item["id"]].label, labels)
+                self.assertIn(art[item["id"]].provider.imprint, labels)
+                self.assertIn(item["title"], svg.find("{http://www.w3.org/2000/svg}title").text)
         self.assertIn("fcc-glyph.svg", badges.provider_identity("freeCodeCamp", art["fde-fcc-python"].provider))
         iitm = art["fde-iitm-programming-diploma"].provider
         self.assertIn("IIT MADRAS", outputs[badges.ASSET_DIR + "fde-iitm-programming-diploma.svg"].decode())
@@ -144,6 +151,20 @@ class FdeTests(unittest.TestCase):
             badges.prepare(altered, resources, "test")
         with self.assertRaisesRegex(ValueError, "Unreviewed course mark"):
             badges.prepare(self.artwork, resources, "test", read=lambda _: b"<svg/>")
+
+    def test_claude_academy_course_faces_survive_the_certified_exam_redesign(self):
+        resources = self.all_courses()
+        art = badges.prepare(self.artwork, resources, "test")
+        # Generated SVGs from 234bfb7, not the separately tracked Academy credential PNGs.
+        expected = {
+            "fde-anthropic-claude-platform-101": "0d06a8bf12c914acfef7bf12bf91208d7a921626a9ac770f18f3e6e3a1415bd8",
+            "fde-anthropic-build-mcp-server": "54892e8371ab8fc7099485f1836edf70528307d6df3acda9e37face8a795084a",
+            "fde-anthropic-tool-use": "f8892fb1d180b55c07d2903dd43c1108de52a314e520d12b28dbf63df9eae307",
+            "fde-anthropic-introduction-evals": "31b35191f04292d752c7be21081f473b27eb22798e46ab83278e05712686563d",
+        }
+        actual = {item["id"]: sha256(badges.svg(item, art[item["id"]])).hexdigest()
+                  for item in resources if urlsplit(item["source_url"]).hostname == "academy.claude.com"}
+        self.assertEqual(expected, actual)
 
     def test_mba_requires_free_assessed_or_completion_award(self):
         resources = fde.validate(self.mba, "mba")
@@ -486,7 +507,8 @@ class FdeBrowserTests(unittest.TestCase):
             providers = page.locator("[data-fde-card]").evaluate_all(
                 "cards=>Object.fromEntries(cards.map(c=>[c.id, c.dataset.studyMetal]))")
             padding = {"fcc": 3, "aws": 5, "google": 5, "google-cloud": 5,
-                       "hugging-face": 3, "hashicorp": 3}
+                       "hugging-face": 3, "hashicorp": 3, "harvard": 3, "mit": 3,
+                       "iit-madras": 3, "iit-kharagpur": 3, "nptel": 3, "odin": 3}
             for name in sorted((directory / "assets" / "course-badges").glob("*.svg")):
                 provider = providers.get(name.stem)
                 if provider not in padding and not name.name.startswith("ai-"):

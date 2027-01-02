@@ -56,6 +56,8 @@ Tasks:
 - 48_FREECODECAMP_SILHOUETTES.todo: the parenthesized flame profile and one-word topic details for every freeCodeCamp course pin.
 - 49_ORIGINAL_PROVIDER_PINS.todo: nine provider artwork reviews, protecting official and replicated artwork before redesigning original studies.
 - 50_AWS_GOOGLE_PADDING.todo: supplied cloud silhouette on original AWS studies and text clearance only on Google.
+- 51_ACADEMIC_COURSE_PINS.todo: original course artwork for Harvard, MIT, NPTEL, both listed IITs and The Odin Project.
+- 52_ANTHROPIC_STUDY_PINS.todo: the supplied Anthropic profile artwork on five Claude Certified exam studies only, preserving all Claude Academy pins.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

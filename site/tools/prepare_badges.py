@@ -24,6 +24,7 @@ MAX_ASSET_BYTES = 2 * 1024 * 1024
 KINDS = {"issuer-art", "user-supplied", "study-fallback", "unavailable"}
 STATUSES = {"verified", "unresolved", "no-badge"}
 STUDY_EDITS = {
+    "Anthropic": ("anthropic", "redraw"),
     "Hugging Face": ("huggingface", "redraw"),
     "Neo4j": ("neo4j", "redraw"),
     "Redis": ("redis", "redraw"),
@@ -32,6 +33,7 @@ STUDY_EDITS = {
     "Google": ("google", "inset"),
 }
 STUDY_MARKS = {
+    "Anthropic": ("site/course-brand/anthropic-profiles.png", "635bc6b1d76d33762b63e13efc8f363b7739bcbe44bde0ae79800b04d9b0426b"),
     "Hugging Face": ("site/course-brand/hf-logo-512.png", "2cca63044fcf5633790dbc70a56fbfa1e6ace45877502db8a289fb107c7911df"),
     "AWS": ("site/badges/provider-aws-user-reference.png", "06e881d700d2780ec1d8bbf4774c384bae7e58a5fe42675a6c6b4622c80192c0"),
 }
@@ -206,6 +208,8 @@ def validate_study_edit(asset, details):
     }.get(profile, "provider-brand-adaptation-no-exact-badge-reference")
     if not basis or (operation == "redraw" and basis != expected_basis):
         raise ValueError("Do not redraw an issuer badge or a reference-family replica")
+    if profile == "Anthropic" and not ids[0].startswith("anthropic-claude-certified-"):
+        raise ValueError("The supplied Anthropic artwork is for exam studies, not Claude Academy")
     if profile in STUDY_MARKS:
         path, digest = STUDY_MARKS[profile]
         if details.get("identity_mark") != {"asset": path, "sha256": digest}:

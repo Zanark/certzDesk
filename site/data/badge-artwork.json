@@ -1954,50 +1954,50 @@
       "kind": "study-fallback",
       "asset": "site/badges/anthropic-claude-certified-associate-foundations-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-associate-foundations-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Claude Certified Associate - Foundations",
+      "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Associate - Foundations",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
-      "asset_revision": "c14dabb41673"
+      "asset_revision": "3d60a70f1422"
     },
     "anthropic-claude-certified-architect-foundations": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/anthropic-claude-certified-architect-foundations-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-foundations-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Claude Certified Architect - Foundations",
+      "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Architect - Foundations",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
-      "asset_revision": "40df00c5f040"
+      "asset_revision": "5037d97303af"
     },
     "anthropic-claude-certified-architect-professional": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/anthropic-claude-certified-architect-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-architect-professional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Claude Certified Architect - Professional",
+      "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Architect - Professional",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification",
-      "asset_revision": "29b5808e3a8b"
+      "asset_revision": "2a840ccb5d48"
     },
     "anthropic-claude-certified-developer-foundations": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/anthropic-claude-certified-developer-foundations-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-foundations-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Claude Certified Developer - Foundations",
+      "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Developer - Foundations",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
-      "asset_revision": "401d6bda0ab6"
+      "asset_revision": "386d81d8951f"
     },
     "anthropic-claude-certified-developer-professional": {
       "status": "unresolved",
       "kind": "study-fallback",
       "asset": "site/badges/anthropic-claude-certified-developer-professional-study.png",
       "source_url": "https://github.com/Zanark/certzDesk/blob/main/site/badges/anthropic-claude-certified-developer-professional-study.png",
-      "label": "AI-generated STUDY illustration - not issuer artwork or proof of earning: Claude Certified Developer - Professional",
+      "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Developer - Professional",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
-      "asset_revision": "9e8a109a8e0e"
+      "asset_revision": "42f95c839acf"
     }
   },
   "providers": {

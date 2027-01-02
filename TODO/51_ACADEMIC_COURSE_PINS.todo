@@ -1,0 +1,27 @@
+certzDesk academic and Odin course pins
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/50
+Milestone: Distinctive course families that keep the subject clear at small sizes
+Dependencies: Course illustrations and provider cases (42), inset and identity work (47-50)
+Purpose: Give each learning provider a recognizable silhouette and keep every course identifiable without turning a study illustration into an official award.
+
+Tasks:
+- Rework Harvard's five CS50 pins and MIT OpenCourseWare's programming pin.
+- Update both NPTEL subjects and the two IIT providers in the current catalogue: Madras and Kharagpur.
+- Give The Odin Project's three courses a recognizable, consistent identity.
+- Review artwork and text against the actual contours, including the backs, provider trays and enlarged inspection.
+
+Acceptance criteria:
+- All 13 course pins have appropriate provider details, individual subjects and an explicit study label.
+- No official seal, credential replacement, research admission, extra remote dependency or achievement mutation.
+- The same local faces appear on the library, course cards and course cases.
+
+Completion evidence:
+- All 13 original course pins use their own provider shape and short study labels. The actual course inventory changed only Harvard (5), MIT (1), NPTEL (2), IIT Madras (1), IIT Kharagpur (1) and The Odin Project (3).
+- Every face had a connected contour, solid mounting points and at least 3.5 drawing units around each text box in Edge. All 127 other course SVGs were byte-identical.
+- Checked 1280/light and 390/dark Home, Courses, trays, Front, Back, Side and return without changing saved records. The combined gallery is site/docs/images/academic-and-exam-pins.jpg. No physical-device or human acceptance claim.
+
+Completion log:
+- 2027-01-02: The owner requested Harvard, then MIT, NPTEL, all represented IITs and The Odin Project. The related Anthropic request has its own source and lineage review.
+- 2027-01-02: Replaced generic drawings with six independent silhouettes; checked every generated subject and the inspector on both profiles.
