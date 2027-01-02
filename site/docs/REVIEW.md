@@ -39,6 +39,26 @@ reverse review put the five exam catches near a projecting node. The
 follow-up seats them on their plates like the courses. These checks
 are not human acceptance or a physical-device performance claim.
 
+The mounted revision `fcf5d0f` passed all 123 local tests. Pages run
+`53313261529` published that commit. All 420 checked responses across
+389 paths matched the isolated build, including the 13 versioned course
+SVGs, ten versioned Anthropic credential images and all 191 selected
+asset files. The live browser repeated the two sizes and the no-script
+check. All 72 inspected support rectangles were opaque and the five
+Academy credentials kept their original mount positions.
+
+**Timing limits.** The first comparison stopped on a navigation timeout
+loading the old Courses page. A repeat with a longer timeout completed
+36 cold visits across both widths and three pages. Results varied on
+both builds. To isolate the art, a second comparison held HTML, CSS and
+URLs fixed and substituted only the 13 course SVG responses. Across four
+fresh desktop Edge processes per version and page, median first-scroll
+callbacks per second went from 53.7 to 51.2 on filtered Home and 28.4
+to 31.1 on Courses. Median loads went from 1,610 to 1,476 ms and 603 to
+727 ms respectively. The overlapping samples do not establish a general
+speedup or rule out slower loads. The site still uses the same requests
+for each pin, with no added web font.
+
 ## January 2, 2027 - The complete course shelf
 
 Compared all 140 course drawings with the generation from `833b9ef`.

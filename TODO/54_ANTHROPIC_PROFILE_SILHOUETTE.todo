@@ -1,6 +1,6 @@
 certzDesk Anthropic profile silhouette
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/54
 Milestone: Make the supplied profile the outline of the pin, not a picture in a rectangle
 Dependencies: Claude Certified exam studies (52), course families and corrected Academy scope (53)
@@ -18,7 +18,12 @@ Acceptance criteria:
 - Attached projections, supported clasp, readable back, local assets only and no collection writes.
 
 Completion evidence:
-- Pending profile, lineage and browser review.
+- Four course SVGs and five exam PNGs use the profile and protruding nodes as their edge. Compare the right half of site/docs/images/profiles-and-flags.jpg with the rectangular prints in the earlier academic gallery.
+- All 25,962 source ink samples per exam matched after resampling. All five selected PNGs reproduced from the approved source. Each receipt retains the previous 7fcef1c print and the original 234bfb7 sheet-crop evidence.
+- Against 7fcef1c the five Claude Academy digital credentials kept their exact bytes, records and mounts. No change to issuer status, provider artwork or course data.
+- Edge at 1280/light and 390/dark inspected all nine revised pins and all five exam roadmaps. Both feet and the rear engraving fit on every plate. At 320px all nine revised and five protected pins also opened without scripts. The seeded collection did not change.
 
 Completion log:
 - 2027-01-02: The owner clarified that the supplied Anthropic logo should form the silhouette of the badges.
+- 2027-01-02: 2eba33c widened the first cut to preserve the fine strokes. fcf5d0f moved the exam hardware clear of the projecting nodes. See site/docs/REVIEW.md for measurements and scope.
+- 2027-01-02: Pages 53313261529 published fcf5d0f. Repeated the inspector, reader and no-script checks on the live site. All nine profile faces and all five protected digital badges matched their expected bytes.

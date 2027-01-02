@@ -1,6 +1,6 @@
 certzDesk Microsoft course flags
 
-Status: In progress
+Status: Complete
 GitHub issue: https://github.com/Zanark/certzDesk/issues/53
 Milestone: Waving four-color flags for Microsoft course studies
 Dependencies: Course families and inset labels (53)
@@ -18,8 +18,13 @@ Acceptance criteria:
 - No extra browser script, font request, remote image or saved achievement change.
 
 Completion evidence:
-- Pending visual and browser review.
+- The nine original course faces have a text-free four-pane flag and separate navy plate. The left half of site/docs/images/profiles-and-flags.jpg shows all nine title and topic combinations in the inspector.
+- Edge measured a 9.75-unit gap between the flag and plate paths before the rims. All 27 label boxes were level and at least 3.5 drawing units inside the plate. The desktop resolved installed Segoe UI Variable Text and Display Semibold, without a font download.
+- Only Microsoft course art changed within this family. Joint Microsoft Learn art, Azure credentials, Applied Skills, costs, source URLs and identifiers were preserved.
+- Home, Courses, the Microsoft tray and 18 full inspector turns at 1280/light and 390/dark preserved the stored collection. All nine native views opened at 320px with scripts disabled.
 
 Completion log:
 - 2027-01-02: The owner requested Windows XP style for the Microsoft course badges.
 - 2027-01-02: The first draft continued the flag through slanted lettering. The owner requested a separate label and professional fonts.
+- 2027-01-02: 2eba33c moved the lettering onto a horizontal plate. fcf5d0f refreshed the inspector galleries and checked the shared mounting arrangement. See site/docs/REVIEW.md. This is not an issuer award or a claim of owner approval.
+- 2027-01-02: Pages 53313261529 published fcf5d0f. The nine live versioned images, measured title positions and resolved fonts matched the local inspection.
