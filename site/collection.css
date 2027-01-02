@@ -285,7 +285,7 @@
 }
 .badge-back-code {
   position: absolute;
-  top: calc(50% + 11cqmin);
+  top: calc(50% + var(--stamp-offset,11cqmin));
   left: 50%;
   transform: translate(-50%,-50%) scaleX(-1);
   white-space: nowrap;
@@ -297,6 +297,13 @@
 }
 .badge-spin { --pin-offset: 6.5cqmin; }
 .badge-spin[data-badge-provider="Linux Foundation / CNCF"]:not([data-study-metal]) { --pin-offset: 13.5cqmin; }
+/* Seat both supports on the nameplate, clear of the flag gap and profile nodes.
+   The separate Claude Academy credentials keep their original mount. */
+.badge-spin:is([data-study-metal="anthropic"],[data-study-metal="microsoft"]),
+.badge-spin[data-badge-provider="Anthropic"]:has(.badge-face-art[src*="/anthropic-claude-certified-"]) {
+  --pin-offset: -24cqmin;
+  --stamp-offset: 37.5cqmin;
+}
 .pin-shadow {
   position: absolute;
   top: calc(50% - var(--pin-offset));

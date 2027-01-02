@@ -17,6 +17,15 @@
 *Turn, explore, collect. Study artwork is a catalogue preview, not an earned award.*
 
 <p align="center">
+  <a href="site/docs/images/profiles-and-flags.jpg"><img src="site/docs/images/profiles-and-flags.jpg" width="880" alt="Nine Microsoft course flags with separate blue nameplates beside four Anthropic courses and five Claude Certified exam studies"></a>
+</p>
+
+*On the left, the [Microsoft flags](https://zanark.github.io/certzDesk/course-cases.html#course-case-microsoft)
+wave above level nameplates. On the right, the [Anthropic courses](https://zanark.github.io/certzDesk/course-cases.html#course-case-anthropic)
+and [exam studies](https://zanark.github.io/certzDesk/index.html?provider=Anthropic&amp;kind=professional_certification#badge-library)
+follow the outline of the faces and the white network.*
+
+<p align="center">
   <a href="site/docs/images/all-course-pins.jpg"><img src="site/docs/images/course-family-pins.jpg" width="880" alt="Eighteen course pins, including Anthropic, OpenAI Academy, Microsoft, IIT Madras, IIT Kharagpur, Helsinki and Saylor"></a>
 </p>
 

@@ -1036,6 +1036,15 @@ class CredentialExplorationBrowserTests(unittest.TestCase):
                         self.assertEqual(page.locator("[data-reader-badge]").get_attribute("data-credential-id"),
                                          entry["id"])
                         page.locator(".reader-badge-stage img").evaluate("n=>n.decode()")
+                        if filename == "README":
+                            self.assertTrue(page.locator(".reader-badge-spin").evaluate("""spin => {
+                                const fitting = spin.querySelector('.badge-fastener');
+                                const size = Math.min(fitting.clientWidth, fitting.clientHeight);
+                                const hinge = getComputedStyle(fitting, '::before');
+                                const top = parseFloat(hinge.top) - parseFloat(hinge.height)/2;
+                                const plate = fitting.clientHeight/2 + (357/540 - .5)*size;
+                                return top >= plate;
+                            }"""), f"{entry['exam']}: mount belongs on the plate, not a profile node")
                         self.assertTrue(page.locator(".reader-badge-caption .artwork-fallback-label").is_visible())
                         self.assertIn("partner", page.locator(".document").inner_text().lower())
                         self.assertTrue(page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))

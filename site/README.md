@@ -151,8 +151,9 @@ For curved lines, test letters at their individual positions and angles.
 For a narrow upper shape, check both feet of the mirrored clasp against the
 image, not just the center of the pin. Signet clasps and stamps sit lower on
 the common plate. The Microsoft flag and Anthropic profile also have real
-open space above their plates. `site\fde.css` seats the course clasps and
-stamps below it. No additional 3D parts are needed.
+open space above their plates. `site\collection.css` seats the clasps and
+stamps on the plates, including the five exam studies but not the separate
+Academy credentials. No additional 3D parts are needed.
 
 The Microsoft plate is deliberately horizontal. Change the flag curves
 without rotating the name, course title or STUDY. The darker field carries

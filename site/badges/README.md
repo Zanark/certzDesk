@@ -10,7 +10,8 @@ includes an identified provider mark.
 The full course review at `7fcef1c` changed 103 faces in 41 provider groups
 without replacing any credentials. A follow-up changed 13 of those course
 faces and five exam studies, not the separate provider case marks.
-See the [course inspector gallery](../docs/images/all-course-pins.jpg).
+See the [two revised families](../docs/images/profiles-and-flags.jpg)
+and the [course inspector gallery](../docs/images/all-course-pins.jpg).
 The logo references guide recognition. The plates, short names and STUDY
 labels identify learning resources, not provider-issued credentials.
 
