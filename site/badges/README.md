@@ -5,28 +5,63 @@ original study fallbacks never prove earning or issuer verification. Provider
 identity is separate from an issued badge, even where a study illustration
 includes an identified provider mark.
 
-## January 2, 2027 - Course families and Claude Certified exam studies
+## January 2, 2027 - Course profiles and credential boundaries
 
-The supplied terracotta illustration belongs to **five Claude Certified
-exam studies only**. These are the Associate Foundations, Architect
-Foundations and Professional, and Developer Foundations and Professional
-entries. The original `site/course-brand/anthropic-profiles.png` is an
-authoring input, not a new case logo or an issuer-authenticated badge.
-The study renderer trims plain background around the full mark, centers
-the profiles, white spokes and wordmark, and puts the role and level on
-their own panel. Its input and prior raster are recorded separately.
+The revised course set covers 103 faces in 41 provider groups. The other
+37 course images, all credential artwork and the separate provider case
+marks stay unchanged. See the [course inspector gallery](../docs/images/all-course-pins.jpg).
+The logo references guide recognition. The plates, short names and STUDY
+labels identify learning resources, not provider-issued credentials.
 
-Do not select by provider alone. Five `academy.claude.com` credential
-illustrations and four course pins share the Anthropic name but keep
-their previous artwork. The first five use the credential registry;
-the other four are built from the independent course data. A new exam
-illustration must not change either set.
+**Anthropic.** The annotation on Build an MCP Server and Claude Platform 101
+corrects the earlier exam-only interpretation. The two cards, Tool Use with
+the Messages API and Introduction to Evals are courses. They use a local
+vector interpretation of the supplied terracotta profiles, spokes, nodes
+and wordmark, with the subject below. The five Claude Certified exam
+studies still use the prior print made from `site/course-brand/anthropic-profiles.png`.
+The five Claude Academy **digital badge** images retain their original pixels
+and records. All nine Academy links use the same hostname; it cannot tell
+the course and credential inventories apart.
+
+**OpenAI.** The [AI Foundations example](https://help.openai.com/en/articles/20001270-openai-academy-courses)
+remains bound to its own credential. Its circular field and fine orbital
+lines are visual references, not a raster to retitle. Builder Community,
+the three Codex resources and AI Leadership have their own lettering, study
+label and topic node. The white Blossom is OpenAI's, used to identify those
+Academy resources. `site/course-brand/openai-blossom-white.svg` is the
+unmodified `OpenAI-logos/SVGs/OAI_OpenAI-Blossom_White.svg` from the
+[brand kit](https://assets.ctfassets.net/kftzwdyauwt9/1HZOG40P2AQ264b9J2jklX/c16adce3ceff2f2c98669a1c5e100dd9/OpenAI-logos.zip).
+Preserve its full square, white fill and clear space. The [brand terms](https://openai.com/brand/)
+apply. No partnership, endorsement or new credential is implied.
+
+**University profiles.** Compare the round maroon band, gold center and
+white flame of [IIT Madras](https://en.wikipedia.org/wiki/File:IIT_Madras_Logo.svg)
+with the open gear, tree, book and projecting base of
+[IIT Kharagpur](https://en.wikipedia.org/wiki/File:IIT_Kharagpur_Logo.svg).
+These are shape references; neither source file is distributed with the
+course art. The subject and STUDY replace seal inscriptions. Helsinki uses
+its flame and three squares, Saylor its book and cursor, OpenLearn the
+Open University's offset O and U, and the Stanford collaboration a redwood
+and branching paths alongside the DeepLearning.AI rings.
+
+**Other providers.** Each entry in `site/data/course-artwork.json` names
+the provider reference and the intended visual cue. The Snowflake and
+Databricks courses use the existing Simple Icons vectors described below,
+not their certification images. Other original interpretations include the
+Linux Foundation split square, CNCF linked corners, four Microsoft panes,
+Kaggle notebook and DataTalks.Club speech balloon. IBM uses ordinary text
+and a striped reading terminal, not the corporate wordmark. Where a logo
+isn't established, the course subject supplies the motif instead.
+
+### Earlier academic selection
 
 Thirteen original course pins use six silhouettes. The Harvard CS50
 shield frames a subject with two books and opens a third into a nameplate.
 MIT places code on an open book below three letterpress blocks. NPTEL
 pairs interlocking orbits with a lecture book or a gauge. IIT Madras
-uses a brass lamp; IIT Kharagpur uses a blue gear, circuit tree and book.
+used a brass lamp; IIT Kharagpur used a blue gear, circuit tree and book.
+The two IIT designs in the [earlier gallery](../docs/images/academic-and-exam-pins.jpg)
+are superseded by the profiles above.
 The Odin Project's helmets carry mountain, braces and ruby inlays.
 These are independent course illustrations, not institutional seals or
 certificates.
@@ -61,9 +96,10 @@ the spacing on six Google and Google Cloud course faces.
   interior, lettering and two orange smile contours for course illustrations.
   It is a local rendering of the supplied reference, not a new issuer badge
   or independently authenticated logo download. AWS retains its marks.
-- Course SVGs contain only the two hash-checked, path-only identity sources
-  where approved. No remote images, web fonts, scripts or credential images
-  are fetched to construct the faces. The original case logos are unchanged.
+- `course_badges.INLINE_MARKS` pins each permitted provider and shape to
+  its local identity source and SHA-256. No remote images, web fonts,
+  scripts or credential images are fetched to construct the faces. The
+  original case logos are unchanged.
 
 For `provider-study-png-v2`, `generation.operation` is `redraw` or `inset`.
 `source_sha256` covers the LF-normalized recipe, `identity_mark` binds any

@@ -57,7 +57,8 @@ Tasks:
 - 49_ORIGINAL_PROVIDER_PINS.todo: nine provider artwork reviews, protecting official and replicated artwork before redesigning original studies.
 - 50_AWS_GOOGLE_PADDING.todo: supplied cloud silhouette on original AWS studies and text clearance only on Google.
 - 51_ACADEMIC_COURSE_PINS.todo: original course artwork for Harvard, MIT, NPTEL, both listed IITs and The Odin Project.
-- 52_ANTHROPIC_STUDY_PINS.todo: the supplied Anthropic profile artwork on five Claude Certified exam studies only, preserving all Claude Academy pins.
+- 52_ANTHROPIC_STUDY_PINS.todo: five Claude Certified exam studies; the later course correction is recorded under 53.
+- 53_COURSE_FAMILY_REVISION.todo: remaining course families, including the corrected Anthropic course scope, OpenAI Academy orbit and university identities.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

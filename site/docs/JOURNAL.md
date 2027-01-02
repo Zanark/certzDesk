@@ -5,6 +5,33 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-02 - The two circles on the shelf
+
+The last round had proved that nine pictures stayed put. The owner
+circled two of them. Build an MCP Server and Claude Platform 101 still
+looked like cream index cards, even though the exam studies had the new
+terracotta print. We had followed the address at the end of the link
+instead of the label on the card. The five digital badges were meant
+to stay. The four courses were the missing part of the design.
+
+Another arrow ran from Builder Community to AI Foundations. That one
+showed what to keep: a blue-violet disc, thin orbits, white center and
+curved words. The course got its own name and study marking without
+taking the achievement image from the other card.
+
+Then the owner asked for the whole shelf. One consistent system did
+not mean putting every university inside the same circle. Madras was
+already round; what it lacked was the broad maroon band around the gold
+field and the tall flame. Kharagpur needed the opposite correction:
+open the gear and let the book and its base extend below the teeth.
+At Saylor, fifteen different subjects fit on the left leaf of the same
+book. The cursor stays on the right.
+
+Turning the new shapes over exposed one more problem. The clasp on a
+narrow sign could be centered and still peek out from behind the logo.
+Moving it down onto the wider plate left both feet on metal, without
+adding anything for the browser to animate.
+
 ## 2027-01-02 - The nine pins that stayed put
 
 The new Anthropic picture came with four overlapping profiles, a white

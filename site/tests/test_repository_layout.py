@@ -25,6 +25,17 @@ def original(path):
 
 
 class RepositoryLayoutTests(unittest.TestCase):
+    def test_earlier_course_dies_do_not_require_later_identity_assets(self):
+        before = site.Snapshot(ROOT, "833b9efacf010d1d75ebec9c146b77535bcbc247")
+        courses = [item for path in site.fde.CATALOGUES.values() for item in before.json(path)["resources"]]
+        badges = site.course_badges
+        art = badges.prepare(before.json(badges.DATA_PATH), courses, before.commit[:12], read=before.read)
+        for item in courses:
+            if item["provider"] in {"Anthropic", "OpenAI", "Snowflake", "Databricks"}:
+                with self.subTest(course=item["id"]):
+                    self.assertFalse(art[item["id"]].provider.mark)
+                    self.assertIn(b"STUDY", badges.svg(item, art[item["id"]]))
+
     def test_provider_edits_preserve_originals_and_limit_insets_to_existing_prints(self):
         original = site.Snapshot(ROOT, "2c88fc570d73a28111ebaf7a3fa606f44e0055cf")
         before_exams = site.Snapshot(ROOT, "234bfb7a089df8a6251097f84fc1ea339f320ebd")

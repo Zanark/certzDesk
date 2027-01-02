@@ -1,7 +1,6 @@
 """FDE resource admission, safe rendering and combined progressive filters."""
 import copy
 from datetime import date, timedelta
-from hashlib import sha256
 import importlib.util
 import json
 import os
@@ -108,28 +107,39 @@ class FdeTests(unittest.TestCase):
         self.assertEqual(len({badge.path for badge in art.values()}), len(resources))
         self.assertEqual({b.provider.key for b in art.values()},
                          {row[0] for row in self.artwork["providers"].values()})
+        marks = {name: (ROOT / path).read_text("utf-8").strip()
+                 for (name, _), (path, _) in badges.INLINE_MARKS.items()}
         for item in resources:
             data = outputs[badges.ASSET_DIR + item["id"] + ".svg"]
             svg = ET.fromstring(data)
             self.assertEqual(svg.attrib["viewBox"], "0 0 160 160")
             self.assertNotIn(b"fcc-glyph", data)
             self.assertNotIn(b"<script", data)
-            if item["provider"] in badges.INLINE_MARKS:
-                path, _ = badges.INLINE_MARKS[item["provider"]]
-                self.assertIn((ROOT / path).read_text("utf-8").strip(), data.decode())
+            if item["provider"] in marks:
+                self.assertIn(marks[item["provider"]], data.decode())
             else:
                 self.assertIsNone(svg.find("{http://www.w3.org/2000/svg}g/{http://www.w3.org/2000/svg}svg"))
-            labels = [node.text for node in svg if node.tag.endswith("}text")]
+            labels = ["".join(node.itertext()) for node in svg if node.tag.endswith("}text")]
+            self.assertIn(item["title"], svg.find("{http://www.w3.org/2000/svg}title").text)
+            self.assertNotIn(b"<image", data)
+            for link in svg.iter():
+                if "href" in link.attrib:
+                    self.assertTrue(link.attrib["href"].startswith("#"), item["id"])
             if item["provider"] == "freeCodeCamp":
                 self.assertEqual(labels, [art[item["id"]].label])
                 self.assertRegex(labels[0], r"^[A-Z]{2,6}$")
             else:
                 self.assertIn("STUDY", labels)
-            if item["provider"] in {"Harvard University", "MIT", "NPTEL", "IIT Madras",
-                                    "IIT Kharagpur", "The Odin Project"}:
-                self.assertIn(art[item["id"]].label, labels)
-                self.assertIn(art[item["id"]].provider.imprint, labels)
-                self.assertIn(item["title"], svg.find("{http://www.w3.org/2000/svg}title").text)
+            if item["provider"] == "OpenAI":
+                self.assertIn("OpenAI Academy", labels)
+                self.assertNotIn("AI Foundations", labels)
+                if item["id"] == "fde-openai-academy-builders":
+                    self.assertIn("Builder Community", labels)
+            else:
+                self.assertIn(art[item["id"]].label, [label.upper() for label in labels], item["id"])
+            if item["provider"] not in {"AWS", "Hugging Face", "freeCodeCamp", "Anthropic",
+                                        "Google", "Google Cloud"}:
+                self.assertIn(art[item["id"]].provider.imprint, labels, item["id"])
         self.assertIn("fcc-glyph.svg", badges.provider_identity("freeCodeCamp", art["fde-fcc-python"].provider))
         iitm = art["fde-iitm-programming-diploma"].provider
         self.assertIn("IIT MADRAS", outputs[badges.ASSET_DIR + "fde-iitm-programming-diploma.svg"].decode())
@@ -152,19 +162,20 @@ class FdeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unreviewed course mark"):
             badges.prepare(self.artwork, resources, "test", read=lambda _: b"<svg/>")
 
-    def test_claude_academy_course_faces_survive_the_certified_exam_redesign(self):
+    def test_anthropic_course_cards_use_the_profile_print_not_the_credential_images(self):
         resources = self.all_courses()
         art = badges.prepare(self.artwork, resources, "test")
-        # Generated SVGs from 234bfb7, not the separately tracked Academy credential PNGs.
-        expected = {
-            "fde-anthropic-claude-platform-101": "0d06a8bf12c914acfef7bf12bf91208d7a921626a9ac770f18f3e6e3a1415bd8",
-            "fde-anthropic-build-mcp-server": "54892e8371ab8fc7099485f1836edf70528307d6df3acda9e37face8a795084a",
-            "fde-anthropic-tool-use": "f8892fb1d180b55c07d2903dd43c1108de52a314e520d12b28dbf63df9eae307",
-            "fde-anthropic-introduction-evals": "31b35191f04292d752c7be21081f473b27eb22798e46ab83278e05712686563d",
-        }
-        actual = {item["id"]: sha256(badges.svg(item, art[item["id"]])).hexdigest()
-                  for item in resources if urlsplit(item["source_url"]).hostname == "academy.claude.com"}
-        self.assertEqual(expected, actual)
+        courses = {item["id"]: item for item in resources
+                   if urlsplit(item["source_url"]).hostname == "academy.claude.com"}
+        self.assertEqual(set(courses), {"fde-anthropic-claude-platform-101", "fde-anthropic-build-mcp-server",
+                                       "fde-anthropic-tool-use", "fde-anthropic-introduction-evals"})
+        mark = (ROOT / "site" / "course-brand" / "anthropic-profiles.svg").read_text("utf-8").strip()
+        for key, item in courses.items():
+            with self.subTest(course=key):
+                drawing = badges.svg(item, art[key]).decode()
+                self.assertIn(mark, drawing)
+                self.assertIn(art[key].url, fde.card(item, art[key]))
+                self.assertNotIn("assets/badges/", drawing)
 
     def test_mba_requires_free_assessed_or_completion_award(self):
         resources = fde.validate(self.mba, "mba")
@@ -419,6 +430,30 @@ class FdeBrowserTests(unittest.TestCase):
                     course.locator(".course-sticker").click()
                     page.wait_for_url(base + "course-cases.html#course-case-qdrant")
                     self.assertEqual("Qdrant Academy", page.locator("[data-cabinet-provider]").input_value())
+                    page.locator("[data-cabinet-provider]").select_option("Forage")
+                    page.locator('[data-cabinet-pin="fde-forage-simulations"]').click()
+                    page.locator("[data-cabinet-back]").click()
+                    self.assertTrue(page.locator("[data-cabinet-spin]").evaluate("""async spin => {
+                        const image = spin.querySelector('.badge-face-art');
+                        await image.decode();
+                        const ctx = new OffscreenCanvas(160, 160).getContext('2d');
+                        ctx.drawImage(image, 0, 0, 160, 160);
+                        const fitting = spin.querySelector('.badge-fastener');
+                        const scale = 160 / Math.min(fitting.clientWidth, fitting.clientHeight);
+                        const stamp = spin.querySelector('.badge-back-code');
+                        const stampTop = parseFloat(getComputedStyle(stamp).top) - stamp.offsetHeight/2;
+                        return ['::before','::after'].every(side => {
+                            const style = getComputedStyle(fitting, side);
+                            // The reverse mirrors the source. A center sample misses exposed corners.
+                            const x = 80 - (parseFloat(style.left) - fitting.clientWidth/2) * scale;
+                            const y = 80 + (parseFloat(style.top) - fitting.clientHeight/2) * scale;
+                            const w = parseFloat(style.width) * scale / 2;
+                            const h = parseFloat(style.height) * scale / 2;
+                            return y+h < 80+(stampTop-fitting.clientHeight/2)*scale &&
+                                [x-w,x+w].every(a => [y-h,y+h].every(b =>
+                                    ctx.getImageData(a,b,1,1).data[3] === 255));
+                        });
+                    }"""), "Both clasp feet must fit on the metal below the cutaway logo")
                     self.assertEqual(raw, page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
                     page.goto(base + "courses.html?track=mba#ai-qdrant-beginner")
                     self.assertTrue(course.is_visible())
@@ -506,27 +541,39 @@ class FdeBrowserTests(unittest.TestCase):
             page.wait_for_function("() => !document.querySelector('.library-badge-spin')")
             providers = page.locator("[data-fde-card]").evaluate_all(
                 "cards=>Object.fromEntries(cards.map(c=>[c.id, c.dataset.studyMetal]))")
-            padding = {"fcc": 3, "aws": 5, "google": 5, "google-cloud": 5,
-                       "hugging-face": 3, "hashicorp": 3, "harvard": 3, "mit": 3,
-                       "iit-madras": 3, "iit-kharagpur": 3, "nptel": 3, "odin": 3}
-            for name in sorted((directory / "assets" / "course-badges").glob("*.svg")):
-                provider = providers.get(name.stem)
-                if provider not in padding and not name.name.startswith("ai-"):
-                    continue
-                page.goto(base + "assets/course-badges/" + name.name)
+            self.assertEqual(len(providers), report["course_resources"])
+            for identifier, provider in sorted(providers.items()):
+                padding = 5 if provider in {"aws", "google", "google-cloud"} else 3
+                page.goto(base + "assets/course-badges/" + identifier + ".svg")
                 self.assertTrue(page.evaluate("""([campfire,pad]) => {
                     const text = document.querySelectorAll('svg text');
                     const rim = document.querySelector(campfire ? '#enamel-face path' : '#face path');
                     if (!rim || !text.length || (campfire && text.length !== 1)) return false;
                     const inverse = rim.getCTM().inverse();
+                    const contained = ({x,y,width,height}, matrix) =>
+                        width > 0 && height > 0 &&
+                        [[x-pad,y-pad], [x+width+pad,y-pad], [x-pad,y+height+pad], [x+width+pad,y+height+pad]]
+                        .every(([a,b]) => rim.isPointInFill(new DOMPoint(a,b).matrixTransform(matrix)));
                     return [...text].every(label => {
-                        const {x, y, width, height} = label.getBBox();
                         const transform = inverse.multiply(label.getCTM());
-                        return [[x-pad,y-pad], [x+width+pad,y-pad],
-                                [x-pad,y+height+pad], [x+width+pad,y+height+pad]]
-                            .every(([a,b]) => rim.isPointInFill(new DOMPoint(a,b).matrixTransform(transform)));
+                        if (!label.querySelector('textPath')) return contained(label.getBBox(), transform);
+                        // Test each curved letter in its own frame, not the unpainted
+                        // corners of an axis-aligned box enclosing a rotated glyph.
+                        const ctx = new OffscreenCanvas(1,1).getContext('2d');
+                        const style = getComputedStyle(label);
+                        ctx.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+                        return label.getNumberOfChars() === label.textContent.length &&
+                            [...label.textContent].every((letter,i) => {
+                                if (letter === ' ') return true;
+                                const {x,y} = label.getStartPositionOfChar(i);
+                                const m = ctx.measureText(letter);
+                                return contained({x:-m.actualBoundingBoxLeft, y:-m.actualBoundingBoxAscent,
+                                    width:m.actualBoundingBoxLeft+m.actualBoundingBoxRight,
+                                    height:m.actualBoundingBoxAscent+m.actualBoundingBoxDescent},
+                                    transform.translate(x,y).rotate(label.getRotationOfChar(i)));
+                            });
                     });
-                }""", [provider == "fcc", padding.get(provider, 1)]), name.name)
+                }""", [provider == "fcc", padding]), identifier)
             page.close()
             context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
             page = context.new_page()

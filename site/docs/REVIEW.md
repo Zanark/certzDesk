@@ -1,5 +1,45 @@
 # Roadmap review record
 
+## January 2, 2027 - The complete course shelf
+
+Compared all 140 course drawings with the generation from `833b9ef`.
+The 101 faces outside the previous passes plus the two requested IIT
+revisions changed: 49 FDE, 27 business and 27 AI development. The 103
+new faces have 41 distinct provider contours. All 37 earlier faces
+outside this change matched byte for byte. The 199 credential records,
+selected credential images, 19 case marks, links, fees and IDs did not
+change. The prior Academy exclusion below was too broad: it protected
+four course illustrations that the owner explicitly wanted updated.
+
+Reviewed the supplied Anthropic graphic, the separate AI Foundations
+example and provider references. The [complete inspector sheet](images/all-course-pins.jpg)
+shows every course at the same grid scale. In the IIT comparison, equal
+height without width stretching gave Kharagpur a width/height ratio of
+0.893 against 0.893 for the reference, instead of the earlier 1.000.
+The Madras circle was already 1.000; the revised lamp and ring arrangement
+are the meaningful comparison there. Proportions alone do not prove likeness.
+
+The first pass caught crowded lettering and narrow shoulders. On arcs,
+boxing an entire line or an already rotated glyph also counted empty space
+as lettering. Edge now checks each curved letter in its own coordinate
+frame and the original padded text boxes on straight labels. All 392
+text elements fit, with a minimum measured inset of 3.375 drawing units.
+The first no-script check opens each provider separately, not all at once.
+
+At 1280/light and 390/dark the working preview decoded all 140 drawings
+on Home, Courses and the 51 trays. Inspected all 140 desktop and 103
+changed narrow faces through Front, Back, Side and return. Checking only
+the center of a fitting missed exposed corners. The final 52 signets seat
+both full bracket footprints on their wider plates at both sizes. The
+seeded collection was unchanged. All 140 native pins also decoded at
+320px without page JavaScript. These are browser viewports, not physical
+devices or owner approval.
+
+The combined SVGs went from 646,289 to 622,610 raw bytes. Individual
+local gzip estimates rose from 242,409 to 258,775 bytes for the entire
+set. Neither figure is a page-load time. No new browser script, font
+download or request for a separate mark is needed.
+
 ## January 2, 2027 - Two catalogues, one Academy exclusion
 
 Compared the selected files and generated course images against `234bfb7`.
@@ -7,7 +47,7 @@ Only five credential studies and 13 course illustrations changed. All
 194 other credential records, the 19 provider identity assets and 127
 other course images were preserved. The nine Claude Academy images
 matched their previous bytes, including the four generated course SVGs.
-The supplied graphic is an input to the exam renderer only.
+At this earlier cutoff the supplied graphic was an exam input only.
 
 For the five Claude Certified studies, compare the printed panel to the
 resampled source crop, rather than checking only a generic orange background.

@@ -2,66 +2,38 @@ from html import escape
 
 
 def render(item, badge):
-    p = badge.provider
-    face = "M80 8.5a71.5 71.5 0 1 1 0 143a71.5 71.5 0 1 1 0-143Z"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+    # The Madras outline is round; the tall flame and gold field occupy the center.
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"
+  text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="700">
 <title>{escape(item["title"])} - original CertzDesk study badge</title>
 <defs>
-  <clipPath id="face"><path d="{face}"/></clipPath>
-  <linearGradient id="rim" x2=".55" y2="1">
-    <stop stop-color="#a55e1c"/><stop offset=".18" stop-color="#fff4bf"/>
-    <stop offset=".38" stop-color="{p.metal}"/><stop offset=".56" stop-color="#925018"/>
-    <stop offset=".75" stop-color="#fff0a5"/><stop offset="1" stop-color="#b36b24"/>
+  <clipPath id="face"><path d="M80 4a76 76 0 1 1 0 152a76 76 0 1 1 0-152Z"/></clipPath>
+  <linearGradient id="brass" x2=".64" y2="1">
+    <stop stop-color="#ffe8a4"/><stop offset=".21" stop-color="#a85619"/><stop offset=".4" stop-color="#fff4c7"/>
+    <stop offset=".73" stop-color="#985024"/><stop offset=".9" stop-color="#ffd17a"/><stop offset="1" stop-color="#fff3cd"/>
   </linearGradient>
-  <radialGradient id="enamel" cy=".405" r=".64">
-    <stop stop-color="#d2571e"/><stop offset=".38" stop-color="{p.enamel}"/>
-    <stop offset="1" stop-color="#440c1c"/>
+  <radialGradient id="gold" cx=".39" cy=".26" r=".74">
+    <stop stop-color="#f7d87e"/><stop offset=".68" stop-color="#dca949"/><stop offset="1" stop-color="#cb903a"/>
   </radialGradient>
-  <linearGradient id="brass">
-    <stop stop-color="#9c4b10"/><stop offset=".12" stop-color="#ffc552"/>
-    <stop offset=".31" stop-color="#fff5b3"/><stop offset=".5" stop-color="#ffca54"/>
-    <stop offset=".76" stop-color="#bd651a"/><stop offset=".93" stop-color="#ffda6b"/>
-    <stop offset="1" stop-color="#b46115"/>
-  </linearGradient>
-  <linearGradient id="plate" x2=".06" y2="1">
-    <stop stop-color="#ffdf83"/><stop offset=".35" stop-color="#fff0ad"/>
-    <stop offset="1" stop-color="{p.metal}"/>
-  </linearGradient>
+  <path id="college" d="M20 80a60 60 0 1 1 120 0"/>
+  <path id="subject" d="M10.5 80a69.5 69.5 0 1 0 139 0"/>
 </defs>
-<circle cx="80" cy="80" r="77.5" fill="{p.lining}"/>
-<circle cx="80" cy="80" r="76.5" fill="url(#rim)"/>
-<circle cx="80" cy="80" r="73.5" fill="{p.lining}"/>
-<path d="{face}" fill="url(#enamel)" stroke="url(#rim)" stroke-width="1.5"/>
-<g fill="none" stroke="#ffdb86" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M47 24Q56 19 67 18M93 18Q104 19 113 24M46 135H53M107 135H114" stroke-width="1.4"/>
-  <path d="{badge.path}" transform="translate(70.4 10.4) scale(.4)" stroke-width="5.5"/>
-  <path d="M34 38A62 62 0 0 0 19 68M18 80Q18 87 21 96M126 38A62 62 0 0 1 141 68M142 80Q142 87 139 96" stroke="{p.metal}"/>
+<circle cx="80" cy="80" r="78" fill="#45150d"/>
+<circle cx="80" cy="80" r="75.7" fill="#781f19" stroke="url(#brass)" stroke-width="3"/>
+<circle cx="80" cy="80" r="56" fill="url(#gold)" stroke="#fffbeb" stroke-width="1.9"/>
+<g stroke="#271815" stroke-linejoin="round">
+  <path d="M41 84C43 116 117 116 119 84Z" fill="#781f19" stroke-width="2"/>
+  <path d="M41 84C41 74 119 74 119 84Q100 92 80 86Q59 92 41 84Z" fill="#fffdf2" stroke-width="1.5"/>
+  <path d="M80 31C78 43 55 60 74 87L80 86L86 87C105 60 82 43 80 31Z" fill="#fffdf4" stroke-width="1.5"/>
+  <path d="M80 86V67" stroke-width="2.6"/>
+  <path d="M80 72C76 72 77 68 71 66L75 65Q70 62 74 50L77 53L80 49L83 53L86 50Q90 62 85 65L89 66C83 68 84 72 80 72Z" fill="#de2419" stroke-width="1.45"/>
+  <path d="M76 64Q75 60 80 51Q85 60 84 64Q80 62 76 64ZM80 72Q74 66 80 65Q86 66 80 72Z" fill="#d12717" stroke-width="1.25"/>
 </g>
-<g fill="url(#plate)">
-  <circle cx="18.5" cy="74" r="2.7"/><circle cx="141.5" cy="74" r="2.7"/>
-  <path d="M68 57L56 48L58 53ZM63 61L42 53L45 57ZM60 65L48 63L49 66Z
-           M92 57L104 48L102 53ZM97 61L118 53L115 57ZM100 65L112 63L111 66Z"/>
-</g>
-<g stroke="#4a160e" stroke-linejoin="round" stroke-width="1.6">
-  <path d="M73 89H87C85 94 89 94 96 96L99 99H61L64 96C71 94 75 94 73 89Z" fill="url(#brass)"/>
-  <path d="M39 70Q52 68 74 72H86Q108 68 121 70Q80 97 39 70Z" fill="#612215" stroke="#ffd771"/>
-  <path d="M80 74V66" stroke-width="3"/>
-  <path d="M80 70C63 68 73 54 83 47C80 56 95 60 87 68Q85 70 80 70Z" fill="#ff6816" stroke="#ffdd69" stroke-width="2.2"/>
-  <path d="M80 70C72 68 79 62 80 56C88 64 86 68 80 70Z" fill="#fffad9" stroke="none"/>
-  <path d="{p.motif}" transform="translate(32 20) scale(2 1.8)" stroke-width="1" fill="url(#brass)"/>
-  <path d="M38 69Q80 81 122 69Q121 78 80 78Q39 78 38 69Z" fill="url(#plate)" stroke-width="1"/>
-  <path d="M47 76Q80 83 113 76" fill="none" stroke="#fee5a3"/>
-  <path d="M51 81Q80 93 109 81Q80 103 51 81Z" fill="#923316" stroke="none" opacity=".6"/>
-  <path d="M65 96H95" fill="none" stroke="#914111" stroke-width="1.2"/>
-</g>
-<g clip-path="url(#face)">
-  <path d="M10 101H150V125H10Z" fill="{p.lining}"/>
-  <path d="M10 103H150V123H10Z" fill="url(#plate)" stroke="#ffea9e"/>
-</g>
-<text x="80" y="42" fill="#fff3ce" font-family="Cambria,Georgia,serif" font-size="15" font-weight="700"
-  text-anchor="middle" textLength="82" lengthAdjust="spacingAndGlyphs">{escape(p.imprint)}</text>
-<text x="80" y="118" fill="#4a1019" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700"
-  text-anchor="middle" textLength="99" lengthAdjust="spacingAndGlyphs">{escape(badge.label)}</text>
-<text x="81" y="139" fill="#ffdf8f" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700"
-  text-anchor="middle" letter-spacing="2">STUDY</text>
+<path d="M56 106L76 109L73 111L102 115L80 114L83 112L67 111L70 109Z" fill="#fff8df"/>
+<path d="{badge.path}" transform="translate(14.5 80) scale(.29) translate(-24 -24)" fill="none"
+  stroke="#ffe7b0" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<circle cx="145.5" cy="80" r="2.6" fill="#ffe7b0"/>
+<text font-size="13.8" letter-spacing="1.4" fill="white"><textPath href="#college" startOffset="50%">{escape(badge.provider.imprint)}</textPath></text>
+<text font-size="12.6" letter-spacing=".7" fill="white"><textPath href="#subject" startOffset="50%">{escape(badge.label)}</textPath></text>
+<text x="81" y="126.5" font-size="10.6" letter-spacing="1.7" fill="#561711">STUDY</text>
 </svg>'''.encode()

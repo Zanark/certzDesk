@@ -1,0 +1,33 @@
+certzDesk course artwork revision
+
+Status: Complete
+GitHub issue: https://github.com/Zanark/certzDesk/issues/52
+Milestone: Recognizable, consistent study pins for the rest of the course catalogue
+Dependencies: Course cases (42), academic and provider pins (47-52), current course inventories
+Purpose: Recognize the provider before reading the card, then distinguish the subject without confusing a course illustration with an earned badge.
+
+Tasks:
+- Compare every released course face with the recent provider passes. Preserve finished designs and every separate credential asset.
+- Correct the Anthropic course cards, including Build an MCP Server and Claude Platform 101. Keep the five Claude Academy credential images and five Claude Certified exam studies unchanged.
+- Match the Builder Community course to the blue-violet orbital AI Foundations reference, without changing that badge or its award status.
+- Prioritize university identity, including Helsinki, Saylor, OpenLearn and the Stanford collaboration. Revisit IIT Madras and IIT Kharagpur specifically for their logo silhouettes.
+- Cover Microsoft, DataTalks.Club, fast.ai, Kaggle, Snowflake, both Linux Foundation groups and the remaining learning providers across all three tracks.
+- Keep the brand artwork and course lettering separate. Check contour, contrast, sizing, metal hardware, small cards, both themes and no-script routes.
+
+Acceptance criteria:
+- All 140 courses across 51 cases accounted for. Revise the 101 remaining pins and the two requested IIT shapes, preserving the other 37 previously reviewed faces.
+- Keep course links, IDs, costs, credential images, issuer evidence, case identity assets and saved achievements unchanged.
+- Distinct original local study illustrations, no invented awards, new browser libraries, remote images or web fonts.
+- The library, course list, provider trays and inspector display the same face for each subject.
+
+Completion evidence:
+- Reviewed all 140 course faces. Exactly 103 changed from 833b9ef: 49 FDE, 27 business and 27 AI development. The other 37 SVGs and all credentials, including the five Academy digital badges, retained their previous bytes.
+- All 41 revised groups have distinct silhouettes. The two IIT profiles were compared at equal height to their respective references. The complete inspector gallery is site/docs/images/all-course-pins.jpg.
+- All text passed the inset checks. The overlap review caught seven narrow profiles with exposed hardware; the full hinge and socket now sit on the shared plate. Verified 208 support footprints on 52 pins at two sizes.
+- Home, Courses and all 51 trays decoded all 140 images at 1280/light and 390/dark. Checked 243 actual inspector interactions, 140 native fallbacks at 320px and unchanged saved records. See site/docs/REVIEW.md for measurement limits.
+
+Completion log:
+- 2027-01-02: The owner circled two Anthropic course cards. This corrects the earlier decision to exclude courses based on the Academy hostname. The digital badges remain excluded from changes.
+- 2027-01-02: The owner expanded the request to all courses not yet revised, with particular attention to university logos and consistency.
+- 2027-01-02: The owner specifically requested another pass on the shape of both IIT pins. These two supersede the earlier artwork selection in workstream 51.
+- 2027-01-02: Integrated the provider designs, corrected letter clearance, seated the fittings on solid metal and verified the complete local catalogue. No human acceptance or issuer endorsement implied.

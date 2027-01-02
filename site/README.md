@@ -136,18 +136,28 @@ not a claim to match official issuer artwork.
 
 ### Original artwork or a close reproduction?
 
-![Thirteen academic and Odin course faces and five exam study faces](docs/images/academic-and-exam-pins.jpg)
+![Eighteen university and technology course designs in the pin inspector](docs/images/course-family-pins.jpg)
 
-*Desktop inspector captures, January 2, 2027. Each CS50 subject has its own
-symbol. The lamp and the gear distinguish IIT Madras and IIT Kharagpur.
-The five terracotta pins show the Claude Certified role and level below
-the supplied profile illustration. Claude Academy is not part of this set.*
+*Desktop inspector captures, January 2, 2027. The terracotta profiles now
+identify the four Anthropic courses as well as the separate exam studies.
+The academic profiles range from a round lamp to an open gear and book.
+[Compare every subject in the full gallery](docs/images/all-course-pins.jpg).*
 
 For a custom course silhouette, `CUSTOM_DIES` in `site\tools\course_badges.py`
-maps a reviewed shape key to a renderer in `site\tools\course_pins`. Keep the
-inner contour in `#face` so the browser test can check the actual letter bounds.
-The provider's case hardware and the course's URL, subject label and title
-are independent of that drawing.
+maps the registry shape to a renderer in `site\tools\course_pins`. The `signet`
+renderer shares a title plate, not a silhouette: `SIGNS` supplies each provider's
+upper contour, field, lettering and symbol. Set the inner contour in `#face`.
+For curved lines, test letters at their individual positions and angles.
+For a narrow upper shape, check both feet of the mirrored clasp against the
+image, not just the center of the pin. Signet clasps and stamps sit lower on
+the common plate. No additional 3D parts are needed.
+
+Build from a matching checkout of the selected commit. The builder imports
+Python renderers locally; it reads the catalogues and approved image inputs
+from Git. `INLINE_MARKS` binds a provider **and shape** to a path and digest.
+An older Anthropic folio, for example, must not request the later profile SVG.
+The [artwork notes](badges/README.md) distinguish reference, adaptation and
+issuer artwork.
 
 ![Original cloud, open-hand, graph, stacked and faceted study pins](docs/images/provider-study-faces.jpg)
 
@@ -175,7 +185,7 @@ Use `--provider Anthropic` for the five exam illustrations only. This is an
 offline Windows authoring tool using Pillow, Georgia and Segoe UI fonts,
 not a runtime dependency.
 Inspect the candidates before replacing a selected file. A different font
-version can change the bytes. The course SVG generator instead reads its two
+version can change the bytes. The course SVG generator instead reads its
 approved local marks from the same Git snapshot as the course catalogue.
 See the [source and permissions notes](badges/README.md).
 

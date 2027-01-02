@@ -18,9 +18,14 @@ BRAND_ASSETS = {
     "site/course-brand/fcc-glyph.svg": ASSET_DIR + "fcc-glyph.svg",
     "site/course-brand/LICENSE-freecodecamp.txt": ASSET_DIR + "LICENSE-freecodecamp.txt",
 }
+# Older registries name the same providers but use dies that predate these assets.
 INLINE_MARKS = {
-    "AWS": ("site/course-brand/aws-cloud.svg", "86306a4563bc62e9d9de2df445a58376bcffb911d6f0be6a2e171e85d542f0cc"),
-    "Hugging Face": ("site/course-brand/hf-logo.svg", "942cad1ccda905ac5a659dfd2d78b344fccfb84a8a3ac3721e08f488205638a0"),
+    ("AWS", "cloud"): ("site/course-brand/aws-cloud.svg", "86306a4563bc62e9d9de2df445a58376bcffb911d6f0be6a2e171e85d542f0cc"),
+    ("Anthropic", "profiles"): ("site/course-brand/anthropic-profiles.svg", "c639fe865c51e2799b54f79a9f31e30c20ca8f7e183d6d11c14ec95cd5a70663"),
+    ("Databricks", "signet"): ("site/badges/provider-databricks.svg", "454aa3efdb318c655e3da2ea844e3577a9c47a20e24d20fff6489362176e5fe4"),
+    ("Hugging Face", "sun"): ("site/course-brand/hf-logo.svg", "942cad1ccda905ac5a659dfd2d78b344fccfb84a8a3ac3721e08f488205638a0"),
+    ("OpenAI", "academy-orbit"): ("site/course-brand/openai-blossom-white.svg", "01d158767c4eec0e47bd617e67759c33da0accd1438be1a8d29dfdb99ce87285"),
+    ("Snowflake", "signet"): ("site/badges/provider-snowflake.svg", "75690c4c666a406278286284f89896e8ef55dd0bfbc791acb910ce40e4a46aa9"),
 }
 
 
@@ -37,12 +42,23 @@ The parentheses and open flame inspired the shape of these course pins. The pins
 
 
 CUSTOM_DIES = {
+    "profiles": "anthropic",
+    "campus": "campus",
+    "balloon": "datatalks",
+    "pixel-lens": "fastai",
     "book-shield": "harvard",
+    "torch": "helsinki",
+    "lab-notebook": "kaggle",
+    "foundation": "linux",
+    "panes": "microsoft",
     "letterpress": "mit",
     "orbits": "nptel",
     "lamp": "iit_madras",
     "gear": "iit_kharagpur",
     "helm-horns": "odin",
+    "academy-orbit": "openai",
+    "university": "saylor",
+    "signet": "signet",
 }
 
 
@@ -189,9 +205,10 @@ def prepare(model, resources, revision, *, read=None):
             raise ValueError(f"Invalid or duplicate course case design: {name}")
         keys.add(profile.key)
         designs.add(profile.design)
-        if name in INLINE_MARKS:
-            # Only the two reviewed, path-only marks may enter a generated SVG.
-            path, expected = INLINE_MARKS[name]
+        mark = INLINE_MARKS.get((name, profile.shape))
+        if mark:
+            # Never embed arbitrary provider or issuer files from a catalogue.
+            path, expected = mark
             raw = read(path) if read else (Path(__file__).resolve().parents[2] / path).read_bytes()
             raw = raw.replace(b"\r\n", b"\n")
             if sha256(raw).hexdigest() != expected:
@@ -333,10 +350,10 @@ def svg(item, badge):
     profile = badge.provider
     if profile.key == "hashicorp":
         return hashicorp_svg(item, badge)
-    if profile.mark:
-        return marked_course_svg(item, badge)
     if profile.shape in CUSTOM_DIES:
         return die_renderer(profile.shape)(item, badge)
+    if profile.key in {"aws", "hugging-face"} and profile.mark:
+        return marked_course_svg(item, badge)
     shape = SHAPES[profile.shape]
     paper = profile.key in PORCELAIN
     field, ink, accent = PORCELAIN.get(profile.key, (profile.enamel, "#fffdf8", profile.metal))
@@ -477,5 +494,12 @@ def assets(resources, art):
             f"{metal} 62%,{lining} 84%,{enamel})}}\n"
             f'[data-study-metal="{key}"]{{--badge-back-tint:{enamel};--badge-back-accent:{metal}}}\n'
         )
+    # The narrowest crowns cannot seat the full hinge. Use the common plate
+    # for the hardware and leave the engraving below the catch.
+    signets = ",".join(f'[data-study-metal="{p.key}"]' for p in profiles if p.shape == "signet")
+    if signets:
+        selector = f".badge-spin:is({signets})"
+        css.append(f"{selector}{{--pin-offset:-3.5cqmin}}\n"
+                   f"{selector} .badge-back-code{{top:calc(50% + 20cqmin)}}\n")
     output[STYLESHEET] = "".join(css).encode()
     return output
