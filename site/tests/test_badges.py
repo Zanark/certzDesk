@@ -216,6 +216,21 @@ class BadgeRegistryTests(unittest.TestCase):
                         badges.validate_study_design(record["asset"], altered)
         self.assertEqual(len(hashes), 140)
 
+    def test_profile_redraw_requires_the_prior_print_and_its_reviewed_sheet(self):
+        asset = self.registry["badges"]["anthropic-claude-certified-architect-foundations"]["asset"]
+        details = json.loads(badges.PROVENANCE.read_bytes())["assets"][asset]
+        for key, value in (("identity_mark", {}), ("visual_review", ""), ("generation", {"tool": "other"}),
+                           ("dimensions", [0, 540]), ("source_sha256", "bad")):
+            altered = copy.deepcopy(details)
+            altered["previous_raster"][key] = value
+            with self.subTest(detail=key), self.assertRaises(ValueError):
+                badges.validate_study_design(asset, altered)
+        for key, value in (("sha256", details["sha256"]), ("source_commit", ""), ("dimensions", [9999, 9999])):
+            altered = copy.deepcopy(details)
+            altered["previous_raster"]["previous_raster"][key] = value
+            with self.subTest(sheet=key), self.assertRaises(ValueError):
+                badges.validate_study_design(asset, altered)
+
     def test_applied_shields_preserve_the_previous_rasters_and_shared_reference(self):
         assets = json.loads(badges.PROVENANCE.read_text("utf-8"))["assets"]
         snapshots = {}
@@ -314,7 +329,8 @@ class BadgeRegistryTests(unittest.TestCase):
                     predecessor = details["supersedes"]["provenance"]
                     self.assertEqual(predecessor["kind"], "study-fallback")
                     self.assertNotEqual(details["sha256"], predecessor["sha256"])
-                    sheet = details.get("previous_raster", details)["generation"]
+                    crop = badges.validate_study_edit(record["asset"], details) if "previous_raster" in details else details
+                    sheet = crop["generation"]
                     self.assertNotEqual(sheet["atlas_sha256"],
                                         predecessor["generation"]["atlas_sha256"])
                     self.assertEqual(predecessor["replaces"], details["replaces"])

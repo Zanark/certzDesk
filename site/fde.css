@@ -94,6 +94,9 @@
 /* On the open flame, the nameplate is the only solid seat for the clasp and stamp. */
 .badge-spin[data-study-metal="fcc"] { --pin-offset: -27cqmin; }
 .badge-spin[data-study-metal="fcc"] .badge-back-code { top: calc(50% + 38.5cqmin); }
+/* Keep both feet off the cutouts between the logo and its nameplate. */
+.badge-spin:is([data-study-metal="anthropic"], [data-study-metal="microsoft"]) { --pin-offset: -24cqmin; }
+.badge-spin:is([data-study-metal="anthropic"], [data-study-metal="microsoft"]) .badge-back-code { top: calc(50% + 37.5cqmin); }
 .course-brand-mark { margin: .65rem 0; }
 .course-brand-mark > div { display: grid; place-items: center; width: fit-content; padding: 50px; background: #0a0a23; }
 .course-brand-mark img { display: block; width: 64px; height: auto; }

@@ -1,0 +1,25 @@
+certzDesk Microsoft course flags
+
+Status: In progress
+GitHub issue: https://github.com/Zanark/certzDesk/issues/53
+Milestone: Waving four-color flags for Microsoft course studies
+Dependencies: Course families and inset labels (53)
+Purpose: Use the rolling shape and four colors of the Windows XP era instead of the flat square on Microsoft course pins.
+
+Tasks:
+- Keep the waving flag free of lettering. Place the Microsoft name, title and STUDY on a separate level plate with professional typography and an individual subject symbol.
+- Preserve the Azure certification, Applied Skills and joint-provider artwork.
+- Inspect the actual outline, lettering, reverse and side clearance at full and narrow widths.
+
+Acceptance criteria:
+- The four waving panes read as one flag at library size, not a modern square or a new certification tier.
+- The flag ends above the plate. No line of type follows the wave or crosses the colored panes.
+- All nine studies retain their titles, labels, URLs, costs and separate course status.
+- No extra browser script, font request, remote image or saved achievement change.
+
+Completion evidence:
+- Pending visual and browser review.
+
+Completion log:
+- 2027-01-02: The owner requested Windows XP style for the Microsoft course badges.
+- 2027-01-02: The first draft continued the flag through slanted lettering. The owner requested a separate label and professional fonts.

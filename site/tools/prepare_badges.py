@@ -214,13 +214,29 @@ def validate_study_edit(asset, details):
         path, digest = STUDY_MARKS[profile]
         if details.get("identity_mark") != {"asset": path, "sha256": digest}:
             raise ValueError("Provider identity must match the approved mark")
-    previous = details.get("previous_raster", {})
-    if (not re.fullmatch(r"[0-9a-f]{40}", previous.get("source_commit", ""))
-            or not re.fullmatch(r"[0-9a-f]{64}", previous.get("sha256", ""))
-            or previous.get("sha256") == details.get("sha256")
-            or (operation == "inset" and previous.get("dimensions") != details.get("dimensions"))):
-        raise ValueError("Study edits require the previous print and padding must preserve its size")
-    return previous
+    # Render from the immediate predecessor, but check crop bounds on the original
+    # sheet. A lettering inset must never be applied to an already edited print.
+    current = details
+    seen = {details.get("sha256")}
+    while True:
+        previous = current.get("previous_raster")
+        if (not isinstance(previous, dict)
+                or not re.fullmatch(r"[0-9a-f]{40}", previous.get("source_commit", ""))
+                or not re.fullmatch(r"[0-9a-f]{64}", previous.get("sha256", ""))
+                or previous["sha256"] in seen
+                or (operation == "inset" and previous.get("dimensions") != current.get("dimensions"))):
+            raise ValueError("Study edits require the previous print and padding must preserve its size")
+        if "previous_raster" not in previous:
+            return previous
+        if (operation != "redraw" or previous.get("generation") != details["generation"]
+                or previous.get("identity_mark") != details.get("identity_mark")
+                or previous.get("visual_review") != "reviewed-study-face-and-insets"
+                or not isinstance(previous.get("dimensions"), list) or len(previous["dimensions"]) != 2
+                or not all(type(n) is int and n > 0 for n in previous["dimensions"])
+                or not re.fullmatch(r"[0-9a-f]{64}", previous.get("source_sha256", ""))):
+            raise ValueError("Only a reviewed redraw with the same identity may precede a redraw")
+        seen.add(previous["sha256"])
+        current = previous
 
 
 def validate_study_design(asset, details):

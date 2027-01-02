@@ -45,49 +45,64 @@ SUBJECTS = {
 
 def render(item, badge):
     p = badge.provider
-    # Notch the rim at the gutters but keep solid enamel behind the two pin mounts.
-    die = ("M37 5H76L78 7H82L84 5H123V43L121 45V49L123 51V78H144Q152 78 152 86"
-           "V144Q152 152 144 152H16Q8 152 8 144V86Q8 78 16 78H37V51L39 49V45L37 43Z")
-    size = min(17.5, 194 / len(badge.label))
+    flag = "M39 16C56 5 71 5 89 16S122 27 139 16L121 80C104 91 89 91 71 80S38 69 21 80Z"
+    plate = "M24 98H136Q146 98 146 109V141Q146 153 134 153H26Q14 153 14 141V109Q14 98 24 98Z"
+    subject = " ".join(word if word == "AI" else word.capitalize() for word in badge.label.split())
+    size = 15.5 if len(subject) > 13 else 16
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"
-  font-family="Segoe UI,Arial,sans-serif" font-weight="700" text-anchor="middle" stroke-linejoin="round">
+  font-family="Segoe UI Variable Text,Segoe UI,Arial,sans-serif" font-weight="600" text-anchor="middle" stroke-linejoin="round">
 <title>{escape(item["title"])} - original CertzDesk study badge</title>
 <defs>
-  <clipPath id="face"><path id="die" d="{die}"/></clipPath>
+  <path id="wave" d="{flag}"/>
+  <clipPath id="face"><path id="plate" d="{plate}"/></clipPath>
   <linearGradient id="nickel" x2=".55" y2="1">
     <stop stop-color="#60758a"/><stop offset=".17" stop-color="#fff"/>
     <stop offset=".36" stop-color="#93aec3"/><stop offset=".54" stop-color="#fbfdff"/>
     <stop offset=".74" stop-color="#59819c"/><stop offset=".92" stop-color="#edfaff"/>
     <stop offset="1" stop-color="#8097a9"/>
   </linearGradient>
-  <linearGradient id="blue" x2=".16" y2="1">
-    <stop stop-color="{p.enamel}"/><stop offset=".55" stop-color="#084880"/>
-    <stop offset="1" stop-color="#062e56"/>
+  <linearGradient id="red" y1=".4" y2=".58">
+    <stop stop-color="#e6421d"/><stop offset=".32" stop-color="#ffad42"/>
+    <stop offset=".6" stop-color="#ff7025"/><stop offset=".82" stop-color="#e4391d"/>
+    <stop offset="1" stop-color="#ad1623"/>
   </linearGradient>
-  <g id="pane">
-    <path d="M0 0H22V22H0Z"/>
-    <path d="M0 0H22L21 1H1V21L0 22Z" fill="#fff" opacity=".26"/>
-    <path d="M22 0V22H0L1 21H21V1Z" fill="#122845" opacity=".18"/>
-  </g>
+  <linearGradient id="green" y1=".4" y2=".58">
+    <stop stop-color="#377509"/><stop offset=".32" stop-color="#7dc122"/>
+    <stop offset=".65" stop-color="#a5dc41"/><stop offset="1" stop-color="#4cb126"/>
+  </linearGradient>
+  <linearGradient id="blue" y1=".4" y2=".58">
+    <stop stop-color="#0861b9"/><stop offset=".19" stop-color="#22a6eb"/>
+    <stop offset=".38" stop-color="#86d1ff"/><stop offset=".68" stop-color="#287dd4"/>
+    <stop offset="1" stop-color="#172d95"/>
+  </linearGradient>
+  <linearGradient id="gold" y1=".4" y2=".58">
+    <stop stop-color="#bc6500"/><stop offset=".24" stop-color="#ffb600"/>
+    <stop offset=".64" stop-color="#ffe759"/><stop offset=".83" stop-color="#ffd007"/>
+    <stop offset="1" stop-color="#f49b00"/>
+  </linearGradient>
+  <linearGradient id="enamel" x2=".1" y2="1">
+    <stop stop-color="#194f83"/><stop offset=".48" stop-color="#103660"/>
+    <stop offset="1" stop-color="#081f3e"/>
+  </linearGradient>
 </defs>
-<use href="#die" fill="{p.lining}" stroke="#203b53" stroke-width="7"/>
-<use href="#die" fill="#fff" stroke="url(#nickel)" stroke-width="5"/>
-<g clip-path="url(#face)">
-  <path d="M8 78H37L8 107ZM152 78H123L152 107Z" fill="{p.metal}" opacity=".3"/>
-  <g transform="translate(40.9 7.8) scale(1.7)">
-    <use href="#pane" fill="#f25022"/>
-    <use href="#pane" x="24" fill="#7fba00"/>
-    <use href="#pane" y="24" fill="#00a4ef"/>
-    <use href="#pane" x="24" y="24" fill="#ffb900"/>
-  </g>
-  <path d="M16 109H144Q149 109 149 114V144Q149 149 144 149H16Q11 149 11 144V114Q11 109 16 109Z"
-    fill="url(#blue)" stroke="url(#nickel)" stroke-width="2.8" paint-order="stroke"/>
-  <path d="M25 137.5H40M120 137.5H135" stroke="{p.metal}" stroke-width="1.1" opacity=".8"/>
-  <g transform="translate(45.9 128) scale(.65)" fill="#fff" stroke-linecap="round">
-    {SUBJECTS[item["id"]]}
-  </g>
+<path d="M51 69H60V101H51ZM100 78H109V101H100Z" fill="url(#nickel)" stroke="#203b57" stroke-width="2"/>
+<g id="flag">
+  <use href="#wave" stroke="#16304c" stroke-width="7"/>
+  <use href="#wave" fill="#fff" stroke="url(#nickel)" stroke-width="5" paint-order="stroke"/>
+  <path d="M41 17C56 7 71 7 86.5 17L79 44C63 35 48 34.5 33.5 44Z" fill="url(#red)"/>
+  <path d="M90.5 19C106 28.5 121 29 136 20L128.5 47C113 57 98 56 83 46Z" fill="url(#green)"/>
+  <path d="M32 49C47 39 62 40 78 49L70 77C54 67 39 67 24 76Z" fill="url(#blue)"/>
+  <path d="M82 51C98 61 113 61 127 52L119 79C104 89 89 89 74 79Z" fill="url(#gold)"/>
 </g>
-<text x="80" y="104" font-size="20" font-weight="600" letter-spacing="-.35" fill="#666">{escape(p.imprint)}</text>
-<text x="80" y="{119.5 + size * .35:.1f}" font-size="{size:.1f}" fill="#fff">{escape(badge.label)}</text>
-<text x="92" y="142" font-size="11.5" letter-spacing="1.8" fill="#c4eeff">STUDY</text>
+<use href="#plate" fill="url(#enamel)" stroke="#162e54" stroke-width="7"/>
+<use href="#plate" fill="none" stroke="url(#nickel)" stroke-width="4.5"/>
+<use href="#plate" fill="none" stroke="#526e8a" stroke-width=".9"/>
+<text x="80" y="114.5" font-size="12" letter-spacing=".3" fill="#cae6ff">{escape(p.imprint)}</text>
+<text x="80" y="131" font-family="Segoe UI Variable Display,Segoe UI,Arial,sans-serif"
+  font-size="{size}" fill="#fff">{escape(subject)}</text>
+<path d="M28 143H41M119 143H132" stroke="{p.metal}" stroke-width="1.2"/>
+<g transform="translate(49 137) scale(.41)" fill="#fff" stroke-linecap="round">
+  {SUBJECTS[item["id"]]}
+</g>
+<text x="89" y="146" font-size="10" letter-spacing="2" fill="#c3e4ff">STUDY</text>
 </svg>'''.encode()

@@ -246,6 +246,32 @@ assert(matches(r, {q:"", provider:"", category:""}));
 
 @unittest.skipUnless(os.environ.get("FDE_SITE_ROOT"), "Set FDE_SITE_ROOT for an exact generated site")
 class FdeBrowserTests(unittest.TestCase):
+    def check_profile_and_flag_silhouettes(self, page):
+        # Check the rendered alpha, including the space between the flag and
+        # its plate. A logo drawn inside the old solid tile must fail.
+        for provider, count, solid, clear in (
+            ("anthropic", 4, [[73, 11], [112, 23], [38, 69], [124, 66], [80, 138]],
+             [[41, 20], [92, 12], [28, 84], [128, 85]]),
+            ("microsoft", 9, [[60, 10], [111, 39], [49, 54], [98, 71], [80, 131]],
+             [[115, 10], [25, 20], [133, 75], [37, 91], [80, 93]]),
+        ):
+            pins = page.locator(f'[data-fde-card][data-study-metal="{provider}"] img')
+            self.assertEqual(pins.count(), count)
+            self.assertEqual(pins.evaluate_all("""async (pins, [solid,clear]) => {
+                const ctx = new OffscreenCanvas(160,160).getContext('2d', {willReadFrequently:true});
+                const errors = [];
+                for (const pin of pins) {
+                    pin.loading = 'eager';
+                    await pin.decode();
+                    ctx.clearRect(0,0,160,160);
+                    ctx.drawImage(pin,0,0,160,160);
+                    const alpha = ([x,y]) => ctx.getImageData(x,y,1,1).data[3];
+                    if (solid.some(p => alpha(p) !== 255) || clear.some(p => alpha(p) !== 0))
+                        errors.push(pin.src);
+                }
+                return errors;
+            }""", [solid, clear]), [])
+
     def check_fcc_silhouettes(self, page):
         # Compare the light enamel with the unmodified 712 x 484 mark, not the bounding box
         # of the rim and nameplate. The mark fits at 1:5, starting at (8.8, 8.5).
@@ -430,30 +456,35 @@ class FdeBrowserTests(unittest.TestCase):
                     course.locator(".course-sticker").click()
                     page.wait_for_url(base + "course-cases.html#course-case-qdrant")
                     self.assertEqual("Qdrant Academy", page.locator("[data-cabinet-provider]").input_value())
-                    page.locator("[data-cabinet-provider]").select_option("Forage")
-                    page.locator('[data-cabinet-pin="fde-forage-simulations"]').click()
-                    page.locator("[data-cabinet-back]").click()
-                    self.assertTrue(page.locator("[data-cabinet-spin]").evaluate("""async spin => {
-                        const image = spin.querySelector('.badge-face-art');
-                        await image.decode();
-                        const ctx = new OffscreenCanvas(160, 160).getContext('2d');
-                        ctx.drawImage(image, 0, 0, 160, 160);
-                        const fitting = spin.querySelector('.badge-fastener');
-                        const scale = 160 / Math.min(fitting.clientWidth, fitting.clientHeight);
-                        const stamp = spin.querySelector('.badge-back-code');
-                        const stampTop = parseFloat(getComputedStyle(stamp).top) - stamp.offsetHeight/2;
-                        return ['::before','::after'].every(side => {
-                            const style = getComputedStyle(fitting, side);
-                            // The reverse mirrors the source. A center sample misses exposed corners.
-                            const x = 80 - (parseFloat(style.left) - fitting.clientWidth/2) * scale;
-                            const y = 80 + (parseFloat(style.top) - fitting.clientHeight/2) * scale;
-                            const w = parseFloat(style.width) * scale / 2;
-                            const h = parseFloat(style.height) * scale / 2;
-                            return y+h < 80+(stampTop-fitting.clientHeight/2)*scale &&
-                                [x-w,x+w].every(a => [y-h,y+h].every(b =>
-                                    ctx.getImageData(a,b,1,1).data[3] === 255));
-                        });
-                    }"""), "Both clasp feet must fit on the metal below the cutaway logo")
+                    for name, identifier in (("Forage", "fde-forage-simulations"),
+                                             ("Anthropic", "fde-anthropic-build-mcp-server"),
+                                             ("Microsoft", "fde-microsoft-generative-ai-for-beginners")):
+                        page.locator("[data-cabinet-provider]").select_option(name)
+                        page.locator(f'[data-cabinet-pin="{identifier}"]').click()
+                        page.locator("[data-cabinet-back]").click()
+                        self.assertTrue(page.locator("[data-cabinet-spin]").evaluate("""async spin => {
+                            const image = spin.querySelector('.badge-face-art');
+                            await image.decode();
+                            const ctx = new OffscreenCanvas(160, 160).getContext('2d');
+                            ctx.drawImage(image, 0, 0, 160, 160);
+                            const fitting = spin.querySelector('.badge-fastener');
+                            const scale = 160 / Math.min(fitting.clientWidth, fitting.clientHeight);
+                            const stamp = spin.querySelector('.badge-back-code');
+                            const stampTop = parseFloat(getComputedStyle(stamp).top) - stamp.offsetHeight/2;
+                            return ['::before','::after'].every(side => {
+                                const style = getComputedStyle(fitting, side);
+                                // The reverse mirrors the source. The foot can straddle a hole.
+                                const x = 80 - (parseFloat(style.left) - fitting.clientWidth/2) * scale;
+                                const y = 80 + (parseFloat(style.top) - fitting.clientHeight/2) * scale;
+                                const w = parseFloat(style.width) * scale / 2;
+                                const h = parseFloat(style.height) * scale / 2;
+                                const left = Math.floor(x-w), top = Math.floor(y-h);
+                                const foot = ctx.getImageData(left, top, Math.ceil(x+w)-left, Math.ceil(y+h)-top);
+                                return y+h < 80+(stampTop-fitting.clientHeight/2)*scale &&
+                                    foot.data.every((v,i) => i%4 !== 3 || v === 255);
+                            });
+                        }"""), f"{name}: both clasp feet must fit on solid metal above the stamp")
+                        page.locator("[data-cabinet-return]").click()
                     self.assertEqual(raw, page.evaluate("localStorage.getItem('certzdesk.collection.v2')"))
                     page.goto(base + "courses.html?track=mba#ai-qdrant-beginner")
                     self.assertTrue(course.is_visible())
@@ -515,6 +546,7 @@ class FdeBrowserTests(unittest.TestCase):
             page = browser.new_page(viewport={"width": 1280, "height": 900})
             page.goto(base + "courses.html")
             self.check_fcc_silhouettes(page)
+            self.check_profile_and_flag_silhouettes(page)
             linked = page.locator("#fde-fcc-web-design .course-sticker")
             linked.scroll_into_view_if_needed()
             self.assertEqual(0, page.locator(".library-badge-spin").count())
@@ -545,10 +577,16 @@ class FdeBrowserTests(unittest.TestCase):
             for identifier, provider in sorted(providers.items()):
                 padding = 5 if provider in {"aws", "google", "google-cloud"} else 3
                 page.goto(base + "assets/course-badges/" + identifier + ".svg")
-                self.assertTrue(page.evaluate("""([campfire,pad]) => {
+                self.assertTrue(page.evaluate("""([provider,pad]) => {
+                    const campfire = provider === 'fcc';
                     const text = document.querySelectorAll('svg text');
                     const rim = document.querySelector(campfire ? '#enamel-face path' : '#face path');
                     if (!rim || !text.length || (campfire && text.length !== 1)) return false;
+                    if (provider === 'microsoft') {
+                        const flag = document.querySelector('#flag')?.getBBox();
+                        if (!flag || flag.y + flag.height >= rim.getBBox().y || text.length !== 3 ||
+                            [...text].some(label => label.getCTM().b !== 0)) return false;
+                    }
                     const inverse = rim.getCTM().inverse();
                     const contained = ({x,y,width,height}, matrix) =>
                         width > 0 && height > 0 &&
@@ -573,7 +611,7 @@ class FdeBrowserTests(unittest.TestCase):
                                     transform.translate(x,y).rotate(label.getRotationOfChar(i)));
                             });
                     });
-                }""", [provider == "fcc", padding]), identifier)
+                }""", [provider, padding]), identifier)
             page.close()
             context = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 900})
             page = context.new_page()

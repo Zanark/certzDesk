@@ -1957,7 +1957,7 @@
       "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Associate - Foundations",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
-      "asset_revision": "3d60a70f1422"
+      "asset_revision": "49d54b029013"
     },
     "anthropic-claude-certified-architect-foundations": {
       "status": "unresolved",
@@ -1967,7 +1967,7 @@
       "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Architect - Foundations",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
-      "asset_revision": "5037d97303af"
+      "asset_revision": "b6e9c94faf6a"
     },
     "anthropic-claude-certified-architect-professional": {
       "status": "unresolved",
@@ -1977,7 +1977,7 @@
       "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Architect - Professional",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification",
-      "asset_revision": "2a840ccb5d48"
+      "asset_revision": "14024ca3399f"
     },
     "anthropic-claude-certified-developer-foundations": {
       "status": "unresolved",
@@ -1987,7 +1987,7 @@
       "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Developer - Foundations",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
-      "asset_revision": "386d81d8951f"
+      "asset_revision": "4cc23a15d46d"
     },
     "anthropic-claude-certified-developer-professional": {
       "status": "unresolved",
@@ -1997,7 +1997,7 @@
       "label": "CertzDesk STUDY illustration with user-supplied artwork - not issuer artwork or proof of earning: Claude Certified Developer - Professional",
       "issuer_artwork_label": "Exact issuer artwork display permission remains unresolved; no new Credly imagery acquired.",
       "issuer_artwork_source_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
-      "asset_revision": "42f95c839acf"
+      "asset_revision": "881e1d23e0de"
     }
   },
   "providers": {

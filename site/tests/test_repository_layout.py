@@ -39,15 +39,18 @@ class RepositoryLayoutTests(unittest.TestCase):
     def test_provider_edits_preserve_originals_and_limit_insets_to_existing_prints(self):
         original = site.Snapshot(ROOT, "2c88fc570d73a28111ebaf7a3fa606f44e0055cf")
         before_exams = site.Snapshot(ROOT, "234bfb7a089df8a6251097f84fc1ea339f320ebd")
+        before_cut = site.Snapshot(ROOT, "7fcef1c943c267315855eb3cd6d1654d34778278")
         records = original.json("site/data/badge-artwork.json")["badges"]
         source = original.json("site/badges/provenance.json")["assets"]
         exam_source = before_exams.json("site/badges/provenance.json")["assets"]
+        exam_prints = before_cut.json("site/badges/provenance.json")["assets"]
         current = json.loads(site.artwork.PROVENANCE.read_text("utf-8"))["assets"]
         protected = {"HashiCorp", "The Open Group", "ISC2", "NVIDIA", "Red Hat"}
         edits = {path: entry for path, entry in current.items()
                  if entry.get("original_design", {}).get("revision") == "provider-study-png-v2"}
         exam_paths = {path for path in edits if path.startswith("site/badges/anthropic-")}
         before_exams.preload(exam_paths)
+        before_cut.preload(exam_paths)
         original.preload(edits.keys() - exam_paths)
         marks = {}
         for provider, (path, digest) in site.artwork.STUDY_MARKS.items():
@@ -61,8 +64,8 @@ class RepositoryLayoutTests(unittest.TestCase):
                 self.assertEqual(current[path], entry, path)
         for path, entry in edits.items():
             with self.subTest(asset=path):
-                previous = before_exams if path in exam_paths else original
-                prior = exam_source[path] if path in exam_paths else source[path]
+                previous = before_cut if path in exam_paths else original
+                prior = exam_prints[path] if path in exam_paths else source[path]
                 receipt = entry["previous_raster"]
                 self.assertEqual(receipt["source_commit"], previous.commit)
                 self.assertEqual(prior["kind"], "study-fallback")
@@ -79,10 +82,30 @@ class RepositoryLayoutTests(unittest.TestCase):
                 after = Image.open(ROOT / path).convert("RGBA")
                 profile = entry["original_design"]["provider_profile"]
                 if profile == "Anthropic":
-                    # The profiles, white spokes and lettering all fit above the nameplate.
-                    supplied = marks[profile].resize((312, 312), Image.Resampling.LANCZOS, box=(57, 14, 457, 414))
-                    printed = after.crop((64, 29, 376, 341))
-                    self.assertIsNone(ImageChops.difference(supplied.convert("RGB"), printed.convert("RGB")).getbbox())
+                    self.assertEqual(receipt["identity_mark"], prior["identity_mark"])
+                    self.assertEqual(receipt["previous_raster"], prior["previous_raster"])
+                    sheet = receipt["previous_raster"]
+                    self.assertEqual(sheet["source_commit"], before_exams.commit)
+                    for key in ("generation", "dimensions", "sha256", "source_sha256", "visual_review"):
+                        self.assertEqual(sheet[key], exam_source[path][key])
+                    self.assertEqual(site.artwork.sha256(before_exams.read(path)), sheet["sha256"])
+                    self.assertEqual(site.artwork.sha256(before_cut.read(receipt["generation"]["tool"])),
+                                     receipt["source_sha256"])
+                    outline = entry["profile_outline"]
+                    self.assertEqual(outline["tool"], "site/tools/course_pins/anthropic.py")
+                    self.assertEqual(site.artwork.sha256((ROOT / outline["tool"]).read_text("utf-8").encode()),
+                                     outline["sha256"])
+                    # Discard only the plain clay field and its resampling noise, not
+                    # the black profiles, wordmark or fine cream spokes crossing them.
+                    supplied = marks[profile].resize((352, 352), Image.Resampling.LANCZOS, box=(57, 14, 457, 414))
+                    printed = after.crop((39, 8, 391, 360))
+                    clay = Image.new("RGB", supplied.size, "#cc785c")
+                    r, g, b = ImageChops.difference(supplied.convert("RGB"), clay).split()
+                    ink = ImageChops.lighter(r, ImageChops.lighter(g, b)).point(lambda n: 255 if n > 8 else 0)
+                    self.assertEqual(Image.composite(printed, supplied, ink).tobytes(), supplied.tobytes())
+                    alpha = after.getchannel("A")
+                    for point in ((65, 32), (278, 47), (385, 261), (382, 286), (28, 290)):
+                        self.assertEqual(alpha.getpixel(point), 0, point)
                 elif profile in marks:
                     # A word or icon over the smile or hands would damage the opaque reference pixels.
                     mark = marks[profile]
@@ -105,12 +128,13 @@ class RepositoryLayoutTests(unittest.TestCase):
                     self.assertLess(sum(changed.histogram()[1:]), after.width * after.height // 4)
                     self.assertIsNone(diff.crop((0, 0, after.width, 80)).getbbox())
 
-    def test_anthropic_profile_is_exam_only_and_does_not_replace_academy_badges(self):
+    def test_anthropic_credential_edits_cover_only_exams_not_academy_badges(self):
         before = site.Snapshot(ROOT, "234bfb7a089df8a6251097f84fc1ea339f320ebd")
         old = before.json("site/data/badge-artwork.json")["badges"]
         prior_assets = before.json("site/badges/provenance.json")["assets"]
         current = json.loads(site.artwork.REGISTRY.read_text("utf-8"))["badges"]
         assets = json.loads(site.artwork.PROVENANCE.read_text("utf-8"))["assets"]
+        exams = set()
         for entry in before.json("certz/Anthropic/catalogue.json")["credentials"]:
             identifier = entry["id"]
             asset = old[identifier]["asset"]
@@ -124,6 +148,9 @@ class RepositoryLayoutTests(unittest.TestCase):
                     self.assertEqual(entry["credential_kind"], "professional_certification")
                     self.assertIn("identity_mark", assets[asset])
                     self.assertEqual(current[identifier]["kind"], "study-fallback")
+                    exams.add(asset)
+        self.assertEqual(len(exams), 5)
+        self.assertEqual(exams, {path for path, entry in assets.items() if "profile_outline" in entry})
 
     def test_google_cybersecurity_centers_type_on_the_blue_disc_not_the_ear(self):
         image = Image.open(ROOT / "site/badges/google-career-cybersecurity-study.png").convert("RGB")

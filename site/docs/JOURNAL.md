@@ -5,6 +5,25 @@ work, subsequent case/repository corrections and January2027 FDE learning map,
 not the owner's earlier study history or certification results.
 Dates are recorded at day precision; no exact event time is inferred.
 
+## 2027-01-02 - What disappears when you turn the pin over?
+
+On the front, the Anthropic picture had all four profiles, right down to
+the thin white lines. Turn it over and the faces disappeared. What was
+left was a rectangle. The owner wanted the outline of the picture itself.
+
+The new edge runs over the forehead, around the nose and out to the round
+tips of the network. A first cut looked convincing but shaved the edges
+of a few strokes. Widening the terracotta margin kept the ink intact.
+The same outline now works on four course pins and five exam studies.
+The five Claude Academy digital badges are still separate.
+
+The first Microsoft draft made the opposite mistake. The flag waved,
+but the words waved with it. The owner wanted the label separate and
+the type more professional. Two short silver tabs now hold a straight
+navy plate beneath the flag. On Generative AI the pen sits beside STUDY,
+not over a colored pane. The flag can keep its curves without asking
+anyone to tilt their head to read the title.
+
 ## 2027-01-02 - The two circles on the shelf
 
 The last round had proved that nine pictures stayed put. The owner
@@ -49,8 +68,8 @@ The new Anthropic picture came with four overlapping profiles, a white
 network and a wordmark. It also came with a boundary: leave Claude Academy
 alone. At first that seemed to mean the five cream-colored badges beside
 the five exam studies. Then the course links turned up four more Academy
-entries, in a different part of the library. The draft that would have
-put the picture there never shipped.
+entries, in a different part of the library. That first release left the
+four courses alone too. The later course review above corrected this.
 
 The five exam pins have the supplied picture above a dark plate. Its
 white lines no longer have to share space with the words “Architect” or

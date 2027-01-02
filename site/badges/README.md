@@ -7,9 +7,10 @@ includes an identified provider mark.
 
 ## January 2, 2027 - Course profiles and credential boundaries
 
-The revised course set covers 103 faces in 41 provider groups. The other
-37 course images, all credential artwork and the separate provider case
-marks stay unchanged. See the [course inspector gallery](../docs/images/all-course-pins.jpg).
+The full course review at `7fcef1c` changed 103 faces in 41 provider groups
+without replacing any credentials. A follow-up changed 13 of those course
+faces and five exam studies, not the separate provider case marks.
+See the [course inspector gallery](../docs/images/all-course-pins.jpg).
 The logo references guide recognition. The plates, short names and STUDY
 labels identify learning resources, not provider-issued credentials.
 
@@ -17,11 +18,24 @@ labels identify learning resources, not provider-issued credentials.
 corrects the earlier exam-only interpretation. The two cards, Tool Use with
 the Messages API and Introduction to Evals are courses. They use a local
 vector interpretation of the supplied terracotta profiles, spokes, nodes
-and wordmark, with the subject below. The five Claude Certified exam
-studies still use the prior print made from `site/course-brand/anthropic-profiles.png`.
+and wordmark. The outer face and the projecting nodes now form the actual
+edge of the pin. The five Claude Certified exam studies use the same outline
+and the original `site/course-brand/anthropic-profiles.png` print. Only the
+plain terracotta outside the contour is removed. Role, level and STUDY
+sit on their own plate.
 The five Claude Academy **digital badge** images retain their original pixels
 and records. All nine Academy links use the same hostname; it cannot tell
 the course and credential inventories apart.
+
+**Microsoft.** The [Windows design team's account of the XP flag](https://blogs.windows.com/windowsexperience/2012/02/17/redesigning-the-windows-logo/)
+is the reference for the wave, pane colors and directional shading. No
+logo file is loaded. The nine original course pins join the unlettered flag
+to a level navy plate with two silver tabs. The provider, short subject,
+individual symbol and STUDY belong to the plate. The type follows the
+[Windows Segoe hierarchy](https://learn.microsoft.com/en-us/windows/apps/design/signature-experiences/typography)
+using installed fonts, not an embedded or downloaded font. This is a study
+illustration, not Microsoft-issued artwork. Azure credentials, Applied Skills
+and the separate GitHub / Microsoft Learn course keep their existing art.
 
 **OpenAI.** The [AI Foundations example](https://help.openai.com/en/articles/20001270-openai-academy-courses)
 remains bound to its own credential. Its circular field and fine orbital
@@ -48,7 +62,7 @@ and branching paths alongside the DeepLearning.AI rings.
 the provider reference and the intended visual cue. The Snowflake and
 Databricks courses use the existing Simple Icons vectors described below,
 not their certification images. Other original interpretations include the
-Linux Foundation split square, CNCF linked corners, four Microsoft panes,
+Linux Foundation split square, CNCF linked corners,
 Kaggle notebook and DataTalks.Club speech balloon. IBM uses ordinary text
 and a striped reading terminal, not the corporate wordmark. Where a logo
 isn't established, the course subject supplies the motif instead.
@@ -60,8 +74,9 @@ shield frames a subject with two books and opens a third into a nameplate.
 MIT places code on an open book below three letterpress blocks. NPTEL
 pairs interlocking orbits with a lecture book or a gauge. IIT Madras
 used a brass lamp; IIT Kharagpur used a blue gear, circuit tree and book.
-The two IIT designs in the [earlier gallery](../docs/images/academic-and-exam-pins.jpg)
-are superseded by the profiles above.
+The two IIT designs and the five rectangular exam prints in the
+[earlier gallery](../docs/images/academic-and-exam-pins.jpg) are historical,
+superseded by the profiles above.
 The Odin Project's helmets carry mountain, braces and ruby inlays.
 These are independent course illustrations, not institutional seals or
 certificates.

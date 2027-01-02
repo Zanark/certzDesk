@@ -59,6 +59,8 @@ Tasks:
 - 51_ACADEMIC_COURSE_PINS.todo: original course artwork for Harvard, MIT, NPTEL, both listed IITs and The Odin Project.
 - 52_ANTHROPIC_STUDY_PINS.todo: five Claude Certified exam studies; the later course correction is recorded under 53.
 - 53_COURSE_FAMILY_REVISION.todo: remaining course families, including the corrected Anthropic course scope, OpenAI Academy orbit and university identities.
+- 54_ANTHROPIC_PROFILE_SILHOUETTE.todo: cut the course and exam pin outline around the supplied Anthropic profiles and projecting nodes.
+- 55_MICROSOFT_COURSE_FLAGS.todo: Windows XP-style flag silhouettes on nine Microsoft course studies.
 
 Acceptance criteria:
 - Each finite workstream retains all eight fields and its stable ID.

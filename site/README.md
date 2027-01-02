@@ -150,7 +150,16 @@ upper contour, field, lettering and symbol. Set the inner contour in `#face`.
 For curved lines, test letters at their individual positions and angles.
 For a narrow upper shape, check both feet of the mirrored clasp against the
 image, not just the center of the pin. Signet clasps and stamps sit lower on
-the common plate. No additional 3D parts are needed.
+the common plate. The Microsoft flag and Anthropic profile also have real
+open space above their plates. `site\fde.css` seats the course clasps and
+stamps below it. No additional 3D parts are needed.
+
+The Microsoft plate is deliberately horizontal. Change the flag curves
+without rotating the name, course title or STUDY. The darker field carries
+all three text lines, using local Segoe UI Variable Text and Display
+semibold with Segoe UI and Arial fallbacks. Check the longest name
+(`Azure Architect`) and the descenders on `Agent Basics` against the
+subject icon. `#face` is the lettering boundary, not the whole flag.
 
 Build from a matching checkout of the selected commit. The builder imports
 Python renderers locally; it reads the catalogues and approved image inputs
@@ -184,6 +193,12 @@ updated provider-study PNGs from the recorded prior Git blobs.
 Use `--provider Anthropic` for the five exam illustrations only. This is an
 offline Windows authoring tool using Pillow, Georgia and Segoe UI fonts,
 not a runtime dependency.
+The course SVG and exam renderer share outline coordinates in
+`site\tools\course_pins\anthropic.py`. The exam renderer applies the mask to
+the supplied raster, not to a screenshot of the course. The first
+`previous_raster` names the immediately preceding print. Follow the nested
+record to verify the original sheet crop; its dimensions are not the size
+of the newer plate. Do not chain lettering-only retouches.
 Inspect the candidates before replacing a selected file. A different font
 version can change the bytes. The course SVG generator instead reads its
 approved local marks from the same Git snapshot as the course catalogue.
